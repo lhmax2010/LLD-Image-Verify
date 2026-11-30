@@ -1,0 +1,47 @@
+{
+  "seed": 167443,
+  "single_cpu_mask": "4,5,6,7",
+  "cohort_cpu_mask": "0,1,2,3,4,5,6,7",
+  "single_blocks": 48,
+  "natural_cohort_blocks": 16,
+  "held_snapshots_per_case": 8,
+  "cohorts": {
+    "link1": [
+      1,
+      0
+    ],
+    "link2": [
+      2,
+      0
+    ],
+    "link4": [
+      4,
+      0
+    ],
+    "link8": [
+      8,
+      0
+    ],
+    "mixed2+2": [
+      2,
+      2
+    ],
+    "mixed4+4": [
+      4,
+      4
+    ],
+    "clang4": [
+      0,
+      4
+    ]
+  },
+  "clang_fixture_source_sha256": "1d36c85203bd4714597ab49cbd7a4852ebcb19249874e4a1cfba2675839932a2",
+  "clang_fixture_output_sha256": "9d4a29022718d14b96260a301d712e0787744cfca08b655ba0efe861eb3578e9",
+  "clang_executable_sha256": "9dff149140cff7484c1efd85a5cfe0e3f046edcf71c63b42b5501c4a2ee462ae",
+  "frozen_kdbus_output_sha256": "e5b8c3d1bcb0b9ddc180c842269c435ffc95840831ad75c313ba3f42682b7c99",
+  "variants": [
+    "shared",
+    "component",
+    "small-dso"
+  ]
+}

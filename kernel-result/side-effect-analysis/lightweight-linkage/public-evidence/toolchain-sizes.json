@@ -1,0 +1,33 @@
+{
+  "scope": "Common LLVM/Clang runtime packages including common resource tree and LLD; no SDK archives or OS dependencies",
+  "runtime_package_names": [
+    "clang-22",
+    "libclang-common-22-dev",
+    "libclang-cpp22",
+    "libclang1-22",
+    "libllvm22",
+    "lld-22",
+    "llvm-22",
+    "llvm-22-linker-tools"
+  ],
+  "staged_measurements": {
+    "shared": {
+      "regular_entries": 463,
+      "unique_regular_files": 463,
+      "installed_regular_file_bytes": 364097199,
+      "symlink_entries": 128
+    },
+    "component": {
+      "regular_entries": 463,
+      "unique_regular_files": 463,
+      "installed_regular_file_bytes": 498985383,
+      "symlink_entries": 128
+    },
+    "small-dso": {
+      "regular_entries": 464,
+      "unique_regular_files": 464,
+      "installed_regular_file_bytes": 489540975,
+      "symlink_entries": 128
+    }
+  }
+}

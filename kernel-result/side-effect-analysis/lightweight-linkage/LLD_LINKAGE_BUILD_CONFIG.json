@@ -1,0 +1,279 @@
+{
+  "source_tag": "llvmorg-22.1.8",
+  "source_archive_sha256": "922f1817a0df7b1489272d18134ee0087a8b068828f87ac63b9861b1a9965888",
+  "source_tag_commit_prefix": "ca7933e47d3a",
+  "source_archive_url": "https://github.com/llvm/llvm-project/releases/tag/llvmorg-22.1.8",
+  "published_tizen_exact_build": "UNAVAILABLE_REPOSITORY_404",
+  "apt_llvm_origin": "https://apt.llvm.org/noble/",
+  "apt_toolchain_packages": [
+    {
+      "package": "clang-22",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/clang-22_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "e969e7f97a6e71326bae2cec6d76059cb9bf6562bfe89d03bcb65c3cee1aac05",
+      "in_runtime_tree": true
+    },
+    {
+      "package": "libclang-common-22-dev",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/libclang-common-22-dev_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "90cee393eefbe1cb5bf463b7d4aea4ab5512d06525641e6836d21c4d7191944e",
+      "in_runtime_tree": true
+    },
+    {
+      "package": "libclang-cpp22",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/libclang-cpp22_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "620b7960fef6ca4647b813889d4f3ae3f8bd5de71c949550c98a6030427acb18",
+      "in_runtime_tree": true
+    },
+    {
+      "package": "libclang1-22",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/libclang1-22_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "25ca957fa2054cc607218df0a5c01994416062abc76fe008327fb95420afc509",
+      "in_runtime_tree": true
+    },
+    {
+      "package": "liblld-22-dev",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/liblld-22-dev_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "12f6c5fa12814496c3752ef3ae15ec72435cc562a5d31c776f7fb3dd9f83b671",
+      "in_runtime_tree": false
+    },
+    {
+      "package": "libllvm22",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/libllvm22_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "e94d23161316c53ebe8c9e35038468e06a5e47dbdf207a3c54a22ab40e37cbb6",
+      "in_runtime_tree": true
+    },
+    {
+      "package": "lld-22",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/lld-22_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "4172d3b289825f729a84ae351b2f37a2c6c6715f2d1511edd60b59a79c3da200",
+      "in_runtime_tree": true
+    },
+    {
+      "package": "llvm-22",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/llvm-22_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "402a671415ac47810b4e581c06fa6e29110e51efae697647f7072e0528a1718e",
+      "in_runtime_tree": true
+    },
+    {
+      "package": "llvm-22-dev",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/llvm-22-dev_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "08347ec1de9b2b9d9e5a0574afe4931841652b9ef39fa16c2cde85e15b5b2f0f",
+      "in_runtime_tree": false
+    },
+    {
+      "package": "llvm-22-linker-tools",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/llvm-22-linker-tools_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "ee6df5de094e62ba016f6d8ade319d34c246a0a5c79ed898aeaaa327332cd5b7",
+      "in_runtime_tree": true
+    },
+    {
+      "package": "llvm-22-tools",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/llvm-22-tools_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "e436745e50a5c59c1a42ea2e51bfe96657c025b5b559b550153d48a68b48c994",
+      "in_runtime_tree": false
+    },
+    {
+      "package": "libpolly-22-dev",
+      "version": "1:22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80",
+      "download_path": "pool/main/l/llvm-toolchain-22/libpolly-22-dev_22.1.8~++20260714014902+ca7933e47d3a-1~exp1~20260714135019.80_amd64.deb",
+      "sha256": "1221f739e58b900720416f089c00bf2d8daf0eb9ce9e0f08293c5d451a8c446b",
+      "in_runtime_tree": false
+    }
+  ],
+  "ubuntu_support_packages": [
+    {
+      "package": "cmake-data",
+      "version": "3.28.3-1build7",
+      "arch": "all",
+      "sha256": "20a3b644211ce82f35c24f1f5052199adeb0ac159978a8740fd6c0959611557f"
+    },
+    {
+      "package": "cmake",
+      "version": "3.28.3-1build7",
+      "arch": "amd64",
+      "sha256": "4b0a7f8c0daf27b26b46997d994ae5d1ee7a3d11dfcda9f7627bb1462c162295"
+    },
+    {
+      "package": "libc6-arm64-cross",
+      "version": "2.39-0ubuntu8cross1",
+      "arch": "all",
+      "sha256": "76547cb8a4d7f057e23dcade45a17fc0f3d5c2fa0d3ff125bca56f7c4ecd7a07"
+    },
+    {
+      "package": "libc6-armel-cross",
+      "version": "2.39-0ubuntu8cross1",
+      "arch": "all",
+      "sha256": "84fc815c7b901834f38375ecf35b92d5e322a58a77f507fab344b7003b0e5651"
+    },
+    {
+      "package": "libcurl4-openssl-dev",
+      "version": "8.5.0-2ubuntu10.16",
+      "arch": "amd64",
+      "sha256": "371ce08af1c08bf5757467b306a040ea1d40de4e9c4acf20cabc3dde3c18a9b6"
+    },
+    {
+      "package": "libcurl4t64",
+      "version": "8.5.0-2ubuntu10.16",
+      "arch": "amd64",
+      "sha256": "8196381b41f0078083a2a52b43f7e7ca9b0b79e5325451bf3948e4af7693cd8d"
+    },
+    {
+      "package": "libedit-dev",
+      "version": "3.1-20230828-1build1",
+      "arch": "amd64",
+      "sha256": "636b8fa8eca8c4da290bbadebe1d2f7265095d9786ac6d3015ea3b182a0007c1"
+    },
+    {
+      "package": "libedit2",
+      "version": "3.1-20230828-1build1",
+      "arch": "amd64",
+      "sha256": "3afbc8ddf835049dd4d88275b9d13680e4c4cdd59e191cbd63424152cc08e00e"
+    },
+    {
+      "package": "libffi-dev",
+      "version": "3.4.6-1build1",
+      "arch": "amd64",
+      "sha256": "7009959b8a3b77206325026917fb45150ac81bf6139468abc0841d5a29c8619d"
+    },
+    {
+      "package": "libffi8",
+      "version": "3.4.6-1build1",
+      "arch": "amd64",
+      "sha256": "637e6a7744de08cd331a41f4efd0d24e6ea9064843dea9d1c6ca87bdb5f038a2"
+    },
+    {
+      "package": "libjsoncpp25",
+      "version": "1.9.5-6build1",
+      "arch": "amd64",
+      "sha256": "8efea5b75952f3ad1c40e6b5b31de687c297ea29f87f8b63efebb55e13467211"
+    },
+    {
+      "package": "libncurses-dev",
+      "version": "6.4+20240113-1ubuntu2.2",
+      "arch": "amd64",
+      "sha256": "2c32ce182e90e6636ddb037ba2810cace9e1f076b13fac89034277d8ba943c38"
+    },
+    {
+      "package": "libpfm4",
+      "version": "4.13.0+git32-g0d4ed0e-1ubuntu0.1",
+      "arch": "amd64",
+      "sha256": "35bfadd7153aed69c963c0bfedb8023668a8e0d3dcc314c472123c132a8d8438"
+    },
+    {
+      "package": "librhash0",
+      "version": "1.4.3-3build1",
+      "arch": "amd64",
+      "sha256": "e9ee69963ff1a56378b9c5ffdd21ea0feaec9647c522349b7612b25103490528"
+    },
+    {
+      "package": "libxml2-dev",
+      "version": "2.9.14+dfsg-1.3ubuntu3.10",
+      "arch": "amd64",
+      "sha256": "4cf2446fb0d658e26791f308effc29f8c21befa6460003550f4fa9996d28d3ee"
+    },
+    {
+      "package": "libxml2",
+      "version": "2.9.14+dfsg-1.3ubuntu3.10",
+      "arch": "amd64",
+      "sha256": "c5a065f85c1e6f605741e365e40cad71c3ceb0e85e2791400bd35b8896e12ad1"
+    },
+    {
+      "package": "libz3-4",
+      "version": "4.8.12-3.1build1",
+      "arch": "amd64",
+      "sha256": "67ceb432593fe62afbaf3bd85c73d46c66fa19433a6b58326a3248162f139b19"
+    },
+    {
+      "package": "libz3-dev",
+      "version": "4.8.12-3.1build1",
+      "arch": "amd64",
+      "sha256": "743566bb4a115cd64a1083bdbc6442a64ff9bef59a17ec22cd2506024ce35103"
+    },
+    {
+      "package": "libzstd-dev",
+      "version": "1.5.5+dfsg2-2build1.1",
+      "arch": "amd64",
+      "sha256": "6c9d2b5677a4677e9ead62f74723bb919113621a8028ed543a4d78952d54d165"
+    },
+    {
+      "package": "libzstd1",
+      "version": "1.5.5+dfsg2-2build1.1",
+      "arch": "amd64",
+      "sha256": "dfcf25061e07aad7efd3f4f880ba5ad4d4d09ebe7fc8cc77ab6b8a161d6d4727"
+    },
+    {
+      "package": "ninja-build",
+      "version": "1.11.1-2",
+      "arch": "amd64",
+      "sha256": "6a17f76a0f75586f1292f6c61a9b07fd0dec963baf6a102b17673f601c6b323a"
+    }
+  ],
+  "cmake_version": "cmake version 3.28.3",
+  "ninja_version": "1.11.1",
+  "llvm_sdk_build_mode": "RelWithDebInfo",
+  "llvm_sdk_targets": [
+    "AArch64",
+    "AMDGPU",
+    "ARM",
+    "AVR",
+    "BPF",
+    "Hexagon",
+    "Lanai",
+    "LoongArch",
+    "Mips",
+    "MSP430",
+    "NVPTX",
+    "PowerPC",
+    "RISCV",
+    "Sparc",
+    "SPIRV",
+    "SystemZ",
+    "VE",
+    "WebAssembly",
+    "X86",
+    "XCore",
+    "M68k",
+    "Xtensa"
+  ],
+  "llvm_sdk_assertions": "OFF",
+  "lld_self_build_settings": {
+    "build_type": "Release",
+    "common_compiler": "Clang 22.1.8 SDK",
+    "compiler_sha256": "9dff149140cff7484c1efd85a5cfe0e3f046edcf71c63b42b5501c4a2ee462ae",
+    "common_release_flags": "-O3 -DNDEBUG",
+    "build_type_lto": "off for LLD translation units",
+    "pgo": "off for LLD translation units",
+    "BUILD_SHARED_LIBS": false,
+    "common_driver_compile_macro": "LLVM_BUILD_STATIC",
+    "stripping": "objcopy --strip-unneeded",
+    "same_object_manifest_sha256": "554feb0a2ee067d98285450fe03c477c1d95cd7a7ec7a0eb6fda0f111537f244",
+    "hashed_objects_and_backends": 125,
+    "compile_units": 119,
+    "component_relink": {
+      "compile_units_reused": 119,
+      "transitive_include_difference_count": 78,
+      "component_link_inputs": 187,
+      "recompiled_objects": 0
+    }
+  },
+  "varied_setting": "LLVM_LINK_LLVM_DYLIB in lld subtree only; for measurement execute generated component link on identical objects",
+  "exact_tizen_baseline_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261030.120529/repos/standard/packages/",
+  "sysroot_independent_replay": "Phase 12 frozen output and SDK objects pinned",
+  "old_target_set": [
+    "X86",
+    "ARM",
+    "AArch64",
+    "BPF"
+  ]
+}

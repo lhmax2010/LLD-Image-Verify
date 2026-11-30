@@ -1,0 +1,17 @@
+{
+  "shared": {
+    "elf_alias": "ld.lld",
+    "sha256": "958502a3cd6ead261d099f972ea38fa5507c1f60381291760df6ce3d231470e4",
+    "version": "LLD 22.1.8 (compatible with GNU linkers)"
+  },
+  "component": {
+    "elf_alias": "ld.lld",
+    "sha256": "e5bc4e045062af527ba796306fb9d4d85d5ea1853c8a19488c01fb6f33808967",
+    "version": "LLD 22.1.8 (compatible with GNU linkers)"
+  },
+  "small-dso": {
+    "elf_alias": "ld.lld",
+    "sha256": "17361dc46ebf1966de40babc724b060d4d3442de1f1635572d771325a896da56",
+    "version": "LLD 22.1.8 (compatible with GNU linkers)"
+  }
+}

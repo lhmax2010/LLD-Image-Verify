@@ -1,0 +1,199 @@
+{
+  "clang-constant": {
+    "executable_dynamic_relocations": {
+      "by_type": {
+        "R_X86_64_64": 13,
+        "R_X86_64_GLOB_DAT": 19,
+        "R_X86_64_JUMP_SLOT": 386,
+        "R_X86_64_RELATIVE": 27
+      },
+      "dynamic_records": 445,
+      "relr_decoded_offsets": 0
+    },
+    "executable_sha256": "9dff149140cff7484c1efd85a5cfe0e3f046edcf71c63b42b5501c4a2ee462ae",
+    "loader_dependency_basenames": [
+      "ld-linux-x86-64.so.2",
+      "libLLVM.so.22.1",
+      "libbsd.so.0.12.1",
+      "libc.so.6",
+      "libclang-cpp.so.22.1",
+      "libedit.so.2.0.72",
+      "libffi.so.8.1.4",
+      "libgcc_s.so.1",
+      "libicudata.so.74.2",
+      "libicuuc.so.74.2",
+      "liblzma.so.5.4.5",
+      "libm.so.6",
+      "libmd.so.0.1.0",
+      "libstdc++.so.6.0.33",
+      "libtinfo.so.6.4",
+      "libxml2.so.2.9.14",
+      "libz.so.1.3",
+      "libz3.so.4",
+      "libzstd.so.1.5.5"
+    ],
+    "needed": [
+      "libclang-cpp.so.22.1",
+      "libLLVM.so.22.1",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "resident_stack_abi": "Linux x86-64 GNU ELF",
+    "stripped_executable_bytes": 138184,
+    "uses_same_libllvm_as_clang": true
+  },
+  "component": {
+    "executable_dynamic_relocations": {
+      "by_type": {
+        "R_X86_64_64": 8802,
+        "R_X86_64_GLOB_DAT": 56,
+        "R_X86_64_JUMP_SLOT": 340,
+        "R_X86_64_RELATIVE": 172690,
+        "R_X86_64_TPOFF64": 23
+      },
+      "dynamic_records": 181911,
+      "relr_decoded_offsets": 0
+    },
+    "executable_sha256": "e5bc4e045062af527ba796306fb9d4d85d5ea1853c8a19488c01fb6f33808967",
+    "loader_dependency_basenames": [
+      "ld-linux-x86-64.so.2",
+      "libc.so.6",
+      "libgcc_s.so.1",
+      "libicudata.so.74.2",
+      "libicuuc.so.74.2",
+      "liblzma.so.5.4.5",
+      "libm.so.6",
+      "libstdc++.so.6.0.33",
+      "libxml2.so.2.9.14",
+      "libz.so.1.3",
+      "libz3.so.4",
+      "libzstd.so.1.5.5"
+    ],
+    "loader_statistics_median": {
+      "object_load_cycles": 91763.0,
+      "relative_relocations": 198263.0,
+      "relocation_cycles": 422677.5,
+      "startup_cycles": 556301.0,
+      "symbolic_relocations": 2450.0
+    },
+    "needed": [
+      "libxml2.so.2",
+      "libm.so.6",
+      "libz3.so.4",
+      "libz.so.1",
+      "libzstd.so.1",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "resident_stack_abi": "Linux x86-64 GNU ELF",
+    "stripped_executable_bytes": 141276496,
+    "uses_same_libllvm_as_clang": false
+  },
+  "shared": {
+    "executable_dynamic_relocations": {
+      "by_type": {
+        "R_X86_64_64": 1122,
+        "R_X86_64_GLOB_DAT": 52,
+        "R_X86_64_JUMP_SLOT": 803,
+        "R_X86_64_RELATIVE": 8017,
+        "R_X86_64_TPOFF64": 23
+      },
+      "dynamic_records": 10017,
+      "relr_decoded_offsets": 0
+    },
+    "executable_sha256": "958502a3cd6ead261d099f972ea38fa5507c1f60381291760df6ce3d231470e4",
+    "loader_dependency_basenames": [
+      "ld-linux-x86-64.so.2",
+      "libLLVM.so.22.1",
+      "libbsd.so.0.12.1",
+      "libc.so.6",
+      "libedit.so.2.0.72",
+      "libffi.so.8.1.4",
+      "libgcc_s.so.1",
+      "libicudata.so.74.2",
+      "libicuuc.so.74.2",
+      "liblzma.so.5.4.5",
+      "libm.so.6",
+      "libmd.so.0.1.0",
+      "libstdc++.so.6.0.33",
+      "libtinfo.so.6.4",
+      "libxml2.so.2.9.14",
+      "libz.so.1.3",
+      "libz3.so.4",
+      "libzstd.so.1.5.5"
+    ],
+    "loader_statistics_median": {
+      "object_load_cycles": 146504.0,
+      "relative_relocations": 195147.0,
+      "relocation_cycles": 812897.0,
+      "startup_cycles": 1000011.0,
+      "symbolic_relocations": 14409.0
+    },
+    "needed": [
+      "libz.so.1",
+      "libzstd.so.1",
+      "libLLVM.so.22.1",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "resident_stack_abi": "Linux x86-64 GNU ELF",
+    "stripped_executable_bytes": 6388312,
+    "uses_same_libllvm_as_clang": true
+  },
+  "small-dso": {
+    "executable_dynamic_relocations": {
+      "by_type": {
+        "R_X86_64_64": 1122,
+        "R_X86_64_GLOB_DAT": 52,
+        "R_X86_64_JUMP_SLOT": 803,
+        "R_X86_64_RELATIVE": 8017,
+        "R_X86_64_TPOFF64": 23
+      },
+      "dynamic_records": 10017,
+      "relr_decoded_offsets": 0
+    },
+    "executable_sha256": "17361dc46ebf1966de40babc724b060d4d3442de1f1635572d771325a896da56",
+    "loader_dependency_basenames": [
+      "ld-linux-x86-64.so.2",
+      "libLLVMForLLD.so.22.1",
+      "libc.so.6",
+      "libgcc_s.so.1",
+      "libicudata.so.74.2",
+      "libicuuc.so.74.2",
+      "liblzma.so.5.4.5",
+      "libm.so.6",
+      "libstdc++.so.6.0.33",
+      "libxml2.so.2.9.14",
+      "libz.so.1.3",
+      "libz3.so.4",
+      "libzstd.so.1.5.5"
+    ],
+    "loader_statistics_median": {
+      "object_load_cycles": 118375.0,
+      "relative_relocations": 182623.0,
+      "relocation_cycles": 415323.0,
+      "startup_cycles": 579403.0,
+      "symbolic_relocations": 2573.0
+    },
+    "needed": [
+      "libz.so.1",
+      "libzstd.so.1",
+      "libLLVMForLLD.so.22.1",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "resident_stack_abi": "Linux x86-64 GNU ELF",
+    "stripped_executable_bytes": 6388312,
+    "uses_same_libllvm_as_clang": false
+  }
+}

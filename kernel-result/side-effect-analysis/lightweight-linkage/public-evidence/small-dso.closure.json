@@ -1,0 +1,6 @@
+{
+  "llvm_archives": 175,
+  "rooted_exports": 753,
+  "lib_name": "libLLVMForLLD.so.22.1",
+  "dso_bytes": 125443776
+}
