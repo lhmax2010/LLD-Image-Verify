@@ -1,0 +1,9 @@
+scenario,expected,validation,supervisor_outcome,case_output,process_verdict,exit_kind,exit_status,signals,start_to_term_ms,term_to_kill_ms,duration_ms,runner_and_descendants_drained,independent_group_empty,outside_group_sentinel_unaffected,child_in_group_confirmed
+normal,"exit 0, CASE;PASS, no signals, drained",PASS,COMPLETE,PASS,PASS,exit,0,NONE,,,20,YES,YES,YES,N/A
+nonzero,"exit 7, CASE;PASS cannot pass, no signals, drained",PASS,COMPLETE,PASS,NON_PASS,exit,7,NONE,,,20,YES,YES,YES,N/A
+timeout,"TERM at 20 s, no KILL when TERM drains scope, NON_PASS",PASS,TIMEOUT,MISSING_OR_AMBIGUOUS,NON_PASS,signal,15,TERM,20000,,20020,YES,YES,YES,N/A
+inherit,"orphan child retains session/PGID, is reaped, PASS",PASS,COMPLETE,PASS,PASS,exit,0,NONE,,,360,YES,YES,YES,YES
+ignore-term,"child ignores TERM, group KILL within 2 s, drained",PASS,TIMEOUT,MISSING_OR_AMBIGUOUS,NON_PASS,signal,15,TERM/KILL,20000,1900,21920,YES,YES,YES,YES
+false-pass,exit 0 with CASE;FAIL;TIMEOUT is NON_PASS,PASS,COMPLETE,FAIL;TIMEOUT,NON_PASS,exit,0,NONE,,,38,YES,YES,YES,N/A
+disconnect,"observer dies with SIGHUP, watchdog still sends TERM/KILL and drains",PASS,TIMEOUT,MISSING_OR_AMBIGUOUS,NON_PASS,signal,15,TERM/KILL,20000,1900,21920,YES,YES,YES,YES
+identity-fault,"identity guard refuses group signal, outcome blocked, fixture later exits on its own",PASS,IDENTITY_OR_SIGNAL_BLOCKED,MISSING_OR_AMBIGUOUS,NON_PASS,exit,0,NONE,,,20820,YES,YES,YES,N/A

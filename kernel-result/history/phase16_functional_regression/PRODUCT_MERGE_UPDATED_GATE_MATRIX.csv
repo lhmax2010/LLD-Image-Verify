@@ -1,0 +1,15 @@
+gate,status,evidence,remaining_condition
+LLD-KERNEL-001 engineering,CLOSED_ENGINEERING,PM acceptance preserved,No engineering revalidation
+Phase 15 tool and UAPI,PASS,Pinned release RPM / binary / UAPI rechecked from host archive,After approval compare staged binary checksum
+Phase 16A host supervision,PASS_8_OF_8,Eight isolated host fixture results and QEMU candidate self-check,Device preflight independent
+Device authorization,PENDING_EXPLICIT_APPROVAL,"Exclusive device, staging, test IPC and cleanup authority absent",See supervisor approval requirements
+Actual target supervisor,PENDING_DEVICE_PREFLIGHT,No Phase 16 real device operation,Run approved supervisor self-check
+Target identity,NOT_RECHECKED_PENDING_AUTHORIZATION,Phase 14 admission / Phase 15 observation on record,"Rebind target QB, kernel and loaded module before action"
+Direct kdbus functional,NOT_RUN_PENDING_AUTHORIZATION,No cases executed on the device,All five with valid exit/output/logs and verified cleanup
+Device cleanup,NOT_APPLICABLE_NO_DEVICE_ACTION,"No Phase 16 device write, processes, or temporary bus",Verify all approved runtime actions are cleaned up
+Test-period kernel logs,NOT_ASSESSED_NO_DEVICE_TEST_WINDOW,No Phase 16 device test window,"Review readable window, report gaps"
+Product kdbus transport,UNCONFIRMED,No attributed product IPC route evidence,QA/PM agrees scope or supplies an approved route proof
+Old vs new equivalent functionality,NOT_RUN_NO_COMPARABLE_FUNCTIONAL_BASELINE,No matched old-QB functional result,Record limitation until approved comparable evidence exists
+GCC compatibility,PASS_RPI4_ARMV7L_NON_RT,PM accepted prior tested scope,Kernel Owner confirms scope for target product
+Kernel Owner approval,PENDING,No integration approval in this phase,Record acceptance of scope and measured build trade-off
+Product merge readiness,PENDING,Actual test evidence and approvals outstanding,PM and Kernel Owner make merge decision

@@ -1,0 +1,27 @@
+# Phase 16 · kdbus 原生功能回归
+
+**Phase 16A 主机准备完成，16B 等待明确设备授权。** 八个监管场景和四个模拟 bus 检查通过。静态 ARMv7l 候选监管器已在 QEMU user-mode 主机环境完成预期的限时及排空自检。Phase 16 未连接或变更目标设备，五项实际 kdbus 功能均未运行。
+
+本轮复用 PM 已审核的 Phase 15 提交 `eb34363f1ec4c6b5278631cb3c548e3a4c3c9f39`。在主机重新核对发布 RPM、原生可执行文件、同源头文件和既有绑定记录。目标为 Raspberry Pi 4 / ARMv7l / Non-RT，QB `20261125.130358`，测试源提交 `1c26a4781d7813abd9ab2fb4c3fad35c52ec8fc8`。`linux-tizen-modules-tests-11.0.0-0.armv7l.rpm` 的 SHA-256 为 `1c607b3d98d1cdfd811612d8ea634ec9deed32259c01570a1011b0973db28882`，其中 `kdbus-test` SHA-256 为 `c9df48f29c59562b3bc6b755c5ed89d90ab879334e0c032eeb6ed5fd6ea751fe`，匹配 UAPI SHA-256 为 `7774b1f57127a36b1f537117eab4ca5061eb4b7ac290003f2acf77091722e9db`。 [Phase 15 制品和设备证据](../phase15_functional_test/KDBUS_FUNCTIONAL_TEST_FEASIBILITY.md)
+
+| 字段 | 结论 |
+| --- | --- |
+| `DEVICE_SUPERVISOR_READY` | `PENDING_DEVICE_PREFLIGHT` |
+| `DEVICE_TEST_AUTHORIZATION` | `PENDING_EXPLICIT_APPROVAL` |
+| `DEVICE_IDENTITY` | `NOT_RECHECKED_PENDING_AUTHORIZATION` |
+| `TEST_BINARY_IDENTITY` | `PASS_REUSED_PHASE15_HOST_BINDING` |
+| `HELLO`、`MESSAGE_BASIC`、`SYNC_REPLY`、`NAME_BASICS`、`BYEBYE` | `NOT_RUN_PENDING_AUTHORIZATION` |
+| `DIRECT_KDBUS_FUNCTIONAL` | `NOT_RUN_PENDING_AUTHORIZATION` |
+| `TEST_TIMEOUT_COUNT` | `0`，实际设备执行数也是 `0`；主机模拟超时另计 |
+| `DEVICE_CLEANUP` | `NOT_APPLICABLE_NO_DEVICE_ACTION` |
+| `KERNEL_LOG_REGRESSION` | `NOT_ASSESSED_NO_DEVICE_TEST_WINDOW` |
+| `PRODUCT_KDBUS_TRANSPORT_COVERAGE` | `UNCONFIRMED` |
+| `OLD_NEW_FUNCTIONAL_COMPARISON` | `NOT_RUN_NO_COMPARABLE_FUNCTIONAL_BASELINE` |
+| `LLD_KERNEL_001` | `CLOSED_ENGINEERING` |
+| `KERNEL_OWNER_APPROVAL` | `PENDING` |
+| `PRODUCT_MERGE_READINESS` | `PENDING` |
+| `PM_REVIEW_REQUIRED` | `YES` |
+
+批准前需确认目标设备专用或独占，临时写入及执行路径、两项 ELF、临时 kdbus bus、五个命令、定向处置与功能覆盖范围。授权后需要重新准入，并以设备端自检作为功能用例的启动条件。首个失败或权限问题结束运行；设备环境阻塞单独记录。五项通过可提交直接 kdbus 功能证据，指定产品 IPC 和新旧功能对照继续按实际证据评审。 [审批要求](DEVICE_SUPERVISOR_APPROVAL_REQUIREMENTS.md) · [设备命令](REPRODUCE.md) · [合入门禁](PRODUCT_MERGE_UPDATED_GATE_MATRIX.csv)
+
+[机器可读状态](PHASE16_KDBUS_FUNCTIONAL_SUMMARY.json) · [用例矩阵](FUNCTIONAL_TEST_MATRIX.csv) · [监管验证](DEVICE_SUPERVISOR_VERIFICATION.md) · [内核日志](TEST_PERIOD_KERNEL_LOG_REVIEW.md) · [设备清理](DEVICE_CLEANUP_REPORT.md)

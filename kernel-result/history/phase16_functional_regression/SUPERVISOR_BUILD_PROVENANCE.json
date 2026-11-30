@@ -1,0 +1,28 @@
+{
+  "compiler": "Ubuntu arm-linux-gnueabi-gcc-13 13.3.0-6ubuntu2~24.04cross1",
+  "build_flags": [
+    "-static",
+    "-march=armv7-a",
+    "-mfloat-abi=soft",
+    "-std=c11",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "source_sha256": "38877789a5de09ff419c173b61136f1eee67f05170fe330449d62506b1a42f9d",
+  "elf_sha256": "d6895150d9fcab253a4156b5cf0d0ad0698dc7c26a7d9d8c8c75289c89bb9265",
+  "elf": "ELF32 ARMv7-A EABI5 soft-float static",
+  "arm_qemu_self_check": "TIMEOUT_DRAINED_AS_EXPECTED",
+  "toolchain_packages": {
+    "binutils-arm-linux-gnueabi_2.42-4ubuntu2.11_amd64.deb": "b53b5d8f645ffde3824e02b14ba986d5ec415468c71f2b9e302b8024df5df439",
+    "cpp-13-arm-linux-gnueabi_13.3.0-6ubuntu2~24.04cross1_amd64.deb": "6e81cc7bcbf70d88bbb517eabb677aeee6f67f5595e2461f896febf2a3251cae",
+    "gcc-13-arm-linux-gnueabi-base_13.3.0-6ubuntu2~24.04cross1_amd64.deb": "ee7a81ce7f0369dc98cfcac64e558f589b44fb64a69c2e30f4aa531f53708674",
+    "gcc-13-arm-linux-gnueabi_13.3.0-6ubuntu2~24.04cross1_amd64.deb": "33ca228e742a407e2218e94cf35a0054d1122874bf67a61bddba6e515a35bb5d",
+    "libc6-armel-cross_2.39-0ubuntu8cross1_all.deb": "84fc815c7b901834f38375ecf35b92d5e322a58a77f507fab344b7003b0e5651",
+    "libc6-dev-armel-cross_2.39-0ubuntu8cross1_all.deb": "15b70523530a360ce28219256bf2b2a49a981de50f98956635281026d5b21eb8",
+    "libgcc-13-dev-armel-cross_13.3.0-6ubuntu2~24.04cross1_all.deb": "1032f785493740bbc7f308380b515a34a8cee770eac05524610c93372aa78b06",
+    "libgcc-s1-armel-cross_14.2.0-4ubuntu2~24.04cross1_all.deb": "15db4f01db4727b5502d3bb579566f0256db1e5f1cc00d7e9fde4d33114925cf",
+    "linux-libc-dev-armel-cross_6.8.0-25.25cross1_all.deb": "96d7da58f98fe9a8850a97fca0482f8f97285cf316926e64c6f8b807cc6744d2"
+  }
+}
