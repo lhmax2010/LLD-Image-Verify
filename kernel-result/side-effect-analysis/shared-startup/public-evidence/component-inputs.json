@@ -1,0 +1,1057 @@
+[
+  {
+    "archive": "libLLVMWindowsManifest.a",
+    "bytes": 33510,
+    "sha256": "c7701a2c25ac2ee6b0af71ed9d5c737b8779aae13ae6f44343723cbefd6710e2"
+  },
+  {
+    "archive": "libLLVMXRay.a",
+    "bytes": 435080,
+    "sha256": "8dfbfb0067615f84dcc0f301b010f5730950cc633de1bbf33fcb3856c7c916e3"
+  },
+  {
+    "archive": "libLLVMLibDriver.a",
+    "bytes": 74188,
+    "sha256": "df6bde70e57fcaaecd1688837b759e0af8acc5073c20912d55c8657a6c03513c"
+  },
+  {
+    "archive": "libLLVMDlltoolDriver.a",
+    "bytes": 47962,
+    "sha256": "e1692b48558bc3ae1acf9c8448e87bf1b797396af409458aa5a438e96f48c3a4"
+  },
+  {
+    "archive": "libLLVMTelemetry.a",
+    "bytes": 13598,
+    "sha256": "9e7d19c18c987d171495bc9d469f113987432c596295d60d7de3d06321c4488e"
+  },
+  {
+    "archive": "libLLVMTextAPIBinaryReader.a",
+    "bytes": 88560,
+    "sha256": "070d3f485a9553727b02503382162ac6358c6208db61bcc873092f2857193432"
+  },
+  {
+    "archive": "libLLVMCoverage.a",
+    "bytes": 581950,
+    "sha256": "623b58e51a312283cc3b5b94c208d6e5481c9774eb7c53acb74b8e56f02cdb93"
+  },
+  {
+    "archive": "libLLVMLineEditor.a",
+    "bytes": 21446,
+    "sha256": "4d09932e9fb7b783240b81efd707680753ae3f2f7d6837a002d945e7564269d5"
+  },
+  {
+    "archive": "libLLVMXtensaDisassembler.a",
+    "bytes": 35746,
+    "sha256": "8781cd1de4aca654f14b175e40af2c67d8ba8b473e7df2fe478a4f92c4fc2df3"
+  },
+  {
+    "archive": "libLLVMXtensaAsmParser.a",
+    "bytes": 108898,
+    "sha256": "258dad84f8140af51f2d1f83c3fda1f3525c0366983f291fa8b67bc539ded169"
+  },
+  {
+    "archive": "libLLVMXtensaCodeGen.a",
+    "bytes": 775878,
+    "sha256": "56e34b786eb763f8dc50ce8d240dd3c4400a219ef1463a5369e9b7cdbdde4e7a"
+  },
+  {
+    "archive": "libLLVMXtensaDesc.a",
+    "bytes": 208662,
+    "sha256": "1041e6806bacc15ce5d05e257d588cc61d52e1ffd4ea81893149d3c14e44bed5"
+  },
+  {
+    "archive": "libLLVMXtensaInfo.a",
+    "bytes": 4570,
+    "sha256": "4abfb03b0a09f7c4741a3234dec22a499c1bbd23abf8aced236a0af7d75173c3"
+  },
+  {
+    "archive": "libLLVMM68kDisassembler.a",
+    "bytes": 77662,
+    "sha256": "a51977aa791e9dbd77f187a7c7432f34f282f8f9925be79a2053a0f2aa142c20"
+  },
+  {
+    "archive": "libLLVMM68kAsmParser.a",
+    "bytes": 94156,
+    "sha256": "0a6d8a4fefebdc5dc79906bf4e9ae971233f6a1d1d8c2d9b3f91285b8366ddd7"
+  },
+  {
+    "archive": "libLLVMM68kCodeGen.a",
+    "bytes": 1131758,
+    "sha256": "636dadf2cf98433525821d678913075915f132d3d1894a8094f0556427ba16a0"
+  },
+  {
+    "archive": "libLLVMM68kDesc.a",
+    "bytes": 414326,
+    "sha256": "5f3b26851e8994d011dc8f6925240a998bf6cbe1eef8c4bd2b72a0fc979fc387"
+  },
+  {
+    "archive": "libLLVMM68kInfo.a",
+    "bytes": 4556,
+    "sha256": "b462bfb9142a9f4d41b2cbcedb6db987cd63c5afb1a77e4694cece0ba808509f"
+  },
+  {
+    "archive": "libLLVMXCoreDisassembler.a",
+    "bytes": 46888,
+    "sha256": "bcc0fea68a390a7900baebca185909ea04b40e8ec2a5daa450d25771775cd39e"
+  },
+  {
+    "archive": "libLLVMXCoreCodeGen.a",
+    "bytes": 1140360,
+    "sha256": "7cedbea39b0811ade5779e4ca362a7b25965bbf1c119c5e30b986a94ab30f51e"
+  },
+  {
+    "archive": "libLLVMXCoreDesc.a",
+    "bytes": 92424,
+    "sha256": "d1b4a7dd5751020005c381ad98785aea8d889b15d4f655bace116cb73b048fc8"
+  },
+  {
+    "archive": "libLLVMXCoreInfo.a",
+    "bytes": 4496,
+    "sha256": "d1d1bf5d066d13372934a63ee11857dd983f9b571964cad5d37b766791cd148e"
+  },
+  {
+    "archive": "libLLVMX86TargetMCA.a",
+    "bytes": 9386,
+    "sha256": "adeae0dd3187077a1363d38a1fdce0cebcb73a99eee7b2790a2a506f7097311d"
+  },
+  {
+    "archive": "libLLVMX86Disassembler.a",
+    "bytes": 2935364,
+    "sha256": "a3ae75de5d7883e94caf16813406f3befae2d33d25bebd41aad9fe600d504de9"
+  },
+  {
+    "archive": "libLLVMX86AsmParser.a",
+    "bytes": 1107636,
+    "sha256": "c3579477b0d86c037c1097fe9f96325c6098c2c1663670e74019f28c19442260"
+  },
+  {
+    "archive": "libLLVMX86CodeGen.a",
+    "bytes": 12312966,
+    "sha256": "c1715937c8900a4c71a906e20879afdb9e9d621fd6de85c5ec4093c4f9fa6f9e"
+  },
+  {
+    "archive": "libLLVMX86Desc.a",
+    "bytes": 4762308,
+    "sha256": "0ab31944f28002a6ed4e2260586068f90a359ff89547e587ea692f25a6e3ca43"
+  },
+  {
+    "archive": "libLLVMX86Info.a",
+    "bytes": 7004,
+    "sha256": "2077602d5cb907f13b429bf521a88645fb3e86cbbf0c20a0a7559a11a0d6876c"
+  },
+  {
+    "archive": "libLLVMWebAssemblyDisassembler.a",
+    "bytes": 27276,
+    "sha256": "f7485b964a01a8ec36ff18824c14565aebbfc66f03bdb81e1f3902a7ec9325ea"
+  },
+  {
+    "archive": "libLLVMWebAssemblyAsmParser.a",
+    "bytes": 232776,
+    "sha256": "788c5eca9f7cf156cb375cad43b45a406e8782d13e0055a7d74f866c4cacfdda"
+  },
+  {
+    "archive": "libLLVMWebAssemblyCodeGen.a",
+    "bytes": 2606666,
+    "sha256": "430b2102547f9c452722e56328d72b1472eabefdc3c72ff5513fb7435241d388"
+  },
+  {
+    "archive": "libLLVMWebAssemblyUtils.a",
+    "bytes": 8752,
+    "sha256": "3065875749972ad3fdf1434e8fa28884b7cc8e16b34021bdfdcc3ec266f5ef58"
+  },
+  {
+    "archive": "libLLVMWebAssemblyDesc.a",
+    "bytes": 363674,
+    "sha256": "221684179b59b44a2a1270debdd8ae51c0e47b0f927be96358a483220ccb10a9"
+  },
+  {
+    "archive": "libLLVMWebAssemblyInfo.a",
+    "bytes": 16578,
+    "sha256": "d1081f1497b27295634ece4add06a688de4979ffdf59c4a37e449be04effe7f0"
+  },
+  {
+    "archive": "libLLVMVEDisassembler.a",
+    "bytes": 100880,
+    "sha256": "3326272b5e11a9f947401c363a264a1d504612fdff408fe1e9e64fa0b6fc1986"
+  },
+  {
+    "archive": "libLLVMVEAsmParser.a",
+    "bytes": 148372,
+    "sha256": "017e44896cb0aade54d7a85de1edee3ea56bcacb934b13d623121734d735e25f"
+  },
+  {
+    "archive": "libLLVMVECodeGen.a",
+    "bytes": 1382100,
+    "sha256": "d90902f78690b634ccb3930718d2c1e7898c28df1198593ddf4514dd53efc5d9"
+  },
+  {
+    "archive": "libLLVMVEDesc.a",
+    "bytes": 1123308,
+    "sha256": "3b6ed8606ff45270d530f0dcc0e1c019ce4eb42d1e65b724bc659336660f92fb"
+  },
+  {
+    "archive": "libLLVMVEInfo.a",
+    "bytes": 4438,
+    "sha256": "62f2c14d54ea0b0375dd300f5a1f73d7030183f0c5f319226f97026549874024"
+  },
+  {
+    "archive": "libLLVMSystemZDisassembler.a",
+    "bytes": 120156,
+    "sha256": "b82c4c936f5aa4814344433a3c13b8202f3ec196758c86f2434a4053a4c4c73f"
+  },
+  {
+    "archive": "libLLVMSystemZAsmParser.a",
+    "bytes": 245170,
+    "sha256": "7b4bb510c448275e3bf54f42bc054784f5c618f28bd36705cf65501a0a525282"
+  },
+  {
+    "archive": "libLLVMSystemZCodeGen.a",
+    "bytes": 2494622,
+    "sha256": "0b67af9b9efd814bab9918425b025e43b5b69b6f498e9d930bc197ab5db071b7"
+  },
+  {
+    "archive": "libLLVMSystemZDesc.a",
+    "bytes": 1001010,
+    "sha256": "d622bcca38a78431a7ae263f47adeef41054dd0eed64878f418e2c51d31925c2"
+  },
+  {
+    "archive": "libLLVMSystemZInfo.a",
+    "bytes": 4526,
+    "sha256": "e430fe3b1ffb9cae7504f2b09c79f2caffa5778a34be0b75c9f18d53fd3ea758"
+  },
+  {
+    "archive": "libLLVMSPIRVCodeGen.a",
+    "bytes": 4683382,
+    "sha256": "6f090aa61aad7e36d0ab448e97ae0072ffe01b15800fbad3825a6ab8afb82a7f"
+  },
+  {
+    "archive": "libLLVMSPIRVDesc.a",
+    "bytes": 441396,
+    "sha256": "387eb89a89d13e6a4969d5ecd28f75bfde4524c8d3a0579b88c77770b1d967d2"
+  },
+  {
+    "archive": "libLLVMSPIRVInfo.a",
+    "bytes": 9472,
+    "sha256": "0702fe2b2534e25c174ed0c47f1644b00e2c564053ff581214e556bd2661618c"
+  },
+  {
+    "archive": "libLLVMSPIRVAnalysis.a",
+    "bytes": 41018,
+    "sha256": "6e5e5de67295b198527c29edd9d7edfa5456500f95091e73fc64fcc01df162c0"
+  },
+  {
+    "archive": "libLLVMSparcDisassembler.a",
+    "bytes": 48072,
+    "sha256": "3647900a1a539dfcba98c04617f83ace9a378178913f7e5860e44173cf26709a"
+  },
+  {
+    "archive": "libLLVMSparcAsmParser.a",
+    "bytes": 167562,
+    "sha256": "bad318baf17f4177483a0274ff58f0228c3669a4e95db07b4c549c2e16b62dc0"
+  },
+  {
+    "archive": "libLLVMSparcCodeGen.a",
+    "bytes": 992722,
+    "sha256": "4c1fdb0668bbce3eed900d37638dc4f56c8acdb24d66e4533b6241ff5f0462a3"
+  },
+  {
+    "archive": "libLLVMSparcDesc.a",
+    "bytes": 341604,
+    "sha256": "5d28c4b6a2eb726b9055a36c4926f97c766003f7a8b126cae23a8b9b2a50c08a"
+  },
+  {
+    "archive": "libLLVMSparcInfo.a",
+    "bytes": 9314,
+    "sha256": "05eb06f808e5cb2bda844d324513d239c1c229f303c7c978b544e0f19f16b092"
+  },
+  {
+    "archive": "libLLVMRISCVTargetMCA.a",
+    "bytes": 26092,
+    "sha256": "abf9ac1a4633eece02db244a3afff34c9310104ff24ab9d018e4dafe7d5696a4"
+  },
+  {
+    "archive": "libLLVMRISCVDisassembler.a",
+    "bytes": 162792,
+    "sha256": "da94555827e03c807cce3a5d991ef36e5090f37f3a808179e733851d48c97aa2"
+  },
+  {
+    "archive": "libLLVMRISCVAsmParser.a",
+    "bytes": 380002,
+    "sha256": "ff7f0c64b4e01847f0f7cb4982c99610feb60cf7b1ae25db85f08a7718c363d0"
+  },
+  {
+    "archive": "libLLVMRISCVCodeGen.a",
+    "bytes": 11286356,
+    "sha256": "6ae3ce41e59c4b64d15d241033c8f7789c0b589449f14e4175a195b783c29a89"
+  },
+  {
+    "archive": "libLLVMRISCVDesc.a",
+    "bytes": 5393426,
+    "sha256": "18c002f9a520878b4ffda5960f75a42a4a8da5f815b344613d54f75738afc63e"
+  },
+  {
+    "archive": "libLLVMRISCVInfo.a",
+    "bytes": 11904,
+    "sha256": "60a732a91c59520c6ea73fcd1776dc7eaaf47347baace8c1700f16f3c1d3a289"
+  },
+  {
+    "archive": "libLLVMPowerPCDisassembler.a",
+    "bytes": 112248,
+    "sha256": "24335c49fd7e9c660b791a28ad7370fd208f5fe0185ab8f5fc45aed954a0030e"
+  },
+  {
+    "archive": "libLLVMPowerPCAsmParser.a",
+    "bytes": 202544,
+    "sha256": "a726dd14cb8369792fae3038984d6df3d81561942d390dcef8543db50743a893"
+  },
+  {
+    "archive": "libLLVMPowerPCCodeGen.a",
+    "bytes": 5240212,
+    "sha256": "d1cc33dd739e1bc76522b3f9f38d789f7f2b8082d59eb0a831989a1bed75e4aa"
+  },
+  {
+    "archive": "libLLVMPowerPCDesc.a",
+    "bytes": 1035130,
+    "sha256": "7d4b1432b34a68e8ba53c145b0fd14fb7fe06b7f0faf1dd75c86fdfdc0cab699"
+  },
+  {
+    "archive": "libLLVMPowerPCInfo.a",
+    "bytes": 11804,
+    "sha256": "f21c700df3f818e75be4267fea25019c578de6ad3d0c0f7fbe43784a2763406b"
+  },
+  {
+    "archive": "libLLVMNVPTXCodeGen.a",
+    "bytes": 2649754,
+    "sha256": "0a8ac9b6d700c31184831fd5041216a6d677c742c297d34b48b3f0b204358a7d"
+  },
+  {
+    "archive": "libLLVMNVPTXDesc.a",
+    "bytes": 1430862,
+    "sha256": "42e76ad6b5a156933a563f78e2c7cb191a90559f6ec141d49133ea0712b19af7"
+  },
+  {
+    "archive": "libLLVMNVPTXInfo.a",
+    "bytes": 6994,
+    "sha256": "b70fae6fa01e12633d4458b9246ae7b13f7a10648f0f88f10eaf8cafec9fa1e2"
+  },
+  {
+    "archive": "libLLVMMSP430Disassembler.a",
+    "bytes": 26330,
+    "sha256": "18e52038350b145c7176fbc0d9563df78d3e429e321f12702969964fb1088e59"
+  },
+  {
+    "archive": "libLLVMMSP430AsmParser.a",
+    "bytes": 62062,
+    "sha256": "c8fe31e32238619d5d1549451d2f6d391e7df95d38e08219a1ef791512be0a1a"
+  },
+  {
+    "archive": "libLLVMMSP430CodeGen.a",
+    "bytes": 748440,
+    "sha256": "83892123dea7316d7d392bc07b4b68fbaa7f498c0b1e9c498a6f9c79755edf21"
+  },
+  {
+    "archive": "libLLVMMSP430Desc.a",
+    "bytes": 152652,
+    "sha256": "a6d73c8752a41c26ef95b9526cc56d615bdecddeec05a56d0d1e20995f27f008"
+  },
+  {
+    "archive": "libLLVMMSP430Info.a",
+    "bytes": 4586,
+    "sha256": "02db7d9c30ba0dfaceef7a04fe5a99e2e03f042e1c49860500a23bb270044e33"
+  },
+  {
+    "archive": "libLLVMMipsDisassembler.a",
+    "bytes": 158068,
+    "sha256": "298d09360d9a2b191f570148b8cbc21ae9ce76f7b7001d9350ad983a3ec7f485"
+  },
+  {
+    "archive": "libLLVMMipsAsmParser.a",
+    "bytes": 446836,
+    "sha256": "9959e58df596088a87e43f08029d814da19549d00bb24a139b19a2528423118c"
+  },
+  {
+    "archive": "libLLVMMipsCodeGen.a",
+    "bytes": 4399822,
+    "sha256": "fc7e5c37f947062a2c849801b62f21cf8821a0f4a1b9905ae3b0f34c7846fe58"
+  },
+  {
+    "archive": "libLLVMMipsDesc.a",
+    "bytes": 1059960,
+    "sha256": "a517af79d1376990d56ffaa3884793145ee0caa51e2a0e2e235319f107c1076a"
+  },
+  {
+    "archive": "libLLVMMipsInfo.a",
+    "bytes": 11846,
+    "sha256": "7e0f1b21be5565966dca8596f732bd14a47af2e8b166131586d47a6480890151"
+  },
+  {
+    "archive": "libLLVMLoongArchDisassembler.a",
+    "bytes": 62528,
+    "sha256": "dbb81903962ffa768d9ec4433003a9310ec57a5dbd6fd9f1411ee37905569c54"
+  },
+  {
+    "archive": "libLLVMLoongArchAsmParser.a",
+    "bytes": 146480,
+    "sha256": "773831ff3c58789505f4d3679c4a0174f5b9c917b608b000ef31c3a037263ef0"
+  },
+  {
+    "archive": "libLLVMLoongArchCodeGen.a",
+    "bytes": 2089346,
+    "sha256": "dbfe33cce55d9a5a9727f424be6ec23bdc2a02f4f8eea860918e2e60321bae48"
+  },
+  {
+    "archive": "libLLVMLoongArchDesc.a",
+    "bytes": 473364,
+    "sha256": "5c19fe244d00cbbb5c8946af2ea7e43a45ba8e01a30a8fa580c304720e29e490"
+  },
+  {
+    "archive": "libLLVMLoongArchInfo.a",
+    "bytes": 7130,
+    "sha256": "1eddbba28bfe43e29435cf2c6ea58033166906bd71c105211165758a93d60e52"
+  },
+  {
+    "archive": "libLLVMLanaiDisassembler.a",
+    "bytes": 16344,
+    "sha256": "6998af2fe02f32416718c8f736f062f07b97b03d5d3c511aff420a3c4894c0cc"
+  },
+  {
+    "archive": "libLLVMLanaiCodeGen.a",
+    "bytes": 1136962,
+    "sha256": "4672d48be7ada12577ca0899ee7c72ef2a6c4d6d5342a79d63efb30e8e82ccf6"
+  },
+  {
+    "archive": "libLLVMLanaiAsmParser.a",
+    "bytes": 71106,
+    "sha256": "238e37c7610ef90e540eeee3c1f51dcc325f3beb65dc5c6c0c3ac5b0b2977606"
+  },
+  {
+    "archive": "libLLVMLanaiDesc.a",
+    "bytes": 162596,
+    "sha256": "7672570e1c58557e179a34fe1312474c5e1801c2d1581915b8c3a24f745f8953"
+  },
+  {
+    "archive": "libLLVMLanaiInfo.a",
+    "bytes": 4496,
+    "sha256": "9f5430430d82ef62397c8f74b44592f3a90dbd604ebea398bc7b35f5b7f84516"
+  },
+  {
+    "archive": "libLLVMHexagonDisassembler.a",
+    "bytes": 143896,
+    "sha256": "716096d240a2d4645d4cc551102d30080c322c41f560f023f51769a8ae27f0c0"
+  },
+  {
+    "archive": "libLLVMHexagonCodeGen.a",
+    "bytes": 8707610,
+    "sha256": "c21903e1357f024bcbfbb6d026e7d44879a114c1a5ee07fa52e02399d93ff03e"
+  },
+  {
+    "archive": "libLLVMHexagonAsmParser.a",
+    "bytes": 424636,
+    "sha256": "e1ce4c759ecd1ba724defe5766bd6e5d5e05b25e673e85b6271e1e7b053056a4"
+  },
+  {
+    "archive": "libLLVMHexagonDesc.a",
+    "bytes": 1408222,
+    "sha256": "b8942e1a5d88cb2e6dbf3ce932fe5307746cc543e66e5e43bac578dcbaaff66a"
+  },
+  {
+    "archive": "libLLVMHexagonInfo.a",
+    "bytes": 4526,
+    "sha256": "71cb2da6b8a7a09252263085708e2281325070f4d894b86a78c27e01467db2ae"
+  },
+  {
+    "archive": "libLLVMBPFDisassembler.a",
+    "bytes": 18724,
+    "sha256": "39b7fe4e021a150f782f629d6b8882fa55946d50721209941118cb9d3fb781fa"
+  },
+  {
+    "archive": "libLLVMBPFAsmParser.a",
+    "bytes": 60170,
+    "sha256": "4e3e1b51c16c6516f938301cfcfd82f3c29281a368cf120a11a694b42e71922a"
+  },
+  {
+    "archive": "libLLVMBPFCodeGen.a",
+    "bytes": 1777630,
+    "sha256": "933b9da4c021eb36b17a8215ea667777f83aadf12589b762125eb0ce7d5b0095"
+  },
+  {
+    "archive": "libLLVMBPFDesc.a",
+    "bytes": 140484,
+    "sha256": "3db1e255e18149842962ca32107f0dc2ed75f08832acfb2be2bdd265e4e0c7f9"
+  },
+  {
+    "archive": "libLLVMBPFInfo.a",
+    "bytes": 9184,
+    "sha256": "23669e68af71eaaf651df8a9cce97a432b8c811b7e10840ee550b1821fb9a75a"
+  },
+  {
+    "archive": "libLLVMAVRDisassembler.a",
+    "bytes": 21828,
+    "sha256": "f4790080e1f2313e9c454f4b31c26a6a8ab82ecaf3c3c56028aff5500f83d410"
+  },
+  {
+    "archive": "libLLVMAVRAsmParser.a",
+    "bytes": 71940,
+    "sha256": "b1064961c9069c90c1f53357be9e83c10ca92aed0fd3b0ba65e87c28d43db693"
+  },
+  {
+    "archive": "libLLVMAVRCodeGen.a",
+    "bytes": 1268756,
+    "sha256": "6399cf05bf8f10943084e66a77d2b1b2bca26199cb1414d54a94443f3b1c1c34"
+  },
+  {
+    "archive": "libLLVMAVRDesc.a",
+    "bytes": 323126,
+    "sha256": "6d2b2bcba0acfbe667efb4451bd6ac4fa6be502864bf092e20ea2a054b3fe081"
+  },
+  {
+    "archive": "libLLVMAVRInfo.a",
+    "bytes": 4544,
+    "sha256": "e26fd205903b0db36e50481ae29fd0c2ed52a49039e6df8a3dcd5fea9dc8970e"
+  },
+  {
+    "archive": "libLLVMARMDisassembler.a",
+    "bytes": 519440,
+    "sha256": "c1c331a91d4d31e66a0cf15dddfb8f10c1b30f005bf8946eee687ce765242f3a"
+  },
+  {
+    "archive": "libLLVMARMAsmParser.a",
+    "bytes": 974548,
+    "sha256": "880793d65f1a019e37c0a613823785b092580c9a9bc700ea9a9485a3409b2680"
+  },
+  {
+    "archive": "libLLVMARMCodeGen.a",
+    "bytes": 6664728,
+    "sha256": "d991b230527b539604bc92c6005ab327de99d8e950dd2fabbfdbbe627480cf16"
+  },
+  {
+    "archive": "libLLVMARMDesc.a",
+    "bytes": 2077464,
+    "sha256": "b490c32548667f905702328d5da77d31d42d2c06928782478adf624c223c5b79"
+  },
+  {
+    "archive": "libLLVMARMUtils.a",
+    "bytes": 22016,
+    "sha256": "611f3b686ed4b0c6a3a518000e81b3551d4eeee46d42deab660288ff461beb61"
+  },
+  {
+    "archive": "libLLVMARMInfo.a",
+    "bytes": 11690,
+    "sha256": "6ed048680eec5b80f11ddba69da21ffcd97339b8c5d4c7cc6789790b446eb813"
+  },
+  {
+    "archive": "libLLVMAMDGPUTargetMCA.a",
+    "bytes": 23180,
+    "sha256": "bf6f90f4dc8351dd9e780b3212dc06e4ef0ec995df8ea503ea533f55c6f040e2"
+  },
+  {
+    "archive": "libLLVMAMDGPUDisassembler.a",
+    "bytes": 948054,
+    "sha256": "dfa2aa3cc64a4de71f293f7697992c207a7c8eb4666558e77eed91ab781cc3c9"
+  },
+  {
+    "archive": "libLLVMAMDGPUAsmParser.a",
+    "bytes": 6746006,
+    "sha256": "ead82f8e24c96fc8e08df09e83fa7af41510d442f665ca347b9e61175a57ee92"
+  },
+  {
+    "archive": "libLLVMAMDGPUCodeGen.a",
+    "bytes": 26440730,
+    "sha256": "fdea04ea366443facb60ba6da65cd472d050af4f361238505c3ec3d8b40fb0f5"
+  },
+  {
+    "archive": "libLLVMAMDGPUDesc.a",
+    "bytes": 13141814,
+    "sha256": "e9c759abf8dd2dae5bd0d66be784d898da256b13be1114ade16c552ace5ceefd"
+  },
+  {
+    "archive": "libLLVMAMDGPUUtils.a",
+    "bytes": 1529840,
+    "sha256": "5cff3db26be86e2ef3eb77a48d4e459e1505f0f1091fbd85ce3d8abfa8f7418e"
+  },
+  {
+    "archive": "libLLVMAMDGPUInfo.a",
+    "bytes": 6924,
+    "sha256": "69648618e74761b1f0f57fc100db4dab9a033110cee231522135ecda7bc4f1a9"
+  },
+  {
+    "archive": "libLLVMAArch64Disassembler.a",
+    "bytes": 375242,
+    "sha256": "33e4027963b8b3a679d1fdc4e15c4ae385ee675f0875f1fd393c3f49e0d3fa92"
+  },
+  {
+    "archive": "libLLVMAArch64AsmParser.a",
+    "bytes": 1754582,
+    "sha256": "f93ad527e46aed766f50a8a8380b84dedc19346717c78b32b492ce4f68030885"
+  },
+  {
+    "archive": "libLLVMAArch64CodeGen.a",
+    "bytes": 11804154,
+    "sha256": "8263fc63f5b225313e770f593dfa90cefdc3d4e2601e2f75b51095a84dcd4791"
+  },
+  {
+    "archive": "libLLVMAArch64Desc.a",
+    "bytes": 4578596,
+    "sha256": "62e81bceeeff99a45885a4b8f74c0d95895712ff02bece9baa2ced01bb710cb7"
+  },
+  {
+    "archive": "libLLVMAArch64Utils.a",
+    "bytes": 382560,
+    "sha256": "50adbefb91feacec42ef1b9ca5109d8eea36fb2293e43e93491cbef430ab659f"
+  },
+  {
+    "archive": "libLLVMAArch64Info.a",
+    "bytes": 14098,
+    "sha256": "7c60d767f4d4b896207667f39a562fb259e20d1d07f55316e8ca6a7d7c526101"
+  },
+  {
+    "archive": "libLLVMPerfJITEvents.a",
+    "bytes": 33902,
+    "sha256": "d78895cc603fd12ceb8b87bfa3888fc90fdfa2ee625cfb14dfe8e3a23cb58c0f"
+  },
+  {
+    "archive": "libLLVMOrcDebugging.a",
+    "bytes": 489494,
+    "sha256": "1c8fbfc95480339612a99461d831615db077aa6be520fe7f9571f2f198f72087"
+  },
+  {
+    "archive": "libLLVMOrcJIT.a",
+    "bytes": 6926856,
+    "sha256": "56cb8f2936a6d0b8b0d2eee55eca59de6ef2bb31bfcf2b8a36ebbb7122eca1ca"
+  },
+  {
+    "archive": "libLLVMWindowsDriver.a",
+    "bytes": 41030,
+    "sha256": "fc67f5599e87beb8a5581e14a14f6e1ecc617d8d789f2c5b79b4f398475c9ccf"
+  },
+  {
+    "archive": "libLLVMMCJIT.a",
+    "bytes": 84358,
+    "sha256": "8cc4c6e05bd6ffeee70b46cfb95be38d5d01ea93efd0081dbc642a085568ad20"
+  },
+  {
+    "archive": "libLLVMJITLink.a",
+    "bytes": 3402484,
+    "sha256": "a7d95fb909de08dac6f84099f53a27d69f56b0b47fd4da0c1713ce1945aea0fc"
+  },
+  {
+    "archive": "libLLVMInterpreter.a",
+    "bytes": 338700,
+    "sha256": "69ad1c84f3f11f883c22bdf5465b5e80580707eb6b2df57dec47a03780bd5265"
+  },
+  {
+    "archive": "libLLVMExecutionEngine.a",
+    "bytes": 279272,
+    "sha256": "8bf947229efc9a44599f2091f0aa5ab032227c74913da94b032adc8279235963"
+  },
+  {
+    "archive": "libLLVMRuntimeDyld.a",
+    "bytes": 1172804,
+    "sha256": "d3ec6f37fdde0b03d7c7eb7a5b13468bbefab0a7521dc81c13b461c34ed15ac2"
+  },
+  {
+    "archive": "libLLVMOrcTargetProcess.a",
+    "bytes": 769186,
+    "sha256": "f12721224eb8ec435959469c43f8ccd03f0c1665f46a70fb3ae46354992724c4"
+  },
+  {
+    "archive": "libLLVMOrcShared.a",
+    "bytes": 106832,
+    "sha256": "d323738a7b20b23b8c2daeb5a421877300c2c5c86cdffeb7837f16bedc91fea1"
+  },
+  {
+    "archive": "libLLVMDWP.a",
+    "bytes": 121816,
+    "sha256": "baaab3f9797240686744c90b34e206573958d5ff3b1d1065e622722f3961237e"
+  },
+  {
+    "archive": "libLLVMDWARFCFIChecker.a",
+    "bytes": 119146,
+    "sha256": "0eb81eac4ac15103fafde5471f7a22a2e08366bba12922467250fdf5f5ae4384"
+  },
+  {
+    "archive": "libLLVMDebugInfoLogicalView.a",
+    "bytes": 2586718,
+    "sha256": "aed651dbb08ec40e915ea000688c566dc0458c0ddcc2412a644b4246656edd12"
+  },
+  {
+    "archive": "libLLVMOption.a",
+    "bytes": 163310,
+    "sha256": "18192d38216e0cab7e6c08a3209cb8acfb3a6e88e05ea3a2c0dd7bfbf13ee458"
+  },
+  {
+    "archive": "libLLVMObjCopy.a",
+    "bytes": 1535032,
+    "sha256": "c1ea8e047012567d619047cfc4e82f9c35c1033931de1b0037addeac3e520483"
+  },
+  {
+    "archive": "libLLVMMCA.a",
+    "bytes": 416386,
+    "sha256": "068f178422680c31e80913653cac28d42796891e2336dbd196bf04db4b959c59"
+  },
+  {
+    "archive": "libLLVMMCDisassembler.a",
+    "bytes": 46620,
+    "sha256": "e1fdd76b58d6a886517b949b9df1aac0c92fd9509d3a7fedd02baa63ccb0d7e3"
+  },
+  {
+    "archive": "libLLVMDTLTO.a",
+    "bytes": 34148,
+    "sha256": "d0abf711b93608ac677a3efd7a50b09501df0b3afa2d793cbbd921ce65dcaacb"
+  },
+  {
+    "archive": "libLLVMLTO.a",
+    "bytes": 1258860,
+    "sha256": "03e6acacd2a6934e44636144afa9302db24a80b0a1e315f77ad5ea7c463ef4ec"
+  },
+  {
+    "archive": "libLLVMFrontendOpenACC.a",
+    "bytes": 40166,
+    "sha256": "65b08a10a8b52ecec37ee0411417b00bc68cb53d894e8c4a33611909809ac4c6"
+  },
+  {
+    "archive": "libLLVMFrontendDriver.a",
+    "bytes": 4098,
+    "sha256": "f1ddbde7cc3de151f054830550d36c87795f4501ba3ec3a9ab9b66e58d95a227"
+  },
+  {
+    "archive": "libLLVMExtensions.a",
+    "bytes": 2058,
+    "sha256": "c59b002eafb1f84efe27672133cedb535157d1b0bd31de1a2c42716f48b0eb0b"
+  },
+  {
+    "archive": "libPolly.a",
+    "bytes": 4469074,
+    "sha256": "14d1fbd11ec399a3fb305e3947b78788e37e3c61dbd4d79fb716f3a896b49590"
+  },
+  {
+    "archive": "libPollyISL.a",
+    "bytes": 5639186,
+    "sha256": "4b9e560c644ea269fbb042d1586ebfd1fd93168e40ef322e97cf2d4326fb6900"
+  },
+  {
+    "archive": "libLLVMPlugins.a",
+    "bytes": 4830,
+    "sha256": "b03c69d27e612e6f1493a4fdc968cf5fcdfcfe20e8c7294b92144a1991ba7e52"
+  },
+  {
+    "archive": "libLLVMPasses.a",
+    "bytes": 9453176,
+    "sha256": "1519913dd6feb8a46702c276c2eba3c022ae99b691d5432b95b9cb9cdcf34180"
+  },
+  {
+    "archive": "libLLVMHipStdPar.a",
+    "bytes": 60458,
+    "sha256": "8cd143db9a2cab7b32caf14a1b43db8a18ef358aab239872666bd877d5d19266"
+  },
+  {
+    "archive": "libLLVMCoroutines.a",
+    "bytes": 686150,
+    "sha256": "d8690cd1a324433845bd41b34261b50cfb66ab6d008255cb9911f82b05eba669"
+  },
+  {
+    "archive": "libLLVMCFGuard.a",
+    "bytes": 34876,
+    "sha256": "3e5ef47a1b90b8ef5fb29ce292e650dd25160f6471b8fd1192ef96fd220d2c9d"
+  },
+  {
+    "archive": "libLLVMipo.a",
+    "bytes": 9682008,
+    "sha256": "6084c9ef6878e8e7bf7ee0a29dba3a74a5a602267226137b69ce28e081af8fd0"
+  },
+  {
+    "archive": "libLLVMInstrumentation.a",
+    "bytes": 3936384,
+    "sha256": "224f130f7455b580e88ddc753e9e4d2a52f52142ec638c0f2db20c4568d4900b"
+  },
+  {
+    "archive": "libLLVMVectorize.a",
+    "bytes": 8067638,
+    "sha256": "8a6d6e7b891cbf207b784b39ae393bdf3335cc54fc1b8d78d72a1d7ca5b6e28c"
+  },
+  {
+    "archive": "libLLVMSandboxIR.a",
+    "bytes": 1194926,
+    "sha256": "0f22fa7df40231386d1d131f301593111da5ba89089277136bf382ad92053288"
+  },
+  {
+    "archive": "libLLVMLinker.a",
+    "bytes": 213844,
+    "sha256": "535b29dcf24ed98f6fe1e5ac7b1cf7045845bf1357af63c7a99016d52f58a3d2"
+  },
+  {
+    "archive": "libLLVMFrontendOpenMP.a",
+    "bytes": 1536232,
+    "sha256": "70a3095aca06e4e8b555e4d5f9a30a919a3de26379533e37cee82ff9a695b155"
+  },
+  {
+    "archive": "libLLVMFrontendDirective.a",
+    "bytes": 1516,
+    "sha256": "a8b366a41bc4a3f06a05460c25b35ee181a6a98389ea1f2f9d61fd28a8322ca7"
+  },
+  {
+    "archive": "libLLVMFrontendAtomic.a",
+    "bytes": 30284,
+    "sha256": "f42f4f73397d9176a61d32ce4b9f67e749cb479af3c347f57e1e1eb76a4ab5bc"
+  },
+  {
+    "archive": "libLLVMFrontendOffloading.a",
+    "bytes": 187102,
+    "sha256": "2e598311a6e8606c1608bdf7bbc73a9f9c87d98ec2dae66db16be1d1beabe257"
+  },
+  {
+    "archive": "libLLVMObjectYAML.a",
+    "bytes": 5142146,
+    "sha256": "b0271f1d3ace4516442d0187763559f75a56a9be30cb7ae18099b328e35b11e9"
+  },
+  {
+    "archive": "libLLVMDWARFLinkerParallel.a",
+    "bytes": 1121478,
+    "sha256": "87cbe6d973db2077779d19c920b987e445e2a1a1b2a438257c519ec481bda813"
+  },
+  {
+    "archive": "libLLVMDWARFLinkerClassic.a",
+    "bytes": 548748,
+    "sha256": "5ae0978f295e1dc8d1ff531f937cb1b64324d16103b8b37c886f1a57b11e6f5f"
+  },
+  {
+    "archive": "libLLVMDWARFLinker.a",
+    "bytes": 5504,
+    "sha256": "565f7157ba2f5c4fa91d804c5a0d83ec5fbdc62457cb422db94c97a3f0b8359c"
+  },
+  {
+    "archive": "libLLVMGlobalISel.a",
+    "bytes": 3410562,
+    "sha256": "58495238c8aa08a491852ece05c5a3c0929e0f1cf607e00d0789fd919677021c"
+  },
+  {
+    "archive": "libLLVMMIRParser.a",
+    "bytes": 624806,
+    "sha256": "447cf4a3513b66c3194963e7531b7cce0e4e9e6af842019c0e4d24c59413ba2c"
+  },
+  {
+    "archive": "libLLVMAsmPrinter.a",
+    "bytes": 2460218,
+    "sha256": "1b725770128c88e42b3ab2053f6b6de814ea136469fc4d3cba2d7116c786335e"
+  },
+  {
+    "archive": "libLLVMSelectionDAG.a",
+    "bytes": 8034914,
+    "sha256": "34f84812d6182738636370295ab31142735672982b0f9d8930b2ca15714d6a7d"
+  },
+  {
+    "archive": "libLLVMCodeGen.a",
+    "bytes": 19654384,
+    "sha256": "97b9d8b9b786b83fdeb8176987061c7be078711f821d6b51e40c8e5b243750ab"
+  },
+  {
+    "archive": "libLLVMTarget.a",
+    "bytes": 136066,
+    "sha256": "3db5870fac64e4d7ac20fb51c6d2f67eeb11a5af0d337754d712cea455152e6b"
+  },
+  {
+    "archive": "libLLVMObjCARCOpts.a",
+    "bytes": 275732,
+    "sha256": "dfa37e798e27ff2220f6b6410fd3e185ef33e748a79c04be39e84d261b392601"
+  },
+  {
+    "archive": "libLLVMCodeGenTypes.a",
+    "bytes": 11090,
+    "sha256": "4422fbba2aa99f9ebdef855e4467b582458e10d34f199efbcef115a85b609efa"
+  },
+  {
+    "archive": "libLLVMCGData.a",
+    "bytes": 368410,
+    "sha256": "caee6c9d8d675d3b5a44d1bc405ac81291aba3c9d53bf25e508bdb0f43d11d50"
+  },
+  {
+    "archive": "libLLVMCAS.a",
+    "bytes": 599526,
+    "sha256": "12bbb1f920066664a9c8487ef11a4dad566f8375f05bf5c37c0563146b407eb8"
+  },
+  {
+    "archive": "libLLVMIRPrinter.a",
+    "bytes": 10300,
+    "sha256": "e43362eba2db5d0bcfc5dd03743c5b2c5363cf9b63d857b169b019ae0108fdf6"
+  },
+  {
+    "archive": "libLLVMInterfaceStub.a",
+    "bytes": 216506,
+    "sha256": "ce6b9665136d219d2c35b84a1185d9db1d904e876304d88b43d3ae89c8a5820e"
+  },
+  {
+    "archive": "libLLVMFileCheck.a",
+    "bytes": 289136,
+    "sha256": "573ed4af5abb00f4a76d6d6cbdd444cc6d009a76fa622172dbc70b08e89cf0f7"
+  },
+  {
+    "archive": "libLLVMFuzzMutate.a",
+    "bytes": 402852,
+    "sha256": "b3f9955dc5795e9f47cb5a55dcfb1a2d27213afa6bda97524b9238ac4d27f3dc"
+  },
+  {
+    "archive": "libLLVMScalarOpts.a",
+    "bytes": 8204360,
+    "sha256": "f87dba958806c2d01f8bf7add0176368f1828769e7020334961cf82d0ec2662a"
+  },
+  {
+    "archive": "libLLVMInstCombine.a",
+    "bytes": 4235522,
+    "sha256": "4e65b3ae05b1cef805502237764885306d328f94f665f0a2c45f1e8aaa136555"
+  },
+  {
+    "archive": "libLLVMAggressiveInstCombine.a",
+    "bytes": 240612,
+    "sha256": "aea8da2ff796e4f954ba3398484e99cd2fbad1075fc4b01ce6d9dcd97693bc0f"
+  },
+  {
+    "archive": "libLLVMTransformUtils.a",
+    "bytes": 6424920,
+    "sha256": "2f354a11a9b287a6b259fb8778fea505b14660d296a9dad43a96ba3aa1a2494f"
+  },
+  {
+    "archive": "libLLVMBitWriter.a",
+    "bytes": 634968,
+    "sha256": "f68e8323b3aaf2d5d27e57c30955bce963e859a32a8ea332cfb9ce676ca7135e"
+  },
+  {
+    "archive": "libLLVMAnalysis.a",
+    "bytes": 12806432,
+    "sha256": "fd629b9e033ab8532c5f08ecf7578465663f4721024836bae6b3007975729df9"
+  },
+  {
+    "archive": "libLLVMProfileData.a",
+    "bytes": 3338342,
+    "sha256": "c6c42b365990a8d63acd2fe120acfde8ab83936badd1a0517e160c0bf1a6ae7f"
+  },
+  {
+    "archive": "libLLVMSymbolize.a",
+    "bytes": 444274,
+    "sha256": "e1a20bd30a4e3611df05d4857e38b277bc509948f43d7dc8f455ab56ebe8211d"
+  },
+  {
+    "archive": "libLLVMDebugInfoBTF.a",
+    "bytes": 116630,
+    "sha256": "d44c3f6ba15970c6620ea87da25aca646e17aa94523ff7b9ffe0afb90f292282"
+  },
+  {
+    "archive": "libLLVMDebugInfoPDB.a",
+    "bytes": 3110836,
+    "sha256": "b5cc3edc18f413b2a8216e910da9cab8ed7c79ca241c4b50fe22a87a20909249"
+  },
+  {
+    "archive": "libLLVMDebugInfoMSF.a",
+    "bytes": 156878,
+    "sha256": "6f0cf64f93dc9124fdd75ac1831c284c6357198fba9a62cf9730b55ef476dce6"
+  },
+  {
+    "archive": "libLLVMDebugInfoCodeView.a",
+    "bytes": 1969366,
+    "sha256": "d75fd64f4bb576d8a228635651c11fd2b81c62d4f6e4320a0d6e2da3ce5c30a7"
+  },
+  {
+    "archive": "libLLVMDebugInfoGSYM.a",
+    "bytes": 645432,
+    "sha256": "b64cfff33cff432dec1406850d1f4c395b693866b88092197d9a24319901958f"
+  },
+  {
+    "archive": "libLLVMDebugInfoDWARF.a",
+    "bytes": 2370912,
+    "sha256": "d2de868df1589cae78cbc2df07b4e5703176ac2cd5cc1ea77ca5db189d94ebfd"
+  },
+  {
+    "archive": "libLLVMObject.a",
+    "bytes": 3734696,
+    "sha256": "78d07438c86517220a7a378ee51b2bff59abfd257ad6fb4ca544f0a387dcba6a"
+  },
+  {
+    "archive": "libLLVMTextAPI.a",
+    "bytes": 762922,
+    "sha256": "da67837ad0c50d427cba04ed362e3db3ac215403247c39ee9ae56f4aac19eda3"
+  },
+  {
+    "archive": "libLLVMMCParser.a",
+    "bytes": 1105092,
+    "sha256": "2d85514b723d7b5e347824aa7cb85cc2306d2061c159eb2e8561919edb2b52e2"
+  },
+  {
+    "archive": "libLLVMIRReader.a",
+    "bytes": 30336,
+    "sha256": "2dac483db4c1a724af40a598e4f36c53de218035089237d3c5c7e28f17207c2e"
+  },
+  {
+    "archive": "libLLVMAsmParser.a",
+    "bytes": 1220280,
+    "sha256": "17bc98060a6bb415156b87d72a106f74840f31ad4847a5107cf42dd628837e82"
+  },
+  {
+    "archive": "libLLVMMC.a",
+    "bytes": 2676040,
+    "sha256": "c464120955587326a8e75c3e8a649e3db64eff796ea092881b1ca66283f2bfee"
+  },
+  {
+    "archive": "libLLVMDebugInfoDWARFLowLevel.a",
+    "bytes": 91798,
+    "sha256": "17d09146741f67a0e0d8e32ae5aaca53b1f5bb3e00d59e4fd9eca7321e441b38"
+  },
+  {
+    "archive": "libLLVMBitReader.a",
+    "bytes": 997596,
+    "sha256": "fdda7ced6f79d366f06499ff3355000e7029b9599a34a394393db5ef4df73b55"
+  },
+  {
+    "archive": "libLLVMFrontendHLSL.a",
+    "bytes": 172620,
+    "sha256": "da9900d3a8daefd5ce821f1401fe9dfd035daae6dd8b7465aedcf7703a3b9aa4"
+  },
+  {
+    "archive": "libLLVMFuzzerCLI.a",
+    "bytes": 29580,
+    "sha256": "a3420b16fd0446176e11928a50aa4f40d893ce4f7c4be0a8cf80a1e4e28d38e4"
+  },
+  {
+    "archive": "libLLVMABI.a",
+    "bytes": 1242,
+    "sha256": "1ccc25f144cb4f9c8c8311f0579ea0a999ea4c824802f346ae3a89f2523d5fe9"
+  },
+  {
+    "archive": "libLLVMCore.a",
+    "bytes": 9615938,
+    "sha256": "4a42ad913310377df7f4290e03717c72a47a61d47d624ac2b427c484545a594c"
+  },
+  {
+    "archive": "libLLVMRemarks.a",
+    "bytes": 400358,
+    "sha256": "3fb32f6206d87fe0dbb7278ea92c1d4ddcf5b76baf326b344c74c856cd7b01bc"
+  },
+  {
+    "archive": "libLLVMBitstreamReader.a",
+    "bytes": 59772,
+    "sha256": "647ce5628b8d443d936595d1ef0407227e2262dfc2b94734ed1cec7c1b282248"
+  },
+  {
+    "archive": "libLLVMBinaryFormat.a",
+    "bytes": 593372,
+    "sha256": "6643628874cd1ba2ecbac60b33cf40fcb1805e79fa8bc4949175700c8c760bd8"
+  },
+  {
+    "archive": "libLLVMTargetParser.a",
+    "bytes": 883246,
+    "sha256": "9a3c38040e8a279b1069125db5100a4fe8aebe8c5a7bbf263ef62a96afbd2386"
+  },
+  {
+    "archive": "libLLVMSupportLSP.a",
+    "bytes": 326028,
+    "sha256": "21084a04ca0846a51ba975830a298490a9edd93d0ba57e577b7d03712527bffd"
+  },
+  {
+    "archive": "libLLVMSupport.a",
+    "bytes": 5732540,
+    "sha256": "2cf4c87d0226c340b98be7e1877950cd60da644910034256040cbfc88f0f1aa9"
+  },
+  {
+    "archive": "libLLVMDemangle.a",
+    "bytes": 794566,
+    "sha256": "cf8d5bac21d91606b0049873a4a8a4132070f2deed70fbdf61dab17c1597444d"
+  }
+]

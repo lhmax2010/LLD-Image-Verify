@@ -1,0 +1,17 @@
+{
+  "single_cpu_mask": "4,5,6,7",
+  "mixed_cpu_mask": "0,1,2,3,4,5,6,7",
+  "cohort": "4 LLD + 4 Clang",
+  "warmup_blocks_single": 6,
+  "warmup_blocks_each_mixed": 1,
+  "seed": 610832,
+  "single_blocks": 48,
+  "mixed_natural_blocks": 16,
+  "mixed_held_blocks": 12,
+  "lld_sha256": "958502a3cd6ead261d099f972ea38fa5507c1f60381291760df6ce3d231470e4",
+  "clang_sha256": "9dff149140cff7484c1efd85a5cfe0e3f046edcf71c63b42b5501c4a2ee462ae",
+  "clang_fixture_source_sha256": "1d36c85203bd4714597ab49cbd7a4852ebcb19249874e4a1cfba2675839932a2",
+  "clang_fixture_output_sha256": "585e77db0fa7ab1d70405b01048d1e16acafae5501723a132ac24717744bdcc8",
+  "kdbus_output_sha256": "e5b8c3d1bcb0b9ddc180c842269c435ffc95840831ad75c313ba3f42682b7c99",
+  "held_sampling": "ptrace exit barrier and smaps before release"
+}

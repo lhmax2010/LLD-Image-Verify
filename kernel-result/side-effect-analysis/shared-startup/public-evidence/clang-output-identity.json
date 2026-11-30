@@ -1,0 +1,191 @@
+[
+  {
+    "target": "ARMv7l",
+    "output_kind": "ELF",
+    "mode": "sdk-reference",
+    "result": "PASS",
+    "sha256": "35827c81bd7e18f4aa552fd17aa9015e17b3f342c64463af964124cd7a09dff5"
+  },
+  {
+    "target": "ARMv7l",
+    "output_kind": "ELF",
+    "mode": "rela",
+    "result": "PASS",
+    "sha256": "35827c81bd7e18f4aa552fd17aa9015e17b3f342c64463af964124cd7a09dff5"
+  },
+  {
+    "target": "ARMv7l",
+    "output_kind": "ELF",
+    "mode": "relr",
+    "result": "PASS",
+    "sha256": "35827c81bd7e18f4aa552fd17aa9015e17b3f342c64463af964124cd7a09dff5"
+  },
+  {
+    "target": "ARMv7l",
+    "output_kind": "full LTO",
+    "mode": "sdk-reference",
+    "result": "PASS",
+    "sha256": "f09a0879e8f991b725a0ede9fde5528c52eff7aa09c1928c2c4e8bf1de0c1b6e"
+  },
+  {
+    "target": "ARMv7l",
+    "output_kind": "full LTO",
+    "mode": "rela",
+    "result": "PASS",
+    "sha256": "f09a0879e8f991b725a0ede9fde5528c52eff7aa09c1928c2c4e8bf1de0c1b6e"
+  },
+  {
+    "target": "ARMv7l",
+    "output_kind": "full LTO",
+    "mode": "relr",
+    "result": "PASS",
+    "sha256": "f09a0879e8f991b725a0ede9fde5528c52eff7aa09c1928c2c4e8bf1de0c1b6e"
+  },
+  {
+    "target": "ARMv7l",
+    "output_kind": "ThinLTO",
+    "mode": "sdk-reference",
+    "result": "PASS",
+    "sha256": "75195ed7c60d72de39164c021d7e632c5162fe901951c4220a598fee74c42729"
+  },
+  {
+    "target": "ARMv7l",
+    "output_kind": "ThinLTO",
+    "mode": "rela",
+    "result": "PASS",
+    "sha256": "75195ed7c60d72de39164c021d7e632c5162fe901951c4220a598fee74c42729"
+  },
+  {
+    "target": "ARMv7l",
+    "output_kind": "ThinLTO",
+    "mode": "relr",
+    "result": "PASS",
+    "sha256": "75195ed7c60d72de39164c021d7e632c5162fe901951c4220a598fee74c42729"
+  },
+  {
+    "target": "AArch64",
+    "output_kind": "ELF",
+    "mode": "sdk-reference",
+    "result": "PASS",
+    "sha256": "aac6fa57c3ae8c2a918b597444e4f7424e35ae9d2916f398b8434a9ea2ae711a"
+  },
+  {
+    "target": "AArch64",
+    "output_kind": "ELF",
+    "mode": "rela",
+    "result": "PASS",
+    "sha256": "aac6fa57c3ae8c2a918b597444e4f7424e35ae9d2916f398b8434a9ea2ae711a"
+  },
+  {
+    "target": "AArch64",
+    "output_kind": "ELF",
+    "mode": "relr",
+    "result": "PASS",
+    "sha256": "aac6fa57c3ae8c2a918b597444e4f7424e35ae9d2916f398b8434a9ea2ae711a"
+  },
+  {
+    "target": "AArch64",
+    "output_kind": "full LTO",
+    "mode": "sdk-reference",
+    "result": "PASS",
+    "sha256": "907f14a78f462b30119e69f1e6403b23335f061649448d8a6e0e085fd8415caf"
+  },
+  {
+    "target": "AArch64",
+    "output_kind": "full LTO",
+    "mode": "rela",
+    "result": "PASS",
+    "sha256": "907f14a78f462b30119e69f1e6403b23335f061649448d8a6e0e085fd8415caf"
+  },
+  {
+    "target": "AArch64",
+    "output_kind": "full LTO",
+    "mode": "relr",
+    "result": "PASS",
+    "sha256": "907f14a78f462b30119e69f1e6403b23335f061649448d8a6e0e085fd8415caf"
+  },
+  {
+    "target": "AArch64",
+    "output_kind": "ThinLTO",
+    "mode": "sdk-reference",
+    "result": "PASS",
+    "sha256": "91a58c13124766ee2a56a804d3debc2fc011647f34f6403543839bb2052b04df"
+  },
+  {
+    "target": "AArch64",
+    "output_kind": "ThinLTO",
+    "mode": "rela",
+    "result": "PASS",
+    "sha256": "91a58c13124766ee2a56a804d3debc2fc011647f34f6403543839bb2052b04df"
+  },
+  {
+    "target": "AArch64",
+    "output_kind": "ThinLTO",
+    "mode": "relr",
+    "result": "PASS",
+    "sha256": "91a58c13124766ee2a56a804d3debc2fc011647f34f6403543839bb2052b04df"
+  },
+  {
+    "target": "x86-64",
+    "output_kind": "ELF",
+    "mode": "sdk-reference",
+    "result": "PASS",
+    "sha256": "019dc29e8bd0f6fcba01f329696a465941d133b471d5b25f4d4c179f77dea15d"
+  },
+  {
+    "target": "x86-64",
+    "output_kind": "ELF",
+    "mode": "rela",
+    "result": "PASS",
+    "sha256": "019dc29e8bd0f6fcba01f329696a465941d133b471d5b25f4d4c179f77dea15d"
+  },
+  {
+    "target": "x86-64",
+    "output_kind": "ELF",
+    "mode": "relr",
+    "result": "PASS",
+    "sha256": "019dc29e8bd0f6fcba01f329696a465941d133b471d5b25f4d4c179f77dea15d"
+  },
+  {
+    "target": "x86-64",
+    "output_kind": "full LTO",
+    "mode": "sdk-reference",
+    "result": "PASS",
+    "sha256": "bd95222d4c883f1568bc4f464a36ba76d6681189a0595ad2fcc73104e9788bb3"
+  },
+  {
+    "target": "x86-64",
+    "output_kind": "full LTO",
+    "mode": "rela",
+    "result": "PASS",
+    "sha256": "bd95222d4c883f1568bc4f464a36ba76d6681189a0595ad2fcc73104e9788bb3"
+  },
+  {
+    "target": "x86-64",
+    "output_kind": "full LTO",
+    "mode": "relr",
+    "result": "PASS",
+    "sha256": "bd95222d4c883f1568bc4f464a36ba76d6681189a0595ad2fcc73104e9788bb3"
+  },
+  {
+    "target": "x86-64",
+    "output_kind": "ThinLTO",
+    "mode": "sdk-reference",
+    "result": "PASS",
+    "sha256": "7a9b9d36a3f62e5ce2841b417dab8023e27f3ea1e592f5cb261b45577c3b59cf"
+  },
+  {
+    "target": "x86-64",
+    "output_kind": "ThinLTO",
+    "mode": "rela",
+    "result": "PASS",
+    "sha256": "7a9b9d36a3f62e5ce2841b417dab8023e27f3ea1e592f5cb261b45577c3b59cf"
+  },
+  {
+    "target": "x86-64",
+    "output_kind": "ThinLTO",
+    "mode": "relr",
+    "result": "PASS",
+    "sha256": "7a9b9d36a3f62e5ce2841b417dab8023e27f3ea1e592f5cb261b45577c3b59cf"
+  }
+]

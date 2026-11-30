@@ -1,0 +1,287 @@
+{
+  "inventories": {
+    "tizen-accelerator": {
+      "bytes": 83596248,
+      "sha256": "6e093a569f507b600d96bc16e9079aec0ef82d1b1fd41e96b2a80bad0ce64e05",
+      "section_bytes": {
+        ".rela.dyn": 2621136,
+        ".rela.plt": 8664,
+        ".dynsym": 1212288,
+        ".dynstr": 3917025,
+        ".gnu.hash": 381520,
+        ".gnu.version": 101024,
+        ".gnu.version_d": 56,
+        ".gnu.version_r": 832,
+        ".plt": 5792,
+        ".got": 32784,
+        ".got.plt": 2912,
+        ".data.rel.ro": 1247696,
+        ".text": 51282558,
+        ".rodata": 18413664,
+        ".init_array": 3960
+      },
+      "relocations_by_section": {
+        ".rela.dyn": {
+          "64": 18825,
+          "DTPMOD64": 4,
+          "DTPOFF64": 3,
+          "GLOB_DAT": 4032,
+          "RELATIVE": 86350
+        },
+        ".rela.plt": {
+          "JUMP_SLOT": 361
+        }
+      },
+      "relocation_symbol_references": {
+        ".rela.dyn": [
+          {
+            "type": "64",
+            "symbol_scope": "defined_here",
+            "symbol_type": "OBJECT",
+            "count": 11207
+          },
+          {
+            "type": "64",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "FUNC",
+            "count": 1160
+          },
+          {
+            "type": "64",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "OBJECT",
+            "count": 6458
+          },
+          {
+            "type": "DTPMOD64",
+            "symbol_scope": "defined_here",
+            "symbol_type": "TLS",
+            "count": 1
+          },
+          {
+            "type": "DTPMOD64",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "TLS",
+            "count": 2
+          },
+          {
+            "type": "DTPOFF64",
+            "symbol_scope": "defined_here",
+            "symbol_type": "TLS",
+            "count": 1
+          },
+          {
+            "type": "DTPOFF64",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "TLS",
+            "count": 2
+          },
+          {
+            "type": "GLOB_DAT",
+            "symbol_scope": "defined_here",
+            "symbol_type": "OBJECT",
+            "count": 3972
+          },
+          {
+            "type": "GLOB_DAT",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "FUNC",
+            "count": 36
+          },
+          {
+            "type": "GLOB_DAT",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "NOTYPE",
+            "count": 5
+          },
+          {
+            "type": "GLOB_DAT",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "OBJECT",
+            "count": 19
+          }
+        ],
+        ".rela.plt": [
+          {
+            "type": "JUMP_SLOT",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "FUNC",
+            "count": 360
+          },
+          {
+            "type": "JUMP_SLOT",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "NOTYPE",
+            "count": 1
+          }
+        ]
+      },
+      "decoded_relative_operations": 86350,
+      "decoded_relocation_operations": 109575,
+      "exported_symbols": 50085,
+      "exported_types": {
+        "OBJECT": 11868,
+        "FUNC": 38216,
+        "TLS": 1
+      },
+      "export_abi_sha256": "f9fe438518aafd75ce09409b8e16dbfc158afceb236613e681698a396dfc346f",
+      "needed": [
+        "librt.so.1",
+        "libdl.so.2",
+        "libm.so.6",
+        "libz.so.1",
+        "libxml2.so.16",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "relr_present": false,
+      "relr_version_required": false,
+      "bind_now": false
+    },
+    "sdk-original": {
+      "bytes": 149344344,
+      "sha256": "3f02d721ee01ce618a2317fe5552ab3bbd44331cd6d65e602dae2876fbf35e2e",
+      "section_bytes": {
+        ".rela.dyn": 4438608,
+        ".rela.plt": 12888,
+        ".dynsym": 1387536,
+        ".dynstr": 4249995,
+        ".gnu.hash": 417168,
+        ".gnu.version": 115628,
+        ".gnu.version_d": 56,
+        ".gnu.version_r": 880,
+        ".plt": 8608,
+        ".got": 34712,
+        ".got.plt": 4320,
+        ".data.rel.ro": 2256848,
+        ".text": 67069714,
+        ".rodata": 62771896,
+        ".init_array": 5688
+      },
+      "relocations_by_section": {
+        ".rela.dyn": {
+          "64": 21279,
+          "DTPMOD64": 4,
+          "DTPOFF64": 3,
+          "GLOB_DAT": 4139,
+          "RELATIVE": 159517
+        },
+        ".rela.plt": {
+          "JUMP_SLOT": 537
+        }
+      },
+      "relocation_symbol_references": {
+        ".rela.dyn": [
+          {
+            "type": "64",
+            "symbol_scope": "defined_here",
+            "symbol_type": "OBJECT",
+            "count": 11702
+          },
+          {
+            "type": "64",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "FUNC",
+            "count": 1310
+          },
+          {
+            "type": "64",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "OBJECT",
+            "count": 8267
+          },
+          {
+            "type": "DTPMOD64",
+            "symbol_scope": "defined_here",
+            "symbol_type": "TLS",
+            "count": 1
+          },
+          {
+            "type": "DTPMOD64",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "TLS",
+            "count": 2
+          },
+          {
+            "type": "DTPOFF64",
+            "symbol_scope": "defined_here",
+            "symbol_type": "TLS",
+            "count": 1
+          },
+          {
+            "type": "DTPOFF64",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "TLS",
+            "count": 2
+          },
+          {
+            "type": "GLOB_DAT",
+            "symbol_scope": "defined_here",
+            "symbol_type": "OBJECT",
+            "count": 4073
+          },
+          {
+            "type": "GLOB_DAT",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "FUNC",
+            "count": 36
+          },
+          {
+            "type": "GLOB_DAT",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "NOTYPE",
+            "count": 5
+          },
+          {
+            "type": "GLOB_DAT",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "OBJECT",
+            "count": 25
+          }
+        ],
+        ".rela.plt": [
+          {
+            "type": "JUMP_SLOT",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "FUNC",
+            "count": 536
+          },
+          {
+            "type": "JUMP_SLOT",
+            "symbol_scope": "undefined_import",
+            "symbol_type": "NOTYPE",
+            "count": 1
+          }
+        ]
+      },
+      "decoded_relative_operations": 159517,
+      "decoded_relocation_operations": 185479,
+      "exported_symbols": 57216,
+      "exported_types": {
+        "OBJECT": 11801,
+        "FUNC": 45414,
+        "TLS": 1
+      },
+      "export_abi_sha256": "f81d881c3a8cdbb1d8aede6e8c37904bdab74119cc16086a0e44de2662030dbe",
+      "needed": [
+        "libffi.so.8",
+        "libedit.so.2",
+        "libm.so.6",
+        "libz3.so.4",
+        "libz.so.1",
+        "libzstd.so.1",
+        "libxml2.so.2",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "relr_present": false,
+      "relr_version_required": false,
+      "bind_now": false
+    }
+  },
+  "comparisons": {}
+}

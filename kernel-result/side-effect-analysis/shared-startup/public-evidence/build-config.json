@@ -1,0 +1,69 @@
+{
+  "source_tag": "llvmorg-22.1.8",
+  "source_sha256": "922f1817a0df7b1489272d18134ee0087a8b068828f87ac63b9861b1a9965888",
+  "llvm_sdk": "apt.llvm.org Noble 22.1.8 paired SDK from lightweight-linkage",
+  "llvm_config_build_mode": "RelWithDebInfo",
+  "targets": [
+    "AArch64",
+    "AMDGPU",
+    "ARM",
+    "AVR",
+    "BPF",
+    "Hexagon",
+    "Lanai",
+    "LoongArch",
+    "Mips",
+    "MSP430",
+    "NVPTX",
+    "PowerPC",
+    "RISCV",
+    "Sparc",
+    "SPIRV",
+    "SystemZ",
+    "VE",
+    "WebAssembly",
+    "X86",
+    "XCore",
+    "M68k",
+    "Xtensa"
+  ],
+  "same_component_archives": 211,
+  "component_manifest_sha256": "e31218d0ce76dabb07aff9d742ace13a7506560362f1f1566e587692d7fe2dad",
+  "driver_object_sha256": "d8dae9d25619012b2f7d7025425bdb6999e8669b6e607c9a0ebca26c81f11e72",
+  "ld_lld_sha256": "057e42c6104e20a7358a51fb9abb456d74ba37997331d99183e877539da95982",
+  "clang_sha256": "9dff149140cff7484c1efd85a5cfe0e3f046edcf71c63b42b5501c4a2ee462ae",
+  "common_flags": [
+    "-shared",
+    "-Bsymbolic-functions",
+    "-z nodelete",
+    "--build-id=sha1",
+    "--no-undefined",
+    "--strip-all",
+    "LLVM_22.1 version script",
+    "--whole-archive"
+  ],
+  "config_compiler_flags": [
+    "-O3",
+    "-DNDEBUG",
+    "-fPIC"
+  ],
+  "single_variable": "-z pack-relative-relocs",
+  "variants": [
+    {
+      "mode": "rela",
+      "soname": "libLLVM.so.22.1",
+      "bytes": 150131336,
+      "sha256": "a4b48b3ef0b630f426e2614ff20977c0ca11f69410403ee8405708c1cdcfe7a9",
+      "added_option": []
+    },
+    {
+      "mode": "relr",
+      "soname": "libLLVM.so.22.1",
+      "bytes": 146190392,
+      "sha256": "804343cc83a91d90af35a58c29d7368c475047dca463d50792879d4f7b98c3ef",
+      "added_option": [
+        "-Wl,-z,pack-relative-relocs"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+[
+  {
+    "mode": "archived-Tizen",
+    "version_output": "LLD 22.1.8 (compatible with GNU linkers)",
+    "statistics": {
+      "total startup time in dynamic loader": 4100994,
+      "time needed for relocation": 3948130,
+      "number of relocations": 13765,
+      "number of relocations from cache": 13767,
+      "number of relative relocations": 97269,
+      "time needed to load objects": 80963
+    },
+    "startup_bindings": [
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libLLVM.so.22.1",
+        "count": 11530
+      },
+      {
+        "source": "libstdc++.so.6",
+        "destination": "libstdc++.so.6",
+        "count": 1713
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "ld.lld",
+        "count": 118
+      },
+      {
+        "source": "libxml2.so.16",
+        "destination": "libxml2.so.16",
+        "count": 94
+      },
+      {
+        "source": "ld.lld",
+        "destination": "libLLVM.so.22.1",
+        "count": 62
+      },
+      {
+        "source": "libc.so.6",
+        "destination": "libc.so.6",
+        "count": 60
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libstdc++.so.6",
+        "count": 48
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libc.so.6",
+        "count": 31
+      },
+      {
+        "source": "libz.so.1",
+        "destination": "libz.so.1",
+        "count": 28
+      },
+      {
+        "source": "ld.lld",
+        "destination": "libstdc++.so.6",
+        "count": 24
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libm.so.6",
+        "count": 22
+      },
+      {
+        "source": "libc.so.6",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 21
+      },
+      {
+        "source": "libstdc++.so.6",
+        "destination": "libc.so.6",
+        "count": 17
+      },
+      {
+        "source": "libz.so.1",
+        "destination": "libc.so.6",
+        "count": 17
+      },
+      {
+        "source": "libm.so.6",
+        "destination": "libc.so.6",
+        "count": 11
+      },
+      {
+        "source": "ld.lld",
+        "destination": "libc.so.6",
+        "count": 9
+      },
+      {
+        "source": "libxml2.so.16",
+        "destination": "libc.so.6",
+        "count": 7
+      },
+      {
+        "source": "linux-vdso.so.1",
+        "destination": "linux-vdso.so.1",
+        "count": 5
+      },
+      {
+        "source": "libm.so.6",
+        "destination": "libm.so.6",
+        "count": 4
+      },
+      {
+        "source": "librt.so.1",
+        "destination": "libc.so.6",
+        "count": 3
+      },
+      {
+        "source": "libgcc_s.so.1",
+        "destination": "libgcc_s.so.1",
+        "count": 2
+      },
+      {
+        "source": "libm.so.6",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 1
+      },
+      {
+        "source": "libdl.so.2",
+        "destination": "libc.so.6",
+        "count": 1
+      },
+      {
+        "source": "libgcc_s.so.1",
+        "destination": "libc.so.6",
+        "count": 1
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libxml2.so.16",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "mode": "rela",
+    "version_output": "LLD 22.1.8 (compatible with GNU linkers)",
+    "statistics": {
+      "total startup time in dynamic loader": 70483445,
+      "time needed for relocation": 35403614,
+      "number of relocations": 14395,
+      "number of relocations from cache": 21519,
+      "number of relative relocations": 201389,
+      "time needed to load objects": 14513840
+    },
+    "startup_bindings": [
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libLLVM.so.22.1",
+        "count": 11421
+      },
+      {
+        "source": "libstdc++.so.6",
+        "destination": "libstdc++.so.6",
+        "count": 1713
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "ld.lld",
+        "count": 144
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "libstdc++.so.6",
+        "count": 142
+      },
+      {
+        "source": "libbsd.so.0",
+        "destination": "libc.so.6",
+        "count": 106
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "libc.so.6",
+        "count": 101
+      },
+      {
+        "source": "libtinfo.so.6",
+        "destination": "libc.so.6",
+        "count": 67
+      },
+      {
+        "source": "ld.lld",
+        "destination": "libLLVM.so.22.1",
+        "count": 63
+      },
+      {
+        "source": "libc.so.6",
+        "destination": "libc.so.6",
+        "count": 60
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "libc.so.6",
+        "count": 59
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libstdc++.so.6",
+        "count": 48
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "libxml2.so.2",
+        "count": 46
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "libc.so.6",
+        "count": 41
+      },
+      {
+        "source": "libedit.so.2",
+        "destination": "libedit.so.2",
+        "count": 36
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libc.so.6",
+        "count": 33
+      },
+      {
+        "source": "liblzma.so.5",
+        "destination": "libc.so.6",
+        "count": 31
+      },
+      {
+        "source": "libzstd.so.1",
+        "destination": "libc.so.6",
+        "count": 30
+      },
+      {
+        "source": "libtinfo.so.6",
+        "destination": "libtinfo.so.6",
+        "count": 24
+      },
+      {
+        "source": "ld.lld",
+        "destination": "libstdc++.so.6",
+        "count": 24
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libm.so.6",
+        "count": 22
+      },
+      {
+        "source": "ld.lld",
+        "destination": "ld.lld",
+        "count": 20
+      },
+      {
+        "source": "libc.so.6",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 19
+      },
+      {
+        "source": "libstdc++.so.6",
+        "destination": "libc.so.6",
+        "count": 17
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "libstdc++.so.6",
+        "count": 16
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "libz3.so.4",
+        "count": 15
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "libz.so.1",
+        "count": 14
+      },
+      {
+        "source": "libm.so.6",
+        "destination": "libc.so.6",
+        "count": 12
+      },
+      {
+        "source": "libmd.so.0",
+        "destination": "libc.so.6",
+        "count": 10
+      },
+      {
+        "source": "libbsd.so.0",
+        "destination": "libmd.so.0",
+        "count": 9
+      },
+      {
+        "source": "ld.lld",
+        "destination": "libc.so.6",
+        "count": 9
+      },
+      {
+        "source": "linux-vdso.so.1",
+        "destination": "linux-vdso.so.1",
+        "count": 8
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libffi.so.8",
+        "count": 8
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "libicuuc.so.74",
+        "count": 7
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "libm.so.6",
+        "count": 7
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "libm.so.6",
+        "count": 6
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "ld.lld",
+        "count": 6
+      },
+      {
+        "source": "libedit.so.2",
+        "destination": "libc.so.6",
+        "count": 5
+      },
+      {
+        "source": "libm.so.6",
+        "destination": "libm.so.6",
+        "count": 4
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "libm.so.6",
+        "count": 4
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "liblzma.so.5",
+        "count": 4
+      },
+      {
+        "source": "libffi.so.8",
+        "destination": "libffi.so.8",
+        "count": 3
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "libgcc_s.so.1",
+        "count": 3
+      },
+      {
+        "source": "libgcc_s.so.1",
+        "destination": "libgcc_s.so.1",
+        "count": 2
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "libgcc_s.so.1",
+        "count": 2
+      },
+      {
+        "source": "ld-linux-x86-64.so.2",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 2
+      },
+      {
+        "source": "libicudata.so.74",
+        "destination": "libc.so.6",
+        "count": 1
+      },
+      {
+        "source": "libbsd.so.0",
+        "destination": "libbsd.so.0",
+        "count": 1
+      },
+      {
+        "source": "libm.so.6",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 1
+      },
+      {
+        "source": "libgcc_s.so.1",
+        "destination": "libc.so.6",
+        "count": 1
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "libicudata.so.74",
+        "count": 1
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 1
+      },
+      {
+        "source": "libffi.so.8",
+        "destination": "libc.so.6",
+        "count": 1
+      },
+      {
+        "source": "libz.so.1",
+        "destination": "libc.so.6",
+        "count": 1
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 1
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libxml2.so.2",
+        "count": 1
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libedit.so.2",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "mode": "relr",
+    "version_output": "LLD 22.1.8 (compatible with GNU linkers)",
+    "statistics": {
+      "total startup time in dynamic loader": 4406221,
+      "time needed for relocation": 4223071,
+      "number of relocations": 14395,
+      "number of relocations from cache": 21519,
+      "number of relative relocations": 35630,
+      "time needed to load objects": 128224
+    },
+    "startup_bindings": [
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libLLVM.so.22.1",
+        "count": 11421
+      },
+      {
+        "source": "libstdc++.so.6",
+        "destination": "libstdc++.so.6",
+        "count": 1713
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "ld.lld",
+        "count": 144
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "libstdc++.so.6",
+        "count": 142
+      },
+      {
+        "source": "libbsd.so.0",
+        "destination": "libc.so.6",
+        "count": 106
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "libc.so.6",
+        "count": 101
+      },
+      {
+        "source": "libtinfo.so.6",
+        "destination": "libc.so.6",
+        "count": 67
+      },
+      {
+        "source": "ld.lld",
+        "destination": "libLLVM.so.22.1",
+        "count": 63
+      },
+      {
+        "source": "libc.so.6",
+        "destination": "libc.so.6",
+        "count": 60
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "libc.so.6",
+        "count": 59
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libstdc++.so.6",
+        "count": 48
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "libxml2.so.2",
+        "count": 46
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "libc.so.6",
+        "count": 41
+      },
+      {
+        "source": "libedit.so.2",
+        "destination": "libedit.so.2",
+        "count": 36
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libc.so.6",
+        "count": 33
+      },
+      {
+        "source": "liblzma.so.5",
+        "destination": "libc.so.6",
+        "count": 31
+      },
+      {
+        "source": "libzstd.so.1",
+        "destination": "libc.so.6",
+        "count": 30
+      },
+      {
+        "source": "libtinfo.so.6",
+        "destination": "libtinfo.so.6",
+        "count": 24
+      },
+      {
+        "source": "ld.lld",
+        "destination": "libstdc++.so.6",
+        "count": 24
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libm.so.6",
+        "count": 22
+      },
+      {
+        "source": "ld.lld",
+        "destination": "ld.lld",
+        "count": 20
+      },
+      {
+        "source": "libc.so.6",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 19
+      },
+      {
+        "source": "libstdc++.so.6",
+        "destination": "libc.so.6",
+        "count": 17
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "libstdc++.so.6",
+        "count": 16
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "libz3.so.4",
+        "count": 15
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "libz.so.1",
+        "count": 14
+      },
+      {
+        "source": "libm.so.6",
+        "destination": "libc.so.6",
+        "count": 12
+      },
+      {
+        "source": "libmd.so.0",
+        "destination": "libc.so.6",
+        "count": 10
+      },
+      {
+        "source": "libbsd.so.0",
+        "destination": "libmd.so.0",
+        "count": 9
+      },
+      {
+        "source": "ld.lld",
+        "destination": "libc.so.6",
+        "count": 9
+      },
+      {
+        "source": "linux-vdso.so.1",
+        "destination": "linux-vdso.so.1",
+        "count": 8
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libffi.so.8",
+        "count": 8
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "libicuuc.so.74",
+        "count": 7
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "libm.so.6",
+        "count": 7
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "libm.so.6",
+        "count": 6
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "ld.lld",
+        "count": 6
+      },
+      {
+        "source": "libedit.so.2",
+        "destination": "libc.so.6",
+        "count": 5
+      },
+      {
+        "source": "libm.so.6",
+        "destination": "libm.so.6",
+        "count": 4
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "libm.so.6",
+        "count": 4
+      },
+      {
+        "source": "libxml2.so.2",
+        "destination": "liblzma.so.5",
+        "count": 4
+      },
+      {
+        "source": "libffi.so.8",
+        "destination": "libffi.so.8",
+        "count": 3
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "libgcc_s.so.1",
+        "count": 3
+      },
+      {
+        "source": "libgcc_s.so.1",
+        "destination": "libgcc_s.so.1",
+        "count": 2
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "libgcc_s.so.1",
+        "count": 2
+      },
+      {
+        "source": "ld-linux-x86-64.so.2",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 2
+      },
+      {
+        "source": "libicudata.so.74",
+        "destination": "libc.so.6",
+        "count": 1
+      },
+      {
+        "source": "libbsd.so.0",
+        "destination": "libbsd.so.0",
+        "count": 1
+      },
+      {
+        "source": "libm.so.6",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 1
+      },
+      {
+        "source": "libgcc_s.so.1",
+        "destination": "libc.so.6",
+        "count": 1
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "libicudata.so.74",
+        "count": 1
+      },
+      {
+        "source": "libicuuc.so.74",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 1
+      },
+      {
+        "source": "libffi.so.8",
+        "destination": "libc.so.6",
+        "count": 1
+      },
+      {
+        "source": "libz.so.1",
+        "destination": "libc.so.6",
+        "count": 1
+      },
+      {
+        "source": "libz3.so.4",
+        "destination": "ld-linux-x86-64.so.2",
+        "count": 1
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libxml2.so.2",
+        "count": 1
+      },
+      {
+        "source": "libLLVM.so.22.1",
+        "destination": "libedit.so.2",
+        "count": 1
+      }
+    ]
+  }
+]

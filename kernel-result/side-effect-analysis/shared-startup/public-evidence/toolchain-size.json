@@ -1,0 +1,25 @@
+{
+  "method": "Count regular-file bytes with only the original SDK libLLVM replaced",
+  "packages": [
+    "clang-22",
+    "libclang-common-22-dev",
+    "libclang-cpp22",
+    "libclang1-22",
+    "libllvm22",
+    "lld-22",
+    "llvm-22",
+    "llvm-22-linker-tools"
+  ],
+  "unchanged_regular_file_bytes": 214752855,
+  "regular_entries_each": 463,
+  "original_sdk_libllvm_bytes": 149344344,
+  "rela": {
+    "libllvm_bytes": 150131336,
+    "installed_regular_file_bytes": 364884191
+  },
+  "relr": {
+    "libllvm_bytes": 146190392,
+    "installed_regular_file_bytes": 360943247
+  },
+  "delta_bytes": -3940944
+}

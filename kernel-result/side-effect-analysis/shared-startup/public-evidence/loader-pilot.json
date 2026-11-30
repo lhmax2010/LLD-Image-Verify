@@ -1,0 +1,19 @@
+{
+  "relative_pointer_dso": "43772bd1cdbdbe18e5a40d720e8de048facc67235cd85c90ec8821eeffb97148",
+  "cases": [
+    {
+      "environment": "experiment-host",
+      "loader_sha256": "5fc0940888e9d2e1a00e66d6b1a559c36364ee867683652e1074fa576952cc3f",
+      "libc_sha256": "755a371e86cc9f564ab54f66140747700fb0a103f698f659f2060f707897e09a",
+      "glibc_relr_abi": true,
+      "relative_pointer_consumer_exit": 0
+    },
+    {
+      "environment": "archived-Tizen",
+      "loader_sha256": "f4f0914b1ab08113eba7e2d8992af02c8af5a7a4863a7c0ce34e7150c78b16ee",
+      "libc_sha256": "886b1730968281b3258ebce11d2bfd9cb24a4a0f4a422e6ec68778f14bb673c5",
+      "glibc_relr_abi": true,
+      "relative_pointer_consumer_exit": 0
+    }
+  ]
+}
