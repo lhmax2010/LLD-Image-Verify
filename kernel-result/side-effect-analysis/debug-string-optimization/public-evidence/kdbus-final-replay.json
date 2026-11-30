@@ -1,0 +1,34 @@
+[
+  {
+    "mode": "baseline",
+    "stage": "unstripped",
+    "sha256": "5fed8ca0dca30b1a275dabc262eba8a52422fbd78587af31ff45dcccb2e760d3",
+    "bytes": 2069984,
+    "phase12_exact_match": true,
+    "pre_btf_sha256": "a9e0fe32bcd9222657dc0f6257d483ca55f4a8933a503a9a9dfba65e4024af12"
+  },
+  {
+    "mode": "baseline",
+    "stage": "stripped",
+    "sha256": "a6f48e1aafbb382655455ca409a11eab1af69ce368156a88dca6cfd613e052ed",
+    "bytes": 161292,
+    "phase12_exact_match": true,
+    "pre_btf_sha256": "a9e0fe32bcd9222657dc0f6257d483ca55f4a8933a503a9a9dfba65e4024af12"
+  },
+  {
+    "mode": "candidate",
+    "stage": "unstripped",
+    "sha256": "5fed8ca0dca30b1a275dabc262eba8a52422fbd78587af31ff45dcccb2e760d3",
+    "bytes": 2069984,
+    "phase12_exact_match": true,
+    "pre_btf_sha256": "a9e0fe32bcd9222657dc0f6257d483ca55f4a8933a503a9a9dfba65e4024af12"
+  },
+  {
+    "mode": "candidate",
+    "stage": "stripped",
+    "sha256": "a6f48e1aafbb382655455ca409a11eab1af69ce368156a88dca6cfd613e052ed",
+    "bytes": 161292,
+    "phase12_exact_match": true,
+    "pre_btf_sha256": "a9e0fe32bcd9222657dc0f6257d483ca55f4a8933a503a9a9dfba65e4024af12"
+  }
+]

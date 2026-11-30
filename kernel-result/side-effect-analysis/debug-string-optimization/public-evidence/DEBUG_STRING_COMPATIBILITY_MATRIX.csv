@@ -1,0 +1,45 @@
+target,input_kind,output_kind,variant,verification,execution_result,result,matches_shared,sha256,bytes,consumer_sha256
+ARMv7l,frozen kdbus native ELF,ET_REL,baseline,ELF header and debug string section,N/A,PASS,YES,e5b8c3d1bcb0b9ddc180c842269c435ffc95840831ad75c313ba3f42682b7c99,1998564,
+ARMv7l,frozen kdbus native ELF,ET_REL,candidate,ELF header and debug string section,N/A,PASS,YES,e5b8c3d1bcb0b9ddc180c842269c435ffc95840831ad75c313ba3f42682b7c99,1998564,
+ARMv7l,ELF,ET_EXEC,baseline,ELF type and machine; freestanding execution,exit 42,PASS,YES,d7522980c54c84c4ad06a95ffaa7b526e8ddb91a83312407f5c570f246e4db19,2560,
+ARMv7l,ELF,ET_EXEC,candidate,ELF type and machine; freestanding execution,exit 42,PASS,YES,d7522980c54c84c4ad06a95ffaa7b526e8ddb91a83312407f5c570f246e4db19,2560,
+ARMv7l,ELF,ET_DYN,baseline,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,7f8011abc5555a3c93960fc78150afa22d6c408b1139c44bbdb10623b2cbebfa,3536,7d935def398f0445ca033209372be1ed9871108d9c6e993aaa46c9f9560f923b
+ARMv7l,ELF,ET_DYN,candidate,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,7f8011abc5555a3c93960fc78150afa22d6c408b1139c44bbdb10623b2cbebfa,3536,7d935def398f0445ca033209372be1ed9871108d9c6e993aaa46c9f9560f923b
+ARMv7l,ELF,ET_REL,baseline,ELF type and machine,N/A,PASS,YES,ab99a44cb670e6522f05f3b78b7563fddced44cd8a537e64d1ad41af5a040475,3388,
+ARMv7l,ELF,ET_REL,candidate,ELF type and machine,N/A,PASS,YES,ab99a44cb670e6522f05f3b78b7563fddced44cd8a537e64d1ad41af5a040475,3388,
+ARMv7l,full LTO,ET_EXEC,baseline,ELF type and machine; freestanding execution,exit 42,PASS,YES,d50cb403100648eb2e7741412aca309e69318da4a87d7c4b014a6a368b1a5a93,1896,
+ARMv7l,full LTO,ET_EXEC,candidate,ELF type and machine; freestanding execution,exit 42,PASS,YES,d50cb403100648eb2e7741412aca309e69318da4a87d7c4b014a6a368b1a5a93,1896,
+ARMv7l,full LTO,ET_DYN,baseline,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,ce3f2a413a400d3b4fb55f780404f0d073ffb5b106d763d4cb60861b67b20153,2996,7d935def398f0445ca033209372be1ed9871108d9c6e993aaa46c9f9560f923b
+ARMv7l,full LTO,ET_DYN,candidate,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,ce3f2a413a400d3b4fb55f780404f0d073ffb5b106d763d4cb60861b67b20153,2996,7d935def398f0445ca033209372be1ed9871108d9c6e993aaa46c9f9560f923b
+ARMv7l,ThinLTO,ET_EXEC,baseline,ELF type and machine; freestanding execution,exit 42,PASS,YES,be2a09f9a715f44af87e737d78560ce7d1a3dbf01fd5507dc3d8889e62316b34,2492,
+ARMv7l,ThinLTO,ET_EXEC,candidate,ELF type and machine; freestanding execution,exit 42,PASS,YES,be2a09f9a715f44af87e737d78560ce7d1a3dbf01fd5507dc3d8889e62316b34,2492,
+ARMv7l,ThinLTO,ET_DYN,baseline,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,92c8701aeb1e0591d4f44deffcfc9196b3a52b1fec37c8134979f92dc13d1e31,3104,7d935def398f0445ca033209372be1ed9871108d9c6e993aaa46c9f9560f923b
+ARMv7l,ThinLTO,ET_DYN,candidate,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,92c8701aeb1e0591d4f44deffcfc9196b3a52b1fec37c8134979f92dc13d1e31,3104,7d935def398f0445ca033209372be1ed9871108d9c6e993aaa46c9f9560f923b
+AArch64,ELF,ET_EXEC,baseline,ELF type and machine; freestanding execution,exit 42,PASS,YES,995007630d8de0f92d77f79535a5fc675c235bf4f6b62daa0a55fa9b34c21604,3504,
+AArch64,ELF,ET_EXEC,candidate,ELF type and machine; freestanding execution,exit 42,PASS,YES,995007630d8de0f92d77f79535a5fc675c235bf4f6b62daa0a55fa9b34c21604,3504,
+AArch64,ELF,ET_DYN,baseline,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,f1cd06cd255122d59fb7fd8cfcdccc2089c806b3da383cc8aff699d433e58ad2,4824,4ac189eac91d8dfe85a84c0316250ba12324a1c1d57d6cf51b4662afb86461c0
+AArch64,ELF,ET_DYN,candidate,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,f1cd06cd255122d59fb7fd8cfcdccc2089c806b3da383cc8aff699d433e58ad2,4824,4ac189eac91d8dfe85a84c0316250ba12324a1c1d57d6cf51b4662afb86461c0
+AArch64,ELF,ET_REL,baseline,ELF type and machine,N/A,PASS,YES,8f4197367be967380a54f02c95a1ce10fba5470b521e612a74da04a34d74d403,4976,
+AArch64,ELF,ET_REL,candidate,ELF type and machine,N/A,PASS,YES,8f4197367be967380a54f02c95a1ce10fba5470b521e612a74da04a34d74d403,4976,
+AArch64,full LTO,ET_EXEC,baseline,ELF type and machine; freestanding execution,exit 42,PASS,YES,d41ae1beaf6c681c77344222f4dae0176e171417582317b1101b6af4a421cc4c,2480,
+AArch64,full LTO,ET_EXEC,candidate,ELF type and machine; freestanding execution,exit 42,PASS,YES,d41ae1beaf6c681c77344222f4dae0176e171417582317b1101b6af4a421cc4c,2480,
+AArch64,full LTO,ET_DYN,baseline,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,46880a1f238cadf0004704a57946f86c38bcdc4d589d5ae7e5fd70690820e579,3928,4ac189eac91d8dfe85a84c0316250ba12324a1c1d57d6cf51b4662afb86461c0
+AArch64,full LTO,ET_DYN,candidate,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,46880a1f238cadf0004704a57946f86c38bcdc4d589d5ae7e5fd70690820e579,3928,4ac189eac91d8dfe85a84c0316250ba12324a1c1d57d6cf51b4662afb86461c0
+AArch64,ThinLTO,ET_EXEC,baseline,ELF type and machine; freestanding execution,exit 42,PASS,YES,3aef127f4fbe2da0f729705831f219b834473292f9c59e7eac634c74df28f1ae,3416,
+AArch64,ThinLTO,ET_EXEC,candidate,ELF type and machine; freestanding execution,exit 42,PASS,YES,3aef127f4fbe2da0f729705831f219b834473292f9c59e7eac634c74df28f1ae,3416,
+AArch64,ThinLTO,ET_DYN,baseline,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,fd97c48fa44e8d4fadf56750180d9bafbf64531e9cd01338b79bc2de163f8f7a,4296,4ac189eac91d8dfe85a84c0316250ba12324a1c1d57d6cf51b4662afb86461c0
+AArch64,ThinLTO,ET_DYN,candidate,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,fd97c48fa44e8d4fadf56750180d9bafbf64531e9cd01338b79bc2de163f8f7a,4296,4ac189eac91d8dfe85a84c0316250ba12324a1c1d57d6cf51b4662afb86461c0
+x86-64,ELF,ET_EXEC,baseline,ELF type and machine; freestanding execution,exit 42,PASS,YES,eb5af6e0fc2737e53a44917bcd2b47ff1034092448fbe34ff203997f7812e71f,2792,
+x86-64,ELF,ET_EXEC,candidate,ELF type and machine; freestanding execution,exit 42,PASS,YES,eb5af6e0fc2737e53a44917bcd2b47ff1034092448fbe34ff203997f7812e71f,2792,
+x86-64,ELF,ET_DYN,baseline,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,99a5544ba41b2d60feaa77a94b7b7e951f0476cd37e47142d71d2bb2d8129bfe,4128,696ba8cff61225011b9ad4a9378f162a03b854021a7c5ffb2fcb74c1edc67cfe
+x86-64,ELF,ET_DYN,candidate,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,99a5544ba41b2d60feaa77a94b7b7e951f0476cd37e47142d71d2bb2d8129bfe,4128,696ba8cff61225011b9ad4a9378f162a03b854021a7c5ffb2fcb74c1edc67cfe
+x86-64,ELF,ET_REL,baseline,ELF type and machine,N/A,PASS,YES,0d09f3b1664bf04587e2de4b59b482b1b8f1561d26778b6c610ed7bff4d6f1a9,4240,
+x86-64,ELF,ET_REL,candidate,ELF type and machine,N/A,PASS,YES,0d09f3b1664bf04587e2de4b59b482b1b8f1561d26778b6c610ed7bff4d6f1a9,4240,
+x86-64,full LTO,ET_EXEC,baseline,ELF type and machine; freestanding execution,exit 42,PASS,YES,5da20e67a513c4ea951804794189d378b71fb2d85011f05663abda10ddadbac4,2184,
+x86-64,full LTO,ET_EXEC,candidate,ELF type and machine; freestanding execution,exit 42,PASS,YES,5da20e67a513c4ea951804794189d378b71fb2d85011f05663abda10ddadbac4,2184,
+x86-64,full LTO,ET_DYN,baseline,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,dc9b72f2d54a67bd444e247ae1e05af12d754f1d32c15df025e156f345da12d9,3488,696ba8cff61225011b9ad4a9378f162a03b854021a7c5ffb2fcb74c1edc67cfe
+x86-64,full LTO,ET_DYN,candidate,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,dc9b72f2d54a67bd444e247ae1e05af12d754f1d32c15df025e156f345da12d9,3488,696ba8cff61225011b9ad4a9378f162a03b854021a7c5ffb2fcb74c1edc67cfe
+x86-64,ThinLTO,ET_EXEC,baseline,ELF type and machine; freestanding execution,exit 42,PASS,YES,5ed4dd71ae3f472478df2a8daeec2e2f3e2af1e1a850552374637f10fdcaff12,2696,
+x86-64,ThinLTO,ET_EXEC,candidate,ELF type and machine; freestanding execution,exit 42,PASS,YES,5ed4dd71ae3f472478df2a8daeec2e2f3e2af1e1a850552374637f10fdcaff12,2696,
+x86-64,ThinLTO,ET_DYN,baseline,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,ba4017fc08ce1bebf0f668cf9784d73ac24a8aef39d9fd2b4abc034227a66786,3616,696ba8cff61225011b9ad4a9378f162a03b854021a7c5ffb2fcb74c1edc67cfe
+x86-64,ThinLTO,ET_DYN,candidate,ELF type and machine; SONAME and dynamic export; dynamic consumer execution,DSO consumer exit 42,PASS,YES,ba4017fc08ce1bebf0f668cf9784d73ac24a8aef39d9fd2b4abc034227a66786,3616,696ba8cff61225011b9ad4a9378f162a03b854021a7c5ffb2fcb74c1edc67cfe

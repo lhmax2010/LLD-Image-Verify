@@ -1,0 +1,19 @@
+mode,scope,n,median_us,min_us,max_us
+default,Link,7,5245,4908,9746
+default,Merge strings: exact dedup/finalize (.debug_str),7,749,406,1336
+default,Merge/finalize input sections,7,930,564,4533
+default,Split sections,7,604,568,885
+default,Write output file,7,3137,2893,3441
+default,Write sections,7,2951,2733,3219
+default,"split (.debug_str, worker wall sum)",7,1869.022,886.682,2478.479
+default,"write (.debug_str, elapsed)",7,97.608,91.755,111.685
+serial,Link,7,51095,5582,804625
+serial,Merge strings: exact dedup/finalize (.debug_str),7,818,781,942
+serial,Merge strings: split (.debug_str),7,731,654,811
+serial,Merge strings: write (.debug_str),7,101,93,106
+serial,Merge/finalize input sections,7,854,814,982
+serial,Split sections,7,750,671,829
+serial,Write output file,7,48841,3469,802733
+serial,Write sections,7,6304,5962,6900
+serial,"split (.debug_str, worker wall sum)",7,731.041,654.116,807.482
+serial,"write (.debug_str, elapsed)",7,100.967,92.506,106.134

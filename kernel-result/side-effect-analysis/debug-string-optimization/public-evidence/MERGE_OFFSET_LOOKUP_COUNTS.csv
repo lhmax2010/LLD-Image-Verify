@@ -1,0 +1,15 @@
+mode,sample,debug_str_lookups,debug_line_str_lookups,other_merge_lookups
+default,1,65005,0,194
+default,2,65005,0,194
+default,3,65005,0,194
+default,4,65005,0,194
+default,5,65005,0,194
+default,6,65005,0,194
+default,7,65005,0,194
+serial,1,65005,0,194
+serial,2,65005,0,194
+serial,3,65005,0,194
+serial,4,65005,0,194
+serial,5,65005,0,194
+serial,6,65005,0,194
+serial,7,65005,0,194

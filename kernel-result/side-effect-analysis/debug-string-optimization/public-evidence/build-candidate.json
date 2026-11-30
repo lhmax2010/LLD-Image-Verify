@@ -1,0 +1,20 @@
+{
+  "variant": "candidate",
+  "version": "LLD 22.1.8 (compatible with GNU linkers)",
+  "input_lib_lld_elf_sha256": "1a5a420de5d42b6e9340ec4d004c4a863b3174ae53e3b8faa6233827f0fde0e2",
+  "archive_sha256": "3fdf6ba016739707ecba3f6e390b35e364e6a8b89e157374a7b88e020f000df6",
+  "replacement_members": [
+    {
+      "member": "InputSection.cpp.o",
+      "original_source_sha256": "b22ca8d56a120556f60cc39dbbbdc408f3681adb756398ca30d2d8eaa33351b3",
+      "modified_source_sha256": "08f34f39a1db521fc88aba45a6f676a3ef6b9ad15705f62fcd3d94fbf9b2159e",
+      "object_sha256": "90296c52b06ae8a306cece9ea13508a2f95b425eb4507e831ff047a0f9315a86"
+    }
+  ],
+  "linker_sha256": "c9bf507cf3030769d9430efce3f4ffab4ec771dff444cd1e38d2de53932e689b",
+  "bytes": 6388312,
+  "libLLVM_sha256": "3f02d721ee01ce618a2317fe5552ab3bbd44331cd6d65e602dae2876fbf35e2e",
+  "compile_flags": "archived shared build Release -O3 -DNDEBUG C++17 no LTO",
+  "archived_shared_linker_match": false,
+  "patch_sha256": "44b178c18f108ac48a37a705538dd7ccaac8fc18c65df31f167fea80bd08980f"
+}

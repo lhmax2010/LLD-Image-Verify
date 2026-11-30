@@ -1,0 +1,128 @@
+{
+  "input_sections": 19,
+  "input_bytes": 601961,
+  "input_pieces": 50290,
+  "unique_pieces": 7179,
+  "empty_pieces": 0,
+  "removed_duplicate_pieces": 43111,
+  "output_debug_str_bytes": 95814,
+  "dedup_storage_savings_bytes": 506147,
+  "max_string_bytes_including_nul": 81,
+  "median_string_bytes_including_nul": 11.0,
+  "input_sections_detail": [
+    {
+      "input": "bus.o",
+      "string_count": 2480,
+      "bytes": 28743,
+      "unique_in_input": 2480
+    },
+    {
+      "input": "connection.o",
+      "string_count": 4800,
+      "bytes": 60561,
+      "unique_in_input": 4800
+    },
+    {
+      "input": "endpoint.o",
+      "string_count": 2308,
+      "bytes": 25894,
+      "unique_in_input": 2308
+    },
+    {
+      "input": "fs.o",
+      "string_count": 2318,
+      "bytes": 26079,
+      "unique_in_input": 2318
+    },
+    {
+      "input": "handle.o",
+      "string_count": 4360,
+      "bytes": 53939,
+      "unique_in_input": 4360
+    },
+    {
+      "input": "item.o",
+      "string_count": 145,
+      "bytes": 1972,
+      "unique_in_input": 145
+    },
+    {
+      "input": "main.o",
+      "string_count": 2006,
+      "bytes": 22263,
+      "unique_in_input": 2006
+    },
+    {
+      "input": "match.o",
+      "string_count": 2057,
+      "bytes": 23362,
+      "unique_in_input": 2057
+    },
+    {
+      "input": "message.o",
+      "string_count": 5683,
+      "bytes": 73119,
+      "unique_in_input": 5683
+    },
+    {
+      "input": "metadata.o",
+      "string_count": 4084,
+      "bytes": 50988,
+      "unique_in_input": 4084
+    },
+    {
+      "input": "names.o",
+      "string_count": 2366,
+      "bytes": 27205,
+      "unique_in_input": 2366
+    },
+    {
+      "input": "node.o",
+      "string_count": 226,
+      "bytes": 2878,
+      "unique_in_input": 226
+    },
+    {
+      "input": "notify.o",
+      "string_count": 2313,
+      "bytes": 26051,
+      "unique_in_input": 2313
+    },
+    {
+      "input": "domain.o",
+      "string_count": 2225,
+      "bytes": 25232,
+      "unique_in_input": 2225
+    },
+    {
+      "input": "policy.o",
+      "string_count": 2000,
+      "bytes": 22677,
+      "unique_in_input": 2000
+    },
+    {
+      "input": "pool.o",
+      "string_count": 3894,
+      "bytes": 47867,
+      "unique_in_input": 3894
+    },
+    {
+      "input": "reply.o",
+      "string_count": 2442,
+      "bytes": 27638,
+      "unique_in_input": 2442
+    },
+    {
+      "input": "queue.o",
+      "string_count": 4252,
+      "bytes": 51974,
+      "unique_in_input": 4252
+    },
+    {
+      "input": "util.o",
+      "string_count": 331,
+      "bytes": 3519,
+      "unique_in_input": 331
+    }
+  ]
+}

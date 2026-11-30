@@ -1,0 +1,9 @@
+{
+  "objects": 19,
+  "debug_str_symbol_types": {
+    "section-symbol": 64986
+  },
+  "sum_distinct_offsets_per_object": 50290,
+  "consecutive_exact_offset_hits_within_each_relocation_section": 78,
+  "interior_debug_str_references": 0
+}

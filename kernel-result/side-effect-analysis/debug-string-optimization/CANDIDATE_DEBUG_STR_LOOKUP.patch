@@ -1,0 +1,22 @@
+--- a/lld/ELF/InputSection.cpp
++++ b/lld/ELF/InputSection.cpp
+@@ -1564,6 +1564,19 @@
+     Err(getCtx()) << this << ": offset is outside the section";
+     return pieces[0];
+   }
++  if (name == ".debug_str" && !pieces.empty() && pieces.front().inputOff == 0) {
++    // The first piece is a valid lower bound. Keep it within the remaining
++    // range and shrink that range independently of the comparison.
++    SectionPiece *first = pieces.data();
++    size_t count = pieces.size();
++    while (count > 1) {
++      size_t half = count / 2;
++      if (first[half].inputOff <= offset)
++        first += half;
++      count -= half;
++    }
++    return *first;
++  }
+   return partition_point(
+       pieces, [=](SectionPiece p) { return p.inputOff <= offset; })[-1];
+ }
