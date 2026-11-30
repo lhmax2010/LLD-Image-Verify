@@ -4,7 +4,9 @@
 
 - 旧发布 QB 的 kdbus 中间链接证据保持 `BFD_PATH_POSSIBLE`。新发布 QB 中间与最终链接各为 E3。E4 属于 Phase 12 本地受控作业。原始执行痕迹中确认的路径、完整 argv、工具摘要和退出状态保留。
 - 目标为 RPi4 ARMv7l 非 RT。A/B 共用带已公布差异的恢复 Tizen 环境和较早 BFD 2.43 加速载体。Phase 12 两种基准与 Phase 13 八核补测各有独立配置。墙钟与链接进程 RSS 适用各自输入和测量条件。
-- Phase 14 的证据通过设备文件与发布 RPM 成员摘要绑定，运行主内核从发布启动 RPM 的 raw Image notes 和 banner 建立关联。设备活动 RPM DB 中的包所有权和 journal 完整内容不可得。功能用例未执行，运行内存未量测。产品合入和 Kernel Owner 代价认可待完成。
+- Phase 14 的证据通过设备文件与发布 RPM 成员摘要绑定，运行主内核从发布启动 RPM 的 raw Image notes 和 banner 建立关联。设备活动 RPM DB 中的包所有权和 journal 完整内容不可得。Phase 16A 主机准备已完成，Phase 16B 设备功能执行暂缓，实际用例执行数为 0。产品 IPC transport、运行内存和性能收益尚未验证，产品合入及 Kernel Owner 审核仍待完成。
+
+- Side-effect 根因诊断采用已归档的真实 accelerator 载荷，各单变量有自己的对照。轻量链接、共享启动和调试字符串原型采用同源 SDK，精确 Tizen 发布构建未重建。独立实验的耗时差无法相加。采样 PSS 表示退出前时点，真实构建峰值分摊内存尚无量化结论。现有采集权限不足以取得直接 perf 热点。 [根因摘要](SIDE_EFFECT_ROOT_CAUSE_SUMMARY.md) · [候选决策](OPTIMIZATION_DECISION_MATRIX.csv)
 
 ## 公开归档范围与缺口
 
