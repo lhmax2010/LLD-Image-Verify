@@ -1,0 +1,80 @@
+{
+  "carrier": {
+    "name": "clang-accel-x86_64-armv7l",
+    "version_release": "0.4-2.3",
+    "arch": "armv7l",
+    "vcs": "platform/upstream/qemu-accel#2737f3bf78ed33be4333114c0e5c741a1deca467",
+    "source_rpm": "qemu-accel-0.4-2.3.src.rpm"
+  },
+  "carrier_sha256": "11a6a94b835f83c47f724fdfbe77b1e307311b9cec9f5f992b2f878369e64638",
+  "actual_image": {
+    "bin/ld": {
+      "sha256": "88db782c0b6891579b4baa674f6eaa289ee8168e39c75a07b943c6e555d8fece",
+      "bytes": 928440
+    },
+    "bin/lld": {
+      "sha256": "232f8cee392bbe63ff94d7bb58beb580de080f8e6f8c6263d1ddccb81a540ca3",
+      "bytes": 6449904
+    },
+    "bin/ld.lld": {
+      "sha256": "232f8cee392bbe63ff94d7bb58beb580de080f8e6f8c6263d1ddccb81a540ca3",
+      "bytes": 6449904
+    },
+    "lib64/libLLVM.so.22.1": {
+      "sha256": "6e093a569f507b600d96bc16e9079aec0ef82d1b1fd41e96b2a80bad0ce64e05",
+      "bytes": 83596248
+    },
+    "lib64/libbfd-2.43.so": {
+      "sha256": "8a906090700374acf8720516d99c6e090a00393555c95707dc4ce797d788ef8b",
+      "bytes": 1861488
+    },
+    "lib64/ld-linux-x86-64.so.2": {
+      "sha256": "f4f0914b1ab08113eba7e2d8992af02c8af5a7a4863a7c0ce34e7150c78b16ee",
+      "bytes": 251728
+    },
+    "lib64/libc.so.6": {
+      "sha256": "886b1730968281b3258ebce11d2bfd9cb24a4a0f4a422e6ec68778f14bb673c5",
+      "bytes": 1942000
+    }
+  },
+  "llvm_config_same_carrier": {
+    "sha256": "04108c4ab5016beb16b85656cde14229a418f7b703760495ca45a10a58b64231",
+    "version": "22.1.8",
+    "build_mode": "Release",
+    "assertions": "OFF",
+    "configured_host": "x86_64-tizen-linux-gnu",
+    "targets": [
+      "X86",
+      "ARM",
+      "AArch64",
+      "BPF"
+    ],
+    "build_system": "CMake",
+    "exact_lld_optimization_flags_proven": false,
+    "note": "companion carrier configuration; llvm-config consumer flags do not prove the compiler options of the shipped LLD executable"
+  },
+  "actual_lld_dynamic_linkage": "DT_NEEDED libLLVM.so.22.1; native x86_64 from accelerator package",
+  "exact_lld_flags": {
+    "optimization_level": "UNVERIFIED",
+    "build_LTO": "UNVERIFIED",
+    "PGO": "UNVERIFIED",
+    "BOLT": "UNVERIFIED"
+  },
+  "other_unmatched_recipe": {
+    "rpm": "llvm-22.1.8-1.6.src.rpm",
+    "architecture_of_archived_build_log": "ARMv7l",
+    "observed_packaging": "x86_64 Release vs armv7l MinSizeRel branches, ThinLTO recipe; clang-22 has special BOLT path",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261119.042539/repos/standard/source/llvm-22.1.8-1.6.src.rpm",
+    "use": "comparative reference only; not a match to accelerator bytes"
+  },
+  "perf": {
+    "perf_event_paranoid": 4,
+    "stat_task_clock": "DENIED",
+    "record_userspace_cpu_clock": "DENIED"
+  },
+  "source_and_build_logs": {
+    "pinned_base_rpm_recipe_http": "404",
+    "public_build_log_http": "404",
+    "public_gerrit_gitweb_http": "401"
+  }
+}

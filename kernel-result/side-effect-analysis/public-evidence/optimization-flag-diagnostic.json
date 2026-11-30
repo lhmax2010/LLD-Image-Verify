@@ -1,0 +1,16 @@
+[
+  {
+    "optimization_flag": "default",
+    "output_sha256": "e5b8c3d1bcb0b9ddc180c842269c435ffc95840831ad75c313ba3f42682b7c99",
+    "bytes": 1998564,
+    "split_sections_us": 752,
+    "merge_finalize_input_us": 959
+  },
+  {
+    "optimization_flag": "O0",
+    "output_sha256": "e5b8c3d1bcb0b9ddc180c842269c435ffc95840831ad75c313ba3f42682b7c99",
+    "bytes": 1998564,
+    "split_sections_us": 696,
+    "merge_finalize_input_us": 849
+  }
+]

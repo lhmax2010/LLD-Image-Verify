@@ -1,0 +1,195 @@
+method,mode,scope,unit,metric,n,median,min,max
+bfd_dynamic_function_scope,bfd-full,bfd_check_format_matches,us,value,8,591.5005,559.621,643.096
+bfd_dynamic_function_scope,bfd-full,bfd_elf_final_link,us,value,8,3107.1710000000003,2954.126,3292.381
+bfd_dynamic_function_scope,bfd-full,bfd_elf_link_add_symbols,us,value,8,90.487,86.93,95.774
+bfd_dynamic_function_scope,bfd-full,bfd_link_check_relocs,us,value,8,38.936,31.928,45.054
+glibc_LD_DEBUG,bfd-full,loader_object_load,loader_cycles,value,12,22997.0,20898,26013
+glibc_LD_DEBUG,bfd-full,loader_relative_relocations,count,value,12,6781.0,6781,6781
+glibc_LD_DEBUG,bfd-full,loader_relocation_count,count,value,12,552.0,552,552
+glibc_LD_DEBUG,bfd-full,loader_relocations,loader_cycles,value,12,26870.0,24040,32241
+glibc_LD_DEBUG,bfd-full,loader_startup,loader_cycles,value,12,75309.5,65431,85552
+glibc_LD_DEBUG,bfd-version,loader_object_load,loader_cycles,value,12,20439.5,18340,47769
+glibc_LD_DEBUG,bfd-version,loader_relative_relocations,count,value,12,6781.0,6781,6781
+glibc_LD_DEBUG,bfd-version,loader_relocation_count,count,value,12,552.0,552,552
+glibc_LD_DEBUG,bfd-version,loader_relocations,loader_cycles,value,12,22738.0,19328,36699
+glibc_LD_DEBUG,bfd-version,loader_startup,loader_cycles,value,12,62076.0,55340,117427
+glibc_LD_DEBUG,lld-full,loader_object_load,loader_cycles,value,12,44304.0,39797,66949
+glibc_LD_DEBUG,lld-full,loader_relative_relocations,count,value,12,97269.0,97269,97269
+glibc_LD_DEBUG,lld-full,loader_relocation_count,count,value,12,13765.0,13765,13765
+glibc_LD_DEBUG,lld-full,loader_relocations,loader_cycles,value,12,577810.5,524694,646265
+glibc_LD_DEBUG,lld-full,loader_startup,loader_cycles,value,12,654726.5,597738,744726
+glibc_LD_DEBUG,lld-version,loader_object_load,loader_cycles,value,12,42388.5,36137,50847
+glibc_LD_DEBUG,lld-version,loader_relative_relocations,count,value,12,97269.0,97269,97269
+glibc_LD_DEBUG,lld-version,loader_relocation_count,count,value,12,13765.0,13765,13765
+glibc_LD_DEBUG,lld-version,loader_relocations,loader_cycles,value,12,595145.0,451568,710802
+glibc_LD_DEBUG,lld-version,loader_startup,loader_cycles,value,12,671882.5,511705,797750
+lld_time_trace_total,lld-arena1,Add local symbols,us,value,6,16.0,15,22
+lld_time_trace_total,lld-arena1,Add symbols to symtabs,us,value,6,11.0,8,15
+lld_time_trace_total,lld-arena1,Aggregate sections,us,value,6,7.5,4,31
+lld_time_trace_total,lld-arena1,Assign sections,us,value,6,37.5,36,39
+lld_time_trace_total,lld-arena1,Commit buffer to disk,us,value,6,59.5,53,115
+lld_time_trace_total,lld-arena1,Create output files,us,value,6,52.0,45,55
+lld_time_trace_total,lld-arena1,Demote symbols,us,value,6,2.0,2,3
+lld_time_trace_total,lld-arena1,Diagnose orphan sections,us,value,6,0.0,0,0
+lld_time_trace_total,lld-arena1,ExecuteLinker,us,value,6,5273.0,5001,7522
+lld_time_trace_total,lld-arena1,Finalize address dependent content,us,value,6,8.0,7,9
+lld_time_trace_total,lld-arena1,Finalize synthetic sections,us,value,6,8.0,8,9
+lld_time_trace_total,lld-arena1,LTO,us,value,6,31.0,27,35
+lld_time_trace_total,lld-arena1,Link,us,value,6,4990.5,4720,7206
+lld_time_trace_total,lld-arena1,Load input files,us,value,6,137.5,120,148
+lld_time_trace_total,lld-arena1,Merge/finalize input sections,us,value,6,668.5,630,898
+lld_time_trace_total,lld-arena1,Parse input files,us,value,6,109.5,102,122
+lld_time_trace_total,lld-arena1,Redirect symbols,us,value,6,0.0,0,0
+lld_time_trace_total,lld-arena1,Replace common symbols,us,value,6,0.0,0,0
+lld_time_trace_total,lld-arena1,Resolve SHF_LINK_ORDER,us,value,6,4.0,2,4
+lld_time_trace_total,lld-arena1,Sort sections,us,value,6,1.0,1,1
+lld_time_trace_total,lld-arena1,Split sections,us,value,6,571.5,533,585
+lld_time_trace_total,lld-arena1,Strip sections,us,value,6,0.0,0,0
+lld_time_trace_total,lld-arena1,Try create output file,us,value,6,50.5,43,53
+lld_time_trace_total,lld-arena1,Write output file,us,value,6,3016.5,2934,5288
+lld_time_trace_total,lld-arena1,Write sections,us,value,6,2824.5,2753,3532
+lld_time_trace_total,lld-arena1,markLive,us,value,6,0.0,0,0
+lld_time_trace_total,lld-full,Add local symbols,us,value,6,17.0,11,22
+lld_time_trace_total,lld-full,Add symbols to symtabs,us,value,6,9.5,2,16
+lld_time_trace_total,lld-full,Aggregate sections,us,value,6,26.5,5,47
+lld_time_trace_total,lld-full,Assign sections,us,value,6,41.5,36,45
+lld_time_trace_total,lld-full,Commit buffer to disk,us,value,6,82.0,55,112
+lld_time_trace_total,lld-full,Create output files,us,value,6,49.5,44,61
+lld_time_trace_total,lld-full,Demote symbols,us,value,6,2.0,2,3
+lld_time_trace_total,lld-full,Diagnose orphan sections,us,value,6,0.0,0,0
+lld_time_trace_total,lld-full,ExecuteLinker,us,value,6,5458.5,5313,6111
+lld_time_trace_total,lld-full,Finalize address dependent content,us,value,6,9.0,7,10
+lld_time_trace_total,lld-full,Finalize synthetic sections,us,value,6,9.0,8,9
+lld_time_trace_total,lld-full,LTO,us,value,6,33.0,28,47
+lld_time_trace_total,lld-full,Link,us,value,6,5167.5,4992,5785
+lld_time_trace_total,lld-full,Load input files,us,value,6,140.5,123,153
+lld_time_trace_total,lld-full,Merge/finalize input sections,us,value,6,858.5,818,1017
+lld_time_trace_total,lld-full,Parse input files,us,value,6,111.5,98,137
+lld_time_trace_total,lld-full,Redirect symbols,us,value,6,0.0,0,0
+lld_time_trace_total,lld-full,Replace common symbols,us,value,6,0.0,0,0
+lld_time_trace_total,lld-full,Resolve SHF_LINK_ORDER,us,value,6,4.0,2,4
+lld_time_trace_total,lld-full,Sort sections,us,value,6,1.0,1,2
+lld_time_trace_total,lld-full,Split sections,us,value,6,551.0,431,740
+lld_time_trace_total,lld-full,Strip sections,us,value,6,0.0,0,0
+lld_time_trace_total,lld-full,Try create output file,us,value,6,47.5,43,60
+lld_time_trace_total,lld-full,Write output file,us,value,6,3099.5,2993,3277
+lld_time_trace_total,lld-full,Write sections,us,value,6,2826.5,2724,2989
+lld_time_trace_total,lld-full,markLive,us,value,6,0.0,0,1
+lld_time_trace_total,lld-merge-control,Add local symbols,us,value,6,14.0,14,16
+lld_time_trace_total,lld-merge-control,Add symbols to symtabs,us,value,6,9.0,8,11
+lld_time_trace_total,lld-merge-control,Aggregate sections,us,value,6,2.0,2,2
+lld_time_trace_total,lld-merge-control,Assign sections,us,value,6,52.0,49,58
+lld_time_trace_total,lld-merge-control,Commit buffer to disk,us,value,6,309.0,299,322
+lld_time_trace_total,lld-merge-control,Create output files,us,value,6,54.0,49,74
+lld_time_trace_total,lld-merge-control,Demote symbols,us,value,6,2.0,1,2
+lld_time_trace_total,lld-merge-control,Diagnose orphan sections,us,value,6,0.0,0,0
+lld_time_trace_total,lld-merge-control,ExecuteLinker,us,value,6,5934.5,5473,6299
+lld_time_trace_total,lld-merge-control,Finalize address dependent content,us,value,6,8.0,6,10
+lld_time_trace_total,lld-merge-control,Finalize synthetic sections,us,value,6,9.0,9,10
+lld_time_trace_total,lld-merge-control,LTO,us,value,6,34.0,31,39
+lld_time_trace_total,lld-merge-control,Link,us,value,6,5502.0,5178,5971
+lld_time_trace_total,lld-merge-control,Load input files,us,value,6,143.0,124,397
+lld_time_trace_total,lld-merge-control,Merge/finalize input sections,us,value,6,858.5,780,930
+lld_time_trace_total,lld-merge-control,Parse input files,us,value,6,107.5,99,119
+lld_time_trace_total,lld-merge-control,Redirect symbols,us,value,6,0.0,0,0
+lld_time_trace_total,lld-merge-control,Replace common symbols,us,value,6,0.0,0,0
+lld_time_trace_total,lld-merge-control,Resolve SHF_LINK_ORDER,us,value,6,2.5,2,5
+lld_time_trace_total,lld-merge-control,Sort sections,us,value,6,1.0,1,2
+lld_time_trace_total,lld-merge-control,Split sections,us,value,6,691.5,639,1023
+lld_time_trace_total,lld-merge-control,Strip sections,us,value,6,0.0,0,0
+lld_time_trace_total,lld-merge-control,Try create output file,us,value,6,53.5,49,73
+lld_time_trace_total,lld-merge-control,Write output file,us,value,6,3508.5,3356,3595
+lld_time_trace_total,lld-merge-control,Write sections,us,value,6,3087.0,2962,3165
+lld_time_trace_total,lld-merge-control,markLive,us,value,6,0.0,0,1
+lld_time_trace_total,lld-no-debug-merge,Add local symbols,us,value,6,12.0,11,13
+lld_time_trace_total,lld-no-debug-merge,Add symbols to symtabs,us,value,6,11.0,10,13
+lld_time_trace_total,lld-no-debug-merge,Aggregate sections,us,value,6,2.0,2,2
+lld_time_trace_total,lld-no-debug-merge,Assign sections,us,value,6,50.0,46,56
+lld_time_trace_total,lld-no-debug-merge,Commit buffer to disk,us,value,6,332.0,295,21279
+lld_time_trace_total,lld-no-debug-merge,Create output files,us,value,6,50.0,48,59
+lld_time_trace_total,lld-no-debug-merge,Demote symbols,us,value,6,1.0,1,2
+lld_time_trace_total,lld-no-debug-merge,Diagnose orphan sections,us,value,6,0.0,0,0
+lld_time_trace_total,lld-no-debug-merge,ExecuteLinker,us,value,6,2948.0,2848,23936
+lld_time_trace_total,lld-no-debug-merge,Finalize address dependent content,us,value,6,8.0,7,9
+lld_time_trace_total,lld-no-debug-merge,Finalize synthetic sections,us,value,6,8.0,7,9
+lld_time_trace_total,lld-no-debug-merge,LTO,us,value,6,33.5,30,36
+lld_time_trace_total,lld-no-debug-merge,Link,us,value,6,2610.5,2477,23610
+lld_time_trace_total,lld-no-debug-merge,Load input files,us,value,6,134.5,127,376
+lld_time_trace_total,lld-no-debug-merge,Merge/finalize input sections,us,value,6,40.5,37,42
+lld_time_trace_total,lld-no-debug-merge,Parse input files,us,value,6,107.0,102,122
+lld_time_trace_total,lld-no-debug-merge,Redirect symbols,us,value,6,0.0,0,0
+lld_time_trace_total,lld-no-debug-merge,Replace common symbols,us,value,6,0.0,0,0
+lld_time_trace_total,lld-no-debug-merge,Resolve SHF_LINK_ORDER,us,value,6,3.0,2,4
+lld_time_trace_total,lld-no-debug-merge,Sort sections,us,value,6,1.0,1,1
+lld_time_trace_total,lld-no-debug-merge,Split sections,us,value,6,9.0,9,10
+lld_time_trace_total,lld-no-debug-merge,Strip sections,us,value,6,0.0,0,0
+lld_time_trace_total,lld-no-debug-merge,Try create output file,us,value,6,50.0,48,58
+lld_time_trace_total,lld-no-debug-merge,Write output file,us,value,6,2130.5,2022,23111
+lld_time_trace_total,lld-no-debug-merge,Write sections,us,value,6,1704.5,1602,1743
+lld_time_trace_total,lld-no-debug-merge,markLive,us,value,6,0.0,0,0
+phase12_archived,bfd,wall_ms,ms,value,40,5.647265,4.93788,9.118317
+phase12_archived,lld,wall_ms,ms,value,40,11.8776335,10.354668,13.607529
+phase12_archived,bfd,user_ms,ms,value,40,2.8200000000000003,0.512,4.88
+phase12_archived,lld,user_ms,ms,value,40,9.014,6.606,13.174
+phase12_archived,bfd,system_ms,ms,value,40,2.858,0.0,5.679
+phase12_archived,lld,system_ms,ms,value,40,5.161,1.284,8.494
+phase13_archived,bfd,wall_ms,ms,value,48,5.8348225,5.380491,8.842902
+phase13_archived,bfd,user_ms,ms,value,48,2.968,0.948,5.706
+phase13_archived,bfd,system_ms,ms,value,48,3.1494999999999997,0.0,6.68
+phase13_archived,lld-default,wall_ms,ms,value,48,12.9196355,10.531545,18.72233
+phase13_archived,lld-default,user_ms,ms,value,48,11.865,3.721,18.172
+phase13_archived,lld-default,system_ms,ms,value,48,5.854,0.0,12.405
+phase13_archived,lld-1,wall_ms,ms,value,48,11.134000499999999,9.441077,13.561617
+phase13_archived,lld-1,user_ms,ms,value,48,7.537,3.922,10.785
+phase13_archived,lld-1,system_ms,ms,value,48,3.9684999999999997,0.0,6.864
+phase_new_blocked_diagnostic,bfd-full,wall_ms,ms,value,32,5.725925500000001,4.969157,7.912886
+phase_new_blocked_diagnostic,bfd-merge-control,wall_ms,ms,value,32,5.6345525,5.119509,6.969917
+phase_new_blocked_diagnostic,bfd-no-debug-merge,wall_ms,ms,value,32,5.631762500000001,4.917244,6.998245
+phase_new_blocked_diagnostic,bfd-version,wall_ms,ms,value,32,0.8764575,0.614851,1.581705
+phase_new_blocked_diagnostic,lld-arena1,wall_ms,ms,value,32,11.216528,9.520588,13.803284
+phase_new_blocked_diagnostic,lld-full,wall_ms,ms,value,32,11.3698675,9.638815,13.178457
+phase_new_blocked_diagnostic,lld-merge-control,wall_ms,ms,value,32,11.23238,9.942568,12.529177
+phase_new_blocked_diagnostic,lld-no-debug-merge,wall_ms,ms,value,32,7.9105855,6.921817,9.855229
+phase_new_blocked_diagnostic,lld-version,wall_ms,ms,value,32,5.175475499999999,4.039513,6.537561
+phase_new_blocked_diagnostic,bfd-full,user_ms,ms,value,32,2.1135,0.0,4.651
+phase_new_blocked_diagnostic,bfd-merge-control,user_ms,ms,value,32,2.7104999999999997,0.365,4.205
+phase_new_blocked_diagnostic,bfd-no-debug-merge,user_ms,ms,value,32,2.7965,0.89,5.686
+phase_new_blocked_diagnostic,bfd-version,user_ms,ms,value,32,0.598,0.0,1.169
+phase_new_blocked_diagnostic,lld-arena1,user_ms,ms,value,32,8.5095,4.422,11.984
+phase_new_blocked_diagnostic,lld-full,user_ms,ms,value,32,8.0535,3.364,12.042
+phase_new_blocked_diagnostic,lld-merge-control,user_ms,ms,value,32,6.887499999999999,2.844,9.449
+phase_new_blocked_diagnostic,lld-no-debug-merge,user_ms,ms,value,32,3.9575,1.916,6.46
+phase_new_blocked_diagnostic,lld-version,user_ms,ms,value,32,2.113,0.837,4.584
+phase_new_blocked_diagnostic,bfd-full,system_ms,ms,value,32,3.599,1.061,5.266
+phase_new_blocked_diagnostic,bfd-merge-control,system_ms,ms,value,32,3.0065,1.013,5.038
+phase_new_blocked_diagnostic,bfd-no-debug-merge,system_ms,ms,value,32,2.7634999999999996,0.993,4.561
+phase_new_blocked_diagnostic,bfd-version,system_ms,ms,value,32,0.0,0.0,1.289
+phase_new_blocked_diagnostic,lld-arena1,system_ms,ms,value,32,5.0325,1.898,9.95
+phase_new_blocked_diagnostic,lld-full,system_ms,ms,value,32,5.5605,2.654,9.283
+phase_new_blocked_diagnostic,lld-merge-control,system_ms,ms,value,32,3.995,1.914,7.585
+phase_new_blocked_diagnostic,lld-no-debug-merge,system_ms,ms,value,32,3.9575,0.966,6.021
+phase_new_blocked_diagnostic,lld-version,system_ms,ms,value,32,2.7039999999999997,0.0,5.329
+libLLVM_injection_blocked_diagnostic,bfd-full,wall_ms,ms,value,32,5.757376000000001,5.314843,7.999738
+libLLVM_injection_blocked_diagnostic,bfd-preload-full,wall_ms,ms,value,32,9.9559,8.895009,14.073093
+libLLVM_injection_blocked_diagnostic,bfd-preload-version,wall_ms,ms,value,32,5.341077,4.129637,8.086476
+libLLVM_injection_blocked_diagnostic,bfd-version,wall_ms,ms,value,32,0.9228339999999999,0.69953,1.5714
+libLLVM_injection_blocked_diagnostic,lld-full,wall_ms,ms,value,32,11.164897,9.411106,25.846878
+libLLVM_injection_blocked_diagnostic,lld-version,wall_ms,ms,value,32,5.086751,4.242533,7.955035
+libLLVM_injection_blocked_diagnostic,bfd-full,user_ms,ms,value,32,2.944,0.856,4.568
+libLLVM_injection_blocked_diagnostic,bfd-preload-full,user_ms,ms,value,32,4.9765,1.999,9.587
+libLLVM_injection_blocked_diagnostic,bfd-preload-version,user_ms,ms,value,32,2.6375,0.973,4.341
+libLLVM_injection_blocked_diagnostic,bfd-version,user_ms,ms,value,32,0.0,0.0,0.86
+libLLVM_injection_blocked_diagnostic,lld-full,user_ms,ms,value,32,7.8175,5.023,11.952
+libLLVM_injection_blocked_diagnostic,lld-version,user_ms,ms,value,32,2.758,0.934,6.174
+libLLVM_injection_blocked_diagnostic,bfd-full,system_ms,ms,value,32,2.944,1.09,6.459
+libLLVM_injection_blocked_diagnostic,bfd-preload-full,system_ms,ms,value,32,5.0435,2.13,8.967
+libLLVM_injection_blocked_diagnostic,bfd-preload-version,system_ms,ms,value,32,2.587,0.585,5.283
+libLLVM_injection_blocked_diagnostic,bfd-version,system_ms,ms,value,32,0.7885,0.0,1.516
+libLLVM_injection_blocked_diagnostic,lld-full,system_ms,ms,value,32,5.882,2.483,9.014
+libLLVM_injection_blocked_diagnostic,lld-version,system_ms,ms,value,32,2.424,0.0,4.785
+unresolved_scope,bfd-full,exec_kernel_only,ms,value,0,,,
+unresolved_scope,bfd-full,pure_target_relocation_write,ms,value,0,,,
+unresolved_scope,bfd-full,complete_symbol_processing_exclusive,ms,value,0,,,
+unresolved_scope,lld-full,exec_kernel_only,ms,value,0,,,
+unresolved_scope,lld-full,pure_target_relocation_write,ms,value,0,,,
+unresolved_scope,lld-full,complete_symbol_processing_exclusive,ms,value,0,,,
