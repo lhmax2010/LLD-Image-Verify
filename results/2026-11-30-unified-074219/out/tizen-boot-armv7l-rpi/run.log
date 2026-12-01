@@ -1,0 +1,43 @@
+[17:51:21] unpacking tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi.tar.gz
+[17:51:21] extracting boot with mcopy
+[17:51:21] extracting hal with debugfs
+[17:51:23] extracting modules with debugfs
+[17:51:23] tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi: 88 ELF files in 3 partition(s)
+[17:51:23] owners: reading tizen-unified-toolchain_20261130.074219 filelists for tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi
+[17:51:24] owners: reading tizen-base-toolchain_20261127.134540 filelists for tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi
+[17:51:24] debuginfo: reading tizen-unified-toolchain_20261130.074219 armv7l for 27 candidate paths
+[17:51:25] debuginfo: reading tizen-base-toolchain_20261127.134540 armv7l for 27 candidate paths
+[17:51:25] debuginfo: 15/15 RPMs, 0.02 GiB before cache
+[17:51:33] debuginfo: 15/15 RPMs processed
+[17:51:33] build logs: sweeping 15 source package/arch logs
+lld_verify 1.0  images: tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi
+repos: tizen-unified-toolchain_20261130.074219, tizen-base-toolchain_20261127.134540   expected Tizen LLD: 22.1.8
+toolchain tizen-base-toolchain_20261127.134540 armv7l: llvm Release 22.1.8-1.7, CLANG_DEFAULT_LINKER(cmake)=absent
+
+verdict        instances  unique
+NOT-LLD               19      19
+OTHER                  4       4
+RELOCATABLE           59      59
+UNKNOWN                6       6
+TOTAL                 88      88
+  tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi: LLD 0/88 (0.0%)  NOT-LLD 19  UNKNOWN 6  RELOCATABLE 59
+
+source packages: NOT-LLD 13, UNKNOWN 1, RELOCATABLE-ONLY 1
+
+NOT-LLD / MIXED source packages (files not on LLD):
+  audio-hal-bcm2837                    NOT-LLD     1  
+  bluetooth-firmware-bcm               NOT-LLD     1  
+  hal-backend-camera-v4l2              NOT-LLD     1  
+  hal-backend-codec-v4l2               NOT-LLD     1  
+  hal-backend-device-rpi               NOT-LLD     2  
+  hal-backend-drm-generic              NOT-LLD     1  
+  hal-backend-hdcp-generic             NOT-LLD     1  
+  hal-backend-security-keys            NOT-LLD     1  
+  hal-backend-tbm-vc4                  NOT-LLD     1  
+  hal-backend-tdm-vc4                  NOT-LLD     1  
+  lbs-server-plugin-replay             NOT-LLD     1  
+  mesa                                 NOT-LLD     7  
+  rpi4-linux-kernel                    NOT-LLD     4  foreign-arch=4
+
+outputs: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/out/tizen-boot-armv7l-rpi/files.csv  packages.csv  buildlog-evidence.csv
+

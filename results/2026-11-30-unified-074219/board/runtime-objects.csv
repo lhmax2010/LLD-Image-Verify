@@ -1,0 +1,6 @@
+device_and_inode,paths,board_sha256,verdict,rpm,sourcerpm,pid_and_comm,collector_only,evidence
+179:2:1307,/usr/bin/bash,5590ddd0718c5aa35a03555217813fdf455c3fb5a7d124f22b9ea644b15ad973,NOT-LLD,bash-3.2.57-1.6,bash-3.2.57-1.6.src.rpm,21376/bash,True,current board inode and SHA256 match published ELF
+179:2:1241,/usr/lib/ld-linux.so.3,b3965aa7c6075447c2456b0a28ed7e377239ed9686a5baac7c7cea3f2ad37f78,NOT-LLD,glibc-2.40-1.8,glibc-2.40-1.8.src.rpm,21376/bash,True,current board inode and SHA256 match published ELF
+179:2:1244,/usr/lib/libc.so.6,9f2ae4ee0d10374c7681a33b09b5a84dbfca82c3d1bc012edf81483f11202b96,NOT-LLD,glibc-2.40-1.8,glibc-2.40-1.8.src.rpm,21376/bash,True,current board inode and SHA256 match published ELF
+179:2:1302,/usr/lib/libgcc_s.so.1,7bb67d4b662f2008d802025d41becdcf762bb3fb13411772623c376ec41e0f52,NOT-LLD,libgcc-14.2.0-1.7,gcc-14.2.0-1.7.src.rpm,21376/bash,True,current board inode and SHA256 match published ELF
+179:2:1249,/usr/lib/libnss_compat.so.2,25d1f72780d2db1d2df0e8379d5204f26f1ce3b5693faa09f937d5a2fb08fccb,NOT-LLD,glibc-2.40-1.8,glibc-2.40-1.8.src.rpm,21376/bash,True,current board inode and SHA256 match published ELF

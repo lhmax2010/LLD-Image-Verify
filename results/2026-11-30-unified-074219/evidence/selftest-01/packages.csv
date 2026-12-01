@@ -1,0 +1,8 @@
+source_package,package_verdict,repo,elf_files,LLD,LLD-OTHER,NOT-LLD,GOLD,MOLD,OTHER,GO-LINKER,RELOCATABLE,UNKNOWN,UNREADABLE,hints,binary_rpms,example_non_lld_path
+badpkg,NOT-LLD,tizen-base-toolchain_1,2,0,0,2,0,0,0,0,0,0,0,foreign-toolchain=2,bad,/usr/lib/libbad.so.1
+goldpkg,NOT-LLD,tizen-unified-toolchain_1,1,0,0,0,1,0,0,0,0,0,0,,gold,/usr/lib/libgold.so.1
+unk,UNKNOWN,tizen-unified-toolchain_1,1,0,0,0,0,0,0,0,0,1,0,,unk,/usr/lib/libunknown.so.1
+linux-x,RELOCATABLE-ONLY,tizen-unified-toolchain_1,1,0,0,0,0,0,0,0,1,0,0,foreign-toolchain=1,kmod,/usr/lib/modules/6.6/extra/mod.ko
+rust-tool,LLD-OTHER,tizen-unified-toolchain_1,1,0,1,0,0,0,0,0,0,0,0,,tool,/opt/apps/x/lib/libtool.so
+app,LLD,tizen-unified-toolchain_1,1,1,0,0,0,0,0,0,0,0,0,foreign-toolchain=1,app,/usr/bin/app
+good,LLD,tizen-unified-toolchain_1,1,1,0,0,0,0,0,0,0,0,0,foreign-toolchain=1,good,/usr/lib/libgood.so.1

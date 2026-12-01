@@ -1,0 +1,137 @@
+{
+  "manifest_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/builddata/manifest/tizen-base-toolchain_20261127.134540_standard.xml",
+  "primary_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/repodata/acf116f5eb5e440517b98c07476d4792eef364161231d8a4a7980107b817f595-primary.xml.gz",
+  "manifest_llvm": "61ef5d31ca91025c414c748477bef0c64ddfa67c",
+  "expected_llvm": null,
+  "manifest_llvm_matches": true,
+  "missing": [],
+  "rpm_manifest_mismatches": [],
+  "records": [
+    {
+      "package": "clang",
+      "arch": "aarch64",
+      "nevra": "clang-22.1.8-1.7.aarch64",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/clang-22.1.8-1.7.aarch64.rpm"
+    },
+    {
+      "package": "clang",
+      "arch": "armv7l",
+      "nevra": "clang-22.1.8-1.7.armv7l",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/clang-22.1.8-1.7.armv7l.rpm"
+    },
+    {
+      "package": "clang",
+      "arch": "x86_64",
+      "nevra": "clang-22.1.8-1.6.x86_64",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/x86_64/clang-22.1.8-1.6.x86_64.rpm"
+    },
+    {
+      "package": "elfutils",
+      "arch": "aarch64",
+      "nevra": "elfutils-0.189-1.7.aarch64",
+      "vcs": "platform/upstream/elfutils#77b87fd50b902cca923f936fc1d4b406609aeb08",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/elfutils-0.189-1.7.aarch64.rpm"
+    },
+    {
+      "package": "elfutils",
+      "arch": "armv7l",
+      "nevra": "elfutils-0.189-1.9.armv7l",
+      "vcs": "platform/upstream/elfutils#77b87fd50b902cca923f936fc1d4b406609aeb08",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/elfutils-0.189-1.9.armv7l.rpm"
+    },
+    {
+      "package": "elfutils",
+      "arch": "x86_64",
+      "nevra": "elfutils-0.189-1.8.x86_64",
+      "vcs": "platform/upstream/elfutils#77b87fd50b902cca923f936fc1d4b406609aeb08",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/x86_64/elfutils-0.189-1.8.x86_64.rpm"
+    },
+    {
+      "package": "libelf",
+      "arch": "aarch64",
+      "nevra": "libelf-0.189-1.7.aarch64",
+      "vcs": "platform/upstream/elfutils#77b87fd50b902cca923f936fc1d4b406609aeb08",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/libelf-0.189-1.7.aarch64.rpm"
+    },
+    {
+      "package": "libelf",
+      "arch": "armv7l",
+      "nevra": "libelf-0.189-1.9.armv7l",
+      "vcs": "platform/upstream/elfutils#77b87fd50b902cca923f936fc1d4b406609aeb08",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/libelf-0.189-1.9.armv7l.rpm"
+    },
+    {
+      "package": "libelf",
+      "arch": "x86_64",
+      "nevra": "libelf-0.189-1.8.x86_64",
+      "vcs": "platform/upstream/elfutils#77b87fd50b902cca923f936fc1d4b406609aeb08",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/x86_64/libelf-0.189-1.8.x86_64.rpm"
+    },
+    {
+      "package": "libicu-data",
+      "arch": "aarch64",
+      "nevra": "libicu-data-78.1-1.1.aarch64",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/libicu-data-78.1-1.1.aarch64.rpm"
+    },
+    {
+      "package": "libicu-data",
+      "arch": "armv7l",
+      "nevra": "libicu-data-78.1-1.1.armv7l",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    {
+      "package": "libicu-data",
+      "arch": "x86_64",
+      "nevra": "libicu-data-78.1-1.1.x86_64",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/x86_64/libicu-data-78.1-1.1.x86_64.rpm"
+    },
+    {
+      "package": "libtirpc",
+      "arch": "aarch64",
+      "nevra": "libtirpc-1.3.3-1.1.aarch64",
+      "vcs": "platform/upstream/libtirpc#7623cb042a74f4dfb2d3fe0dc4db0cf3863dd3f0",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/libtirpc-1.3.3-1.1.aarch64.rpm"
+    },
+    {
+      "package": "libtirpc",
+      "arch": "armv7l",
+      "nevra": "libtirpc-1.3.3-1.1.armv7l",
+      "vcs": "platform/upstream/libtirpc#7623cb042a74f4dfb2d3fe0dc4db0cf3863dd3f0",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/libtirpc-1.3.3-1.1.armv7l.rpm"
+    },
+    {
+      "package": "libtirpc",
+      "arch": "x86_64",
+      "nevra": "libtirpc-1.3.3-1.1.x86_64",
+      "vcs": "platform/upstream/libtirpc#7623cb042a74f4dfb2d3fe0dc4db0cf3863dd3f0",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/x86_64/libtirpc-1.3.3-1.1.x86_64.rpm"
+    },
+    {
+      "package": "llvm",
+      "arch": "aarch64",
+      "nevra": "llvm-22.1.8-1.7.aarch64",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/llvm-22.1.8-1.7.aarch64.rpm"
+    },
+    {
+      "package": "llvm",
+      "arch": "armv7l",
+      "nevra": "llvm-22.1.8-1.7.armv7l",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/llvm-22.1.8-1.7.armv7l.rpm"
+    },
+    {
+      "package": "llvm",
+      "arch": "x86_64",
+      "nevra": "llvm-22.1.8-1.6.x86_64",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/x86_64/llvm-22.1.8-1.6.x86_64.rpm"
+    }
+  ]
+}

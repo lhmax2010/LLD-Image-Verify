@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+tizen_tools=${AUDIT_TIZEN_HOST_TOOLS:?}
+exec "$tizen_tools/bin/clang" --no-default-config --target=x86_64-linux-gnu --gcc-toolchain=/usr -resource-dir "$tizen_tools/lib64/clang/22" -B"$tizen_tools/bin" "$@"

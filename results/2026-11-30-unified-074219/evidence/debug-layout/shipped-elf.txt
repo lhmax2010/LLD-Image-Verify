@@ -1,0 +1,13 @@
+/usr/bin/dbus-daemon
+SHA256: 42fda5b8ad5c32105ca3c0eead0f9f0db4a80b1ef002f9fde71e32aa7e54f5f8
+readelf -n output: 
+Displaying notes found in: .note.ABI-tag
+  Owner                Data size 	Description
+  GNU                  0x00000010	NT_GNU_ABI_TAG (ABI version tag)
+    OS: Linux, ABI: 3.2.0
+
+
+Hex dump of section '.gnu_debuglink':
+  0x00000000 64627573 2d646165 6d6f6e2e 64656275 dbus-daemon.debu
+  0x00000010 67000000 4fda2acb                   g...O.*.
+

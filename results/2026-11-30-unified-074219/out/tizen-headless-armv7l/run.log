@@ -1,0 +1,95 @@
+[17:48:04] unpacking tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l.tar.gz
+[17:48:08] extracting ramdisk-recovery with unmkinitramfs
+[17:48:08] extracting ramdisk with unmkinitramfs
+[17:48:08] extracting rootfs with debugfs
+[17:48:15] extracting system-data with debugfs
+[17:48:18] tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l: 2351 ELF files in 4 partition(s)
+[17:48:18] owners: reading tizen-unified-toolchain_20261130.074219 filelists for tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l
+[17:48:19] owners: reading tizen-base-toolchain_20261127.134540 filelists for tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l
+[17:48:20] debuginfo: reading tizen-unified-toolchain_20261130.074219 armv7l for 4104 candidate paths
+[17:48:20] debuginfo: reading tizen-base-toolchain_20261127.134540 armv7l for 4104 candidate paths
+[17:48:20] debuginfo: 551/551 RPMs, 0.30 GiB before cache
+[17:48:23] debuginfo: 100/551 RPMs processed
+[17:48:27] debuginfo: 200/551 RPMs processed
+[17:48:30] debuginfo: 300/551 RPMs processed
+[17:48:45] debuginfo: 400/551 RPMs processed
+[17:48:45] debuginfo: 500/551 RPMs processed
+[17:48:45] debuginfo: 551/551 RPMs processed
+[17:48:45] build logs: sweeping 364 source package/arch logs
+lld_verify 1.0  images: tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l
+repos: tizen-unified-toolchain_20261130.074219, tizen-base-toolchain_20261127.134540   expected Tizen LLD: 22.1.8
+toolchain tizen-base-toolchain_20261127.134540 armv7l: llvm Release 22.1.8-1.7, CLANG_DEFAULT_LINKER(cmake)=absent
+
+verdict        instances  unique
+NOT-LLD             2118    1979
+UNKNOWN              233      26
+TOTAL               2351    2005
+  tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l: LLD 0/2351 (0.0%)  NOT-LLD 2118  UNKNOWN 233  RELOCATABLE 0
+
+source packages: NOT-LLD 357, UNKNOWN 7
+
+NOT-LLD / MIXED source packages (files not on LLD):
+  GraphicsMagick                       NOT-LLD    14  
+  abseil-cpp                           NOT-LLD    90  
+  account-common                       NOT-LLD     1  
+  account-manager                      NOT-LLD     1  
+  account-parser                       NOT-LLD     1  
+  acl                                  NOT-LLD     5  
+  activationd                          NOT-LLD    13  
+  alarm-manager                        NOT-LLD     3  
+  alsa-lib                             NOT-LLD     1  
+  alsa-utils                           NOT-LLD    16  
+  amd                                  NOT-LLD     8  
+  app-core                             NOT-LLD    12  
+  app-installers                       NOT-LLD     4  
+  app-svc                              NOT-LLD     1  
+  app2sd                               NOT-LLD     1  
+  appcore-agent                        NOT-LLD     1  
+  appcore-widget                       NOT-LLD     1  
+  argos_watchdog                       NOT-LLD     1  
+  attr                                 NOT-LLD     2  
+  aul                                  NOT-LLD    22  
+  bash                                 NOT-LLD     3  
+  bind                                 NOT-LLD    33  
+  bluetooth-agent                      NOT-LLD     1  
+  bluetooth-frwk                       NOT-LLD     6  
+  bluez                                NOT-LLD    15  
+  boost                                NOT-LLD     3  
+  brotli                               NOT-LLD     3  
+  btrfs-progs                          NOT-LLD    10  
+  bubblewrap                           NOT-LLD     1  
+  bundle                               NOT-LLD     5  
+  buxton2                              NOT-LLD     7  
+  bzip2                                NOT-LLD     2  
+  c-ares                               NOT-LLD     1  
+  calendar-service                     NOT-LLD     2  
+  capi-appfw-alarm                     NOT-LLD     1  
+  capi-appfw-app-common                NOT-LLD     1  
+  capi-appfw-app-control               NOT-LLD     2  
+  capi-appfw-app-manager               NOT-LLD     2  
+  capi-appfw-application               NOT-LLD     3  
+  capi-appfw-event                     NOT-LLD     1  
+  capi-appfw-package-manager           NOT-LLD     1  
+  capi-appfw-preference                NOT-LLD     2  
+  capi-base-common                     NOT-LLD     2  
+  capi-base-utils                      NOT-LLD     1  
+  capi-content-mime-type               NOT-LLD     1  
+  capi-machine-learning-inference      NOT-LLD     4  
+  capi-media-audio-io                  NOT-LLD     1  
+  capi-media-controller                NOT-LLD     3  
+  capi-media-image-util                NOT-LLD     1  
+  capi-media-player                    NOT-LLD     1  
+  capi-media-sound-manager             NOT-LLD     1  
+  capi-media-tool                      NOT-LLD     1  
+  capi-media-webrtc                    NOT-LLD     1  
+  capi-network-bluetooth               NOT-LLD     1  
+  capi-network-connection              NOT-LLD     1  
+  capi-network-softap                  NOT-LLD     2  
+  capi-network-tethering               NOT-LLD     1  
+  capi-network-ua                      NOT-LLD     1  
+  capi-network-vine                    NOT-LLD     7  
+  capi-network-wifi-aware              NOT-LLD     1  
+  ... 297 more in packages.csv
+
+outputs: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/out/tizen-headless-armv7l/files.csv  packages.csv  buildlog-evidence.csv
+

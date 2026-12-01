@@ -1,0 +1,80 @@
+lld_verify 1.1  images: tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l
+repos: tizen-unified-toolchain_20261130.074219, tizen-base-toolchain_20261127.134540   expected Tizen LLD: 22.1.8
+partitions not scanned:
+  tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l: user: F2FS contents were not inspected (no recognized signature)
+toolchain tizen-base-toolchain_20261127.134540 armv7l: llvm Release 22.1.8-1.7, CLANG_DEFAULT_LINKER(cmake)=absent
+
+verdict        instances  unique
+LLD                   22      21
+LLD-OTHER             16      16
+NOT-LLD             2909    2756
+UNKNOWN              253      45
+TOTAL               3200    2838
+  tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l: LLD 22/3200 (0.7%)  NOT-LLD 2909  UNKNOWN 253  RELOCATABLE 0
+
+source packages: NOT-LLD 525, UNKNOWN 8, LLD-OTHER 1, LLD 2
+
+NOT-LLD / MIXED source packages (files not on LLD):
+  (no rpm owner)                       NOT-LLD    16  no-rpm-owner=18;old-tizen-gcc=1
+  GraphicsMagick                       NOT-LLD    14  
+  SDL2                                 NOT-LLD     1  
+  abseil-cpp                           NOT-LLD    90  
+  account-common                       NOT-LLD     1  
+  account-manager                      NOT-LLD     1  
+  account-parser                       NOT-LLD     1  
+  acl                                  NOT-LLD     5  
+  activationd                          NOT-LLD    13  
+  alarm-manager                        NOT-LLD     3  
+  alsa-lib                             NOT-LLD     1  
+  alsa-utils                           NOT-LLD    16  
+  alure                                NOT-LLD     1  
+  amd                                  NOT-LLD    17  
+  anthy                                NOT-LLD     6  
+  app-core                             NOT-LLD    12  
+  app-installers                       NOT-LLD     4  
+  app-svc                              NOT-LLD     1  
+  app2sd                               NOT-LLD     4  
+  appcore-agent                        NOT-LLD     1  
+  appcore-widget                       NOT-LLD     3  
+  argos_watchdog                       NOT-LLD     1  
+  askuser-notification                 NOT-LLD     7  
+  asp-manager                          NOT-LLD     1  
+  at-spi2-atk                          NOT-LLD     2  
+  at-spi2-core                         NOT-LLD     4  
+  atk                                  NOT-LLD     1  
+  attr                                 NOT-LLD     2  
+  aul                                  NOT-LLD    22  
+  aurum                                NOT-LLD     4  
+  badge                                NOT-LLD     2  
+  bash                                 NOT-LLD     3  
+  bind                                 NOT-LLD    33  
+  bluetooth-agent                      NOT-LLD     1  
+  bluetooth-frwk                       NOT-LLD     7  
+  bluez                                NOT-LLD    16  
+  boost                                NOT-LLD     4  
+  boot-animation-dali                  NOT-LLD     1  
+  brotli                               NOT-LLD     3  
+  btrfs-progs                          NOT-LLD    10  
+  bubblewrap                           NOT-LLD     1  
+  bundle                               NOT-LLD     5  
+  buxton2                              NOT-LLD     7  
+  bzip2                                NOT-LLD     2  
+  c-ares                               NOT-LLD     1  
+  cairo                                NOT-LLD     2  
+  calendar-service                     NOT-LLD     2  
+  capi-appfw-alarm                     NOT-LLD     1  
+  capi-appfw-app-common                NOT-LLD     1  
+  capi-appfw-app-control               NOT-LLD     2  
+  capi-appfw-app-manager               NOT-LLD     2  
+  capi-appfw-application               NOT-LLD     3  
+  capi-appfw-component-manager         NOT-LLD     1  
+  capi-appfw-event                     NOT-LLD     1  
+  capi-appfw-job-scheduler             NOT-LLD     1  
+  capi-appfw-package-manager           NOT-LLD     1  
+  capi-appfw-preference                NOT-LLD     2  
+  capi-base-common                     NOT-LLD     2  
+  capi-base-utils                      NOT-LLD     1  
+  capi-content-media-content           NOT-LLD     1  
+  ... 465 more in packages.csv
+
+outputs: evidence/v11-regression/files.csv  packages.csv  buildlog-evidence.csv

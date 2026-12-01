@@ -1,0 +1,2 @@
+3.8.20 direct and wrapped socket timeouts left no cache; successful retry cached
+3.12.3 direct and wrapped socket timeouts left no cache; successful retry cached

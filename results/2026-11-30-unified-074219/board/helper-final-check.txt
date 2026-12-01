@@ -1,0 +1,3 @@
+rmdir: /tmp/lld-board.XXjUMC2c: Directory not empty
+drwx------ 2 owner users 60 Dec  1 14:52 /tmp/lld-board.XXjUMC2c
+.  ..  processes.sh

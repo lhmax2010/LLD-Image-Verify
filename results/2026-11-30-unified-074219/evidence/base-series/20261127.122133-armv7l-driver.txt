@@ -1,0 +1,48 @@
+clang.cfg SHA256 e6156541d0fe74f3ff71e8706d4ec983c36ade34776808477c55deeb1dd98cc5
+-target armv7l-tizen-linux-gnueabi
+-resource-dir /usr/lib/clang/22
+-Wl,-z,nostart-stop-gc
+ld SHA256 2e8b166d9f22d1ad5d32f140cfad34740f52480d06973ef96ce19d3166b1f80b
+ld.lld SHA256 5e06e104f1442f219368821cdd2bc4833553a697e3edd9114d48058d05dfd967
+["/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/host-v11/sysroot/usr/bin/qemu-arm", "-L", "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133", "-E", "LD_LIBRARY_PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/lib:/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/lib", "-E", "PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin", "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/armv7l-tizen-linux-gnueabi-clang", "--version"]
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin
+Configuration file: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/clang.cfg
+
+
+exit=0
+["/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/host-v11/sysroot/usr/bin/qemu-arm", "-L", "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133", "-E", "LD_LIBRARY_PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/lib:/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/lib", "-E", "PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin", "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/armv7l-tizen-linux-gnueabi-clang", "-c", "a.c", "-o", "a.o"]
+
+
+exit=0
+["/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/host-v11/sysroot/usr/bin/qemu-arm", "-L", "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133", "-E", "LD_LIBRARY_PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/lib:/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/lib", "-E", "PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin", "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/armv7l-tizen-linux-gnueabi-clang", "-###", "a.o", "-o", "a"]
+
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin
+Configuration file: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/clang.cfg
+ "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/ld.lld" "-EL" "-z" "relro" "-X" "--hash-style=gnu" "--eh-frame-hdr" "-m" "armelf_linux_eabi" "-pie" "-dynamic-linker" "/lib/ld-linux.so.3" "-o" "a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib" "-L/usr/lib" "-L/lib" "-L/usr/lib" "-z" "nostart-stop-gc" "a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+
+exit=0
+["/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/host-v11/sysroot/usr/bin/qemu-arm", "-L", "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133", "-E", "LD_LIBRARY_PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/lib:/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/lib", "-E", "PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin", "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/armv7l-tizen-linux-gnueabi-clang", "--no-default-config", "-###", "a.o", "-o", "a"]
+
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin
+ "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/ld.lld" "-EL" "-z" "relro" "-X" "--hash-style=gnu" "--eh-frame-hdr" "-m" "armelf_linux_eabi" "-pie" "-dynamic-linker" "/lib/ld-linux.so.3" "-o" "a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib" "-L/usr/lib" "-L/lib" "-L/usr/lib" "a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+
+exit=0
+["/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/host-v11/sysroot/usr/bin/qemu-arm", "-L", "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133", "-E", "LD_LIBRARY_PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/lib:/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/lib", "-E", "PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin", "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/armv7l-tizen-linux-gnueabi-clang", "-fuse-ld=lld", "-###", "a.o", "-o", "a"]
+
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin
+Configuration file: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/clang.cfg
+ "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/ld.lld" "-EL" "-z" "relro" "-X" "--hash-style=gnu" "--eh-frame-hdr" "-m" "armelf_linux_eabi" "-pie" "-dynamic-linker" "/lib/ld-linux.so.3" "-o" "a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib" "-L/usr/lib" "-L/lib" "-L/usr/lib" "-z" "nostart-stop-gc" "a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+
+exit=0

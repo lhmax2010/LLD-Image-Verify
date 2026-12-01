@@ -1,0 +1,155 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/builddata/buildlogs/standard/aarch64/succeeded/linux-rpi.buildlog.txt
+L37 [toolchain] [   14s] [5/137] keeping glibc-2.40-1.8
+L78 [toolchain] [   15s] [46/137] keeping clang-accel-x86_64-aarch64-0.4-1.2
+L80 [toolchain] [   15s] [48/137] keeping binutils-libs-2.43-1.8
+L84 [toolchain] [   15s] [52/137] keeping gcc-c++-14.2.0-1.7
+L118 [toolchain] [   15s] [86/137] keeping glibc-locale-2.40-1.8
+L124 [toolchain] [   15s] [92/137] keeping binutils-2.43-1.8
+L137 [toolchain] [   15s] [105/137] keeping gcc-14.2.0-1.7
+L158 [toolchain] [   15s] [126/137] keeping llvm-22.1.8-1.7
+L159 [toolchain] [   15s] [127/137] keeping glibc-devel-2.40-1.8
+L161 [toolchain] [   15s] [129/137] keeping clang-22.1.8-1.7
+L162 [toolchain] [   15s] [130/137] keeping llvm-devel-22.1.8-1.7
+L166 [toolchain] [   16s] [134/137] cumulate binutils-devel-2.43-1.8
+L1676 [flags] [   56s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L1681 [kbuild-control] [   56s] + export LLVM=1
+L1682 [kbuild-control] [   56s] + LLVM=1
+L8066 [kbuild-module] [ 3183s]   LD [M]  fs/binfmt_misc.ko
+L8067 [kbuild-module] [ 3183s]   LD [M]  fs/ecryptfs/ecryptfs.ko
+L8070 [kbuild-module] [ 3183s]   LD [M]  fs/efivarfs/efivarfs.ko
+L8072 [kbuild-module] [ 3183s]   LD [M]  crypto/md5.ko
+L8074 [kbuild-module] [ 3184s]   LD [M]  drivers/leds/trigger/ledtrig-transient.ko
+L8075 [kbuild-module] [ 3184s]   LD [M]  drivers/leds/trigger/ledtrig-camera.ko
+L8078 [kbuild-module] [ 3184s]   LD [M]  drivers/char/broadcom/bcm2835_smi_dev.ko
+L8080 [kbuild-module] [ 3185s]   LD [M]  drivers/block/nbd.ko
+L8082 [kbuild-module] [ 3185s]   LD [M]  drivers/misc/bcm2835_smi.ko
+L8084 [kbuild-module] [ 3185s]   LD [M]  drivers/mfd/wl1273-core.ko
+L8085 [kbuild-module] [ 3185s]   LD [M]  drivers/spi/spi-bcm2835aux.ko
+L8088 [kbuild-module] [ 3185s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmutil/brcmutil.ko
+L8090 [kbuild-module] [ 3186s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/brcmfmac.ko
+L8092 [kbuild-module] [ 3186s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/wcc/brcmfmac-wcc.ko
+L8094 [kbuild-module] [ 3187s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/cyw/brcmfmac-cyw.ko
+L8096 [kbuild-module] [ 3187s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/bca/brcmfmac-bca.ko
+L8098 [kbuild-module] [ 3187s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76.ko
+L8099 [kbuild-module] [ 3187s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76-usb.ko
+L8100 [kbuild-module] [ 3187s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko
+L8104 [kbuild-module] [ 3188s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt792x-lib.ko
+L8106 [kbuild-module] [ 3188s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt792x-usb.ko
+L8108 [kbuild-module] [ 3189s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt7921/mt7921-common.ko
+L8109 [kbuild-module] [ 3189s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt7921/mt7921u.ko
+L8112 [kbuild-module] [ 3189s]   LD [M]  drivers/net/wireless/ralink/rt2x00/rt2800lib.ko
+L8114 [kbuild-module] [ 3190s]   LD [M]  drivers/net/wireless/ralink/rt2x00/rt73usb.ko
+L8116 [kbuild-module] [ 3190s]   LD [M]  drivers/net/wireless/ralink/rt2x00/rt2800usb.ko
+L8118 [kbuild-module] [ 3190s]   LD [M]  drivers/usb/class/cdc-acm.ko
+L8120 [kbuild-module] [ 3191s]   LD [M]  drivers/usb/gadget/udc/dummy_hcd.ko
+L8122 [kbuild-module] [ 3191s]   LD [M]  drivers/usb/serial/usbserial.ko
+L8123 [kbuild-module] [ 3191s]   LD [M]  drivers/usb/serial/cp210x.ko
+L8126 [kbuild-module] [ 3191s]   LD [M]  drivers/usb/serial/cp210x-stlink.ko
+L8128 [kbuild-module] [ 3192s]   LD [M]  drivers/usb/serial/ftdi_sio.ko
+L8130 [kbuild-module] [ 3192s]   LD [M]  drivers/usb/serial/option.ko
+L8132 [kbuild-module] [ 3192s]   LD [M]  drivers/usb/serial/pl2303.ko
+L8134 [kbuild-module] [ 3193s]   LD [M]  drivers/usb/serial/usb_wwan.ko
+L8136 [kbuild-module] [ 3193s]   LD [M]  drivers/input/joydev.ko
+L8138 [kbuild-module] [ 3193s]   LD [M]  drivers/i2c/busses/i2c-bcm2708.ko
+L8140 [kbuild-module] [ 3194s]   LD [M]  drivers/i2c/busses/i2c-designware-core.ko
+L8142 [kbuild-module] [ 3194s]   LD [M]  drivers/i2c/busses/i2c-designware-platform.ko
+L8144 [kbuild-module] [ 3194s]   LD [M]  drivers/i2c/i2c-stub.ko
+L8146 [kbuild-module] [ 3194s]   LD [M]  drivers/media/i2c/imx219.ko
+L8148 [kbuild-module] [ 3195s]   LD [M]  drivers/media/i2c/imx708.ko
+L8149 [kbuild-module] [ 3195s]   LD [M]  drivers/media/v4l2-core/v4l2-cci.ko
+L8152 [kbuild-module] [ 3195s]   LD [M]  drivers/media/pci/hailo/hailo_pci.ko
+L8154 [kbuild-module] [ 3196s]   LD [M]  drivers/media/usb/gspca/gspca_main.ko
+L8155 [kbuild-module] [ 3196s]   LD [M]  drivers/media/usb/gspca/gspca_zc3xx.ko
+L8157 [kbuild-module] [ 3196s]   LD [M]  drivers/watchdog/gpio_wdt.ko
+L8160 [kbuild-module] [ 3196s]   LD [M]  drivers/bluetooth/hci_uart.ko
+L8162 [kbuild-module] [ 3196s]   LD [M]  drivers/bluetooth/bcm203x.ko
+L8164 [kbuild-module] [ 3197s]   LD [M]  drivers/bluetooth/btusb.ko
+L8166 [kbuild-module] [ 3197s]   LD [M]  drivers/bluetooth/btintel.ko
+L8168 [kbuild-module] [ 3198s]   LD [M]  drivers/bluetooth/btbcm.ko
+L8169 [kbuild-module] [ 3198s]   LD [M]  drivers/bluetooth/btrtl.ko
+L8172 [kbuild-module] [ 3198s]   LD [M]  drivers/hid/hid-led.ko
+L8174 [kbuild-module] [ 3198s]   LD [M]  sound/soc/codecs/snd-soc-cs42xx8.ko
+L8176 [kbuild-module] [ 3198s]   LD [M]  sound/soc/codecs/snd-soc-cs42xx8-i2c.ko
+L8178 [kbuild-module] [ 3198s]   LD [M]  sound/soc/codecs/snd-soc-pcm512x.ko
+L8180 [kbuild-module] [ 3199s]   LD [M]  sound/soc/codecs/snd-soc-pcm512x-i2c.ko
+L8182 [kbuild-module] [ 3199s]   LD [M]  sound/soc/codecs/snd-soc-sgtl5000.ko
+L8184 [kbuild-module] [ 3200s]   LD [M]  net/netfilter/xt_LED.ko
+L13937 [kbuild-module] [ 4601s]   LD [M]  fs/binfmt_misc.ko
+L13939 [kbuild-module] [ 4601s]   LD [M]  fs/ecryptfs/ecryptfs.ko
+L13940 [kbuild-module] [ 4601s]   LD [M]  fs/efivarfs/efivarfs.ko
+L13943 [kbuild-module] [ 4601s]   LD [M]  crypto/md5.ko
+L13944 [kbuild-module] [ 4601s]   LD [M]  drivers/leds/trigger/ledtrig-transient.ko
+L13947 [kbuild-module] [ 4601s]   LD [M]  drivers/leds/trigger/ledtrig-camera.ko
+L13949 [kbuild-module] [ 4602s]   LD [M]  drivers/char/broadcom/bcm2835_smi_dev.ko
+L13951 [kbuild-module] [ 4602s]   LD [M]  drivers/block/nbd.ko
+L13953 [kbuild-module] [ 4602s]   LD [M]  drivers/misc/bcm2835_smi.ko
+L13954 [kbuild-module] [ 4602s]   LD [M]  drivers/mfd/wl1273-core.ko
+L13957 [kbuild-module] [ 4602s]   LD [M]  drivers/spi/spi-bcm2835aux.ko
+L13959 [kbuild-module] [ 4602s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmutil/brcmutil.ko
+L13961 [kbuild-module] [ 4602s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/brcmfmac.ko
+L13963 [kbuild-module] [ 4602s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/wcc/brcmfmac-wcc.ko
+L13965 [kbuild-module] [ 4603s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/cyw/brcmfmac-cyw.ko
+L13967 [kbuild-module] [ 4603s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/bca/brcmfmac-bca.ko
+L13969 [kbuild-module] [ 4603s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76.ko
+L13970 [kbuild-module] [ 4603s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76-usb.ko
+L13973 [kbuild-module] [ 4603s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko
+L13975 [kbuild-module] [ 4603s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt792x-lib.ko
+L13977 [kbuild-module] [ 4603s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt792x-usb.ko
+L13979 [kbuild-module] [ 4603s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt7921/mt7921-common.ko
+L13981 [kbuild-module] [ 4604s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt7921/mt7921u.ko
+L13983 [kbuild-module] [ 4604s]   LD [M]  drivers/net/wireless/ralink/rt2x00/rt2800lib.ko
+L13985 [kbuild-module] [ 4604s]   LD [M]  drivers/net/wireless/ralink/rt2x00/rt73usb.ko
+L13987 [kbuild-module] [ 4604s]   LD [M]  drivers/net/wireless/ralink/rt2x00/rt2800usb.ko
+L13989 [kbuild-module] [ 4604s]   LD [M]  drivers/usb/class/cdc-acm.ko
+L13991 [kbuild-module] [ 4604s]   LD [M]  drivers/usb/gadget/udc/dummy_hcd.ko
+L13992 [kbuild-module] [ 4604s]   LD [M]  drivers/usb/serial/usbserial.ko
+L13995 [kbuild-module] [ 4605s]   LD [M]  drivers/usb/serial/cp210x.ko
+L13997 [kbuild-module] [ 4605s]   LD [M]  drivers/usb/serial/cp210x-stlink.ko
+L13999 [kbuild-module] [ 4605s]   LD [M]  drivers/usb/serial/ftdi_sio.ko
+L14001 [kbuild-module] [ 4605s]   LD [M]  drivers/usb/serial/option.ko
+L14002 [kbuild-module] [ 4605s]   LD [M]  drivers/usb/serial/pl2303.ko
+L14005 [kbuild-module] [ 4605s]   LD [M]  drivers/usb/serial/usb_wwan.ko
+L14007 [kbuild-module] [ 4605s]   LD [M]  drivers/input/joydev.ko
+L14009 [kbuild-module] [ 4605s]   LD [M]  drivers/i2c/busses/i2c-bcm2708.ko
+L14011 [kbuild-module] [ 4605s]   LD [M]  drivers/i2c/busses/i2c-designware-core.ko
+L14013 [kbuild-module] [ 4606s]   LD [M]  drivers/i2c/busses/i2c-designware-platform.ko
+L14014 [kbuild-module] [ 4606s]   LD [M]  drivers/i2c/i2c-stub.ko
+L14017 [kbuild-module] [ 4606s]   LD [M]  drivers/media/i2c/imx219.ko
+L14019 [kbuild-module] [ 4606s]   LD [M]  drivers/media/i2c/imx708.ko
+L14021 [kbuild-module] [ 4606s]   LD [M]  drivers/media/v4l2-core/v4l2-cci.ko
+L14023 [kbuild-module] [ 4606s]   LD [M]  drivers/media/pci/hailo/hailo_pci.ko
+L14025 [kbuild-module] [ 4606s]   LD [M]  drivers/media/usb/gspca/gspca_main.ko
+L14027 [kbuild-module] [ 4606s]   LD [M]  drivers/media/usb/gspca/gspca_zc3xx.ko
+L14028 [kbuild-module] [ 4606s]   LD [M]  drivers/watchdog/gpio_wdt.ko
+L14031 [kbuild-module] [ 4606s]   LD [M]  drivers/bluetooth/hci_uart.ko
+L14033 [kbuild-module] [ 4606s]   LD [M]  drivers/bluetooth/bcm203x.ko
+L14035 [kbuild-module] [ 4606s]   LD [M]  drivers/bluetooth/btusb.ko
+L14037 [kbuild-module] [ 4607s]   LD [M]  drivers/bluetooth/btintel.ko
+L14039 [kbuild-module] [ 4607s]   LD [M]  drivers/bluetooth/btbcm.ko
+L14041 [kbuild-module] [ 4607s]   LD [M]  drivers/bluetooth/btrtl.ko
+L14043 [kbuild-module] [ 4607s]   LD [M]  drivers/hid/hid-led.ko
+L14045 [kbuild-module] [ 4607s]   LD [M]  sound/soc/codecs/snd-soc-cs42xx8.ko
+L14047 [kbuild-module] [ 4607s]   LD [M]  sound/soc/codecs/snd-soc-cs42xx8-i2c.ko
+L14049 [kbuild-module] [ 4607s]   LD [M]  sound/soc/codecs/snd-soc-pcm512x.ko
+L14051 [kbuild-module] [ 4607s]   LD [M]  sound/soc/codecs/snd-soc-pcm512x-i2c.ko
+L14053 [kbuild-module] [ 4608s]   LD [M]  sound/soc/codecs/snd-soc-sgtl5000.ko
+L14055 [kbuild-module] [ 4608s]   LD [M]  net/netfilter/xt_LED.ko
+L14079 [flags] [ 4616s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L14084 [kbuild-control] [ 4616s] + export LLVM=1
+L14085 [kbuild-control] [ 4616s] + LLVM=1
+L15406 [rpm] [ 5921s] Wrote: /home/abuild/rpmbuild/SRPMS/rpi4-linux-kernel-6.12.80-0.src.rpm
+L15407 [rpm] [ 5934s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpi4-linux-kernel-debugsource-6.12.80-0.aarch64.rpm
+L15408 [rpm] [ 5947s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/arm64-rpi4-linux-kernel-6.12.80-0.aarch64.rpm
+L15409 [rpm] [ 5960s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/arm64-rpi4-rt-linux-kernel-6.12.80-0.aarch64.rpm
+L15410 [rpm] [ 5962s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/arm64-rpi4-linux-kernel-modules-6.12.80-0.aarch64.rpm
+L15411 [rpm] [ 5965s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/arm64-rpi4-rt-linux-kernel-modules-6.12.80-0.aarch64.rpm
+L15412 [rpm] [ 5989s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/arm64-rpi4-linux-kernel-devel-6.12.80-0.aarch64.rpm
+L15413 [rpm] [ 6013s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/arm64-rpi4-rt-linux-kernel-devel-6.12.80-0.aarch64.rpm
+L15414 [rpm] [ 6014s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/arm64-rpi4-linux-kernel-btf-devel-6.12.80-0.aarch64.rpm
+L15415 [rpm] [ 6019s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/arm64-rpi4-linux-kernel-headers-6.12.80-0.aarch64.rpm
+L15416 [rpm] [ 6020s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/linux-kernel-perf-6.12.80-0.aarch64.rpm
+L15417 [rpm] [ 6020s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/linux-kernel-bpftool-6.12.80-0.aarch64.rpm
+L15418 [rpm] [ 6041s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/arm64-rpi4-linux-kernel-devel-debuginfo-6.12.80-0.aarch64.rpm
+L15419 [rpm] [ 6060s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/arm64-rpi4-rt-linux-kernel-devel-debuginfo-6.12.80-0.aarch64.rpm
+L15420 [rpm] [ 6061s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/linux-kernel-perf-debuginfo-6.12.80-0.aarch64.rpm
+L15421 [rpm] [ 6061s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/linux-kernel-bpftool-debuginfo-6.12.80-0.aarch64.rpm

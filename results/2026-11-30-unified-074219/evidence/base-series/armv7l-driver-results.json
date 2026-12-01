@@ -1,0 +1,76 @@
+{
+  "20261130.133648": [
+    {
+      "options": [
+        "-###",
+        "a.o",
+        "-o",
+        "a"
+      ],
+      "linker": "ld.lld",
+      "path": "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/bin/ld.lld",
+      "sha256": "2b0df5f671b620fdff962ce527022d7cbe916fa199367e5f467ccacf8e680639"
+    },
+    {
+      "options": [
+        "--no-default-config",
+        "-###",
+        "a.o",
+        "-o",
+        "a"
+      ],
+      "linker": "ld.lld",
+      "path": "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/bin/ld.lld",
+      "sha256": "2b0df5f671b620fdff962ce527022d7cbe916fa199367e5f467ccacf8e680639"
+    },
+    {
+      "options": [
+        "-fuse-ld=lld",
+        "-###",
+        "a.o",
+        "-o",
+        "a"
+      ],
+      "linker": "ld.lld",
+      "path": "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/bin/ld.lld",
+      "sha256": "2b0df5f671b620fdff962ce527022d7cbe916fa199367e5f467ccacf8e680639"
+    }
+  ],
+  "20261127.122133": [
+    {
+      "options": [
+        "-###",
+        "a.o",
+        "-o",
+        "a"
+      ],
+      "linker": "ld.lld",
+      "path": "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/ld.lld",
+      "sha256": "5e06e104f1442f219368821cdd2bc4833553a697e3edd9114d48058d05dfd967"
+    },
+    {
+      "options": [
+        "--no-default-config",
+        "-###",
+        "a.o",
+        "-o",
+        "a"
+      ],
+      "linker": "ld.lld",
+      "path": "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/ld.lld",
+      "sha256": "5e06e104f1442f219368821cdd2bc4833553a697e3edd9114d48058d05dfd967"
+    },
+    {
+      "options": [
+        "-fuse-ld=lld",
+        "-###",
+        "a.o",
+        "-o",
+        "a"
+      ],
+      "linker": "ld.lld",
+      "path": "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261127.122133/usr/bin/ld.lld",
+      "sha256": "5e06e104f1442f219368821cdd2bc4833553a697e3edd9114d48058d05dfd967"
+    }
+  ]
+}

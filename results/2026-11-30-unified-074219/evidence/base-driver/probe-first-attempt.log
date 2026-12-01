@@ -1,0 +1,20 @@
+cpio: ./usr/lib/X11: Cannot mkdir: Permission denied
+cpio: ./usr/lib/games: Cannot mkdir: Permission denied
+cpio: ./usr/lib/locale: Cannot mkdir: Permission denied
+cpio: ./usr/lib/modules: Cannot mkdir: Permission denied
+cpio: ./usr/lib/pkgconfig: Cannot mkdir: Permission denied
+cpio: ./usr/lib/pm-utils: Cannot mkdir: Permission denied
+cpio: cannot make directory `./usr/lib/pm-utils': Permission denied
+cpio: ./usr/lib/pm-utils/module.d: Cannot mkdir: No such file or directory
+cpio: cannot make directory `./usr/lib/pm-utils': Permission denied
+cpio: ./usr/lib/pm-utils/power.d: Cannot mkdir: No such file or directory
+cpio: cannot make directory `./usr/lib/pm-utils': Permission denied
+cpio: ./usr/lib/pm-utils/sleep.d: Cannot mkdir: No such file or directory
+cpio: ./usr/lib/sse2: Cannot mkdir: Permission denied
+cpio: ./usr/lib/tls: Cannot mkdir: Permission denied
+Traceback (most recent call last):
+  File "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scripts/probe-base-drivers.py", line 62, in <module>
+    subprocess.run(["cpio", "-idm", "--quiet", "--no-absolute-filenames"], cwd=root,
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['cpio', '-idm', '--quiet', '--no-absolute-filenames']' returned non-zero exit status 2.

@@ -1,0 +1,33 @@
+{
+  "all_exception_instances": 11229,
+  "causes": {
+    "build-system linker override": 29,
+    "kernel Kbuild": 126,
+    "package build log identifies ld.bfd 2.43": 264,
+    "prebuilt": 103,
+    "recipe forces GCC": 712,
+    "toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset)": 6220,
+    "undetermined": 3775
+  },
+  "exception_package_arch_groups": 1099,
+  "log_status": {
+    "complete": 1056,
+    "http-error": 32
+  },
+  "remaining_undetermined": {
+    "no matching Clang or accelerator build-root version": 2820,
+    "no package build-log URL": 26,
+    "no verified paired debuginfo": 927,
+    "paired debuginfo lacks compiler idents": 2
+  },
+  "reviewed_original_undetermined": 10259,
+  "transitions": {
+    "current_instances": 11273,
+    "old_instances": 10875,
+    "old_rpm_mapping": {
+      "exact archived RPM URL": 10865,
+      "unique source RPM of matched project": 10
+    },
+    "package_arch_rows": 1131
+  }
+}

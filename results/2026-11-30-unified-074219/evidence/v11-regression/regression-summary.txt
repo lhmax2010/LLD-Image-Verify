@@ -1,0 +1,5 @@
+Baseline rows: 3200
+v1.1 rows: 3200
+Compared fields: verdict, evidence, rpm, rpm_arch, sourcerpm, repo
+Row diff count: 0
+Field and membership differences: 0

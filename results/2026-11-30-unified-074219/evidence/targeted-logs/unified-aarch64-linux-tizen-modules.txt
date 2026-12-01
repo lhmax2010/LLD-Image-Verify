@@ -1,0 +1,100 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/builddata/buildlogs/standard/aarch64/succeeded/linux-tizen-modules.buildlog.txt
+2e003d6c4c314a2f9751d50934286fc693503148f0a167f23e05519767809b1d  results/2026-11-30-unified-074219-lld-verification/evidence/targeted-logs/unified-aarch64-linux-tizen-modules.full
+361:[  189s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+362:[  189s] + CC=aarch64-tizen-linux-gnu-clang
+393:[  189s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+395:[  191s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+397:[  191s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+405:[  195s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+407:[  195s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+409:[  195s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko
+410:[  195s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+412:[  195s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+419:[  197s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+437:[  197s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+441:[  198s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+443:[  198s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+451:[  201s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+453:[  201s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+455:[  202s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko
+456:[  202s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+458:[  202s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+465:[  203s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+481:[  203s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+483:[  204s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-rubikpi3'
+485:[  204s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-rubikpi3'
+486:[  204s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+488:[  204s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+490:[  204s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-rubikpi3'
+495:[  209s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+497:[  210s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+498:[  210s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-rubikpi3'
+499:[  210s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+501:[  210s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+503:[  210s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-rubikpi3'
+514:[  211s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-rubikpi3'
+515:[  211s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+530:[  211s] + export LLVM=1
+531:[  211s] + LLVM=1
+534:[  211s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+537:[  212s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+539:[  212s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+545:[  220s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+548:[  221s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+550:[  221s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+552:[  221s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+564:[  222s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+582:[  222s] + export LLVM=1
+583:[  222s] + LLVM=1
+585:[  222s] + make -C kernel clean KERNELDIR=/boot/kernel/devel/kernel-devel-arm64-rpi4
+586:[  222s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+587:[  222s] make -C /boot/kernel/devel/kernel-devel-arm64-rpi4 M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel clean
+588:[  222s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm64-rpi4'
+590:[  222s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm64-rpi4'
+591:[  222s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+592:[  222s] + make -C kernel KERNELDIR=/boot/kernel/devel/kernel-devel-arm64-rpi4
+593:[  222s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+594:[  222s] make -C /boot/kernel/devel/kernel-devel-arm64-rpi4 M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel CFLAGS_MODULE=-I/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/include modules
+595:[  222s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm64-rpi4'
+636:[  249s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.ko
+639:[  251s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+642:[  252s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.ko
+645:[  254s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+648:[  256s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko
+651:[  257s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.ko
+654:[  259s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.ko
+656:[  261s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm64-rpi4'
+657:[  261s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+658:[  261s] + make -C kernel modules_install KERNELDIR=/boot/kernel/devel/kernel-devel-arm64-rpi4 INSTALL_MOD_STRIP=1 INSTALL_MOD_DIR=extra
+659:[  261s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+660:[  261s] make -C /boot/kernel/devel/kernel-devel-arm64-rpi4 M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel INSTALL_MOD_STRIP=1 INSTALL_MOD_PATH=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/../ modules_install
+661:[  261s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm64-rpi4'
+677:[  261s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm64-rpi4'
+678:[  261s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+679:[  261s] + make -C kernel clean KERNELDIR=/boot/kernel/devel/kernel-devel-arm64-rpi4-rt
+680:[  261s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+681:[  261s] make -C /boot/kernel/devel/kernel-devel-arm64-rpi4-rt M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel clean
+682:[  261s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm64-rpi4-rt'
+684:[  261s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm64-rpi4-rt'
+685:[  261s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+686:[  261s] + make -C kernel KERNELDIR=/boot/kernel/devel/kernel-devel-arm64-rpi4-rt
+687:[  261s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+688:[  261s] make -C /boot/kernel/devel/kernel-devel-arm64-rpi4-rt M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel CFLAGS_MODULE=-I/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/include modules
+689:[  261s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm64-rpi4-rt'
+730:[  294s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.ko
+733:[  297s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+736:[  301s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.ko
+739:[  305s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+742:[  309s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko
+745:[  313s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.ko
+748:[  316s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.ko
+750:[  318s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm64-rpi4-rt'
+751:[  318s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+752:[  318s] + make -C kernel modules_install KERNELDIR=/boot/kernel/devel/kernel-devel-arm64-rpi4-rt INSTALL_MOD_STRIP=1 INSTALL_MOD_DIR=extra
+753:[  318s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+754:[  318s] make -C /boot/kernel/devel/kernel-devel-arm64-rpi4-rt M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel INSTALL_MOD_STRIP=1 INSTALL_MOD_PATH=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/../ modules_install
+755:[  318s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm64-rpi4-rt'
+771:[  319s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm64-rpi4-rt'
+772:[  319s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+784:[  319s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+785:[  319s] + CC=aarch64-tizen-linux-gnu-clang

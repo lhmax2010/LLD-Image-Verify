@@ -1,0 +1,1132 @@
+package,arch,20261120_verdict,current_verdict,cause,20261120_instances,current_instances
+(unattributed),aarch64,not observed,NOT-LLD (16); UNKNOWN (2),prebuilt (5); undetermined / no package build-log URL (13),0,18
+(unattributed),armv7l,not observed,NOT-LLD (16); UNKNOWN (2),prebuilt (5); undetermined / no package build-log URL (13),0,18
+GraphicsMagick,aarch64,lld-confirmed (28),NOT-LLD (28),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (28),28,28
+GraphicsMagick,armv7l,lld-confirmed (28),NOT-LLD (28),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (28),28,28
+Open3D,aarch64,lld-confirmed (1),NOT-LLD (1),undetermined / no verified paired debuginfo (1),1,1
+SDL2,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+SDL2,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+abseil-cpp,aarch64,gnu-ld-like-layout (180),NOT-LLD (180),undetermined / no matching Clang or accelerator build-root version (180),180,180
+abseil-cpp,armv7l,gnu-ld-like-layout (180),NOT-LLD (180),undetermined / no matching Clang or accelerator build-root version (180),180,180
+account-common,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+account-common,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+account-manager,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+account-manager,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+account-parser,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+account-parser,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+acl,aarch64,gnu-ld-like-layout (6); not-lld-22.1.8 (4),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),10,10
+acl,armv7l,gnu-ld-like-layout (6); not-lld-22.1.8 (4),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),10,10
+activationd,aarch64,lld-confirmed (26),NOT-LLD (26),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (26),26,26
+activationd,armv7l,lld-confirmed (26),NOT-LLD (26),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (26),26,26
+alarm-manager,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+alarm-manager,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+alsa-lib,aarch64,not-lld-22.1.8 (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+alsa-lib,armv7l,not-lld-22.1.8 (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+alsa-utils,aarch64,gnu-ld-like-layout (32),NOT-LLD (32),undetermined / no matching Clang or accelerator build-root version (32),32,32
+alsa-utils,armv7l,gnu-ld-like-layout (32),NOT-LLD (32),undetermined / no matching Clang or accelerator build-root version (32),32,32
+alure,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+alure,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+amd,aarch64,lld-confirmed (25),NOT-LLD (25),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (25),25,25
+amd,armv7l,lld-confirmed (25),NOT-LLD (25),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (25),25,25
+anthy,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+anthy,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+app-core,aarch64,lld-confirmed (26),NOT-LLD (24),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (24),26,24
+app-core,armv7l,lld-confirmed (26),NOT-LLD (24),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (24),26,24
+app-installers,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+app-installers,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+app-svc,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+app-svc,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+app2sd,aarch64,lld-confirmed (5),NOT-LLD (5),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (5),5,5
+app2sd,armv7l,lld-confirmed (5),NOT-LLD (5),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (5),5,5
+appcore-agent,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+appcore-agent,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+appcore-widget,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+appcore-widget,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+argos_watchdog,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+argos_watchdog,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+askuser-notification,aarch64,lld-confirmed (7),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),7,7
+askuser-notification,armv7l,lld-confirmed (7),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),7,7
+asp-manager,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+asp-manager,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+at-spi2-atk,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+at-spi2-atk,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+at-spi2-core,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+at-spi2-core,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+atk,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+atk,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+attr,aarch64,not-lld-22.1.8 (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+attr,armv7l,not-lld-22.1.8 (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+audio-hal-bcm2837,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+audio-hal-bcm2837,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+aul,aarch64,lld-confirmed (46),NOT-LLD (44),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (44),46,44
+aul,armv7l,lld-confirmed (46),NOT-LLD (44),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (44),46,44
+aurum,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+aurum,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+badge,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+badge,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+bash,aarch64,gnu-ld-like-layout (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+bash,armv7l,gnu-ld-like-layout (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+bind,aarch64,lld-confirmed (66),NOT-LLD (66),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (66),66,66
+bind,armv7l,lld-confirmed (66),NOT-LLD (66),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (66),66,66
+bluetooth-agent,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+bluetooth-agent,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+bluetooth-firmware-bcm,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+bluetooth-firmware-bcm,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+bluetooth-frwk,aarch64,lld-confirmed (13),NOT-LLD (13),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (13),13,13
+bluetooth-frwk,armv7l,lld-confirmed (13),NOT-LLD (13),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (13),13,13
+bluetooth-share,aarch64,lld-confirmed (2),not observed,no current observation,2,0
+bluetooth-share,armv7l,lld-confirmed (2),not observed,no current observation,2,0
+bluez,aarch64,lld-confirmed (31),NOT-LLD (31),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (31),31,31
+bluez,armv7l,lld-confirmed (31),NOT-LLD (31),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (31),31,31
+boost,aarch64,gnu-ld-like-layout (7),NOT-LLD (7),undetermined / no matching Clang or accelerator build-root version (7),7,7
+boost,armv7l,unresolved (7),NOT-LLD (7),undetermined / no matching Clang or accelerator build-root version (7),7,7
+boot-animation-dali,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+boot-animation-dali,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+brotli,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+brotli,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+btrfs-progs,aarch64,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+btrfs-progs,armv7l,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+bubblewrap,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+bubblewrap,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+bundle,aarch64,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+bundle,armv7l,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+buxton2,aarch64,lld-confirmed (14),NOT-LLD (14),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),14,14
+buxton2,armv7l,lld-confirmed (14),NOT-LLD (14),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),14,14
+bzip2,aarch64,gnu-ld-confirmed (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+bzip2,armv7l,gnu-ld-confirmed (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+c-ares,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+c-ares,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+cairo,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+cairo,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+calendar-service,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+calendar-service,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-appfw-alarm,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-appfw-alarm,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-appfw-app-common,aarch64,lld-confirmed (4),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),4,2
+capi-appfw-app-common,armv7l,lld-confirmed (4),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),4,2
+capi-appfw-app-control,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-appfw-app-control,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-appfw-app-manager,aarch64,lld-confirmed (6),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),6,4
+capi-appfw-app-manager,armv7l,lld-confirmed (6),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),6,4
+capi-appfw-application,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+capi-appfw-application,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+capi-appfw-component-manager,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-appfw-component-manager,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-appfw-event,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-appfw-event,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-appfw-job-scheduler,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-appfw-job-scheduler,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-appfw-package-manager,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-appfw-package-manager,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-appfw-preference,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-appfw-preference,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-base-common,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-base-common,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-base-utils,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-base-utils,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-content-media-content,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-content-media-content,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-content-mime-type,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-content-mime-type,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-context,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-context,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-context-engine,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-context-engine,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-context-motion,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-context-motion,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-location-manager,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-location-manager,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-machine-learning-inference,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+capi-machine-learning-inference,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+capi-media-audio-io,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-audio-io,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-camera,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-camera,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-codec,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-codec,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-controller,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+capi-media-controller,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+capi-media-editor,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-editor,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-image-util,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-image-util,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-metadata-extractor,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-metadata-extractor,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-player,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+capi-media-player,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+capi-media-radio,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-recorder,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-recorder,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-screen-mirroring,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+capi-media-screen-mirroring,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+capi-media-sound-manager,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-sound-manager,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-sound-pool,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-sound-pool,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-thumbnail-util,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-thumbnail-util,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-tone-player,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-tone-player,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-media-tool,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-tool,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-transporter,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-transporter,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-vision,aarch64,lld-confirmed (18),NOT-LLD (17),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (17),18,17
+capi-media-vision,armv7l,lld-confirmed (18),NOT-LLD (17),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (17),18,17
+capi-media-wav-player,aarch64,lld-confirmed (4),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),4,1
+capi-media-wav-player,armv7l,lld-confirmed (4),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),4,1
+capi-media-webrtc,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-media-webrtc,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-mediademuxer,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-mediademuxer,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-mediamuxer,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-mediamuxer,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-asp,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-asp,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-bluetooth,aarch64,lld-confirmed (9),NOT-LLD (9),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (9),9,9
+capi-network-bluetooth,armv7l,lld-confirmed (9),NOT-LLD (9),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (9),9,9
+capi-network-connection,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-connection,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-http,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-http,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-inm,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-inm,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-mtp,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-mtp,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-nsd,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-nsd,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-smartcard,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-softap,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-network-softap,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-network-stc,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-stc,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-tethering,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-tethering,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-ua,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-ua,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-vine,aarch64,lld-confirmed (14),NOT-LLD (14),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),14,14
+capi-network-vine,armv7l,lld-confirmed (14),NOT-LLD (14),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),14,14
+capi-network-vpn-setting,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-vpn-setting,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-network-wifi-aware,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-wifi-aware,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-wifi-direct,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-wifi-direct,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-network-wifi-manager,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+capi-network-wifi-manager,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+capi-system-device,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-system-device,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-system-info,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+capi-system-info,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+capi-system-media-key,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-system-media-key,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-system-peripheral-io,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-system-peripheral-io,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-system-resource,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+capi-system-resource,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+capi-system-resource-monitor,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-system-resource-monitor,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-system-runtime-info,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-system-runtime-info,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-system-sensor,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-system-sensor,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-system-system-settings,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-system-system-settings,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-system-usbhost,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-system-usbhost,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-telephony,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-telephony,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-ui-autofill,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-ui-autofill,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+capi-ui-efl-util,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-ui-efl-util,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-ui-inputmethod,aarch64,lld-confirmed (2),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),2,1
+capi-ui-inputmethod,armv7l,lld-confirmed (2),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),2,1
+capi-ui-inputmethod-manager,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-ui-inputmethod-manager,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+capi-ui-sticker,aarch64,lld-confirmed (5),NOT-LLD (5),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (5),5,5
+capi-ui-sticker,armv7l,lld-confirmed (5),NOT-LLD (5),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (5),5,5
+capi-web-url-download,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+capi-web-url-download,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+cbhm,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+cbhm,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+cert-svc,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+cert-svc,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+chromium-efl,aarch64,lld-confirmed (13),LLD-OTHER (13),Chromium toolchain LLD 22.0.0 (13),13,13
+chromium-efl,armv7l,lld-confirmed (16),LLD-OTHER (16),Chromium toolchain LLD 22.0.0 (16),16,16
+cion,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+cion,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+component-based,aarch64,lld-confirmed (9),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),9,7
+component-based,armv7l,lld-confirmed (9),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),9,7
+connman,aarch64,lld-confirmed (9),NOT-LLD (9),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (9),9,9
+connman,armv7l,lld-confirmed (9),NOT-LLD (9),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (9),9,9
+contacts-service,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+contacts-service,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+context-app-history,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+context-app-history,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+context-common,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+context-common,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+context-job-scheduler,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+context-job-scheduler,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+context-sensor-recorder,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+context-sensor-recorder,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+context-service,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+context-service,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+cordova-api,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+cordova-api,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+coreclr,aarch64,lld-confirmed (19),LLD (19),.NET Clang initialization selects LLD explicitly (19),19,19
+coreclr,armv7l,lld-confirmed (19),LLD (19),.NET Clang initialization selects LLD explicitly (19),19,19
+coreclr-diagnostics,aarch64,lld-confirmed (3),LLD (3),.NET Clang initialization selects LLD explicitly (3),3,3
+coreclr-diagnostics,armv7l,lld-confirmed (3),LLD (3),.NET Clang initialization selects LLD explicitly (3),3,3
+coregl,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+coregl,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+coreutils,aarch64,gnu-ld-like-layout (22),NOT-LLD (22),undetermined / no matching Clang or accelerator build-root version (22),22,22
+coreutils,armv7l,gnu-ld-like-layout (22),NOT-LLD (22),undetermined / no matching Clang or accelerator build-root version (22),22,22
+crash-worker,aarch64,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+crash-worker,armv7l,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+cryptsetup,aarch64,lld-confirmed (14),NOT-LLD (14),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),14,14
+cryptsetup,armv7l,lld-confirmed (14),NOT-LLD (14),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),14,14
+curl,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+curl,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+cynara,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+cynara,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+dali-application,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+dali-application,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+dali2,aarch64,lld-confirmed (2),not observed,no current observation,2,0
+dali2,armv7l,lld-confirmed (2),not observed,no current observation,2,0
+dali2-adaptor,aarch64,lld-confirmed (16),not observed,no current observation,16,0
+dali2-adaptor,armv7l,lld-confirmed (16),not observed,no current observation,16,0
+dali2-csharp-binder,aarch64,lld-confirmed (4),not observed,no current observation,4,0
+dali2-csharp-binder,armv7l,lld-confirmed (4),not observed,no current observation,4,0
+dali2-extension,aarch64,lld-confirmed (6),not observed,no current observation,6,0
+dali2-extension,armv7l,lld-confirmed (6),not observed,no current observation,6,0
+dali2-toolkit,aarch64,lld-confirmed (10),not observed,no current observation,10,0
+dali2-toolkit,armv7l,lld-confirmed (10),not observed,no current observation,10,0
+dali2-ui-foundation,aarch64,lld-confirmed (3),not observed,no current observation,3,0
+dali2-ui-foundation,armv7l,lld-confirmed (3),not observed,no current observation,3,0
+dali3,aarch64,not observed,NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),0,2
+dali3,armv7l,not observed,NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),0,2
+dali3-adaptor,aarch64,not observed,NOT-LLD (16),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (16),0,16
+dali3-adaptor,armv7l,not observed,NOT-LLD (16),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (16),0,16
+dali3-csharp-binder,aarch64,not observed,NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),0,4
+dali3-csharp-binder,armv7l,not observed,NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),0,4
+dali3-extension,aarch64,not observed,NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),0,6
+dali3-extension,armv7l,not observed,NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),0,6
+dali3-toolkit,aarch64,not observed,NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),0,10
+dali3-toolkit,armv7l,not observed,NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),0,10
+dali3-ui-foundation,aarch64,not observed,NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),0,3
+dali3-ui-foundation,armv7l,not observed,NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),0,3
+dali3-widget-viewer,aarch64,not observed,NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),0,1
+dali3-widget-viewer,armv7l,not observed,NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),0,1
+data-control,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+data-control,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+data-provider-master,aarch64,lld-confirmed (2),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),2,8
+data-provider-master,armv7l,lld-confirmed (2),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),2,8
+dbus,aarch64,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+dbus,armv7l,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+device-certificate-manager,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+device-certificate-manager,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+device-mapper,aarch64,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+device-mapper,armv7l,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+deviced,aarch64,lld-confirmed (45),NOT-LLD (45),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (45),45,45
+deviced,armv7l,lld-confirmed (45),NOT-LLD (45),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (45),45,45
+dfs-adaptation,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+dfs-adaptation,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+dfs-opencv,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+dfs-opencv,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+diagnostics,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+diagnostics,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+dlog,aarch64,lld-confirmed (26),NOT-LLD (26),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (26),26,26
+dlog,armv7l,lld-confirmed (26),NOT-LLD (26),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (26),26,26
+dnsmasq,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+dnsmasq,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+dotnet-launcher,aarch64,lld-confirmed (18),NOT-LLD (18),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (18),18,18
+dotnet-launcher,armv7l,lld-confirmed (18),NOT-LLD (18),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (18),18,18
+download-provider,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+download-provider,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+dumpsys,aarch64,lld-confirmed (7),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),7,7
+dumpsys,armv7l,lld-confirmed (7),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),7,7
+e-mod-tizen-effect,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-effect,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-gesture,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-gesture,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-processmgr,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-processmgr,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-screen-reader,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-screen-reader,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-wl-textinput,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-wl-textinput,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-wm-policy,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e-mod-tizen-wm-policy,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+e2fsprogs,aarch64,gnu-ld-like-layout (78),NOT-LLD (48); UNKNOWN (30),undetermined / no matching Clang or accelerator build-root version (48); undetermined / no verified paired debuginfo (30),78,78
+e2fsprogs,armv7l,gnu-ld-like-layout (78),NOT-LLD (48); UNKNOWN (30),undetermined / no matching Clang or accelerator build-root version (48); undetermined / no verified paired debuginfo (30),78,78
+efl,aarch64,lld-confirmed (171),NOT-LLD (169),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (169),171,169
+efl,armv7l,lld-confirmed (171),NOT-LLD (169),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (169),171,169
+efl-config,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+efl-config,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+efl-extension,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+efl-extension,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+efl-modules,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+efl-modules,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+elfutils,aarch64,not-lld-22.1.8 (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+elfutils,armv7l,not-lld-22.1.8 (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+ell,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+ell,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+enlightenment,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+enlightenment,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+esd,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+esd,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+esplusplayer,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+esplusplayer,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+eventsystem,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+eventsystem,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+expat,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+expat,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+f2fs-tools,aarch64,lld-confirmed (18),NOT-LLD (18),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (18),18,18
+f2fs-tools,armv7l,lld-confirmed (18),NOT-LLD (18),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (18),18,18
+factory-reset,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+factory-reset,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+feedbackd,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+feedbackd,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+ffmpeg,aarch64,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+ffmpeg,armv7l,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+file,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+file,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+findutils,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+findutils,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+firmware-update-system-ui,aarch64,lld-confirmed (5),not observed,no current observation,5,0
+firmware-update-system-ui,armv7l,lld-confirmed (5),not observed,no current observation,5,0
+flatbuffers,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+flatbuffers,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+fontconfig,aarch64,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+fontconfig,armv7l,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+freealut,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+freealut,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+freetype2,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+freetype2,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+fribidi,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+fribidi,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+fsck-msdos,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+fsck-msdos,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+fuse,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+fuse,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+gawk,aarch64,gnu-ld-like-layout (12),NOT-LLD (12),undetermined / no matching Clang or accelerator build-root version (12),12,12
+gawk,armv7l,gnu-ld-like-layout (12),NOT-LLD (12),undetermined / no matching Clang or accelerator build-root version (12),12,12
+gcc,aarch64,not-lld-22.1.8 (17),NOT-LLD (17),recipe forces GCC (17),17,17
+gcc,armv7l,not-lld-22.1.8 (17),NOT-LLD (17),recipe forces GCC (17),17,17
+giflib,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+giflib,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+glib-networking,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+glib-networking,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+glib2,aarch64,lld-confirmed (18),NOT-LLD (18),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (18),18,18
+glib2,armv7l,lld-confirmed (18),NOT-LLD (18),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (18),18,18
+glibc,aarch64,gnu-ld-confirmed (34); gnu-ld-like-layout (299),NOT-LLD (325); UNKNOWN (8),recipe forces GCC (325); undetermined / no verified paired debuginfo (8),333,333
+glibc,armv7l,gnu-ld-confirmed (34); gnu-ld-like-layout (303),NOT-LLD (323); UNKNOWN (14),recipe forces GCC (323); undetermined / no verified paired debuginfo (14),337,337
+grep,aarch64,gnu-ld-like-layout (10),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),10,6
+grep,armv7l,gnu-ld-like-layout (10),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),10,6
+grpc,aarch64,lld-confirmed (24),NOT-LLD (23),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (23),24,23
+grpc,armv7l,lld-confirmed (24),NOT-LLD (23),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (23),24,23
+gssdp,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+gssdp,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+gst-plugins-tizen,aarch64,lld-confirmed (25),NOT-LLD (25),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (25),25,25
+gst-plugins-tizen,armv7l,lld-confirmed (25),NOT-LLD (25),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (25),25,25
+gstreamer,aarch64,lld-confirmed (307),NOT-LLD (307),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (307),307,307
+gstreamer,armv7l,lld-confirmed (307),NOT-LLD (307),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (307),307,307
+gumd,aarch64,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+gumd,armv7l,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+gzip,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+gzip,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+hal-api-audio,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-audio,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-bluetooth,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-bluetooth,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-camera,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-camera,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-codec,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-codec,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-common,aarch64,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+hal-api-common,armv7l,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+hal-api-device,aarch64,lld-confirmed (14),NOT-LLD (14),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),14,14
+hal-api-device,armv7l,lld-confirmed (14),NOT-LLD (14),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),14,14
+hal-api-drm,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+hal-api-drm,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+hal-api-hdcp,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+hal-api-hdcp,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+hal-api-location,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-location,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-nfc,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-nfc,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-power,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-power,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-radio,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-radio,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-security,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-security,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-sensor,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-sensor,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-tbm,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+hal-api-tbm,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+hal-api-tdm,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+hal-api-tdm,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+hal-api-wifi,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-api-wifi,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hal-backend-camera-v4l2,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-camera-v4l2,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-codec-v4l2,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-codec-v4l2,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-device-rpi,aarch64,lld-confirmed (7),NOT-LLD (2); UNKNOWN (5),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2); undetermined / no verified paired debuginfo (5),7,7
+hal-backend-device-rpi,armv7l,lld-confirmed (7),NOT-LLD (2); UNKNOWN (5),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2); undetermined / no verified paired debuginfo (5),7,7
+hal-backend-drm-generic,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-drm-generic,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-hdcp-generic,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-hdcp-generic,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-security-keys,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-security-keys,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-tbm-vc4,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-tbm-vc4,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-tdm-vc4,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hal-backend-tdm-vc4,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+harfbuzz,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+harfbuzz,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+headless-server,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+headless-server,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+hyphen,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+hyphen,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+icu,aarch64,gnu-ld-like-layout (46); unresolved (4),NOT-LLD (12),undetermined / no matching Clang or accelerator build-root version (12),50,12
+icu,armv7l,gnu-ld-like-layout (46); unresolved (4),NOT-LLD (12),undetermined / no matching Clang or accelerator build-root version (12),50,12
+inference-engine-interface,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+inference-engine-interface,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+inference-engine-mlapi,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+inference-engine-mlapi,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+inference-engine-opencv,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+inference-engine-opencv,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+inference-engine-tflite,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+inference-engine-tflite,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+iniparser,aarch64,gnu-ld-like-layout (3),NOT-LLD (3),undetermined / no matching Clang or accelerator build-root version (3),3,3
+iniparser,armv7l,gnu-ld-like-layout (3),NOT-LLD (3),undetermined / no matching Clang or accelerator build-root version (3),3,3
+initrd,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+initrd,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+initrd-flash,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+initrd-flash,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+initrd-recovery,aarch64,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+initrd-recovery,armv7l,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+inm-manager,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+inm-manager,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+iotcon,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+iotcon,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+iotivity,aarch64,lld-confirmed (16),NOT-LLD (16),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (16),16,16
+iotivity,armv7l,lld-confirmed (16),NOT-LLD (16),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (16),16,16
+iproute2,aarch64,gnu-ld-like-layout (10),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),10,10
+iproute2,armv7l,gnu-ld-like-layout (10),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),10,10
+iptables,aarch64,gnu-ld-like-layout (234),NOT-LLD (234),undetermined / no matching Clang or accelerator build-root version (234),234,234
+iptables,armv7l,gnu-ld-like-layout (234),NOT-LLD (234),undetermined / no matching Clang or accelerator build-root version (234),234,234
+ise-default-dali,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+ise-default-dali,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+ise-engine-anthy,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+ise-engine-anthy,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+ise-engine-default,aarch64,not observed,NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),0,1
+ise-engine-default,armv7l,not observed,NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),0,1
+ise-engine-glm,aarch64,not observed,NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),0,1
+ise-engine-glm,armv7l,not observed,NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),0,1
+ise-engine-hangul,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+ise-engine-hangul,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+ise-engine-sunpinyin,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+ise-engine-sunpinyin,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+ise-engine-tables,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+ise-engine-tables,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+ise-engine-thai,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+ise-engine-thai,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+ise-engine-unikey,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+ise-engine-unikey,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+isf,aarch64,lld-confirmed (15),NOT-LLD (15),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (15),15,15
+isf,armv7l,lld-confirmed (15),NOT-LLD (15),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (15),15,15
+isu,aarch64,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+isu,armv7l,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+json-c,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+json-c,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+json-glib,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+json-glib,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+jsoncpp,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+jsoncpp,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+key-manager,aarch64,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+key-manager,armv7l,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+klay,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+klay,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+kmod,aarch64,gnu-ld-like-layout (6); not-lld-22.1.8 (2),NOT-LLD (8),undetermined / no matching Clang or accelerator build-root version (8),8,8
+kmod,armv7l,gnu-ld-like-layout (6); not-lld-22.1.8 (2),NOT-LLD (8),undetermined / no matching Clang or accelerator build-root version (8),8,8
+launchpad,aarch64,lld-confirmed (11),NOT-LLD (11),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (11),11,11
+launchpad,armv7l,lld-confirmed (11),NOT-LLD (11),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (11),11,11
+lbs-server,aarch64,lld-confirmed (5),NOT-LLD (5),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (5),5,5
+lbs-server,armv7l,lld-confirmed (5),NOT-LLD (5),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (5),5,5
+lbs-server-plugin-replay,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+lbs-server-plugin-replay,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+lcms2,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+lcms2,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+leveldb,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+leveldb,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libaccount-service,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libaccount-service,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libarchive,aarch64,gnu-ld-like-layout (14),NOT-LLD (14),undetermined / no matching Clang or accelerator build-root version (14),14,14
+libarchive,armv7l,gnu-ld-like-layout (14),NOT-LLD (14),undetermined / no matching Clang or accelerator build-root version (14),14,14
+libaudio-effect,aarch64,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+libaudio-effect,armv7l,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+libbpf,aarch64,not-lld-22.1.8 (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libbpf,armv7l,not-lld-22.1.8 (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libcap,aarch64,gnu-ld-like-layout (12),NOT-LLD (12),undetermined / no matching Clang or accelerator build-root version (12),12,12
+libcap,armv7l,gnu-ld-like-layout (12),NOT-LLD (12),undetermined / no matching Clang or accelerator build-root version (12),12,12
+libconfig,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+libconfig,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+libcryptsvc,aarch64,lld-confirmed (4),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2); undetermined / no verified paired debuginfo (1),4,3
+libcryptsvc,armv7l,lld-confirmed (4),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2); undetermined / no verified paired debuginfo (1),4,3
+libcynara-commons,aarch64,lld-confirmed (24),NOT-LLD (24),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (24),24,24
+libcynara-commons,armv7l,lld-confirmed (24),NOT-LLD (24),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (24),24,24
+libcynara-creds-dbus,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libcynara-creds-dbus,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libdatrie,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libdatrie,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libdbuspolicy,aarch64,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+libdbuspolicy,armv7l,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+libdrm,aarch64,gnu-ld-confirmed (5),NOT-LLD (5),undetermined / no matching Clang or accelerator build-root version (5),5,5
+libdrm,armv7l,gnu-ld-confirmed (5),NOT-LLD (5),undetermined / no matching Clang or accelerator build-root version (5),5,5
+libds,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libds,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libds-tizen,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libds-tizen,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libevdev,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libevdev,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libexif,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libexif,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libfeedback,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libfeedback,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libffi,aarch64,not-lld-22.1.8 (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+libffi,armv7l,not-lld-22.1.8 (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+libgbm,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libgbm,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libgcrypt,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libgcrypt,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libgpg-error,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libgpg-error,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libhangul,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libhangul,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libheif,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libheif,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libinput,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libinput,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libjpeg-turbo,aarch64,gnu-ld-like-layout (2); not-lld-22.1.8 (2),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+libjpeg-turbo,armv7l,gnu-ld-like-layout (2); not-lld-22.1.8 (2),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+libjxl,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+libjxl,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+liblbs-dbus,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+liblbs-dbus,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+liblbs-location,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+liblbs-location,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libmedia-service,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libmedia-service,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libmedia-thumbnail,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libmedia-thumbnail,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libmm-camcorder,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libmm-camcorder,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libmm-common,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libmm-common,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libmm-display,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libmm-display,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libmm-evas-renderer,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libmm-evas-renderer,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libmm-fileinfo,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+libmm-fileinfo,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+libmm-imgp-gstcs,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libmm-imgp-gstcs,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libmm-player,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libmm-player,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libmm-radio,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libmm-sound,aarch64,lld-confirmed (16),NOT-LLD (16),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (16),16,16
+libmm-sound,armv7l,lld-confirmed (16),NOT-LLD (16),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (16),16,16
+libmm-utility,aarch64,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+libmm-utility,armv7l,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+libmm-wfd,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libmm-wfd,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libmtp,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libmtp,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libnet-client,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libnet-client,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libnice,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libnice,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libnl3,aarch64,gnu-ld-like-layout (8),NOT-LLD (8),undetermined / no matching Clang or accelerator build-root version (8),8,8
+libnl3,armv7l,gnu-ld-like-layout (8),NOT-LLD (8),undetermined / no matching Clang or accelerator build-root version (8),8,8
+liboauth,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+liboauth,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libogg,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libogg,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libphonenumber,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+libphonenumber,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+libpng,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libpng,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libpsl,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libpsl,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+librua,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+librua,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libscl-core,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libscl-core,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libscl-ui,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libscl-ui,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libscreen_connector,aarch64,lld-confirmed (7),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),7,7
+libscreen_connector,armv7l,lld-confirmed (7),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),7,7
+libsessiond,aarch64,lld-confirmed (4),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),4,2
+libsessiond,armv7l,lld-confirmed (4),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),4,2
+libslp-db-util,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libslp-db-util,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libsndfile,aarch64,unresolved (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libsndfile,armv7l,unresolved (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libsoup,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libsoup,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libsrtp,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libsrtp,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libstorage,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libstorage,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libsyscommon,aarch64,lld-confirmed (9),NOT-LLD (9),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (9),9,9
+libsyscommon,armv7l,lld-confirmed (9),NOT-LLD (9),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (9),9,9
+libtapi,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libtapi,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libtbb,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libtbb,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libtbm,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libtbm,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libtdm,aarch64,lld-confirmed (11),NOT-LLD (11),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (11),11,11
+libtdm,armv7l,lld-confirmed (11),NOT-LLD (11),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (11),11,11
+libthai,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libthai,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libtheora,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+libtheora,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+libtool,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libtool,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+libtpl-egl,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libtpl-egl,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+libtracker,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libtracker,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libtrackrenderer,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libtrackrenderer,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+libunwind,aarch64,gnu-ld-like-layout (14),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),14,10
+libunwind,armv7l,gnu-ld-like-layout (14),NOT-LLD (8); UNKNOWN (2),undetermined / no matching Clang or accelerator build-root version (8); undetermined / paired debuginfo lacks compiler idents (2),14,10
+libusb,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libusb,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libusbgx,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+libusbgx,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+libvorbis,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+libvorbis,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+libvpx,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libvpx,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libwayland-tbm,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+libwayland-tbm,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+libwebappenc,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+libwebappenc,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+libwebp,aarch64,gnu-ld-like-layout (10),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),10,10
+libwebp,armv7l,gnu-ld-like-layout (10),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),10,10
+libwebsockets,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libwebsockets,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libwidget_service,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+libwidget_service,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+libwidget_viewer_dali,aarch64,lld-confirmed (1),not observed,no current observation,1,0
+libwidget_viewer_dali,armv7l,lld-confirmed (1),not observed,no current observation,1,0
+libxcrypt,aarch64,not-lld-22.1.8 (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+libxcrypt,armv7l,not-lld-22.1.8 (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+libxkbcommon,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libxkbcommon,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libxml2,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+libxml2,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+libxslt,aarch64,gnu-ld-like-layout (4); not-lld-22.1.8 (2),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+libxslt,armv7l,gnu-ld-like-layout (4); not-lld-22.1.8 (2),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+libzip,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+libzip,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+lightweight-web-engine,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+lightweight-web-engine,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+linux-tizen-modules,aarch64,lld-confirmed (7),RELOCATABLE (7),kernel Kbuild (7),7,7
+linux-tizen-modules,armv7l,lld-confirmed (7),RELOCATABLE (7),kernel Kbuild (7),7,7
+lottie-player,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+lottie-player,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+lua,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+lua,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+lzo,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+lzo,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+manifest-parser,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+manifest-parser,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+mdnsresponder,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2); undetermined / no verified paired debuginfo (4),6,6
+mdnsresponder,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2); undetermined / no verified paired debuginfo (4),6,6
+media-server,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+media-server,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+memps,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+memps,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+mesa,aarch64,lld-confirmed (7),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),7,7
+mesa,armv7l,lld-confirmed (7),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),7,7
+message-port,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+message-port,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+minicoredumper,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+minicoredumper,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+mlops-agent,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+mlops-agent,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+mmi,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+mmi,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+mmsvc-camera,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+mmsvc-camera,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+mmsvc-player,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+mmsvc-player,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+mmsvc-recorder,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+mmsvc-recorder,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+mobileap-agent,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+mobileap-agent,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+mosquitto,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+mosquitto,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+mtdev,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+mtdev,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+mtp-initiator,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+mtp-initiator,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+mtp-responder,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+mtp-responder,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+multi-assistant,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+multi-assistant,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+mused,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+mused,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+nan-manager,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+nan-manager,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+nbd,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+nbd,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+ncurses,aarch64,gnu-ld-like-layout (32),NOT-LLD (32),undetermined / no matching Clang or accelerator build-root version (32),32,32
+ncurses,armv7l,gnu-ld-like-layout (32),NOT-LLD (32),undetermined / no matching Clang or accelerator build-root version (32),32,32
+net-config,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+net-config,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+net-tools,aarch64,gnu-ld-like-layout (22),NOT-LLD (22),undetermined / no matching Clang or accelerator build-root version (22),22,22
+net-tools,armv7l,gnu-ld-like-layout (22),NOT-LLD (22),undetermined / no matching Clang or accelerator build-root version (22),22,22
+newfs-msdos,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+newfs-msdos,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+nghttp2,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+nghttp2,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+nnfw,aarch64,lld-layout (12),UNKNOWN (12),undetermined / no verified paired debuginfo (12),12,12
+nnfw,armv7l,lld-layout (12),UNKNOWN (12),undetermined / no verified paired debuginfo (12),12,12
+nnstreamer,aarch64,lld-confirmed (48),NOT-LLD (48),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (48),48,48
+nnstreamer,armv7l,lld-confirmed (48),NOT-LLD (48),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (48),48,48
+nnstreamer-edge,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+nnstreamer-edge,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+nntrainer,aarch64,gnu-ld-confirmed (7),NOT-LLD (7),recipe forces GCC (7),7,7
+nntrainer,armv7l,gnu-ld-confirmed (7),NOT-LLD (7),recipe forces GCC (7),7,7
+notification,aarch64,lld-confirmed (8),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),8,4
+notification,armv7l,lld-confirmed (8),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),8,4
+nsjail,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+nsjail,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+nspr,aarch64,gnu-ld-like-layout (3),NOT-LLD (3),undetermined / no matching Clang or accelerator build-root version (3),3,3
+nspr,armv7l,gnu-ld-like-layout (3),NOT-LLD (3),undetermined / no matching Clang or accelerator build-root version (3),3,3
+nss,aarch64,gnu-ld-like-layout (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+nss,armv7l,gnu-ld-like-layout (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+oauth2,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+oauth2,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+openal-soft,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+openal-soft,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+openblas,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),recipe forces GCC (4),4,4
+openblas,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),recipe forces GCC (4),4,4
+opencore-amr,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+opencore-amr,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+opencv,aarch64,lld-confirmed (38),NOT-LLD (38),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (38),38,38
+opencv,armv7l,lld-confirmed (38),NOT-LLD (38),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (38),38,38
+openssl1.1,aarch64,gnu-ld-like-layout (4); not-lld-22.1.8 (6),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),10,10
+openssl1.1,armv7l,gnu-ld-like-layout (4); not-lld-22.1.8 (6),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),10,10
+openssl3,aarch64,gnu-ld-like-layout (14); not-lld-22.1.8 (12),NOT-LLD (26),undetermined / no matching Clang or accelerator build-root version (26),26,26
+openssl3,armv7l,gnu-ld-like-layout (14); not-lld-22.1.8 (12),NOT-LLD (26),undetermined / no matching Clang or accelerator build-root version (26),26,26
+openusd,aarch64,lld-confirmed (19),NOT-LLD (19),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (19),19,19
+openusd,armv7l,lld-confirmed (19),NOT-LLD (19),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (19),19,19
+openvpn,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+openvpn,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+opus,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+opus,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+orc,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+orc,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+org.tizen.autofill-setting,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+org.tizen.autofill-setting,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+org.tizen.autofilld,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+org.tizen.autofilld,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+org.tizen.homescreen,aarch64,not-linked-by-our-toolchain (5),not observed,no current observation,5,0
+org.tizen.homescreen,armv7l,not-linked-by-our-toolchain (5),not observed,no current observation,5,0
+org.tizen.inputdelegator,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+org.tizen.inputdelegator,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+org.tizen.inputmethod-setting,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+org.tizen.inputmethod-setting,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+org.tizen.multi-assistant-service,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+org.tizen.multi-assistant-service,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+org.tizen.screen-reader,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+org.tizen.screen-reader,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+org.tizen.stt-engine-default,aarch64,not-linked-by-our-toolchain (18),UNKNOWN (18),prebuilt (18),18,18
+org.tizen.stt-engine-default,armv7l,not-linked-by-our-toolchain (17),UNKNOWN (17),prebuilt (17),17,17
+org.tizen.tts-engine-default,aarch64,not-linked-by-our-toolchain (4),UNKNOWN (4),prebuilt (4),4,4
+org.tizen.tts-engine-default,armv7l,not-linked-by-our-toolchain (4),UNKNOWN (4),prebuilt (4),4,4
+org.tizen.vc-engine-default,aarch64,not-linked-by-our-toolchain (10),UNKNOWN (10),prebuilt (10),10,10
+org.tizen.vc-engine-default,armv7l,not-linked-by-our-toolchain (10),UNKNOWN (10),prebuilt (10),10,10
+paho-mqtt-c,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+paho-mqtt-c,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+pam,aarch64,gnu-ld-like-layout (94); not-lld-22.1.8 (2),NOT-LLD (94),undetermined / no matching Clang or accelerator build-root version (94),96,94
+pam,armv7l,gnu-ld-like-layout (94); not-lld-22.1.8 (2),NOT-LLD (94),undetermined / no matching Clang or accelerator build-root version (94),96,94
+pass,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+pass,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+pass-hal-rpi,aarch64,lld-confirmed (1),UNKNOWN (1),undetermined / no verified paired debuginfo (1),1,1
+pass-hal-rpi,armv7l,lld-confirmed (1),UNKNOWN (1),undetermined / no verified paired debuginfo (1),1,1
+pcre,aarch64,gnu-ld-like-layout (8),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),8,4
+pcre,armv7l,gnu-ld-like-layout (8),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),8,4
+pcre2,aarch64,gnu-ld-like-layout (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+pcre2,armv7l,gnu-ld-like-layout (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+pen-wave,aarch64,not-linked-by-our-toolchain (1),NOT-LLD (1),prebuilt (1),1,1
+pen-wave,armv7l,not-linked-by-our-toolchain (1),NOT-LLD (1),prebuilt (1),1,1
+phonenumber-utils,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+phonenumber-utils,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+pims-ipc,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+pims-ipc,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+pipewire,aarch64,lld-confirmed (238),NOT-LLD (148),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (148),238,148
+pipewire,armv7l,lld-confirmed (238),NOT-LLD (148),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (148),238,148
+pipewire-modules-tizen,aarch64,lld-confirmed (16),NOT-LLD (16),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (16),16,16
+pipewire-modules-tizen,armv7l,lld-confirmed (16),NOT-LLD (16),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (16),16,16
+pixman,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+pixman,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+pkg-config,aarch64,not observed,UNKNOWN (4),undetermined / no verified paired debuginfo (4),0,4
+pkg-config,armv7l,not observed,UNKNOWN (4),undetermined / no verified paired debuginfo (4),0,4
+pkgmgr,aarch64,lld-confirmed (12),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),12,8
+pkgmgr,armv7l,lld-confirmed (12),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),12,8
+pkgmgr-info,aarch64,lld-confirmed (14),NOT-LLD (14),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),14,14
+pkgmgr-info,armv7l,lld-confirmed (14),NOT-LLD (14),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),14,14
+pkgmgr-server,aarch64,gnu-ld-like-layout (2); lld-confirmed (4),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),6,2
+pkgmgr-server,armv7l,gnu-ld-like-layout (2); lld-confirmed (4),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),6,2
+pkgmgr-tool,aarch64,lld-confirmed (16),NOT-LLD (16),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (16),16,16
+pkgmgr-tool,armv7l,lld-confirmed (16),NOT-LLD (16),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (16),16,16
+platform-extension,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+platform-extension,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+podofo,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+podofo,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+popt,aarch64,gnu-ld-like-layout (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+popt,armv7l,gnu-ld-like-layout (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+privilege-checker,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+privilege-checker,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+privilege-info,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+privilege-info,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+procps-ng,aarch64,gnu-ld-like-layout (34); not-lld-22.1.8 (2),NOT-LLD (36),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (36),36,36
+procps-ng,armv7l,gnu-ld-like-layout (34); not-lld-22.1.8 (2),NOT-LLD (36),undetermined / no matching Clang or accelerator build-root version (36),36,36
+protobuf,aarch64,lld-confirmed (13),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),13,8
+protobuf,armv7l,lld-confirmed (13),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),13,8
+psmisc,aarch64,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+psmisc,armv7l,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+pulseaudio,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+pulseaudio,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+push,aarch64,not-linked-by-our-toolchain (4),UNKNOWN (4),prebuilt (4),4,4
+push,armv7l,not-linked-by-our-toolchain (4),UNKNOWN (4),prebuilt (4),4,4
+re2,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+re2,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+readline,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+readline,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+resource-center-api,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+resource-center-api,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+resource-information,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+resource-information,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+resource-manager,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+resource-manager,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+resource-monitor-plugins,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+resource-monitor-plugins,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+resourced,aarch64,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+resourced,armv7l,lld-confirmed (20),NOT-LLD (20),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (20),20,20
+rive-tizen,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+rive-tizen,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+rnnoise,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+rnnoise,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+rpc-port,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+rpc-port,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+rpi4-linux-kernel,aarch64,lld-confirmed (61); not-linked-by-our-toolchain (4),OTHER (4); RELOCATABLE (60),kernel Kbuild (60); prebuilt (4),65,64
+rpi4-linux-kernel,armv7l,lld-confirmed (53); not-linked-by-our-toolchain (4),OTHER (4); RELOCATABLE (52),kernel Kbuild (52); prebuilt (4),57,56
+rpk-installer,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+rpk-installer,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+rpm,aarch64,gnu-ld-like-layout (28),NOT-LLD (28),undetermined / no matching Clang or accelerator build-root version (28),28,28
+rpm,armv7l,gnu-ld-like-layout (28),NOT-LLD (28),undetermined / no matching Clang or accelerator build-root version (28),28,28
+rscmgr-service,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+rscmgr-service,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+rust,aarch64,lld-confirmed (2),not observed,no current observation,2,0
+rust,armv7l,gnu-ld-like-layout (2),not observed,no current observation,2,0
+rust-regex,aarch64,gnu-ld-like-layout (2),not observed,no current observation,2,0
+rust-regex,armv7l,gnu-ld-like-layout (2),not observed,no current observation,2,0
+rust-regex-syntax,aarch64,gnu-ld-like-layout (2),not observed,no current observation,2,0
+rust-regex-syntax,armv7l,gnu-ld-like-layout (2),not observed,no current observation,2,0
+sbc,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+sbc,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+sdbd,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+sdbd,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+security-manager,aarch64,lld-confirmed (28),NOT-LLD (28),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (28),28,28
+security-manager,armv7l,lld-confirmed (28),NOT-LLD (28),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (28),28,28
+sed,aarch64,gnu-ld-confirmed (4),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),4,2
+sed,armv7l,gnu-ld-confirmed (4),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),4,2
+sensord,aarch64,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+sensord,armv7l,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+sessiond,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+sessiond,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+setup-adaptor,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+setup-adaptor,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+shadow-utils,aarch64,gnu-ld-like-layout (38),NOT-LLD (38),undetermined / no matching Clang or accelerator build-root version (38),38,38
+shadow-utils,armv7l,gnu-ld-like-layout (38),NOT-LLD (38),undetermined / no matching Clang or accelerator build-root version (38),38,38
+shared-mime-info,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+shared-mime-info,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+singleo,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+singleo,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+smack,aarch64,gnu-ld-like-layout (10); not-lld-22.1.8 (6),NOT-LLD (16),undetermined / no matching Clang or accelerator build-root version (16),16,16
+smack,armv7l,gnu-ld-like-layout (10); not-lld-22.1.8 (6),NOT-LLD (16),undetermined / no matching Clang or accelerator build-root version (16),16,16
+smartcard-service,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+soundtouch,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+soundtouch,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+speex,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+speex,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+sqlcipher,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+sqlcipher,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+sqlite,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+sqlite,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+srt,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+srt,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+stability-monitor,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+stability-monitor,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+starter,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+starter,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+stc-iptables,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+stc-iptables,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+stc-manager,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+stc-manager,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+storaged,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+storaged,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+strongswan,aarch64,lld-confirmed (7),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),7,6
+strongswan,armv7l,lld-confirmed (7),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),7,6
+stt,aarch64,lld-confirmed (5); not-linked-by-our-toolchain (1),NOT-LLD (5); UNKNOWN (1),prebuilt (1); toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (5),6,6
+stt,armv7l,lld-confirmed (5); not-linked-by-our-toolchain (1),NOT-LLD (5); UNKNOWN (1),prebuilt (1); toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (5),6,6
+sync-service,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+sync-service,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+syspopup,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+syspopup,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+system-plugin,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+system-plugin,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+system-plugin-backend-deviced-headed,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+system-plugin-backend-deviced-headed,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+system-plugin-backend-deviced-headless,aarch64,lld-confirmed (1),UNKNOWN (1),undetermined / no verified paired debuginfo (1),1,1
+system-plugin-backend-deviced-headless,armv7l,lld-confirmed (1),UNKNOWN (1),undetermined / no verified paired debuginfo (1),1,1
+system-plugin-backend-resourced-generic,aarch64,lld-confirmed (4),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),4,2
+system-plugin-backend-resourced-generic,armv7l,lld-confirmed (4),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),4,2
+system-plugin-backend-update-control-generic,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+system-plugin-backend-update-control-generic,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+system-servant,aarch64,lld-confirmed (5),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),5,2
+system-servant,armv7l,lld-confirmed (5),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),5,2
+systemd,aarch64,lld-confirmed (132),NOT-LLD (132),package build log identifies ld.bfd 2.43 (132),132,132
+systemd,armv7l,lld-confirmed (132),NOT-LLD (132),package build log identifies ld.bfd 2.43 (132),132,132
+tayga,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+tayga,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+team-application,aarch64,lld-confirmed (6),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),6,8
+team-application,armv7l,lld-confirmed (6),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),6,8
+thorvg,aarch64,lld-confirmed (2),NOT-LLD (2),undetermined / no verified paired debuginfo (2),2,2
+thorvg,armv7l,lld-confirmed (2),NOT-LLD (2),undetermined / no verified paired debuginfo (2),2,2
+tiff,aarch64,gnu-ld-like-layout (2); not-lld-22.1.8 (2),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+tiff,armv7l,gnu-ld-like-layout (2); not-lld-22.1.8 (2),NOT-LLD (4),undetermined / no matching Clang or accelerator build-root version (4),4,4
+tizen-action,aarch64,lld-confirmed (58),NOT-LLD (64),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (64),58,64
+tizen-action,armv7l,lld-confirmed (58),NOT-LLD (64),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (64),58,64
+tizen-core,aarch64,lld-confirmed (4),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),4,2
+tizen-core,armv7l,lld-confirmed (4),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),4,2
+tizen-core-imf,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+tizen-core-imf,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+tizen-core-wl,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+tizen-core-wl,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+tizen-debug,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no verified paired debuginfo (4),4,4
+tizen-debug,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),undetermined / no verified paired debuginfo (4),4,4
+tizen-platform-config,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+tizen-platform-config,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+tizen-theme-manager,aarch64,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+tizen-theme-manager,armv7l,lld-confirmed (12),NOT-LLD (12),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (12),12,12
+tizen-watcher,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+tizen-watcher,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+toybox,aarch64,gnu-ld-confirmed (6),UNKNOWN (380),undetermined / no verified paired debuginfo (380),6,380
+toybox,armv7l,gnu-ld-confirmed (6),UNKNOWN (380),undetermined / no verified paired debuginfo (380),6,380
+tpk-backend,aarch64,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+tpk-backend,armv7l,lld-confirmed (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+tpk-manifest-handlers,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+tpk-manifest-handlers,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+training-engine-interface,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+training-engine-interface,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+training-engine-nntrainer,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+training-engine-nntrainer,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+trust-anchor,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+trust-anchor,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+ttrace,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+ttrace,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+tts,aarch64,lld-confirmed (8); not-linked-by-our-toolchain (2),NOT-LLD (8); UNKNOWN (2),prebuilt (2); toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),10,10
+tts,armv7l,lld-confirmed (8); not-linked-by-our-toolchain (2),NOT-LLD (8); UNKNOWN (2),prebuilt (2); toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),10,10
+tzdata,aarch64,gnu-ld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+tzdata,armv7l,gnu-ld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+tzsh,aarch64,lld-confirmed (18),NOT-LLD (17),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (17),18,17
+tzsh,armv7l,lld-confirmed (18),NOT-LLD (17),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (17),18,17
+ua-manager,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+ua-manager,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+ua-plugin-wifi-dummy,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+ua-plugin-wifi-dummy,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+unified-backend,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+unified-backend,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+united-service,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+united-service,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+unzip,aarch64,gnu-ld-like-layout (8),NOT-LLD (8),undetermined / no verified paired debuginfo (8),8,8
+unzip,armv7l,gnu-ld-like-layout (8),NOT-LLD (8),undetermined / no verified paired debuginfo (8),8,8
+update-alternatives,aarch64,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+update-alternatives,armv7l,gnu-ld-like-layout (2),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),2,2
+update-control,aarch64,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+update-control,armv7l,lld-confirmed (8),NOT-LLD (8),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (8),8,8
+upgrade,aarch64,lld-confirmed (26),NOT-LLD (26),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (26),26,26
+upgrade,armv7l,lld-confirmed (26),NOT-LLD (26),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (26),26,26
+util-linux,aarch64,gnu-ld-like-layout (280); not-lld-22.1.8 (26); unresolved (2),NOT-LLD (308),undetermined / no matching Clang or accelerator build-root version (308),308,308
+util-linux,armv7l,gnu-ld-like-layout (280); not-lld-22.1.8 (26); unresolved (2),NOT-LLD (308),undetermined / no matching Clang or accelerator build-root version (308),308,308
+v4l-utils,aarch64,gnu-ld-like-layout (14),NOT-LLD (14),undetermined / no matching Clang or accelerator build-root version (14),14,14
+v4l-utils,armv7l,gnu-ld-like-layout (14),NOT-LLD (14),undetermined / no matching Clang or accelerator build-root version (14),14,14
+vision-source,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+vision-source,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+vision-source-v4l2,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+vision-source-v4l2,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+voice-control,aarch64,lld-confirmed (14); not-linked-by-our-toolchain (2),NOT-LLD (14); UNKNOWN (2),prebuilt (2); toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),16,16
+voice-control,armv7l,lld-confirmed (14); not-linked-by-our-toolchain (2),NOT-LLD (14); UNKNOWN (2),prebuilt (2); toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (14),16,16
+voice-control-elm,aarch64,lld-confirmed (1),not observed,no current observation,1,0
+voice-control-elm,armv7l,lld-confirmed (1),not observed,no current observation,1,0
+vpnsvc-pkg,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+vpnsvc-pkg,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+wakeup-engine-default,aarch64,not-linked-by-our-toolchain (1),UNKNOWN (1),prebuilt (1),1,1
+wakeup-engine-default,armv7l,not-linked-by-our-toolchain (1),UNKNOWN (1),prebuilt (1),1,1
+wayland,aarch64,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+wayland,armv7l,lld-confirmed (10),NOT-LLD (10),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (10),10,10
+wayland-extension,aarch64,lld-confirmed (148),NOT-LLD (148),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (148),148,148
+wayland-extension,armv7l,lld-confirmed (148),NOT-LLD (148),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (148),148,148
+webapi-plugins,aarch64,lld-confirmed (41),NOT-LLD (41),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (41),41,41
+webapi-plugins,armv7l,lld-confirmed (45),NOT-LLD (45),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (45),45,45
+webauthn,aarch64,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+webauthn,armv7l,lld-confirmed (3),NOT-LLD (3),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (3),3,3
+webauthn-ble,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+webauthn-ble,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+webrtc-audio-processing,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+webrtc-audio-processing,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+wgt-backend,aarch64,lld-confirmed (7),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),7,7
+wgt-backend,armv7l,lld-confirmed (7),NOT-LLD (7),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (7),7,7
+wgt-manifest-handlers,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+wgt-manifest-handlers,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+wifi-direct-manager,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+wifi-direct-manager,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+wifi-tethering-manager,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+wifi-tethering-manager,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+wpa_supplicant,aarch64,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+wpa_supplicant,armv7l,lld-confirmed (4),NOT-LLD (4),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (4),4,4
+wrtjs,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+wrtjs,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+xdelta3,aarch64,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+xdelta3,armv7l,lld-confirmed (2),NOT-LLD (2),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (2),2,2
+xdgmime,aarch64,gnu-ld-like-layout (4),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),4,2
+xdgmime,armv7l,gnu-ld-like-layout (4),NOT-LLD (2),undetermined / no matching Clang or accelerator build-root version (2),4,2
+xmlsec1,aarch64,gnu-ld-like-layout (6),NOT-LLD (6),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (6),6,6
+xmlsec1,armv7l,gnu-ld-like-layout (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+xz,aarch64,not-lld-22.1.8 (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+xz,armv7l,not-lld-22.1.8 (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+yaca,aarch64,gnu-ld-like-layout (4),NOT-LLD (4),recipe forces GCC (4),4,4
+yaca,armv7l,gnu-ld-like-layout (4),NOT-LLD (4),recipe forces GCC (4),4,4
+zbar,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+zbar,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+zint,aarch64,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+zint,armv7l,lld-confirmed (1),NOT-LLD (1),toolchain default ld.bfd (CLANG_DEFAULT_LINKER unset) (1),1,1
+zip,aarch64,gnu-ld-confirmed (8),NOT-LLD (8),undetermined / no matching Clang or accelerator build-root version (8),8,8
+zip,armv7l,gnu-ld-confirmed (8),NOT-LLD (8),undetermined / no matching Clang or accelerator build-root version (8),8,8
+zlib,aarch64,gnu-ld-like-layout (4); not-lld-22.1.8 (6),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),10,10
+zlib,armv7l,gnu-ld-like-layout (4); not-lld-22.1.8 (6),NOT-LLD (10),undetermined / no matching Clang or accelerator build-root version (10),10,10
+zstd,aarch64,gnu-ld-like-layout (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6
+zstd,armv7l,gnu-ld-like-layout (6),NOT-LLD (6),undetermined / no matching Clang or accelerator build-root version (6),6,6

@@ -1,0 +1,123 @@
+{
+  "scan": {
+    "regular_paths_examined": 11234,
+    "readable_elf_paths": 2954,
+    "unreadable_regular_paths": 402,
+    "sha256_errors": 0,
+    "find_error_rows": 0,
+    "pipeline_exit": 1,
+    "separate_find_exit": 1,
+    "separate_find_access_denials": 458
+  },
+  "boot_id": "8b2dbb48-68b9-4781-a0c0-b4774ba49a3a",
+  "aliases": {
+    "/lib/modules": "/usr/lib/modules",
+    "/sbin": "/usr/sbin",
+    "/bin": "/usr/bin",
+    "/lib": "/usr/lib"
+  },
+  "rpm": {
+    "tizen-headed-armv7l": {
+      "board_name_arch": 1248,
+      "image_name_arch": 1250,
+      "status": {
+        "matched": 1248,
+        "image-only": 2
+      }
+    },
+    "tizen-boot-armv7l-rpi": {
+      "board_name_arch": 1248,
+      "image_name_arch": 157,
+      "status": {
+        "board-only": 1131,
+        "matched": 117,
+        "image-only": 40
+      }
+    },
+    "headed-and-boot-union": {
+      "board_name_arch": 1248,
+      "image_name_arch": 1290,
+      "status": {
+        "matched": 1248,
+        "image-only": 42
+      }
+    }
+  },
+  "elf": {
+    "all-published-exact-path": {
+      "board_paths": 2954,
+      "image_instances": 3288,
+      "board": {
+        "matched": 2895,
+        "board-only": 59
+      },
+      "image": {
+        "matched": 2895,
+        "image-only": 393
+      }
+    },
+    "all-published-verified-aliases": {
+      "board_paths": 2954,
+      "image_instances": 3288,
+      "board": {
+        "matched": 2954
+      },
+      "image": {
+        "matched": 2954,
+        "image-only": 334
+      }
+    },
+    "live-partitions-verified-aliases": {
+      "board_paths": 2954,
+      "image_instances": 3085,
+      "board": {
+        "matched": 2954
+      },
+      "image": {
+        "matched": 2954,
+        "image-only": 131
+      }
+    }
+  },
+  "modules": {
+    "loaded": 10,
+    "archived_modules": 59,
+    "match": {
+      "path-and-sha256": 10
+    },
+    "exact_with_kbuild_log": 10
+  },
+  "runtime": {
+    "enumerated_pids": 150,
+    "collector_pid": "21376",
+    "exe_read_pids": 1,
+    "maps_opened_pids": 148,
+    "maps_with_file_segments_pids": 1,
+    "file_backed_segments": 14,
+    "unique_observed_file_objects": 5,
+    "map_access_messages": [
+      "/usr/bin/bash: line 60: /proc/2628/maps: Permission denied",
+      "/usr/bin/bash: line 60: /proc/563/maps: Permission denied"
+    ],
+    "observed_verdicts": {
+      "NOT-LLD": 5
+    },
+    "noncollector_verdicts": {}
+  },
+  "smoke": {
+    "failed_units_status": 0,
+    "failed_units_rows": 0,
+    "journal_status": 1,
+    "kernel_log_status": 0,
+    "kernel_prioritized_records": 707,
+    "kernel_err_or_higher": 1,
+    "keyword_hits": {
+      "symbol lookup error": 0,
+      "version `": 0,
+      "relocation": 0,
+      "cannot open shared object": 0,
+      "module verification": 0,
+      "Unknown symbol": 0
+    }
+  }
+}

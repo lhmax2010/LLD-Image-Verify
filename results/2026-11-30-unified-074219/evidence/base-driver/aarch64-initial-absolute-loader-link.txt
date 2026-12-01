@@ -1,0 +1,15 @@
+["qemu-arm64-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/lib64", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/aarch64-tizen-linux-gnu-clang", "--version"]
+qemu-arm64-static: Could not open '/lib/ld-linux-aarch64.so.1': No such file or directory
+exit=255
+["qemu-arm64-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/lib64", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/aarch64-tizen-linux-gnu-clang", "-c", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.c", "-o", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o"]
+qemu-arm64-static: Could not open '/lib/ld-linux-aarch64.so.1': No such file or directory
+exit=255
+["qemu-arm64-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/lib64", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/aarch64-tizen-linux-gnu-clang", "-###", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o", "-o", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a"]
+qemu-arm64-static: Could not open '/lib/ld-linux-aarch64.so.1': No such file or directory
+exit=255
+["qemu-arm64-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/lib64", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/aarch64-tizen-linux-gnu-clang", "--no-default-config", "-###", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o", "-o", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a"]
+qemu-arm64-static: Could not open '/lib/ld-linux-aarch64.so.1': No such file or directory
+exit=255
+["qemu-arm64-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/lib64", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/aarch64-tizen-linux-gnu-clang", "-fuse-ld=lld", "-###", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o", "-o", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a"]
+qemu-arm64-static: Could not open '/lib/ld-linux-aarch64.so.1': No such file or directory
+exit=255

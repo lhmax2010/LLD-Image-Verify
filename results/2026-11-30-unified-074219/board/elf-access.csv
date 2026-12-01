@@ -1,0 +1,605 @@
+kind,detail
+UNREADABLE,"FIND_ERROR	find: '/product/share/packages': Permission denied
+FIND_ERROR	find: '/etc/buxton2': Permission denied
+/etc/passwd-"
+UNREADABLE,/etc/shadow-
+UNREADABLE,/etc/shadow
+UNREADABLE,/etc/swanctl/swanctl.conf
+UNREADABLE,/etc/gumd/userdel.d/10_key-manager.post
+UNREADABLE,/etc/shadow.old
+UNREADABLE,/etc/gshadow-
+UNREADABLE,/etc/securetty
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30013.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30010.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30006.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30000.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30008.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30001.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30007.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30003.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30012.sh
+UNREADABLE,/etc/package-manager/updates/update.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30005.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30011.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30004.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30002.sh
+UNREADABLE,/etc/package-manager/updates/upgrade_to_30009.sh
+UNREADABLE,/etc/package-manager/pkgmgr-unzip-pkg.sh
+UNREADABLE,"/etc/package-manager/paFIND_ERROR	find: '/etc/smack/onlycap': Permission denied
+rserlib/metadata/libprefer_nuget_cache_plugin.so"
+UNREADABLE,/etc/package-manager/pkgmgr-create-delta.sh
+UNREADABLE,/etc/upgrade/conf.d/rw-upgrade-scripts.conf
+UNREADABLE,/etc/default/useradd
+UNREADABLE,/etc/isu/resourced/isu.cfg
+UNREADABLE,/etc/isu/libfeedback/dl.conf
+UNREADABLE,/etc/isu/libfeedback/isu.cfg
+UNREADABLE,/etc/isu/capi-system-sensor/dl.conf
+UNREADABLE,/etc/isu/capi-system-sensor/isu.cfg
+UNREADABLE,/etc/isu/deviced/isu.cfg
+UNREADABLE,/etc/isu/amd/isu.cfg
+UNREADABLE,/etc/isu/capi-system-resource/dl.conf
+UNREADABLE,/etc/isu/capi-system-resource/isu.cfg
+UNREADABLE,/etc/isu/muse-server/isu.cfg
+UNREADABLE,/etc/isu/muse-server/system-services/muse-server.service
+UNREADABLE,/etc/isu/capi-system-device/dl.conf
+UNREADABLE,/etc/isu/capi-system-device/isu.cfg
+UNREADABLE,/etc/isu/sensord/isu.cfg
+UNREADABLE,/etc/isu/sensord/system-services/sensord.service
+UNREADABLE,/etc/gshadow
+UNREADABLE,/run/agetty.reload
+UNREADABLE,/run/tbm-drm-auth.lock
+UNREADABLE,/run/wayland-0.lock
+UNREADABLE,/run/mesa_shader_cache_db/part49/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part49/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part48/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part48/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part47/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part47/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part46/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part46/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part45/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part45/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part44/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part44/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part43/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part43/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part42/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part42/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part41/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part41/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part40/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part40/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part39/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part39/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part38/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part38/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part37/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part37/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part36/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part36/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part35/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part35/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part34/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part34/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part33/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part33/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part32/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part32/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part31/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part31/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part30/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part30/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part29/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part29/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part28/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part28/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part27/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part27/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part26/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part26/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part25/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part25/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part24/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part24/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part23/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part23/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part22/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part22/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part21/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part21/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part20/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part20/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part19/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part19/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part18/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part18/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part17/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part17/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part16/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part16/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part15/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part15/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part14/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part14/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part13/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part13/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part12/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part12/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part11/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part11/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part10/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part10/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part9/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part9/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part8/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part8/mesa_cache.db
+UNREADABLE,"/run/FIND_ERROR	find: '/run/user/5001/apps': Permission denied
+FIND_ERROR	find: '/run/user/5001/tbm-drm-auth': Permission denied
+FIND_ERROR	find: '/run/user/5001/systemd-units-done': Permission denied
+FIND_ERROR	find: '/run/user/5001/wayland-0': Permission denied
+FIND_ERROR	find: '/run/user/5001/tdm-socket': Permission denied
+FIND_ERROR	find: '/run/user/5001/systemd': Permission denied
+FIND_ERROR	find: '/run/sessiond': Permission denied
+FIND_ERROR	find: '/run/dumpsys/priv': Permission denied
+FIND_ERROR	find: '/run/dlog/priv': Permission denied
+FIND_ERROR	find: '/run/diagnostics/priv': Permission denied
+mesa_shader_cache_db/part7/mesa_cache.idx"
+UNREADABLE,/run/mesa_shader_cache_db/part7/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part6/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part6/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part5/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part5/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part4/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part4/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part3/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part3/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part2/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part2/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part1/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part1/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/part0/mesa_cache.idx
+UNREADABLE,/run/mesa_shader_cache_db/part0/mesa_cache.db
+UNREADABLE,/run/mesa_shader_cache_db/index
+UNREADABLE,/run/mesa_shader_cache_db/marker
+UNREADABLE,/run/tdm-socket.lock
+UNREADABLE,/run/deviced/pmlock_detail.log
+UNREADABLE,/run/pipewire/pipewire-0-manager.lock
+UNREADABLE,/run/pipewire/pipewire-0.lock
+UNREADABLE,/run/resourced/appinfo/org.tizen.homescreen/pkgname
+UNREADABLE,/run/resourced/appinfo/org.tizen.homescreen/starttime
+UNREADABLE,/run/resourced/appinfo/org.tizen.homescreen/type
+UNREADABLE,/run/resourced/appinfo/org.tizen.homescreen/state
+UNREADABLE,/run/resourced/appinfo/org.tizen.homescreen/categories
+UNREADABLE,/run/resourced/appinfo/org.tizen.homescreen/lru_state
+UNREADABLE,/run/resourced/appinfo/org.tizen.homescreen/flags
+UNREADABLE,/run/resourced/appinfo/org.tizen.homescreen/runtime_exclude
+UNREADABLE,/run/resourced/appinfo/org.tizen.homescreen/main_pid
+UNREADABLE,/run/resourced/appinfo/org.tizen.homescreen/appid
+UNREADABLE,/run/resourced/appinfo/org.tizen.systemui/pkgname
+UNREADABLE,/run/resourced/appinfo/org.tizen.systemui/starttime
+UNREADABLE,/run/resourced/appinfo/org.tizen.systemui/type
+UNREADABLE,/run/resourced/appinfo/org.tizen.systemui/state
+UNREADABLE,/run/resourced/appinfo/org.tizen.systemui/categories
+UNREADABLE,/run/resourced/appinfo/org.tizen.systemui/lru_state
+UNREADABLE,/run/resourced/appinfo/org.tizen.systemui/flags
+UNREADABLE,/run/resourced/appinfo/org.tizen.systemui/runtime_exclude
+UNREADABLE,/run/resourced/appinfo/org.tizen.systemui/main_pid
+UNREADABLE,/run/resourced/appinfo/org.tizen.systemui/appid
+UNREADABLE,/run/resourced/appinfo/org.tizen.multi-assistant-service/pkgname
+UNREADABLE,/run/resourced/appinfo/org.tizen.multi-assistant-service/starttime
+UNREADABLE,/run/resourced/appinfo/org.tizen.multi-assistant-service/type
+UNREADABLE,/run/resourced/appinfo/org.tizen.multi-assistant-service/state
+UNREADABLE,/run/resourced/appinfo/org.tizen.multi-assistant-service/categories
+UNREADABLE,/run/resourced/appinfo/org.tizen.multi-assistant-service/lru_state
+UNREADABLE,/run/resourced/appinfo/org.tizen.multi-assistant-service/flags
+UNREADABLE,/run/resourced/appinfo/org.tizen.multi-assistant-service/runtime_exclude
+UNREADABLE,/run/resourced/appinfo/org.tizen.multi-assistant-service/main_pid
+UNREADABLE,/run/resourced/appinfo/org.tizen.multi-assistant-service/appid
+UNREADABLE,/run/resourced/appinfo/ise-default-dali/pkgname
+UNREADABLE,/run/resourced/appinfo/ise-default-dali/starttime
+UNREADABLE,/run/resourced/appinfo/ise-default-dali/type
+UNREADABLE,/run/resourced/appinfo/ise-default-dali/state
+UNREADABLE,/run/resourced/appinfo/ise-default-dali/categories
+UNREADABLE,/run/resourced/appinfo/ise-default-dali/lru_state
+UNREADABLE,/run/resourced/appinfo/ise-default-dali/flags
+UNREADABLE,/run/resourced/appinfo/ise-default-dali/runtime_exclude
+UNREADABLE,/run/resourced/appinfo/ise-default-dali/main_pid
+UNREADABLE,/run/resourced/appinfo/ise-default-dali/appid
+UNREADABLE,/run/resourced/main_pid
+UNREADABLE,/run/key-manager/key-manager.pid
+UNREADABLE,/run/lock/security-manager.lock
+UNREADABLE,/run/buxton2/log/log_479.log
+UNREADABLE,/run/buxton2/memory.db-shm
+UNREADABLE,/run/buxton2/memory.db-wal
+UNREADABLE,/run/buxton2/memory.db
+UNREADABLE,/run/buxton2/user_memory.db-shm
+UNREADABLE,/run/buxton2/user_memory.db-wal
+UNREADABLE,/run/buxton2/user_memory.db
+UNREADABLE,/run/mount/utab.lock
+UNREADABLE,"/run/udFIND_ERROR	find: '/run/aul/log/launchpad': Permission denied
+FIND_ERROR	find: '/run/aul/log/widget/5001': Permission denied
+FIND_ERROR	find: '/run/aul/apps/956': Permission denied
+FIND_ERROR	find: '/run/aul/apps/1018': Permission denied
+FIND_ERROR	find: '/run/aul/apps/950': Permission denied
+FIND_ERROR	find: '/run/aul/apps/938': Permission denied
+FIND_ERROR	find: '/run/aul/apps/812': Permission denied
+ev/tags/systemd/b179:3"
+UNREADABLE,/run/aul/log/amd/amd_widget.log
+UNREADABLE,/run/aul/log/amd/amd_watchdog.log
+UNREADABLE,/run/aul/log/amd/amd.log
+UNREADABLE,/run/aul/log/amd/amd_boot_sequencer.log
+UNREADABLE,/run/aul/dbspace/tizen-action/refs.db-journal
+UNREADABLE,/run/aul/dbspace/tizen-action/refs.db
+UNREADABLE,/run/aul/dbspace/tizen-action/owner.lock
+UNREADABLE,/run/systemd/journal/streams/8:15216
+UNREADABLE,/run/systemd/journal/streams/8:15144
+UNREADABLE,/run/systemd/journal/streams/8:15427
+UNREADABLE,/run/systemd/journal/streams/8:15413
+UNREADABLE,"/run/systemd/generator.late/orgFIND_ERROR	find: '/tmp/602_stack': Permission denied
+FIND_ERROR	find: '/tmp/602_wchan': Permission denied
+FIND_ERROR	find: '/tmp/602_status': Permission denied
+FIND_ERROR	find: '/tmp/boot-animation-log.txt': Permission denied
+FIND_ERROR	find: '/tmp/at-spi-bus-launcher.log': Permission denied
+FIND_ERROR	find: '/tmp/dump_gps.log': Permission denied
+FIND_ERROR	find: '/tmp/.muse_core.lock': Permission denied
+FIND_ERROR	find: '/tmp/.focus_server_ready': Permission denied
+FIND_ERROR	find: '/tmp/.sound_server_ready': Permission denied
+FIND_ERROR	find: '/tmp/.pipewire_ready': Permission denied
+FIND_ERROR	find: '/tmp/sm-cleanup-tmp-flag': Permission denied
+FIND_ERROR	find: '/tmp/.Test-unix': Permission denied
+FIND_ERROR	find: '/tmp/.font-unix': Permission denied
+FIND_ERROR	find: '/tmp/.XIM-unix': Permission denied
+FIND_ERROR	find: '/tmp/.ICE-unix': Permission denied
+FIND_ERROR	find: '/tmp/.X11-unix': Permission denied
+.tizen.system.crash.livedump.busname"
+UNREADABLE,/run/systemd/inaccessible/reg
+UNREADABLE,"/hal/share/FIND_ERROR	find: '/tmp/.security-manager.db.ok': Permission denied
+pulseaudio/alsa-mixer/profile-sets/native-instruments-traktor-audio6.conf"
+UNREADABLE,/usr/bin/hciattach
+UNREADABLE,"/usr/binFIND_ERROR	find: '/usr/bin/pkg_cleardata': Permission denied
+FIND_ERROR	find: '/usr/bin/wgt-backend': Permission denied
+FIND_ERROR	find: '/usr/bin/install_preload_pkg': Permission denied
+FIND_ERROR	find: '/usr/bin/pkg_getsize': Permission denied
+FIND_ERROR	find: '/usr/bin/pkg-db-recovery': Permission denied
+FIND_ERROR	find: '/usr/bin/pkgmgr-server': Permission denied
+FIND_ERROR	find: '/usr/bin/amd': Permission denied
+FIND_ERROR	find: '/usr/bin/pkg_recovery': Permission denied
+FIND_ERROR	find: '/usr/bin/unified-backend': Permission denied
+/lbs-server"
+UNREADABLE,/usr/bin/net-config
+UNREADABLE,/usr/bin/connmand
+UNREADABLE,/usr/bin/stc-iptables
+UNREADABLE,/usr/bin/privilege-db-update
+UNREADABLE,/usr/bin/resourced
+UNREADABLE,/usr/bin/hciconfig
+UNREADABLE,/usr/bin/buxton2ctl
+UNREADABLE,/usr/bin/resourced-watchdog-handler.sh
+UNREADABLE,/usr/bin/bugreport-service
+UNREADABLE,/usr/bin/nan-manager
+UNREADABLE,"/usrFIND_ERROR	find: '/usr/bin/dotnet-hydra-loader': Permission denied
+FIND_ERROR	find: '/usr/bin/dump_systemstate': Permission denied
+FIND_ERROR	find: '/usr/bin/app2sd-mount-helper': Permission denied
+FIND_ERROR	find: '/usr/bin/dotnet-uts-loader': Permission denied
+FIND_ERROR	find: '/usr/bin/pkg_initdb': Permission denied
+FIND_ERROR	find: '/usr/bin/pkg_upgrade': Permission denied
+FIND_ERROR	find: '/usr/bin/tpk-backend': Permission denied
+FIND_ERROR	find: '/usr/bin/pkginfo-server': Permission denied
+FIND_ERROR	find: '/usr/bin/launchpad-loader': Permission denied
+/bin/sha1sum"
+UNREADABLE,/usr/bin/hcitool
+UNREADABLE,/usr/bin/_updown
+UNREADABLE,/usr/bin/connmanctl
+UNREADABLE,/usr/bin/resourced-watchdog-handler
+UNREADABLE,/usr/bin/factory-reset
+UNREADABLE,/usr/bin/inm-manager
+UNREADABLE,/usr/bin/rw-update-ani
+UNREADABLE,/usr/bin/factoryreset-verify.sh
+UNREADABLE,/usr/bin/rstsmack
+UNREADABLE,/usr/bin/preference_tool
+UNREADABLE,/usr/bin/charon
+UNREADABLE,"/usr/bin/sqlitFIND_ERROR	find: '/usr/bin/pkgdir-tool': Permission denied
+FIND_ERROR	find: '/usr/bin/dotnet-inhouse': Permission denied
+FIND_ERROR	find: '/usr/bin/pkg-db-creator': Permission denied
+FIND_ERROR	find: '/usr/bin/app2sd-server': Permission denied
+FIND_ERROR	find: '/usr/bin/dotnet-loader': Permission denied
+FIND_ERROR	find: '/usr/bin/launchpad-process-pool': Permission denied
+e3"
+UNREADABLE,/usr/bin/privacy-whitelist-cmd
+UNREADABLE,/usr/bin/run-factory-reset.sh
+UNREADABLE,/usr/bin/enlightenment_info
+UNREADABLE,/usr/bin/asp-manager
+UNREADABLE,/usr/bin/xfrmi
+UNREADABLE,/usr/bin/hal/tdm-monitor
+UNREADABLE,/usr/bin/btattach
+UNREADABLE,/usr/bin/wifi-tethering-manager
+UNREADABLE,/usr/bin/enlightenment
+UNREADABLE,/usr/bin/crash-manager
+UNREADABLE,/usr/bin/build-backup-data.sh
+UNREADABLE,/usr/bin/vconftool
+UNREADABLE,/usr/sbin/glibc_post_upgrade
+UNREADABLE,/usr/sbin/swanctl
+UNREADABLE,/usr/sbin/tzdata-update
+UNREADABLE,/usr/sbin/cyad
+UNREADABLE,"/uFIND_ERROR	find: '/usr/sbin/sdbd-user': Permission denied
+FIND_ERROR	find: '/usr/sbin/ldconfig': Permission denied
+FIND_ERROR	find: '/usr/share/packages': Permission denied
+sr/sbin/ip"
+UNREADABLE,/usr/sbin/cynara-db-migration
+UNREADABLE,/usr/sbin/tizen-build-locale-archive
+UNREADABLE,/usr/sbin/cynara-db-chsgen
+UNREADABLE,/usr/system/RestoreDir/checksum.md5
+UNREADABLE,/usr/system/RestoreDir/smack_label.txt
+UNREADABLE,/usr/system/RestoreDir/opt.zip
+UNREADABLE,/usr/share/security-config/update_privacy_mount_list.sh
+UNREADABLE,/usr/share/ua_db.sql
+UNREADABLE,/usr/share/stc/.stc-manager-datausage.db
+UNREADABLE,/usr/share/network/ua/lib/sensor/wifi-plugin.so
+UNREADABLE,/usr/share/privilege-manager/policy_db_updater.sh
+UNREADABLE,"/usr/share/aulFIND_ERROR	find: '/usr/share/privilege-manager/.policy.db.bkup': Permission denied
+/miregex/contact_shortcut.uri"
+UNREADABLE,/usr/share/upgrade/online-update-success.sh
+UNREADABLE,/usr/share/upgrade/run-with-timeout.sh
+UNREADABLE,/usr/share/upgrade/online-update-verify.sh
+UNREADABLE,/usr/share/upgrade/record-version.sh
+UNREADABLE,/usr/share/upgrade/update-verify.sh
+UNREADABLE,/usr/share/upgrade/offline-update-finalize.sh
+UNREADABLE,/usr/share/upgrade/rw-update-macro.inc
+UNREADABLE,/usr/share/upgrade/vd_scripts/additional_scripts/chromium-efl.sh
+UNREADABLE,/usr/share/upgrade/vd_scripts/additional_scripts/stt.sh
+UNREADABLE,/usr/share/upgrade/vd_scripts/additional_scripts/account-manager.sh
+UNREADABLE,/usr/share/upgrade/vd_scripts/additional_scripts/multi-assistant.sh
+UNREADABLE,/usr/share/upgrade/update-checkpoint-create.sh
+UNREADABLE,/usr/share/upgrade/online-update.sh
+UNREADABLE,/usr/share/upgrade/offline-update-post.sh
+UNREADABLE,/usr/share/upgrade/update.sh
+UNREADABLE,/usr/share/upgrade/update-init.sh
+UNREADABLE,/usr/share/upgrade/install-sdb-rule.sh
+UNREADABLE,/usr/share/upgrade/99-sdb-switch.rules
+UNREADABLE,/usr/share/upgrade/scripts/500.media_db_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/700.pkgmgr.patch.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.bluetooth-frwk_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/505.notification_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.stc-manager_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.tts.sh
+UNREADABLE,/usr/share/upgrade/scripts/701.isu.sh
+UNREADABLE,/usr/share/upgrade/scripts/501.component_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.push_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/505.widget_service_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.efl-misc.sh
+UNREADABLE,/usr/share/upgrade/scripts/501.appsvc_db_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.hal-api-common.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.tizenfx_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/202.privilege_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/502.syspopup_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.download-provider_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.account-manager.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.ua-manager_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/201.security_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/990.buxton2_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/715.dotnet_regen_app_ni.patch.sh
+UNREADABLE,/usr/share/upgrade/scripts/500.ca-certificates_upgrade.sh
+UNREADABLE,/usr/share/upgrade/scripts/501.tizen_action_db_upgrade.sh
+UNREADABLE,/usr/share/platform-extension/711.security-manager-migration-from-product-partition.sh
+UNREADABLE,"/usr/share/res/images/common_proFIND_ERROR	find: '/usr/apps/org.tizen.bt-syspopup/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.bt-syspopup/lib': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.bt-syspopup/res': Permission denied
+FIND_ERROR	find: '/usr/apps/ise-engine-default/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.default-light-theme/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.default-light-theme/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.system-syspopup/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.aurum-bootstrap/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/ise-engine-anthy/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.cssetting-voicecontrol/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.action-framework.default-actions/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.askuser-privacy-popup/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.askuser-privacy-popup/lib': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.askuser-privacy-popup/res': Permission denied
+FIND_ERROR	find: '/usr/apps/hangul/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.net-popup/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.share-panel_common/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.share-panel_common/lib': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.share-panel_common/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.VolumeGadget/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.cssetting-wifi/res': Permission denied
+FIND_ERROR	find: '/usr/apps/ise-engine-glm/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.inputdelegator/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.inputdelegator/res': Permission denied
+FIND_ERROR	find: '/usr/apps/ise-engine-sunpinyin/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.cssetting-tts/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.systemui/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.systemui/lib': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.systemui/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.homescreen/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.homescreen/lib': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.homescreen/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.SystemPopupGadget/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.cssetting-accessibility/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.cssetting-account/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.cssetting-bluetooth/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.autofill-setting/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.autofill-setting/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.stt-engine-default/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.stt-engine-default/lib': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.vc-engine-default/bin': Permission denied
+gress_001.png"
+UNREADABLE,"/usr/lib/libgum.so.0FIND_ERROR	find: '/usr/apps/org.tizen.vc-engine-default/lib': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.cssetting-stt/res': Permission denied
+FIND_ERROR	find: '/usr/apps/wakeup-engine-default/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.inputmethod-setting/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.system-signal-sender/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.action-framework.platform-actions/lib': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.action-framework.platform-actions/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.cssetting-wifi-direct/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.screen-reader/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.screen-reader/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.autofilld/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/ise-default-dali/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/ise-default-dali/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.app-selector/res': Permission denied
+FIND_ERROR	find: '/usr/apps/ise-engine-thai/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.powerkey-syspopup/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.powerkey-syspopup/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.chromium-efl/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.tts-engine-default/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.tts-engine-default/lib': Permission denied
+FIND_ERROR	find: '/usr/apps/unikey/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/table/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.default-dark-theme/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.default-dark-theme/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.NUIGadgetViewer/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.NUIGadgetViewer/res': Permission denied
+FIND_ERROR	find: '/usr/apps/org.tizen.multi-assistant-service/bin': Permission denied
+FIND_ERROR	find: '/usr/apps/mmi-manager/bin': Permission denied
+.0.0"
+UNREADABLE,/usr/lib/libcharon.so.0.0.0
+UNREADABLE,/usr/lib/libstrongswan.so.0.0.0
+UNREADABLE,/usr/lib/libvici.so.0.0.0
+UNREADABLE,/usr/lib/dbus/dbus-daemon-launch-helper
+UNREADABLE,"/usr/lib/actd/modules.coFIND_ERROR	find: '/opt/share/loaders': Permission denied
+FIND_ERROR	find: '/opt/share/packages': Permission denied
+FIND_ERROR	find: '/opt/share/wae': Permission denied
+FIND_ERROR	find: '/opt/data/ckm': Permission denied
+FIND_ERROR	find: '/opt/data/tanchor': Permission denied
+FIND_ERROR	find: '/opt/data/media-config/.tizen-volume': Permission denied
+FIND_ERROR	find: '/opt/data/network/netconfig.log': Permission denied
+FIND_ERROR	find: '/opt/data/network/connman.log': Permission denied
+FIND_ERROR	find: '/opt/data/download-provider/database': Permission denied
+FIND_ERROR	find: '/opt/data/heart': Permission denied
+nf.d/unit_control_eh.conf.d/70-activationd-plugin.conf"
+UNREADABLE,/opt/share/askuser_disable
+UNREADABLE,/opt/share/security-config/dummy_file
+UNREADABLE,/opt/data/network/ua/share/create-ua-db.sh
+UNREADABLE,/opt/var/spool/mail/multimedia_fw
+UNREADABLE,/opt/var/spool/mail/graphic_fw
+UNREADABLE,/opt/var/spool/mail/crash_worker
+UNREADABLE,/opt/var/spool/mail/web_fw
+UNREADABLE,/opt/var/spool/mail/buxton
+UNREADABLE,/opt/var/spool/mail/telephony
+UNREADABLE,/opt/var/spool/mail/ai-agent
+UNREADABLE,/opt/var/spool/mail/location
+UNREADABLE,/opt/var/spool/mail/ui_fw
+UNREADABLE,/opt/var/spool/mail/network_fw
+UNREADABLE,/opt/var/spool/mail/system_fw
+UNREADABLE,/opt/var/spool/mail/broadcasting
+UNREADABLE,/opt/var/spool/mail/messaging
+UNREADABLE,/opt/var/spool/mail/service_fw
+UNREADABLE,/opt/var/spool/mail/guest
+UNREADABLE,/opt/var/spool/mail/application
+UNREADABLE,/opt/var/spool/mail/stability_monitor
+UNREADABLE,/opt/var/spool/mail/app_fw
+UNREADABLE,/opt/var/spool/mail/sdk
+UNREADABLE,/opt/var/spool/mail/scm
+UNREADABLE,/opt/var/spool/mail/dbus
+UNREADABLE,/opt/var/spool/mail/social
+UNREADABLE,/opt/var/spool/mail/sensor
+UNREADABLE,/opt/var/spool/mail/security_fw
+UNREADABLE,/opt/var/spool/mail/testing
+UNREADABLE,/opt/var/lib/net-config/network_dump.sh
+UNREADABLE,/opt/var/lib/net-config/network_log_dump.sh
+UNREADABLE,/opt/var/lib/inm-manager/settings
+UNREADABLE,/opt/var/lib/download-provider/settings
+UNREADABLE,/opt/var/cache/ldconfig/aux-cache
+UNREADABLE,/opt/dbspace/user/9999/.pkgmgr_parser.db-journal
+UNREADABLE,/opt/dbspace/user/9999/.pkgmgr_parser.db
+UNREADABLE,/opt/dbspace/user/9999/.appsvc.db
+UNREADABLE,/opt/dbspace/user/9999/.component.db
+UNREADABLE,/opt/dbspace/user/9999/.component.db-journal
+UNREADABLE,/opt/dbspace/user/9999/.appsvc.db-journal
+UNREADABLE,/opt/usr/home/guest/.applications/dbspace/.widget.db-journal
+UNREADABLE,/opt/usr/home/guest/.applications/dbspace/.widget.db
+UNREADABLE,/opt/usr/home/guest/.applications/dbspace/.media_controller.db
+UNREADABLE,/opt/usr/home/guest/.applications/dbspace/.media.db
+UNREADABLE,/opt/usr/home/owner/data/heart/.cpu.dat
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/796d051bf2a25c34.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/ea0133f01fed8393.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/245a9f011a998d34.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/70ba0e5a995978b9.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/f4be58c2b8b45506.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/fe512b37dae53264.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/a7b66d715bbab779.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/15778c9c6ed62e9b.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/f1a0d4ef6b5edf9d.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/c87ea111367ae60c.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/6a14c80100556530.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/23e28e06f11f238f.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/adf7f83a154c9aa5.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/71ce3ae06cd21839.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/993b3bb806d4ebae.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/a9f8b2f7dc235138.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/a9ef2c4b6551ad0f.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/eadcb4b324cb2531.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/1334ee7d7d6a40ee.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/bcd7f0699b06ceb2.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/b313b1862acb48a1.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/6cf8634ea292a4d4.bin
+UNREADABLE,/opt/usr/home/owner/.cache/libds/gles/2a2e2098d3bcff57.bin
+UNREADABLE,"/opFIND_ERROR	find: '/opt/var/cynara': Permission denied
+FIND_ERROR	find: '/opt/var/lib/stc/info.config': Permission denied
+FIND_ERROR	find: '/opt/var/lib/stc/iptables.config': Permission denied
+FIND_ERROR	find: '/opt/var/lib/private': Permission denied
+FIND_ERROR	find: '/opt/var/lib/buxton2': Permission denied
+FIND_ERROR	find: '/opt/var/lib/empty/.cache': Permission denied
+FIND_ERROR	find: '/opt/var/lib/enlightenment': Permission denied
+FIND_ERROR	find: '/opt/var/lib/systemd': Permission denied
+FIND_ERROR	find: '/opt/var/lib/wifi': Permission denied
+FIND_ERROR	find: '/opt/var/lib/dbus': Permission denied
+FIND_ERROR	find: '/opt/var/lib/connman/settings': Permission denied
+FIND_ERROR	find: '/opt/var/lib/connman/ethernet_d83add268dc8_cable': Permission denied
+FIND_ERROR	find: '/opt/var/lib/connman/ethernet_88a29e33bcce_cable': Permission denied
+FIND_ERROR	find: '/opt/var/lib/connman/ethernet_fe9216810825_cable': Permission denied
+FIND_ERROR	find: '/opt/var/lib/xkb/cache_version.txt': Permission denied
+FIND_ERROR	find: '/opt/var/lib/xkb/evdev-pc105-us--.xkb': Permission denied
+FIND_ERROR	find: '/opt/var/cache/private': Permission denied
+FIND_ERROR	find: '/opt/var/log/private': Permission denied
+FIND_ERROR	find: '/opt/var/log/btmp': Permission denied
+FIND_ERROR	find: '/opt/var/log/dlog/radio': Permission denied
+FIND_ERROR	find: '/opt/var/log/dlog/main': Permission denied
+FIND_ERROR	find: '/opt/var/log/dlog/kernel': Permission denied
+FIND_ERROR	find: '/opt/var/log/dlog/system': Permission denied
+FIND_ERROR	find: '/opt/var/log/journal/0180da8a4f0c4efbb4c992804aca4e09': Permission denied
+FIND_ERROR	find: '/opt/var/log/appfw/alarmmgr_log/alarmmgr.log': Permission denied
+FIND_ERROR	find: '/opt/var/log/wtmp': Permission denied
+FIND_ERROR	find: '/opt/var/log/lastlog': Permission denied
+FIND_ERROR	find: '/opt/var/log/platform-extension-migration.log': Permission denied
+FIND_ERROR	find: '/opt/var/log/mused/muse-server': Permission denied
+FIND_ERROR	find: '/opt/var/.updated': Permission denied
+FIND_ERROR	find: '/opt/platform-extension': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.component.db.bak': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.context-job-scheduler.db-shm': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.security-manager.db-journal': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.cion.db-journal': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.alarmmgr.db': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.policy.db': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.tizen_theme.db.bak': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.notification.db': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.policy.db.bak': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.security-manager.db': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.account.db-journal': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.security-manager.db.bak': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.appsvc.db.bak': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.ua-manager-data.db': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.account.db': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.privacy.db-failed': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.push.db-journal': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.resourced-system-heart-default.db-journal': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.context-sensor-recorder.db-wal': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.resourced-system-heart-default.db': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.policy.db-journal': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.privacy.db.bak': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.resourced-owner-heart-default.db-journal': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.alarmmgr.db-journal': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.resourced-system-heart-leveldb': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.context-sensor-recorder.db-shm': Permission denied
+FIND_ERROR	find: '/opt/dbspace/.policy.db-failed': Permission denied
+t/usr/home/owner/.cache/mesa_shader_cache_db/part23/mesa_cache.db"
+UNREADABLE,/opt/etc/named/etc/named.conf
+UNREADABLE,/opt/etc/named/etc/namedb/pz/127.0.0
+UNREADABLE,/opt/etc/named/etc/namedb/root.hints
+UNREADABLE,/opt/etc/skel/.applications/dbspace/.widget.db
+UNREADABLE,/opt/etc/skel/.applications/dbspace/.widget.db-journal
+UNREADABLE,/opt/etc/dump.d/module.d/network_dump.sh
+UNREADABLE,/opt/etc/dump.d/module.d/inm_network_dump.sh
+UNREADABLE,/opt/etc/dump.d/module.d/dump-frlog.sh
+UNREADABLE,/opt/etc/dump.d/module.d/buxton_dump.sh
+UNREADABLE,/opt/etc/dump.d/module.d/dump_heart_data.sh
+UNREADABLE,/opt/etc/shadow

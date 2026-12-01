@@ -1,0 +1,67 @@
+{
+  "binutils": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/binutils-2.43-1.8.aarch64.rpm",
+    "sha256": "c6220fff077fae69296c0083af50f093a4ce289ec7b15d5c088525db297966e6",
+    "vcs": "platform/upstream/binutils#518d2e0089ccf79dd8de973276207d3aa638df11"
+  },
+  "binutils-libs": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/binutils-libs-2.43-1.8.aarch64.rpm",
+    "sha256": "09e8c08858dc451af8b419d5079ae1b3ae75703f2e79230bf571c0d0a6de19c2",
+    "vcs": "platform/upstream/binutils#518d2e0089ccf79dd8de973276207d3aa638df11"
+  },
+  "clang": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/clang-22.1.8-1.7.aarch64.rpm",
+    "sha256": "c6dc5c3f21a9fc73b005ef69ad2b0f85dd1417c7a2a3a7b93d43888690941388",
+    "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c"
+  },
+  "glibc": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/glibc-2.40-1.8.aarch64.rpm",
+    "sha256": "f21f4533d0087d263ee0b0aa245173005c814c94f7aa200d219588e303d04477",
+    "vcs": "platform/upstream/glibc#d319f41bce39dbfc2e2c874c55216344dd337b2d"
+  },
+  "libgcc": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/libgcc-14.2.0-1.7.aarch64.rpm",
+    "sha256": "8ed48aed1ea9d9e2cb044e10df1fb5bd6cfab78b799867eeef63ddada828125a",
+    "vcs": "platform/upstream/gcc#49c5060508ce8a6ed6beca375233688a6bdd9140"
+  },
+  "libllvm": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/libllvm-22.1.8-1.7.aarch64.rpm",
+    "sha256": "5148d04b49d315d100267c8d89618c2d80f387f23ae7976cee9b0a40bc62246f",
+    "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c"
+  },
+  "libstdc++": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/libstdc++-14.2.0-1.7.aarch64.rpm",
+    "sha256": "a69d9a1d9e2e7b3da5996e82e74fb5d296895e8547b64dd2b373dc3161f17364",
+    "vcs": "platform/upstream/gcc#49c5060508ce8a6ed6beca375233688a6bdd9140"
+  },
+  "libxml2": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/libxml2-2.15.1-1.7.aarch64.rpm",
+    "sha256": "f7cefb3d4ea8ca7eb3084e0e16090c2e6a99837b310e482ad3c84b8dc4ef6b6d",
+    "vcs": "platform/upstream/libxml2#3b75470643e5886ad743b77735f3f8cb58bfb3f6"
+  },
+  "libzstd1": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/libzstd1-1.5.7-1.6.aarch64.rpm",
+    "sha256": "99b421c4a468b4fb73c010d74c8e4cab350841084e3b631239ae3d4b34ce3aaf",
+    "vcs": "platform/upstream/zstd#bc7aa2a273237291f2f18d7122e5c8b1ac221548"
+  },
+  "llvm": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/llvm-22.1.8-1.7.aarch64.rpm",
+    "sha256": "3eb2203372044f1c0ce89b803afdfa770d028920f4995856bbf4044d312b5257",
+    "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c"
+  },
+  "rpm": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/rpm-4.14.1.1-1.8.aarch64.rpm",
+    "sha256": "5dd4d0c4c4d50cd17589990b9dec09825d249252dd00f122249e34b1f39aaa3d",
+    "vcs": "platform/upstream/rpm#02f6549b22131fb239314c19d084317409cd5cb4"
+  },
+  "rpm-build": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/rpm-build-4.14.1.1-1.8.aarch64.rpm",
+    "sha256": "5a2c23648d19d30e35a06e6bf612d5fd47a507c8d10369fd329608457e0932ea",
+    "vcs": "platform/upstream/rpm#02f6549b22131fb239314c19d084317409cd5cb4"
+  },
+  "zlib": {
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/aarch64/zlib-1.3.1-1.8.aarch64.rpm",
+    "sha256": "73bef335c7c515a3affefdd0a1b6bddc52aecb29fee84b160f6f6506a1d19216",
+    "vcs": "platform/upstream/zlib#219215ee07b73248974208b8c4c3f79a7af20ac6"
+  }
+}

@@ -1,0 +1,92 @@
+
+=== /etc/tizen-release ===
+Tizen11.0/Unified 11.0.0 (arm)
+VERSION = 11.0.0
+CODENAME = TELEVEN
+BUILD_ID=tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l
+
+=== /etc/info.ini ===
+[Version]
+Model=Tizen11.0/Unified;
+Build=tizen-unified-toolchain_20261130.074219;
+Release=20261130.074219;
+[Build]
+Type=eng;
+Date=20261130.074219;
+Time=14:47:39;
+Variant=NONE;
+ID=tizen-unified-toolchain;
+
+=== /etc/os-release ===
+NAME=Tizen
+VERSION="11.0.0 (Tizen11.0/Unified)"
+ID=tizen
+VERSION_ID=11.0.0
+PRETTY_NAME="Tizen 11.0.0 (Tizen11.0/Unified)"
+ANSI_COLOR="0;36"
+CPE_NAME="cpe:/o:tizen:tizen:11.0.0"
+BUILD_ID=tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l
+
+=== /etc/image-info ===
+unavailable
+
+=== /etc/tizen-build-id ===
+unavailable
+
+=== /etc/fstab ===
+unavailable
+
+=== /proc/cmdline ===
+cgroup_enable=memory vc_mem.mem_base=0x3ec00000 vc_mem.mem_size=0x40000000 swiotlb=8192 8250.nr_uarts=1 dma.dmachans=0x7f35 bcm2709.serial=0xed6687d3 snd_bcm2835.enable_compat_alsa=0 snd_bcm2835.enable_hdmi=1 bcm2709.uart_clock=48000000 dwc_otg.lpm_enable=0  bootmode=normal partition_ab=a console=ttyS0,115200n8 earlycon=uart8250,mmio32,0xfe215040 loglevel=4 
+
+=== /proc/self/mountinfo ===
+21 25 0:6 / /dev rw,nosuid shared:5 - devtmpfs devtmpfs rw,size=3886564k,nr_inodes=78578,mode=755
+22 25 0:20 / /sys rw,nosuid,nodev,noexec,relatime shared:9 - sysfs sysfs rw
+23 25 0:21 / /proc rw,nosuid,nodev,noexec,relatime shared:8 - proc proc rw
+24 25 179:6 / /usr/lib/modules ro,relatime shared:4 - ext4 /dev/mmcblk0p6 ro
+25 1 179:2 / / ro,relatime shared:1 - ext4 /dev/mmcblk0p2 ro
+26 25 179:3 / /opt rw,relatime shared:2 - ext4 /dev/mmcblk0p3 rw
+27 25 179:10 / /hal ro,relatime shared:3 - ext4 /dev/mmcblk0p10 ro
+28 22 0:17 / /sys/fs/smackfs rw,nosuid,nodev,noexec,relatime shared:10 - smackfs smackfs rw
+29 21 0:22 / /dev/shm rw,nosuid,nodev,noexec shared:6 - tmpfs tmpfs rw
+30 21 0:23 / /dev/pts rw,nosuid,noexec,relatime shared:7 - devpts devpts rw,gid=5,mode=620,ptmxmode=000
+31 25 0:24 / /run rw,nosuid,nodev,noexec shared:15 - tmpfs tmpfs rw,mode=755
+32 22 0:25 / /sys/fs/cgroup ro,nosuid,nodev,noexec shared:11 - tmpfs tmpfs ro,mode=755
+33 32 0:26 / /sys/fs/cgroup/systemd rw,nosuid,nodev,noexec,relatime shared:12 - cgroup cgroup rw,xattr,release_agent=/usr/lib/systemd/systemd-cgroups-agent,name=systemd
+34 22 0:27 / /sys/fs/kdbus rw,nosuid,nodev,noexec,relatime shared:13 - kdbusfs kdbusfs rw
+35 22 0:28 / /sys/fs/bpf rw,nosuid,nodev,noexec,relatime shared:14 - bpf bpf rw,mode=700
+36 32 0:29 / /sys/fs/cgroup/cpuset rw,nosuid,nodev,noexec,relatime shared:16 - cgroup cgroup rw,cpuset
+37 32 0:30 / /sys/fs/cgroup/blkio rw,nosuid,nodev,noexec,relatime shared:17 - cgroup cgroup rw,blkio
+38 32 0:31 / /sys/fs/cgroup/freezer rw,nosuid,nodev,noexec,relatime shared:18 - cgroup cgroup rw,freezer
+39 32 0:32 / /sys/fs/cgroup/memory rw,nosuid,nodev,noexec,relatime shared:19 - cgroup cgroup rw,memory
+40 32 0:33 / /sys/fs/cgroup/cpu,cpuacct rw,nosuid,nodev,noexec,relatime shared:20 - cgroup cgroup rw,cpu,cpuacct
+41 32 0:34 / /sys/fs/cgroup/net_cls rw,nosuid,nodev,noexec,relatime shared:21 - cgroup cgroup rw,net_cls,release_agent=/usr/bin/net-cls-release
+42 32 0:35 / /sys/fs/cgroup/devices rw,nosuid,nodev,noexec,relatime shared:22 - cgroup cgroup rw,devices
+43 23 0:36 / /proc/sys/fs/binfmt_misc rw,relatime shared:23 - autofs systemd-1 rw,fd=25,pgrp=1,timeout=0,minproto=5,maxproto=5,direct
+44 21 0:16 / /dev/mqueue rw,nosuid,nodev,noexec,relatime shared:24 - mqueue mqueue rw
+45 22 0:18 / /sys/kernel/config rw,nosuid,nodev,noexec,relatime shared:25 - configfs configfs rw
+46 22 0:7 / /sys/kernel/debug rw,nosuid,nodev,noexec,relatime shared:26 - debugfs debugfs rw
+47 25 0:37 / /tmp rw,nosuid,nodev,noexec shared:27 - tmpfs tmpfs rw
+48 25 179:9 / /mnt/inform rw,relatime shared:28 - ext4 /dev/mmcblk0p9 rw
+49 46 0:12 / /sys/kernel/debug/tracing rw,nosuid,nodev,noexec,relatime shared:29 - tracefs tracefs rw
+50 26 179:5 / /opt/usr rw,relatime shared:30 - f2fs /dev/mmcblk0p5 rw,lazytime,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,alloc_mode=default,checkpoint_merge,fsync_mode=posix,memory=normal,errors=continue
+114 22 0:38 / /sys/fs/fuse/connections rw,nosuid,nodev,noexec,relatime shared:63 - fusectl fusectl rw
+117 50 7:0 / /opt/usr/home/owner/subsession/__templ_acct_fix__ rw,relatime shared:65 - ext4 /dev/loop0 rw
+120 50 7:1 / /opt/usr/home/owner/subsession/__templ_prof_fix__ rw,relatime shared:67 - ext4 /dev/loop1 rw
+123 32 0:39 / /sys/fs/cgroup/watchdog rw,nosuid,nodev,noexec,relatime shared:69 - cgroup cgroup rw,release_agent=/usr/bin/resourced-watchdog-handler.sh,name=watchdog
+195 26 0:40 / /opt/media rw,relatime shared:71 - tmpfs tmpfs rw
+497 50 179:5 /home/owner/media /opt/usr/home/owner/media rw,relatime shared:30 - f2fs /dev/mmcblk0p5 rw,lazytime,background_gc=on,nogc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,mode=adaptive,active_logs=6,alloc_mode=default,checkpoint_merge,fsync_mode=posix,memory=normal,errors=continue
+829 21 0:47 / /dev/usb-funcs/sdb/default rw,relatime shared:74 - functionfs sdb.default rw
+850 21 0:48 / /dev/usb-funcs/mtp/default rw,relatime shared:76 - functionfs mtp.default rw
+
+=== uname ===
+Linux localhost 6.12.80-arm-rpi4-v7l #1 SMP Mon Nov 30 09:42:29 UTC 2026 armv7l Toybox
+
+=== /proc/version ===
+Linux version 6.12.80-arm-rpi4-v7l (abuild@ip-192-168-56-223) (clang version 22.1.8, LLD 22.1.8) #1 SMP Mon Nov 30 09:42:29 UTC 2026
+
+=== identity ===
+uid=5001(owner) gid=100(users) groups=100(users),29(audio),44(video),201(display),1901(log),6525(usb_device),10001(priv_externalstorage),10002(priv_externalstorage_appdata),10013(priv_tee_client),10014(priv_peripheralio),10212(priv_platform),10501(priv_camera),10502(priv_mediastorage),10503(priv_recorder),10704(priv_internet),10705(priv_network_get),10711(priv_tethering_admin),10901(priv_email),10903(priv_message_read),11103(priv_mapservice),11201(priv_appdebugging) context=User::Shell
+
+=== rpm ===
+RPM version 4.14.1

@@ -1,0 +1,14 @@
+/usr/lib/debug
+/usr/lib/debug/usr
+/usr/lib/debug/usr/bin
+/usr/lib/debug/usr/bin/dbus-cleanup-sockets.debug
+/usr/lib/debug/usr/bin/dbus-daemon.debug
+/usr/lib/debug/usr/bin/dbus-monitor.debug
+/usr/lib/debug/usr/bin/dbus-run-session.debug
+/usr/lib/debug/usr/bin/dbus-send.debug
+/usr/lib/debug/usr/bin/dbus-test-tool.debug
+/usr/lib/debug/usr/bin/dbus-update-activation-environment.debug
+/usr/lib/debug/usr/bin/dbus-uuidgen.debug
+/usr/lib/debug/usr/lib
+/usr/lib/debug/usr/lib/dbus
+/usr/lib/debug/usr/lib/dbus/dbus-daemon-launch-helper.debug

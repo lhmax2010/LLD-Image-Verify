@@ -1,0 +1,1 @@
+{"number": 362074, "project": "platform/upstream/llvm", "status": "MERGED", "branch": "tizen_base", "subject": "llvm: default to LLD in Clang toolchain projects", "patchset": 2, "revision": "f346dd75e87de324dc2abe61454ca1c49969d12d", "ref": "refs/changes/74/362074/2", "parents": ["7b05a13744d1cf81a5e9cff22a27eb037bf1b6a8"]}

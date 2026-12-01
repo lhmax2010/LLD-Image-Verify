@@ -1,0 +1,32 @@
+["qemu-arm64-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/lib64", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/aarch64-tizen-linux-gnu-clang", "--version"]
+clang version 22.1.8
+Target: aarch64-tizen-linux-gnu
+Thread model: posix
+InstalledDir: /tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin
+Configuration file: /tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/clang.cfg
+exit=0
+["qemu-arm64-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/lib64", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/aarch64-tizen-linux-gnu-clang", "-c", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.c", "-o", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o"]
+exit=0
+["qemu-arm64-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/lib64", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/aarch64-tizen-linux-gnu-clang", "-###", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o", "-o", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a"]
+clang version 22.1.8
+Target: aarch64-tizen-linux-gnu
+Thread model: posix
+InstalledDir: /tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin
+Configuration file: /tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/clang.cfg
+ "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/ld" "-EL" "-z" "relro" "--hash-style=gnu" "--eh-frame-hdr" "-m" "aarch64linux" "-pie" "-dynamic-linker" "/lib/ld-linux-aarch64.so.1" "-o" "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib64" "-L/usr/lib64" "-L/lib" "-L/usr/lib" "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+exit=0
+["qemu-arm64-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/lib64", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/aarch64-tizen-linux-gnu-clang", "--no-default-config", "-###", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o", "-o", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a"]
+clang version 22.1.8
+Target: aarch64-tizen-linux-gnu
+Thread model: posix
+InstalledDir: /tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin
+ "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/ld" "-EL" "-z" "relro" "--hash-style=gnu" "--eh-frame-hdr" "-m" "aarch64linux" "-pie" "-dynamic-linker" "/lib/ld-linux-aarch64.so.1" "-o" "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib64" "-L/usr/lib64" "-L/lib" "-L/usr/lib" "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+exit=0
+["qemu-arm64-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/lib64", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/aarch64-tizen-linux-gnu-clang", "-fuse-ld=lld", "-###", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o", "-o", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a"]
+clang version 22.1.8
+Target: aarch64-tizen-linux-gnu
+Thread model: posix
+InstalledDir: /tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin
+Configuration file: /tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/clang.cfg
+ "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/usr/bin/ld.lld" "-EL" "-z" "relro" "--hash-style=gnu" "--eh-frame-hdr" "-m" "aarch64linux" "-pie" "-dynamic-linker" "/lib/ld-linux-aarch64.so.1" "-o" "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib64" "-L/usr/lib64" "-L/lib" "-L/usr/lib" "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+exit=0

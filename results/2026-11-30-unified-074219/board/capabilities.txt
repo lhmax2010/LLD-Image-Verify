@@ -1,0 +1,22 @@
+python3 python bash /usr/bin/bash
+find /usr/bin/find
+sha256sum /usr/bin/sha256sum
+file od /usr/bin/od
+stat /usr/bin/stat
+readlink /usr/bin/readlink
+lsmod /usr/bin/lsmod
+zcat /usr/bin/zcat
+journalctl /usr/bin/journalctl
+systemctl /usr/bin/systemctl
+dmesg /usr/bin/dmesg
+sudo ionice /usr/bin/ionice
+nice /usr/bin/nice
+=== proc visibility ===
+ls: /proc/1/exe: Permission denied
+ls: /proc/1/maps: Permission denied
+ls: /proc/config.gz: No such file or directory
+head: /proc/1/maps: Permission denied
+=== persistent mounts ===
+179:2 / ext4
+179:3 /opt ext4
+179:10 /hal ext4

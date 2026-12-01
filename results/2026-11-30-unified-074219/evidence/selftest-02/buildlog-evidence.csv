@@ -1,0 +1,9 @@
+source_package,arch,log_url,kind,line
+goldpkg,armv7l,/tmp/tmp.KRkjH0voRU/input/snap/tizen-unified-toolchain_1/builddata/buildlogs/standard/armv7l/succeeded/goldpkg.buildlog.txt,cc_export,L2: [ 5s] + export CC=armv7l-tizen-linux-gnueabi-gcc CXX=armv7l-tizen-linux-gnueabi-g++
+goldpkg,armv7l,/tmp/tmp.KRkjH0voRU/input/snap/tizen-unified-toolchain_1/builddata/buildlogs/standard/armv7l/succeeded/goldpkg.buildlog.txt,fuse_ld,L3: [ 9s] g++ -shared -fuse-ld=gold -o libgold.so a.o
+goldpkg,armv7l,/tmp/tmp.KRkjH0voRU/input/snap/tizen-unified-toolchain_1/builddata/buildlogs/standard/armv7l/succeeded/goldpkg.buildlog.txt,toolchain_root,L1: [ 1s] keeping clang-22.1.8-1.7
+unk,armv7l,/tmp/tmp.KRkjH0voRU/input/snap/tizen-unified-toolchain_1/builddata/buildlogs/standard/armv7l/succeeded/unk.buildlog.txt,libtool_ld,L1: [ 2s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld
+badpkg,armv7l,/tmp/tmp.KRkjH0voRU/input/snapbase/tizen-base-toolchain_1/builddata/buildlogs/standard/armv7l/succeeded/badpkg.buildlog.txt,cc_export,L1: [ 3s] + export CC=armv7l-tizen-linux-gnueabi-clang
+badpkg,armv7l,/tmp/tmp.KRkjH0voRU/input/snapbase/tizen-base-toolchain_1/builddata/buildlogs/standard/armv7l/succeeded/badpkg.buildlog.txt,libtool_ld,L2: [ 4s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld
+linux-x,armv7l,/tmp/tmp.KRkjH0voRU/input/snap/tizen-unified-toolchain_1/builddata/buildlogs/standard/armv7l/succeeded/linux-x.buildlog.txt,missing,no published build log
+rust-tool,armv7l,/tmp/tmp.KRkjH0voRU/input/snap/tizen-unified-toolchain_1/builddata/buildlogs/standard/armv7l/succeeded/rust-tool.buildlog.txt,missing,no published build log

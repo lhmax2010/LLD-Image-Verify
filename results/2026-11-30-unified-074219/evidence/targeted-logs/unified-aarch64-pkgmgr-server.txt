@@ -1,0 +1,18 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/builddata/buildlogs/standard/aarch64/succeeded/pkgmgr-server.buildlog.txt
+L49 [toolchain] [    6s] [11/216] keeping glibc-2.40-1.8
+L98 [toolchain] [    7s] [60/216] keeping clang-accel-x86_64-aarch64-0.4-1.2
+L101 [toolchain] [    7s] [63/216] keeping binutils-libs-2.43-1.8
+L105 [toolchain] [    7s] [67/216] keeping gcc-c++-14.2.0-1.7
+L151 [toolchain] [    7s] [113/216] keeping glibc-locale-2.40-1.8
+L160 [toolchain] [    7s] [122/216] keeping binutils-2.43-1.8
+L180 [toolchain] [    7s] [142/216] keeping gcc-14.2.0-1.7
+L221 [toolchain] [    7s] [183/216] keeping llvm-22.1.8-1.7
+L223 [toolchain] [    7s] [185/216] keeping glibc-devel-2.40-1.8
+L227 [toolchain] [    8s] [189/216] keeping clang-22.1.8-1.7
+L229 [toolchain] [    8s] [191/216] keeping llvm-devel-22.1.8-1.7
+L483 [flags] [   42s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L1120 [flags] [  204s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L2611 [rpm] [  214s] Wrote: /home/abuild/rpmbuild/SRPMS/pkgmgr-server-1.2.1-1.src.rpm
+L2612 [rpm] [  215s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pkgmgr-server-1.2.1-1.aarch64.rpm
+L2613 [rpm] [  215s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pkgmgr-server-debugsource-1.2.1-1.aarch64.rpm
+L2614 [rpm] [  223s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pkgmgr-server-debuginfo-1.2.1-1.aarch64.rpm

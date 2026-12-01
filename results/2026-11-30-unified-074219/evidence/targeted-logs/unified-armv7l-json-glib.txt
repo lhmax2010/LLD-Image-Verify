@@ -1,0 +1,23 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/builddata/buildlogs/standard/armv7l/succeeded/json-glib.buildlog.txt
+L50 [toolchain] [   11s] [9/151] keeping glibc-2.40-1.8
+L95 [toolchain] [   11s] [54/151] keeping clang-accel-x86_64-armv7l-0.4-1.2
+L99 [toolchain] [   11s] [58/151] keeping gcc-c++-14.2.0-1.7
+L103 [toolchain] [   11s] [62/151] keeping binutils-libs-2.43-1.8
+L130 [toolchain] [   11s] [89/151] keeping glibc-locale-2.40-1.8
+L137 [toolchain] [   12s] [96/151] keeping binutils-2.43-1.8
+L148 [toolchain] [   12s] [107/151] keeping gcc-14.2.0-1.7
+L179 [toolchain] [   12s] [138/151] keeping llvm-22.1.8-1.7
+L182 [toolchain] [   12s] [141/151] keeping glibc-devel-2.40-1.8
+L183 [toolchain] [   12s] [142/151] keeping clang-22.1.8-1.7
+L185 [toolchain] [   12s] [144/151] keeping llvm-devel-22.1.8-1.7
+L265 [flags] [   14s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+L282 [final-link] [   36s] C linker for the host machine: armv7l-tizen-linux-gnueabi-clang ld.bfd 2.43
+L379 [flags] [   37s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+L1174 [rpm] [  136s] Wrote: /home/abuild/rpmbuild/SRPMS/json-glib-1.8.0-0.src.rpm
+L1175 [rpm] [  137s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/json-glib-debugsource-1.8.0-0.armv7l.rpm
+L1176 [rpm] [  137s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libjson-glib-1.8.0-0.armv7l.rpm
+L1177 [rpm] [  137s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/typelib-Json-1.8.0-0.armv7l.rpm
+L1178 [rpm] [  138s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/json-glib-devel-1.8.0-0.armv7l.rpm
+L1179 [rpm] [  138s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/json-glib-locale-1.8.0-0.noarch.rpm
+L1180 [rpm] [  139s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libjson-glib-debuginfo-1.8.0-0.armv7l.rpm
+L1181 [rpm] [  139s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/json-glib-devel-debuginfo-1.8.0-0.armv7l.rpm

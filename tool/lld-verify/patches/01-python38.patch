@@ -1,0 +1,102 @@
+--- a/lld_verify.py
++++ b/lld_verify.py
+@@ -25,6 +25,11 @@
+     --image    https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/images/standard/tizen-headed-armv7l/tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l.tar.gz \
+     --out out-headed-armv7l
+ """
++import sys
++
++if sys.version_info < (3, 8):
++    sys.exit("lld_verify requires Python 3.8 or newer")
++
+ import argparse
+ import bz2
+ import csv
+@@ -39,7 +44,6 @@
+ import shutil
+ import struct
+ import subprocess
+-import sys
+ import tarfile
+ import threading
+ import time
+@@ -50,13 +54,21 @@
+ from collections import Counter, OrderedDict, defaultdict
+ from concurrent.futures import ThreadPoolExecutor
+ 
+-VERSION = "1.0"
++VERSION = "1.1"
+ 
+ 
+ def log(msg):
+     print(f"[{time.strftime('%H:%M:%S')}] {msg}", file=sys.stderr, flush=True)
+ 
+ 
++def hash_file(path, algorithm):
++    digest = hashlib.new(algorithm)
++    with open(path, "rb") as source:
++        for block in iter(lambda: source.read(1 << 20), b""):
++            digest.update(block)
++    return digest.hexdigest()
++
++
+ # --------------------------------------------------------------------------- fetch
+ class Fetcher:
+     """Reads http(s) URLs (cached on disk) or local paths, so mirrors work too."""
+@@ -539,14 +551,18 @@
+                     imgs.append(out)
+     else:
+         imgs.append(src)
++    def partition_name(img):
++        name = os.path.basename(img)
++        return name[:-4] if name.endswith(".img") else name
++
+     if mounts is not None:
+-        missing = set(mounts) - {os.path.basename(img).removesuffix(".img") for img in imgs}
++        missing = set(mounts) - {partition_name(img) for img in imgs}
+         if missing:
+             raise ValueError(f"Published partitions missing from {src}: {sorted(missing)}")
+     if not shutil.which("debugfs"):
+         sys.exit("debugfs (e2fsprogs) is required to read ext4 images")
+     for img in sorted(imgs):
+-        partition = os.path.basename(img).removesuffix(".img")
++        partition = partition_name(img)
+         label = ext4_label(img)
+         if mounts is not None and partition not in mounts:
+             raise ValueError(f"Partition {partition} has no published mount mapping")
+@@ -785,9 +801,8 @@
+                 raise FileNotFoundError(url)
+             if Fetcher.is_url(url):
+                 algorithm, digest = info_by_url[url]["checksum"]
+-                with open(local, "rb") as source:
+-                    if hashlib.file_digest(source, algorithm).hexdigest() != digest:
+-                        raise ValueError("RPM checksum mismatch")
++                if hash_file(local, algorithm) != digest:
++                    raise ValueError("RPM checksum mismatch")
+             extracted = extract_debug_files(local, paths, dbgdir)
+             for path, debug in extracted.items():
+                 try:
+@@ -830,9 +845,10 @@
+                 row["debug_path"] = path
+                 row["debug_comments"] = parsed["comments"]
+                 how = "debuglink CRC" if row.get("debug_crc") else "verified build-id"
++                marker = linker_marker(parsed["comments"])
+                 if parsed["gold"]:
+                     row["verdict"], row["linker"], row["evidence"] = "GOLD", "gold", f"debuginfo gold note ({how})"
+-                elif marker := linker_marker(parsed["comments"]):
++                elif marker:
+                     row["verdict"], row["linker"], row["evidence"] = marker[0], marker[2], f"debuginfo .comment ({how})"
+                 elif compiler_idents(parsed["comments"]):
+                     row["verdict"], row["evidence"] = "NOT-LLD", f"debuginfo compiler ident only ({how})"
+@@ -900,9 +916,10 @@
+         image_arches[iname] = arch.group(1) if arch else None
+         if a.package_list:
+             with open(a.package_list[n], encoding="utf-8") as package_list:
++                fields = (row.split() for row in package_list)
+                 installed[iname] = {
+                     tuple(parts[0].rsplit(".", 1)): parts[1]
+-                    for row in package_list if len(parts := row.split()) >= 2 and "." in parts[0]
++                    for parts in fields if len(parts) >= 2 and "." in parts[0]
+                 }
+         mounts = None
+         if a.image_manifest:

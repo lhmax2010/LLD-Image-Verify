@@ -1,0 +1,24 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/builddata/buildlogs/standard/aarch64/succeeded/rust.buildlog.txt
+L208 [toolchain] [  392s] [5/116] cumulate glibc-2.40-1.8
+L246 [toolchain] [  392s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-1.2
+L248 [toolchain] [  392s] [45/116] cumulate binutils-libs-2.43-1.8
+L251 [toolchain] [  392s] [48/116] cumulate gcc-c++-14.2.0-1.7
+L280 [toolchain] [  392s] [77/116] cumulate glibc-locale-2.40-1.8
+L285 [toolchain] [  392s] [82/116] cumulate binutils-2.43-1.8
+L296 [toolchain] [  392s] [93/116] cumulate gcc-14.2.0-1.7
+L313 [toolchain] [  392s] [110/116] cumulate llvm-22.1.8-1.7
+L314 [toolchain] [  393s] [111/116] cumulate glibc-devel-2.40-1.8
+L316 [toolchain] [  393s] [113/116] cumulate clang-22.1.8-1.7
+L317 [toolchain] [  393s] [114/116] cumulate llvm-devel-22.1.8-1.7
+L483 [flags] [ 1073s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L498 [flags] [ 1073s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L527 [config] [ 1211s] + cp -av /home/abuild/rpmbuild/SOURCES/macros.rust-toolset /home/abuild/rpmbuild/BUILDROOT/rust-1.90.0-1.aarch64/etc/rpm/macros.rust-toolset
+L528 [config] [ 1211s] cp '/home/abuild/rpmbuild/SOURCES/macros.rust-toolset' -> '/home/abuild/rpmbuild/BUILDROOT/rust-1.90.0-1.aarch64/etc/rpm/macros.rust-toolset'
+L580 [final-link] [ 1238s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/rust-1.90.0-1.aarch64/usr/lib64/rustlib/aarch64-unknown-linux-gnu/bin/gcc-ld/ld.lld
+L584 [rust] [ 1238s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/rust-1.90.0-1.aarch64/usr/lib64/rustlib/aarch64-unknown-linux-gnu/bin/rust-lld
+L668 [rpm] [ 1349s] Wrote: /home/abuild/rpmbuild/SRPMS/rust-1.90.0-1.src.rpm
+L669 [rpm] [ 1381s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-1.90.0-1.aarch64.rpm
+L670 [rpm] [ 1393s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-std-shared-1.90.0-1.aarch64.rpm
+L671 [rpm] [ 1423s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-devel-1.90.0-1.aarch64.rpm
+L672 [rpm] [ 1453s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-std-static-1.90.0-1.aarch64.rpm
+L673 [rpm] [ 1495s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/cargo-1.90.0-1.aarch64.rpm

@@ -1,0 +1,58 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/builddata/buildlogs/standard/armv7l/succeeded/linux-tizen-modules.buildlog.txt
+9fbde585eaf9199fc7897eb27eef3eb8dab9acf47233c6df107dc549ae8a0680  results/2026-11-30-unified-074219-lld-verification/evidence/targeted-logs/unified-armv7l-linux-tizen-modules.full
+393:[   54s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+394:[   54s] + CC=armv7l-tizen-linux-gnueabi-clang
+424:[   54s] + export LLVM=1
+425:[   54s] + LLVM=1
+427:[   54s] + make -C kernel clean KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4
+428:[   54s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+429:[   54s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4 M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel clean
+430:[   54s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+431:[   54s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+432:[   54s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+433:[   54s] + make -C kernel KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4
+434:[   54s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+435:[   54s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4 M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel CFLAGS_MODULE=-I/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/include modules
+436:[   54s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+480:[   71s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.ko
+483:[   72s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+486:[   72s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.ko
+489:[   73s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+492:[   74s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko
+495:[   74s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.ko
+498:[   75s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.ko
+500:[   76s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+501:[   76s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+502:[   76s] + make -C kernel modules_install KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4 INSTALL_MOD_STRIP=1 INSTALL_MOD_DIR=extra
+503:[   76s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+504:[   76s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4 M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel INSTALL_MOD_STRIP=1 INSTALL_MOD_PATH=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/../ modules_install
+505:[   76s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+521:[   76s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+522:[   76s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+523:[   76s] + make -C kernel clean KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4-rt
+524:[   76s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+525:[   76s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4-rt M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel clean
+526:[   76s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+528:[   76s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+529:[   76s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+530:[   76s] + make -C kernel KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4-rt
+531:[   76s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+532:[   76s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4-rt M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel CFLAGS_MODULE=-I/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/include modules
+533:[   76s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+577:[   93s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.ko
+580:[   93s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+583:[   94s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.ko
+586:[   95s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+589:[   95s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko
+592:[   96s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.ko
+595:[   97s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.ko
+597:[   97s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+598:[   97s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+599:[   97s] + make -C kernel modules_install KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4-rt INSTALL_MOD_STRIP=1 INSTALL_MOD_DIR=extra
+600:[   97s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+601:[   97s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4-rt M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel INSTALL_MOD_STRIP=1 INSTALL_MOD_PATH=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/../ modules_install
+602:[   97s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+618:[   98s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+619:[   98s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+631:[   98s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+632:[   98s] + CC=armv7l-tizen-linux-gnueabi-clang

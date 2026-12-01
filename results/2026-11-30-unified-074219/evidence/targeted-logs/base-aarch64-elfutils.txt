@@ -1,0 +1,28 @@
+https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/builddata/buildlogs/standard/aarch64/succeeded/elfutils.buildlog.txt
+L84 [toolchain] [   51s] [5/122] cumulate glibc-2.40-1.7
+L122 [toolchain] [   51s] [43/122] cumulate clang-accel-x86_64-aarch64-0.4-1.1
+L124 [toolchain] [   51s] [45/122] cumulate binutils-libs-2.43-1.7
+L128 [toolchain] [   51s] [49/122] cumulate gcc-c++-14.2.0-1.6
+L160 [toolchain] [   51s] [81/122] cumulate glibc-locale-2.40-1.7
+L165 [toolchain] [   51s] [86/122] cumulate binutils-2.43-1.7
+L177 [toolchain] [   51s] [98/122] cumulate gcc-14.2.0-1.6
+L193 [toolchain] [   51s] [114/122] cumulate llvm-22.1.8-1.6
+L194 [toolchain] [   51s] [115/122] cumulate glibc-devel-2.40-1.7
+L196 [toolchain] [   51s] [117/122] cumulate clang-22.1.8-1.6
+L197 [toolchain] [   51s] [118/122] cumulate llvm-devel-22.1.8-1.6
+L408 [flags] [  118s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L1930 [flags] [  343s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L2302 [rpm] [  375s] Wrote: /home/abuild/rpmbuild/SRPMS/elfutils-0.189-1.7.src.rpm
+L2303 [rpm] [  376s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/elfutils-0.189-1.7.aarch64.rpm
+L2304 [rpm] [  379s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/elfutils-debugsource-0.189-1.7.aarch64.rpm
+L2305 [rpm] [  379s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libasm-0.189-1.7.aarch64.rpm
+L2306 [rpm] [  379s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libasm-devel-0.189-1.7.aarch64.rpm
+L2307 [rpm] [  379s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libelf-0.189-1.7.aarch64.rpm
+L2308 [rpm] [  382s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libelf-devel-0.189-1.7.aarch64.rpm
+L2309 [rpm] [  382s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libdw-0.189-1.7.aarch64.rpm
+L2310 [rpm] [  392s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libdw-devel-0.189-1.7.aarch64.rpm
+L2311 [rpm] [  392s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/elfutils-locale-0.189-1.7.noarch.rpm
+L2312 [rpm] [  397s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/elfutils-debuginfo-0.189-1.7.aarch64.rpm
+L2313 [rpm] [  397s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libasm-debuginfo-0.189-1.7.aarch64.rpm
+L2314 [rpm] [  398s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libelf-debuginfo-0.189-1.7.aarch64.rpm
+L2315 [rpm] [  401s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libdw-debuginfo-0.189-1.7.aarch64.rpm

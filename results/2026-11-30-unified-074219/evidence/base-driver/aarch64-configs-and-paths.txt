@@ -1,0 +1,19 @@
+usr/bin/clang.cfg SHA256 bf4b739e2291e6f86e2dca5d12119c81662f06b5d67b9c7529c2e764562676b0
+-target aarch64-tizen-linux-gnu
+-resource-dir /usr/lib64/clang/22
+
+usr/bin/clang++.cfg -> clang.cfg
+usr/bin/clang++.cfg SHA256 bf4b739e2291e6f86e2dca5d12119c81662f06b5d67b9c7529c2e764562676b0
+-target aarch64-tizen-linux-gnu
+-resource-dir /usr/lib64/clang/22
+
+usr/bin/aarch64-tizen-linux-gnu-clang -> clang
+usr/bin/aarch64-tizen-linux-gnu-clang SHA256 b09d2cbd1f00c42f4eb17964cdb487c241d2ca4cf24e14c36016067ff55021e8
+usr/bin/ld SHA256 bf29d40b42c66e75e6e4912b20c22752887108e9b25bf0202e13fa5fe85a572a
+usr/bin/ld.lld -> lld
+usr/bin/ld.lld SHA256 9a8f696236f8242e1c6603eda5624a3f1661901f0fe30f83888a39726ffd415e
+usr/bin/ld.bfd SHA256 bf29d40b42c66e75e6e4912b20c22752887108e9b25bf0202e13fa5fe85a572a
+usr/aarch64-tizen-linux-gnu/bin/ld SHA256 bf29d40b42c66e75e6e4912b20c22752887108e9b25bf0202e13fa5fe85a572a
+usr/aarch64-tizen-linux-gnu/bin/ld.bfd SHA256 3f2a1d665c51a0d4b5e1f10062dd7d5920c1a693cf99b5a9ac483506a5b7ee68
+usr/lib/rpm/macros:1052: #%build_ldflags -Wl,-z,relro
+usr/lib/rpm/macros:1060:   LDFLAGS="${LDFLAGS:-%{?build_ldflags}}" ; export LDFLAGS

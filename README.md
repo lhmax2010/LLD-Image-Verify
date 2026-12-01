@@ -40,3 +40,7 @@
 ## 2026-11-25 补查
 
 [补查报告](docs/follow-up-audit.md)记录了 QB 1234794 的输入、同轮编译器切换、预编译字节证据、x86_64 RPM 样本和重复验证方法。[逐 ELF、RPM 与构建日志数据](data/)和[复跑脚本](scripts/)可直接核对。补查将每轮 16 个原无归属的 LLD 实例匹配到已安装的 Unified RPM。新版 Unified 分母为 7,071，LLD 确证为 6,892。
+
+## 2026-11-30 Unified 镜像验证
+
+[LLD 验证工具 v1.1.1](tool/lld-verify/README.md) · [QB 1243921 报告](results/2026-11-30-unified-074219/REPORT.md) · [复跑说明](results/2026-11-30-unified-074219/REPLAY.md)

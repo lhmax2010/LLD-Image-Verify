@@ -1,0 +1,11 @@
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       1.8T  1.6T  108G  94% /home
+               total        used        free      shared  buff/cache   available
+Mem:            30Gi        12Gi       3.7Gi       702Mi        15Gi        18Gi
+Swap:          4.0Gi       2.3Gi       1.7Gi
+cpu.max 100000 100000
+memory.current 2130366464
+memory.peak 2148532224
+memory.max 3221225472
+memory.swap.max 0
+python3 /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/tool/patched/lld_verify.py --snapshot https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219 --snapshot https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540 --no-base --expected-lld 22.1.8 --jobs 4 --keep-cache --work /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/work --out /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/out/tizen-headed-aarch64 --image /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/archives/tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64.tar.gz --image-manifest /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/evidence/new/tizen-headed-aarch64/manifest.json --package-list /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/evidence/new/tizen-headed-aarch64/packages 

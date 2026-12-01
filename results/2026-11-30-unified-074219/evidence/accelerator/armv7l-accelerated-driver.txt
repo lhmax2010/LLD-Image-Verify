@@ -1,0 +1,22 @@
+Digest verified against both 0.4-1.2 RPM member tables: 7b6f64dfffaf149ba8857582f0ae97dd0748c5b584e0c1a4c5119f76cc36706e
+["/lib64/ld-linux-x86-64.so.2", "--argv0", "/tmp/tizen-074219-image-audit/accelerator/armv7l/armv7l-tizen-linux-gnueabi-clang", "/tmp/tizen-074219-image-audit/accelerator/clang-22", "-B/tmp/tizen-074219-image-audit/accelerator/armv7l", "--target=armv7l-tizen-linux-gnueabi", "-###", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o", "-o", "a"]
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /usr/lib/x86_64-linux-gnu
+ "/tmp/tizen-074219-image-audit/accelerator/armv7l/ld" "-EL" "-z" "relro" "-X" "--hash-style=gnu" "--eh-frame-hdr" "-m" "armelf_linux_eabi" "-pie" "-dynamic-linker" "/lib/ld-linux.so.3" "-o" "a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib" "-L/usr/lib" "-L/lib" "-L/usr/lib" "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+ exit=0
+["/lib64/ld-linux-x86-64.so.2", "--argv0", "/tmp/tizen-074219-image-audit/accelerator/armv7l/armv7l-tizen-linux-gnueabi-clang", "/tmp/tizen-074219-image-audit/accelerator/clang-22", "-B/tmp/tizen-074219-image-audit/accelerator/armv7l", "--target=armv7l-tizen-linux-gnueabi", "--no-default-config", "-###", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o", "-o", "a"]
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /usr/lib/x86_64-linux-gnu
+ "/tmp/tizen-074219-image-audit/accelerator/armv7l/ld" "-EL" "-z" "relro" "-X" "--hash-style=gnu" "--eh-frame-hdr" "-m" "armelf_linux_eabi" "-pie" "-dynamic-linker" "/lib/ld-linux.so.3" "-o" "a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib" "-L/usr/lib" "-L/lib" "-L/usr/lib" "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+ exit=0
+["/lib64/ld-linux-x86-64.so.2", "--argv0", "/tmp/tizen-074219-image-audit/accelerator/armv7l/armv7l-tizen-linux-gnueabi-clang", "/tmp/tizen-074219-image-audit/accelerator/clang-22", "-B/tmp/tizen-074219-image-audit/accelerator/armv7l", "--target=armv7l-tizen-linux-gnueabi", "-fuse-ld=lld", "-###", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o", "-o", "a"]
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /usr/lib/x86_64-linux-gnu
+ "/tmp/tizen-074219-image-audit/accelerator/armv7l/ld.lld" "-EL" "-z" "relro" "-X" "--hash-style=gnu" "--eh-frame-hdr" "-m" "armelf_linux_eabi" "-pie" "-dynamic-linker" "/lib/ld-linux.so.3" "-o" "a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib" "-L/usr/lib" "-L/lib" "-L/usr/lib" "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+ exit=0

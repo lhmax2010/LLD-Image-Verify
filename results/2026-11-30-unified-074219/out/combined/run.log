@@ -1,0 +1,136 @@
+[17:57:58] unpacking tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l.tar.gz
+[17:58:03] skip user: no ELF or recognized archive signature in F2FS
+[17:58:35] tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l: 3200 ELF files in 4 partition(s)
+[17:58:35] unpacking tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64.tar.gz
+[17:58:40] skip user: no ELF or recognized archive signature in F2FS
+[17:59:37] tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64: 3189 ELF files in 4 partition(s)
+[17:59:37] unpacking tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l.tar.gz
+[17:59:59] tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l: 2351 ELF files in 4 partition(s)
+[17:59:59] unpacking tizen-unified-toolchain_20261130.074219_tizen-headless-aarch64.tar.gz
+[18:00:34] tizen-unified-toolchain_20261130.074219_tizen-headless-aarch64: 2349 ELF files in 4 partition(s)
+[18:00:34] unpacking tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi.tar.gz
+[18:00:35] tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi: 88 ELF files in 3 partition(s)
+[18:00:35] unpacking tizen-unified-toolchain_20261130.074219_tizen-boot-aarch64-rpi.tar.gz
+[18:00:37] tizen-unified-toolchain_20261130.074219_tizen-boot-aarch64-rpi: 96 ELF files in 3 partition(s)
+[18:00:37] owners: reading tizen-unified-toolchain_20261130.074219 filelists for tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l
+[18:00:38] owners: reading tizen-base-toolchain_20261127.134540 filelists for tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l
+[18:00:38] owners: reading tizen-unified-toolchain_20261130.074219 filelists for tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64
+[18:00:39] owners: reading tizen-base-toolchain_20261127.134540 filelists for tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64
+[18:00:40] owners: reading tizen-unified-toolchain_20261130.074219 filelists for tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l
+[18:00:41] owners: reading tizen-base-toolchain_20261127.134540 filelists for tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l
+[18:00:41] owners: reading tizen-unified-toolchain_20261130.074219 filelists for tizen-unified-toolchain_20261130.074219_tizen-headless-aarch64
+[18:00:42] owners: reading tizen-base-toolchain_20261127.134540 filelists for tizen-unified-toolchain_20261130.074219_tizen-headless-aarch64
+[18:00:42] owners: reading tizen-unified-toolchain_20261130.074219 filelists for tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi
+[18:00:43] owners: reading tizen-base-toolchain_20261127.134540 filelists for tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi
+[18:00:43] owners: reading tizen-unified-toolchain_20261130.074219 filelists for tizen-unified-toolchain_20261130.074219_tizen-boot-aarch64-rpi
+[18:00:44] owners: reading tizen-base-toolchain_20261127.134540 filelists for tizen-unified-toolchain_20261130.074219_tizen-boot-aarch64-rpi
+[18:00:44] debuginfo: reading tizen-unified-toolchain_20261130.074219 armv7l for 6040 candidate paths
+[18:00:45] debuginfo: reading tizen-unified-toolchain_20261130.074219 aarch64 for 6021 candidate paths
+[18:00:45] debuginfo: reading tizen-base-toolchain_20261127.134540 armv7l for 6040 candidate paths
+[18:00:46] debuginfo: reading tizen-base-toolchain_20261127.134540 aarch64 for 6021 candidate paths
+[18:00:46] debuginfo: 1650/1650 RPMs, 1.55 GiB before cache
+[18:00:48] debuginfo: 100/1650 RPMs processed
+[18:01:56] debuginfo: 200/1650 RPMs processed
+[18:01:56] debuginfo: 300/1650 RPMs processed
+[18:01:56] debuginfo: 400/1650 RPMs processed
+[18:01:56] debuginfo: 500/1650 RPMs processed
+[18:01:56] debuginfo: 600/1650 RPMs processed
+[18:01:56] debuginfo: 700/1650 RPMs processed
+[18:01:56] debuginfo: 800/1650 RPMs processed
+[18:03:18] debuginfo: 900/1650 RPMs processed
+[18:03:18] debuginfo: 1000/1650 RPMs processed
+[18:03:18] debuginfo: 1100/1650 RPMs processed
+[18:03:18] debuginfo: 1200/1650 RPMs processed
+[18:03:18] debuginfo: 1300/1650 RPMs processed
+[18:03:18] debuginfo: 1400/1650 RPMs processed
+[18:03:18] debuginfo: 1500/1650 RPMs processed
+[18:03:18] debuginfo: 1600/1650 RPMs processed
+[18:03:18] debuginfo: 1650/1650 RPMs processed
+[18:03:18] build logs: sweeping 1097 source package/arch logs
+lld_verify 1.0  images: tizen-unified-toolchain_20261130.074219_tizen-boot-aarch64-rpi, tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi, tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64, tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l, tizen-unified-toolchain_20261130.074219_tizen-headless-aarch64, tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l
+repos: tizen-unified-toolchain_20261130.074219, tizen-base-toolchain_20261127.134540   expected Tizen LLD: 22.1.8
+toolchain tizen-base-toolchain_20261127.134540 aarch64: llvm Release 22.1.8-1.7, CLANG_DEFAULT_LINKER(cmake)=absent
+toolchain tizen-base-toolchain_20261127.134540 armv7l: llvm Release 22.1.8-1.7, CLANG_DEFAULT_LINKER(cmake)=absent
+
+verdict        instances  unique
+LLD                   44      42
+LLD-OTHER             29      29
+NOT-LLD            10089    5551
+OTHER                  8       4
+RELOCATABLE          126     126
+UNKNOWN              977     104
+TOTAL              11273    5856
+  tizen-unified-toolchain_20261130.074219_tizen-boot-aarch64-rpi: LLD 0/96 (0.0%)  NOT-LLD 19  UNKNOWN 6  RELOCATABLE 67
+  tizen-unified-toolchain_20261130.074219_tizen-boot-armv7l-rpi: LLD 0/88 (0.0%)  NOT-LLD 19  UNKNOWN 6  RELOCATABLE 59
+  tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64: LLD 22/3189 (0.7%)  NOT-LLD 2904  UNKNOWN 250  RELOCATABLE 0
+  tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l: LLD 22/3200 (0.7%)  NOT-LLD 2909  UNKNOWN 253  RELOCATABLE 0
+  tizen-unified-toolchain_20261130.074219_tizen-headless-aarch64: LLD 0/2349 (0.0%)  NOT-LLD 2120  UNKNOWN 229  RELOCATABLE 0
+  tizen-unified-toolchain_20261130.074219_tizen-headless-armv7l: LLD 0/2351 (0.0%)  NOT-LLD 2118  UNKNOWN 233  RELOCATABLE 0
+
+source packages: NOT-LLD 540, UNKNOWN 10, RELOCATABLE-ONLY 1, LLD-OTHER 1, LLD 2
+
+NOT-LLD / MIXED source packages (files not on LLD):
+  (no rpm owner)                       NOT-LLD    32  no-rpm-owner=36;old-tizen-gcc=2
+  GraphicsMagick                       NOT-LLD    56  
+  Open3D                               NOT-LLD     1  
+  SDL2                                 NOT-LLD     2  
+  abseil-cpp                           NOT-LLD   360  
+  account-common                       NOT-LLD     4  
+  account-manager                      NOT-LLD     4  
+  account-parser                       NOT-LLD     4  
+  acl                                  NOT-LLD    20  
+  activationd                          NOT-LLD    52  
+  alarm-manager                        NOT-LLD    12  
+  alsa-lib                             NOT-LLD     4  
+  alsa-utils                           NOT-LLD    64  
+  alure                                NOT-LLD     2  
+  amd                                  NOT-LLD    50  
+  anthy                                NOT-LLD    12  
+  app-core                             NOT-LLD    48  
+  app-installers                       NOT-LLD    16  
+  app-svc                              NOT-LLD     4  
+  app2sd                               NOT-LLD    10  
+  appcore-agent                        NOT-LLD     4  
+  appcore-widget                       NOT-LLD     8  
+  argos_watchdog                       NOT-LLD     4  
+  askuser-notification                 NOT-LLD    14  
+  asp-manager                          NOT-LLD     2  
+  at-spi2-atk                          NOT-LLD     4  
+  at-spi2-core                         NOT-LLD     8  
+  atk                                  NOT-LLD     2  
+  attr                                 NOT-LLD     8  
+  audio-hal-bcm2837                    NOT-LLD     2  
+  aul                                  NOT-LLD    88  
+  aurum                                NOT-LLD     8  
+  badge                                NOT-LLD     4  
+  bash                                 NOT-LLD    12  
+  bind                                 NOT-LLD   132  
+  bluetooth-agent                      NOT-LLD     4  
+  bluetooth-firmware-bcm               NOT-LLD     2  
+  bluetooth-frwk                       NOT-LLD    26  
+  bluez                                NOT-LLD    62  
+  boost                                NOT-LLD    14  
+  boot-animation-dali                  NOT-LLD     2  
+  brotli                               NOT-LLD    12  
+  btrfs-progs                          NOT-LLD    40  
+  bubblewrap                           NOT-LLD     4  
+  bundle                               NOT-LLD    20  
+  buxton2                              NOT-LLD    28  
+  bzip2                                NOT-LLD     8  
+  c-ares                               NOT-LLD     4  
+  cairo                                NOT-LLD     4  
+  calendar-service                     NOT-LLD     8  
+  capi-appfw-alarm                     NOT-LLD     4  
+  capi-appfw-app-common                NOT-LLD     4  
+  capi-appfw-app-control               NOT-LLD     8  
+  capi-appfw-app-manager               NOT-LLD     8  
+  capi-appfw-application               NOT-LLD    12  
+  capi-appfw-component-manager         NOT-LLD     2  
+  capi-appfw-event                     NOT-LLD     4  
+  capi-appfw-job-scheduler             NOT-LLD     2  
+  capi-appfw-package-manager           NOT-LLD     4  
+  capi-appfw-preference                NOT-LLD     8  
+  ... 480 more in packages.csv
+
+outputs: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/out/combined/files.csv  packages.csv  buildlog-evidence.csv
+

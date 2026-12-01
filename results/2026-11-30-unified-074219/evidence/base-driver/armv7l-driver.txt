@@ -1,0 +1,32 @@
+["qemu-arm-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/lib", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/armv7l-tizen-linux-gnueabi-clang", "--version"]
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin
+Configuration file: /tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/clang.cfg
+exit=0
+["qemu-arm-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/lib", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/armv7l-tizen-linux-gnueabi-clang", "-c", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.c", "-o", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o"]
+exit=0
+["qemu-arm-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/lib", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/armv7l-tizen-linux-gnueabi-clang", "-###", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o", "-o", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a"]
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin
+Configuration file: /tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/clang.cfg
+ "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/ld" "-EL" "-z" "relro" "-X" "--hash-style=gnu" "--eh-frame-hdr" "-m" "armelf_linux_eabi" "-pie" "-dynamic-linker" "/lib/ld-linux.so.3" "-o" "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib" "-L/usr/lib" "-L/lib" "-L/usr/lib" "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+exit=0
+["qemu-arm-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/lib", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/armv7l-tizen-linux-gnueabi-clang", "--no-default-config", "-###", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o", "-o", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a"]
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin
+ "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/ld" "-EL" "-z" "relro" "-X" "--hash-style=gnu" "--eh-frame-hdr" "-m" "armelf_linux_eabi" "-pie" "-dynamic-linker" "/lib/ld-linux.so.3" "-o" "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib" "-L/usr/lib" "-L/lib" "-L/usr/lib" "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+exit=0
+["qemu-arm-static", "-L", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native", "-E", "LD_LIBRARY_PATH=/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/lib", "-E", "PATH=/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/armv7l-tizen-linux-gnueabi-clang", "-fuse-ld=lld", "-###", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o", "-o", "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a"]
+clang version 22.1.8
+Target: armv7l-tizen-linux-gnueabi
+Thread model: posix
+InstalledDir: /tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin
+Configuration file: /tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/clang.cfg
+ "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/usr/bin/ld.lld" "-EL" "-z" "relro" "-X" "--hash-style=gnu" "--eh-frame-hdr" "-m" "armelf_linux_eabi" "-pie" "-dynamic-linker" "/lib/ld-linux.so.3" "-o" "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a" "Scrt1.o" "crti.o" "crtbeginS.o" "-L/lib/../lib" "-L/usr/lib" "-L/lib" "-L/usr/lib" "/tmp/tizen-074219-image-audit/base-driver/armv7l-native/a.o" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "-lc" "-lgcc" "--as-needed" "-lgcc_s" "--no-as-needed" "crtendS.o" "crtn.o"
+exit=0

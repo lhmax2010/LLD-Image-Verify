@@ -1,0 +1,48 @@
+Python 3.12.3
+Ubuntu clang version 18.1.3 (1ubuntu1)
+Ubuntu LLD 18.1.3 (compatible with GNU linkers)
+Creating regular file /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/v11-fixture/img/rootfs.img
+Creating regular file /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/v11-fixture/img/system-data.img
+fixture ready: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/v11-fixture
+[23:05:02] Base for tizen-unified-toolchain_1: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/v11-fixture/snapbase/tizen-base-toolchain_1
+[23:05:02] unpacking test-image_tizen-headed-armv7l.tar.gz
+[23:05:03] warning: partition boot not scanned: unsupported partition format
+[23:05:03] extracting rootfs with debugfs
+[23:05:03] extracting system-data with debugfs
+[23:05:03] test-image_tizen-headed-armv7l: 10 ELF files in 2 partition(s)
+[23:05:03] owners: reading tizen-unified-toolchain_1 filelists for test-image_tizen-headed-armv7l
+[23:05:03] owners: reading tizen-base-toolchain_1 filelists for test-image_tizen-headed-armv7l
+[23:05:03] debuginfo: reading tizen-unified-toolchain_1 x86_64 for 8 candidate paths
+[23:05:03] debuginfo: reading tizen-unified-toolchain_1 armv7l for 4 candidate paths
+[23:05:03] debuginfo: reading tizen-base-toolchain_1 x86_64 for 8 candidate paths
+[23:05:03] debuginfo: reading tizen-base-toolchain_1 armv7l for 4 candidate paths
+[23:05:03] debuginfo: 5/5 RPMs, 0.00 GiB before cache
+[23:05:03] debuginfo: 5/5 RPMs processed
+[23:05:03] build logs: sweeping 6 source package/arch logs
+lld_verify 1.1  images: test-image_tizen-headed-armv7l
+repos: tizen-unified-toolchain_1, tizen-base-toolchain_1   expected Tizen LLD: 18.1.3
+partitions not scanned:
+  test-image_tizen-headed-armv7l: boot: unsupported partition format
+toolchain tizen-base-toolchain_1 armv7l: llvm Release 22.1.8-1.7, CLANG_DEFAULT_LINKER(cmake)=absent
+
+verdict        instances  unique
+LLD                    3       3
+LLD-OTHER              1       1
+NOT-LLD                2       2
+GOLD                   1       1
+RELOCATABLE            1       1
+UNKNOWN                2       2
+TOTAL                 10      10
+  test-image_tizen-headed-armv7l: LLD 3/10 (30.0%)  NOT-LLD 3  UNKNOWN 2  RELOCATABLE 1
+
+source packages: NOT-LLD 2, UNKNOWN 2, RELOCATABLE-ONLY 1, LLD-OTHER 1, LLD 3
+
+NOT-LLD / MIXED source packages (files not on LLD):
+  badpkg                               NOT-LLD     2  foreign-arch=2;foreign-toolchain=2
+  goldpkg                              NOT-LLD     1  foreign-arch=1
+
+outputs: evidence/v11-selftest/files.csv  packages.csv  buildlog-evidence.csv
+
+/usr/lib/libdebuglink-good.so LLD debuginfo .comment (debuglink CRC) scratch/v11-fixture/snap/tizen-unified-toolchain_1/repos/standard/debug/x86_64/debuglink-good-debuginfo-1-1.x86_64.rpm
+/usr/lib/libdebuglink-bad.so UNKNOWN no verified debuginfo match
+Self-test passed all 10 fixtures: {'LLD-OTHER': 1, 'LLD': 3, 'NOT-LLD': 2, 'UNKNOWN': 2, 'GOLD': 1, 'RELOCATABLE': 1}

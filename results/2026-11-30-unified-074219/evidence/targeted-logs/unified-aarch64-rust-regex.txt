@@ -1,0 +1,23 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/builddata/buildlogs/standard/aarch64/succeeded/rust-regex.buildlog.txt
+L31 [toolchain] [   14s] [3/123] cumulate rust-std-static-1.90.0-1
+L34 [toolchain] [   14s] [6/123] keeping glibc-2.40-1.8
+L72 [toolchain] [   14s] [44/123] keeping clang-accel-x86_64-aarch64-0.4-1.2
+L74 [toolchain] [   14s] [46/123] keeping binutils-libs-2.43-1.8
+L77 [toolchain] [   14s] [49/123] keeping gcc-c++-14.2.0-1.7
+L86 [toolchain] [   14s] [58/123] cumulate rust-std-shared-1.90.0-1
+L92 [toolchain] [   14s] [64/123] cumulate rust-devel-1.90.0-1
+L108 [toolchain] [   14s] [80/123] keeping glibc-locale-2.40-1.8
+L113 [toolchain] [   14s] [85/123] keeping binutils-2.43-1.8
+L119 [toolchain] [   14s] [91/123] cumulate rust-1.90.0-1
+L124 [toolchain] [   14s] [96/123] cumulate rust-memchr-2.5.0-1
+L126 [toolchain] [   14s] [98/123] cumulate rust-regex-syntax-0.6.28-1
+L127 [toolchain] [   14s] [99/123] keeping gcc-14.2.0-1.7
+L135 [toolchain] [   14s] [107/123] cumulate rust-aho-corasick-0.7.20-1
+L145 [toolchain] [   14s] [117/123] keeping llvm-22.1.8-1.7
+L146 [toolchain] [   14s] [118/123] keeping glibc-devel-2.40-1.8
+L148 [toolchain] [   14s] [120/123] keeping clang-22.1.8-1.7
+L149 [toolchain] [   14s] [121/123] keeping llvm-devel-22.1.8-1.7
+L208 [flags] [   44s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L248 [flags] [  250s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L301 [rpm] [  253s] Wrote: /home/abuild/rpmbuild/SRPMS/rust-regex-1.7.1-1.src.rpm
+L302 [rpm] [  257s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-regex-1.7.1-1.aarch64.rpm

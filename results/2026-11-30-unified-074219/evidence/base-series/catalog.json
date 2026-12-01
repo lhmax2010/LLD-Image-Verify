@@ -1,0 +1,1162 @@
+[
+  {
+    "snapshot": "20261119.042539",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261119.042539/builddata/manifest/tizen-base-toolchain_20261119.042539_standard.xml",
+        "status": 404
+      },
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261119.042539/builddata/manifest/tizen-base-toolchain_20261119.042539_standard.xml",
+        "status": 404
+      },
+      {
+        "url": "https://download.tizen.org/archive/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261119.042539/builddata/manifest/tizen-base-toolchain_20261119.042539_standard.xml",
+        "status": 404
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "1.6",
+      "vcs": "platform/upstream/llvm#f346dd75e87de324dc2abe61454ca1c49969d12d",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261119.042539/repos/standard/packages/armv7l/llvm-22.1.8-1.6.armv7l.rpm",
+      "sha256": "1cfda9694d06cb45ae468f843bc35ec7165b317ce2282802226b324123f422c0"
+    },
+    "clang": {},
+    "libllvm": {},
+    "archived_only": true,
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=f346dd75e87de324dc2abe61454ca1c49969d12d",
+      "status": 200,
+      "sha256": "e9f87122f8820546a15de9e6bf69904c3c540e9e1bbc21bd41486ce117f05508",
+      "default_linker_lines": [
+        "L446: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261120.145751",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261120.145751/builddata/manifest/tizen-base-toolchain_20261120.145751_standard.xml",
+        "status": 404
+      },
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261120.145751/builddata/manifest/tizen-base-toolchain_20261120.145751_standard.xml",
+        "status": 404
+      },
+      {
+        "url": "https://download.tizen.org/archive/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261120.145751/builddata/manifest/tizen-base-toolchain_20261120.145751_standard.xml",
+        "status": 404
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "1.8",
+      "vcs": "platform/upstream/llvm#f346dd75e87de324dc2abe61454ca1c49969d12d",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261120.145751/repos/standard/packages/armv7l/llvm-22.1.8-1.8.armv7l.rpm",
+      "sha256": "deba02a0baa32902680013e31b31559a02179f0f7f2776615adb37e1db3bd02a"
+    },
+    "clang": {},
+    "libllvm": {},
+    "archived_only": true,
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=f346dd75e87de324dc2abe61454ca1c49969d12d",
+      "status": 200,
+      "sha256": "e9f87122f8820546a15de9e6bf69904c3c540e9e1bbc21bd41486ce117f05508",
+      "default_linker_lines": [
+        "L446: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261125.131506",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131506/builddata/manifest/tizen-base-toolchain_20261125.131506_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#83fc3e2a800afcbf298ecf13e870a3a74dc546e9",
+      "sha256": "814f633503de82dec3510447f1f5f9a8a89017a96cd350b8a5bac49b81da8fa0",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131506/repos/standard/packages/armv7l/llvm-22.1.8-2.3.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#83fc3e2a800afcbf298ecf13e870a3a74dc546e9",
+      "sha256": "59ca3b90533636c81fb4494a0aedc66e786ec62fd8b099d30b15d4be2af854c2",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131506/repos/standard/packages/armv7l/clang-22.1.8-2.3.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#83fc3e2a800afcbf298ecf13e870a3a74dc546e9",
+      "sha256": "7dc0042903f54c79ea5c71ca33f9a0ae16d2edf64c5f8102b8f4a711ec76b8d6",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131506/repos/standard/packages/armv7l/libllvm-22.1.8-2.3.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131506/",
+    "manifest_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131506/builddata/manifest/tizen-base-toolchain_20261125.131506_standard.xml",
+    "manifest_llvm": "83fc3e2a800afcbf298ecf13e870a3a74dc546e9",
+    "build_xml_last_modified": "Thu, 26 Nov 2026 03:45:17 GMT",
+    "primary": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131506/repos/standard/packages/repodata/0838f86230891fd418fbce03961b285c39fcc157186758165ef7486f21937d41-primary.xml.gz",
+    "primary_sha256": "0838f86230891fd418fbce03961b285c39fcc157186758165ef7486f21937d41",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.2",
+      "vcs": "platform/upstream/qemu-accel#419d8296b4073bbabab7123bec1abe4146087126",
+      "sha256": "7b98ab5f58326b288c9a0b10b7a3327d6ddf7c65836135dd724083bf6679b967",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131506/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.2.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131506/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "f66fb2e550ddf2348eee41b0c59219d421522f5c95ae2efe3a2d17f89eb1d294",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=83fc3e2a800afcbf298ecf13e870a3a74dc546e9",
+      "status": 200,
+      "sha256": "dcaa2bab176c7fba0c1fc2729a891206ac616cb9ad90679f81526a8b5409b85e",
+      "default_linker_lines": [
+        "L299: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261125.131555",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131555/builddata/manifest/tizen-base-toolchain_20261125.131555_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90",
+      "sha256": "50cd9fb809b59ef54b45c48f4aabea045f5a307bb541af68ef9ddba8cff43339",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131555/repos/standard/packages/armv7l/llvm-22.1.8-2.3.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90",
+      "sha256": "976b29299dc914b75a44ccffc931ac903b7a73604bd0aed179412a008d86ac13",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131555/repos/standard/packages/armv7l/clang-22.1.8-2.3.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90",
+      "sha256": "9beba32c4c920a117fb8dbfb866976685245149f236d6a5ae01e5d8bafd1c018",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131555/repos/standard/packages/armv7l/libllvm-22.1.8-2.3.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131555/",
+    "manifest_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131555/builddata/manifest/tizen-base-toolchain_20261125.131555_standard.xml",
+    "manifest_llvm": "96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90",
+    "build_xml_last_modified": "Thu, 26 Nov 2026 03:01:02 GMT",
+    "primary": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131555/repos/standard/packages/repodata/f43df3850795a97d8b55bd0e1813500b913f7385bdba7c42f6e531e74d1f9510-primary.xml.gz",
+    "primary_sha256": "f43df3850795a97d8b55bd0e1813500b913f7385bdba7c42f6e531e74d1f9510",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.2",
+      "vcs": "platform/upstream/qemu-accel#419d8296b4073bbabab7123bec1abe4146087126",
+      "sha256": "93f1752da12b112251241d0a6dbce53bc290ffc2ca10bfb83df0ce4b960a284a",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131555/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.2.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131555/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "c1d1a18ab5210597ca4b6eb79e6dee67fc86173d509896925801a4e3f877c9cd",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90",
+      "status": 200,
+      "sha256": "dcaa2bab176c7fba0c1fc2729a891206ac616cb9ad90679f81526a8b5409b85e",
+      "default_linker_lines": [
+        "L299: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261125.131623",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131623/builddata/manifest/tizen-base-toolchain_20261125.131623_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#3bf2e511e562a4b434ebe0cfffc84fb694c897f5",
+      "sha256": "a7ecdb80806e1b7c561e540d5788764d06491319b8182483bca078d58d15a80d",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131623/repos/standard/packages/armv7l/llvm-22.1.8-2.3.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#3bf2e511e562a4b434ebe0cfffc84fb694c897f5",
+      "sha256": "462babb7c2d6fe403de6cc006069a0bdfbceaff876bf1ef3af8a57144078ac23",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131623/repos/standard/packages/armv7l/clang-22.1.8-2.3.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#3bf2e511e562a4b434ebe0cfffc84fb694c897f5",
+      "sha256": "25aecfa24c83be7b2fef46d140ee3d766d8f49e9872fd03697011914c946c269",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131623/repos/standard/packages/armv7l/libllvm-22.1.8-2.3.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131623/",
+    "manifest_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131623/builddata/manifest/tizen-base-toolchain_20261125.131623_standard.xml",
+    "manifest_llvm": "3bf2e511e562a4b434ebe0cfffc84fb694c897f5",
+    "build_xml_last_modified": "Thu, 26 Nov 2026 03:34:24 GMT",
+    "primary": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131623/repos/standard/packages/repodata/c3cbe7884075304f810d13de9bee854ddfddc2c1d7caf2d481c29993e7d12253-primary.xml.gz",
+    "primary_sha256": "c3cbe7884075304f810d13de9bee854ddfddc2c1d7caf2d481c29993e7d12253",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.2",
+      "vcs": "platform/upstream/qemu-accel#419d8296b4073bbabab7123bec1abe4146087126",
+      "sha256": "4f4be5dc710f713257a3e1463b352e547bab8eaba126753d20e33ad4e8780f86",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131623/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.2.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.131623/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "fcd33c3137f1fb897562b8a791964fee2b70ae8b1ce3b473b2c062f32d298f12",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=3bf2e511e562a4b434ebe0cfffc84fb694c897f5",
+      "status": 200,
+      "sha256": "dcaa2bab176c7fba0c1fc2729a891206ac616cb9ad90679f81526a8b5409b85e",
+      "default_linker_lines": [
+        "L299: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261125.143635",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.143635/builddata/manifest/tizen-base-toolchain_20261125.143635_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#7a54d3ff49841eb4753453813ed68d9f2e63d405",
+      "sha256": "c76d75c019181cc72b12d74c3a256a38d638500dbc9476b9cbd49b13adccfebd",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.143635/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#7a54d3ff49841eb4753453813ed68d9f2e63d405",
+      "sha256": "8cf17362b5e74df164e828350ff0c46a18cc4a06f836320dc1ba9a10654a5ab7",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.143635/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#7a54d3ff49841eb4753453813ed68d9f2e63d405",
+      "sha256": "d5f91c12a660b3e7a009b6aa799e2be76d6af46aa5635b74c5259056e4450be0",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.143635/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.143635/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.143635/builddata/manifest/tizen-base-toolchain_20261125.143635_standard.xml",
+    "manifest_llvm": "7a54d3ff49841eb4753453813ed68d9f2e63d405",
+    "build_xml_last_modified": "Wed, 25 Nov 2026 19:37:12 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.143635/repos/standard/packages/repodata/4025501f616ec54cc71d04a4844bf16009e4c4c10fde657e9f223fccc4e1bbc8-primary.xml.gz",
+    "primary_sha256": "4025501f616ec54cc71d04a4844bf16009e4c4c10fde657e9f223fccc4e1bbc8",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.2",
+      "vcs": "platform/upstream/qemu-accel#419d8296b4073bbabab7123bec1abe4146087126",
+      "sha256": "3d0da159ba3a60082cfb408d8d98aa2e7b1335afc71c340cd94be6941f7bdc18",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.143635/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.2.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261125.143635/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "f5d1aed94bf89c30d8e5f3f6bccc9cf987ff449dd68d92f29e669bd836b1ce7d",
+    "cmake_default_linker": [],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=7a54d3ff49841eb4753453813ed68d9f2e63d405",
+      "status": 200,
+      "sha256": "d39473e4c98d7c6e95998cdb44df30a21b4b27fa99aed9351393f06f84d4e2a3",
+      "default_linker_lines": []
+    }
+  },
+  {
+    "snapshot": "20261126.003222",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.003222/builddata/manifest/tizen-base-toolchain_20261126.003222_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "1.11",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "sha256": "3c37927d49b060c2c951c314e4db44d2dc74838764883946203f59e28ca985ce",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.003222/repos/standard/packages/armv7l/llvm-22.1.8-1.11.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "1.11",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "sha256": "da62afdbfde108e55228218e0a25d89205e34af73d24da02344d2dee907e811d",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.003222/repos/standard/packages/armv7l/clang-22.1.8-1.11.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "1.11",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "sha256": "9ef3e7124fcb9acdc5b1b0d56820ed2997619e73f3c5745ee9eb3e08fad7c318",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.003222/repos/standard/packages/armv7l/libllvm-22.1.8-1.11.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.003222/",
+    "manifest_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.003222/builddata/manifest/tizen-base-toolchain_20261126.003222_standard.xml",
+    "manifest_llvm": "61ef5d31ca91025c414c748477bef0c64ddfa67c",
+    "build_xml_last_modified": "Fri, 27 Nov 2026 01:57:17 GMT",
+    "primary": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.003222/repos/standard/packages/repodata/b5e618cf78793a29653bf025edf9cf8ef0dfbff12343e47fbdb10b469c44794a-primary.xml.gz",
+    "primary_sha256": "b5e618cf78793a29653bf025edf9cf8ef0dfbff12343e47fbdb10b469c44794a",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "2.1",
+      "vcs": "platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf",
+      "sha256": "40212cb7a032672a33229fdd46ad4ac3b5ba5016eb1793d8bcf80faf22465c66",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.003222/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-2.1.armv7l.rpm"
+    },
+    "libicu-data": {
+      "version": "78.1",
+      "release": "1.1",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "sha256": "09a25abd17c1d8d2df96002a98f586447018a80a86a53a72d943e30ee02cf591",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.003222/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.003222/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "51d0102a7065a3dac1a324dd3e05db9158044e238ad47616240282eb71e5090e",
+    "cmake_default_linker": [],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "status": 200,
+      "sha256": "d93a549206434c4512c60d5a96bfeb133b7aaf6ea13b8cd0302e06c1cb99b1c9",
+      "default_linker_lines": []
+    }
+  },
+  {
+    "snapshot": "20261126.020734",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.020734/builddata/manifest/tizen-base-toolchain_20261126.020734_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "1.6",
+      "vcs": "platform/upstream/llvm#f346dd75e87de324dc2abe61454ca1c49969d12d",
+      "sha256": "1cfda9694d06cb45ae468f843bc35ec7165b317ce2282802226b324123f422c0",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.020734/repos/standard/packages/armv7l/llvm-22.1.8-1.6.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "1.6",
+      "vcs": "platform/upstream/llvm#f346dd75e87de324dc2abe61454ca1c49969d12d",
+      "sha256": "8494ff20405897d4e84a7594e3448c243fabecddf269e4f23ffb35e04cd3b9ac",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.020734/repos/standard/packages/armv7l/clang-22.1.8-1.6.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "1.6",
+      "vcs": "platform/upstream/llvm#f346dd75e87de324dc2abe61454ca1c49969d12d",
+      "sha256": "a483ed8689ebf77d06a729777f9e6c57f00d4392563c41783f5aa9f3ba3e8c24",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.020734/repos/standard/packages/armv7l/libllvm-22.1.8-1.6.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.020734/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.020734/builddata/manifest/tizen-base-toolchain_20261126.020734_standard.xml",
+    "manifest_llvm": "f346dd75e87de324dc2abe61454ca1c49969d12d",
+    "build_xml_last_modified": "Thu, 26 Nov 2026 02:20:19 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.020734/repos/standard/packages/repodata/2a15c7e13f30c50288c53e07a7c524710f2ec15542f6f45df7d098383d7fdcf1-primary.xml.gz",
+    "primary_sha256": "2a15c7e13f30c50288c53e07a7c524710f2ec15542f6f45df7d098383d7fdcf1",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.1",
+      "vcs": "platform/upstream/qemu-accel#419d8296b4073bbabab7123bec1abe4146087126",
+      "sha256": "d93bd3069d25ed9c6c71d5483833c7106a9ab0c5b3960fe873510241b15e15bc",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.020734/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.020734/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "310e0c8b54c80cb0b79228109b6e98f13ecd92b19c05e5b67fc8659eb242ddaa",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=f346dd75e87de324dc2abe61454ca1c49969d12d",
+      "status": 200,
+      "sha256": "e9f87122f8820546a15de9e6bf69904c3c540e9e1bbc21bd41486ce117f05508",
+      "default_linker_lines": [
+        "L446: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261126.113801",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.113801/builddata/manifest/tizen-base-toolchain_20261126.113801_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "sha256": "785ee760d3502c1a33c421d0896cc5c22872cf617d11b9de9e30daa869b45790",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.113801/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "sha256": "642d2935d4c5391bde2c864793e023359a0ff34f9c23481af4040461ce47c5d6",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.113801/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "sha256": "f08b6e0c0f0ddb3ed01de044bd8d656e469b9c0554fae02f9d79def0dda5e790",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.113801/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.113801/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.113801/builddata/manifest/tizen-base-toolchain_20261126.113801_standard.xml",
+    "manifest_llvm": "de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+    "build_xml_last_modified": "Thu, 26 Nov 2026 16:51:12 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.113801/repos/standard/packages/repodata/47307a3e3153caeb9ef0c32a06fa56a41b48f3e83cf4b3d849c67584a7ce6f50-primary.xml.gz",
+    "primary_sha256": "47307a3e3153caeb9ef0c32a06fa56a41b48f3e83cf4b3d849c67584a7ce6f50",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.2",
+      "vcs": "platform/upstream/qemu-accel#419d8296b4073bbabab7123bec1abe4146087126",
+      "sha256": "cec9cfb9d749cad14e42b990874d0eda9f725735fa8ca709d8f4d3deb65e8d06",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.113801/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.2.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.113801/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "b03ba2755abf06656773b01b445af4b5422e882687c49b9ef74ed1077a1934cd",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "status": 200,
+      "sha256": "e09e06834115323118bff1a843ba36731d158cecada2453c4c1c918c01f9e722",
+      "default_linker_lines": [
+        "L467: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261126.122354",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.122354/builddata/manifest/tizen-base-toolchain_20261126.122354_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#4080f55abfc7c48097c9bd7fdbf9334e37c661af",
+      "sha256": "b3ab764458a152d618597d4cb774771e7865239971b6444cc81240e301efc6fb",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.122354/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#4080f55abfc7c48097c9bd7fdbf9334e37c661af",
+      "sha256": "341d2ff67a09cef30bb87274ef3b286cd558465a000d390bde2fdb0af7492529",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.122354/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#4080f55abfc7c48097c9bd7fdbf9334e37c661af",
+      "sha256": "93903a6e4df40bbf1e616bf1145177bd1fafa3d317809394ecc51445c8af3357",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.122354/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.122354/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.122354/builddata/manifest/tizen-base-toolchain_20261126.122354_standard.xml",
+    "manifest_llvm": "4080f55abfc7c48097c9bd7fdbf9334e37c661af",
+    "build_xml_last_modified": "Thu, 26 Nov 2026 16:39:03 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.122354/repos/standard/packages/repodata/55e07a7dfa589f56ba26677b8af2c0140b00337f0e7372f878cfce71ad726764-primary.xml.gz",
+    "primary_sha256": "55e07a7dfa589f56ba26677b8af2c0140b00337f0e7372f878cfce71ad726764",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.1",
+      "vcs": "platform/upstream/qemu-accel#419d8296b4073bbabab7123bec1abe4146087126",
+      "sha256": "cf70599779f2c09597b509f347c7e7a894944881317f8a0e3b8cb2866b518275",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.122354/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261126.122354/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "f082c2181f5a3dfaad5a29177a7c1cc0f799e24bbe77c898364e93e0583cdfe1",
+    "cmake_default_linker": [],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=4080f55abfc7c48097c9bd7fdbf9334e37c661af",
+      "status": 200,
+      "sha256": "59eace2478420482ec3a0da755ed4316bd1739c54f069d0ef44a4dced8645f06",
+      "default_linker_lines": []
+    }
+  },
+  {
+    "snapshot": "20261127.024935",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.024935/builddata/manifest/tizen-base-toolchain_20261127.024935_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "sha256": "69651472f0026538748d2a29b6cca94eeac570033de1e09cf089ac3f79162968",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.024935/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "sha256": "befdaa8c7b7e6c097501ef74fd6295d5f472337ed31a132cfbd2918a6cac20eb",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.024935/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "sha256": "0f5d8b5175fda501054882fbbde5540f0ffddd94636d730322c58ce9a7649e9c",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.024935/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.024935/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.024935/builddata/manifest/tizen-base-toolchain_20261127.024935_standard.xml",
+    "manifest_llvm": "de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+    "build_xml_last_modified": "Fri, 27 Nov 2026 10:46:42 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.024935/repos/standard/packages/repodata/72877ff139f4c8b86a2342a2d0dce6192dcdf6955f8f8764790c0f81f3f34727-primary.xml.gz",
+    "primary_sha256": "72877ff139f4c8b86a2342a2d0dce6192dcdf6955f8f8764790c0f81f3f34727",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "2.2",
+      "vcs": "platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf",
+      "sha256": "0b09c6e3946e72da1f88ee61a0f1a75feb9a92779ae427c86c94e44c02c02c0c",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.024935/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-2.2.armv7l.rpm"
+    },
+    "libicu-data": {
+      "version": "78.1",
+      "release": "1.1",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "sha256": "09a25abd17c1d8d2df96002a98f586447018a80a86a53a72d943e30ee02cf591",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.024935/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.024935/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "56b8344db0e20aba2acf42830b98f073846905172b865194c0072c17ec3a489a",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "status": 200,
+      "sha256": "e09e06834115323118bff1a843ba36731d158cecada2453c4c1c918c01f9e722",
+      "default_linker_lines": [
+        "L467: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261127.093703",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.093703/builddata/manifest/tizen-base-toolchain_20261127.093703_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#a752ddf8e826ab70bffe2354619a7f9977513764",
+      "sha256": "80556fed8e4da0ab4f715e892444a3b8135d71f4efa82050ebce4e91b4278777",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.093703/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#a752ddf8e826ab70bffe2354619a7f9977513764",
+      "sha256": "6b9e349d1c58ae552d4beadc39a25f2f3486b0cb83cc31cee95414f9daf6d0e4",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.093703/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#a752ddf8e826ab70bffe2354619a7f9977513764",
+      "sha256": "96313ac4b01ee08ade5ff8d54d8322c161521b88072755f872814d7e85f86504",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.093703/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.093703/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.093703/builddata/manifest/tizen-base-toolchain_20261127.093703_standard.xml",
+    "manifest_llvm": "a752ddf8e826ab70bffe2354619a7f9977513764",
+    "build_xml_last_modified": "Fri, 27 Nov 2026 15:14:33 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.093703/repos/standard/packages/repodata/10014bdb1714285ac7f464d46fd2864b2d98bbd545d511a6ff322632eb4d712f-primary.xml.gz",
+    "primary_sha256": "10014bdb1714285ac7f464d46fd2864b2d98bbd545d511a6ff322632eb4d712f",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.1",
+      "vcs": "platform/upstream/qemu-accel#419d8296b4073bbabab7123bec1abe4146087126",
+      "sha256": "cf70599779f2c09597b509f347c7e7a894944881317f8a0e3b8cb2866b518275",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.093703/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.093703/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "c31d45701d8d3d8f5ea9a8369d477268de8304fae1026f7a90add7f184f17ec5",
+    "cmake_default_linker": [],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=a752ddf8e826ab70bffe2354619a7f9977513764",
+      "status": 200,
+      "sha256": "f31c4dd0197393a311be52d8d5ab23fa28e60d38af4c91e7dd41ecfdd79a5ad4",
+      "default_linker_lines": []
+    }
+  },
+  {
+    "snapshot": "20261127.122133",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/manifest/tizen-base-toolchain_20261127.122133_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "sha256": "c4ad97f274d5cfb49a0252b0ae65c6fa8a6d07dfbd3a439e3e53ed938f5fa238",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/armv7l/llvm-22.1.8-2.3.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "sha256": "da4e113a202fb2073e50b9317759ffbc18e40a9aaa7477ab5064b661e7ece174",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/armv7l/clang-22.1.8-2.3.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.3",
+      "vcs": "platform/upstream/llvm#de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "sha256": "d723e819f095607cdd4cd7eb3e0cd0cac7a7bb6202d78b7aa1ee773c424b51ca",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/armv7l/libllvm-22.1.8-2.3.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/",
+    "manifest_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/manifest/tizen-base-toolchain_20261127.122133_standard.xml",
+    "manifest_llvm": "de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+    "build_xml_last_modified": "Sat, 28 Nov 2026 01:28:25 GMT",
+    "primary": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/repodata/618a5740a82ad7b8b1b63e6055e8a9345d1ce1f178daf362b93ff33e3eccac31-primary.xml.gz",
+    "primary_sha256": "618a5740a82ad7b8b1b63e6055e8a9345d1ce1f178daf362b93ff33e3eccac31",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "2.2",
+      "vcs": "platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf",
+      "sha256": "c9a133b7bc65c166725d682aed3567c497b80b2b78bf7b0ced8009d93aa05bf4",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-2.2.armv7l.rpm"
+    },
+    "libicu-data": {
+      "version": "78.1",
+      "release": "1.1",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "sha256": "09a25abd17c1d8d2df96002a98f586447018a80a86a53a72d943e30ee02cf591",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "7817056f3bd79474c93187eef262f673056488717396b1cc30ae2dcf94f503f3",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=de305f2c4de2721c7aeb5a677cd0ee32c3be505c",
+      "status": 200,
+      "sha256": "e09e06834115323118bff1a843ba36731d158cecada2453c4c1c918c01f9e722",
+      "default_linker_lines": [
+        "L467: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261127.134540",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/builddata/manifest/tizen-base-toolchain_20261127.134540_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "1.7",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "sha256": "3540f3dcb897a3bb4e462bee49ff621c1be7ca36700d6aa9daaf830df1e9f632",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/llvm-22.1.8-1.7.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "1.7",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "sha256": "fdd6d72e8763267582ba4001f7c35378e82bd2ea641171e50dd82af9d36ee06f",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/clang-22.1.8-1.7.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "1.7",
+      "vcs": "platform/upstream/llvm#61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "sha256": "eb96b15ee03fcb9a47045c8055ad9e3e9b8343d2ab6c1621f9314db2748f4805",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/libllvm-22.1.8-1.7.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/",
+    "manifest_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/builddata/manifest/tizen-base-toolchain_20261127.134540_standard.xml",
+    "manifest_llvm": "61ef5d31ca91025c414c748477bef0c64ddfa67c",
+    "build_xml_last_modified": "Sat, 28 Nov 2026 18:49:41 GMT",
+    "primary": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/repodata/acf116f5eb5e440517b98c07476d4792eef364161231d8a4a7980107b817f595-primary.xml.gz",
+    "primary_sha256": "acf116f5eb5e440517b98c07476d4792eef364161231d8a4a7980107b817f595",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.2",
+      "vcs": "platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf",
+      "sha256": "08739fbfed077f7e7246e8934f7201703897131746141e4dba3a776835e6838b",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.2.armv7l.rpm"
+    },
+    "libicu-data": {
+      "version": "78.1",
+      "release": "1.1",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "sha256": "e6469b6be8570fcae81c6e04aa3f68f12942e5e57ed07074c31ed7ceaf1a6404",
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "7762fa7f9bdfa6d9189b0678f83ecdc2291350085ac35abc1736e254c15c74ad",
+    "cmake_default_linker": [],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=61ef5d31ca91025c414c748477bef0c64ddfa67c",
+      "status": 200,
+      "sha256": "d93a549206434c4512c60d5a96bfeb133b7aaf6ea13b8cd0302e06c1cb99b1c9",
+      "default_linker_lines": []
+    }
+  },
+  {
+    "snapshot": "20261130.081514",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081514/builddata/manifest/tizen-base-toolchain_20261130.081514_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#83fc3e2a800afcbf298ecf13e870a3a74dc546e9",
+      "sha256": "1682235688c239cd7d627062278022241e15c1c56759e94c7757959e57d94418",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081514/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#83fc3e2a800afcbf298ecf13e870a3a74dc546e9",
+      "sha256": "029d5367e26677bef933d51dca3caaa75779beee8088a8e9ee3f551356cba8be",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081514/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#83fc3e2a800afcbf298ecf13e870a3a74dc546e9",
+      "sha256": "38b13b4243be12ef75cf7a8e7a2292ed4d0defff162cb4bb42a31e627b6a7ed6",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081514/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081514/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081514/builddata/manifest/tizen-base-toolchain_20261130.081514_standard.xml",
+    "manifest_llvm": "83fc3e2a800afcbf298ecf13e870a3a74dc546e9",
+    "build_xml_last_modified": "Mon, 30 Nov 2026 20:24:48 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081514/repos/standard/packages/repodata/2f5b56af2f0ce261235a2a5c7c80bd6abe68533a5ea89174ab2562f5d0fc3894-primary.xml.gz",
+    "primary_sha256": "2f5b56af2f0ce261235a2a5c7c80bd6abe68533a5ea89174ab2562f5d0fc3894",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.3",
+      "vcs": "platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf",
+      "sha256": "241fa14afbd0164e180029d4c08449b1f369919c6032360888861341dd47aa73",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081514/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.3.armv7l.rpm"
+    },
+    "libicu-data": {
+      "version": "78.1",
+      "release": "1.1",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "sha256": "e6469b6be8570fcae81c6e04aa3f68f12942e5e57ed07074c31ed7ceaf1a6404",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081514/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081514/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "cdbce505679376463cff5952bb84ee76eef96ff1c089ec2821f5764a8f4a6329",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=83fc3e2a800afcbf298ecf13e870a3a74dc546e9",
+      "status": 200,
+      "sha256": "dcaa2bab176c7fba0c1fc2729a891206ac616cb9ad90679f81526a8b5409b85e",
+      "default_linker_lines": [
+        "L299: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261130.081602",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081602/builddata/manifest/tizen-base-toolchain_20261130.081602_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90",
+      "sha256": "adc0564ba8db1248ae1097702b28e2d3127f696ed2222514581b565a4c818bd6",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081602/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90",
+      "sha256": "c04246b5f3e819a272001090a3ae7a482b892c13e0c200364ad25680b6f031c5",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081602/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90",
+      "sha256": "6bf0c2cfd959fe5b4cbdf0cc87dcb934ea5a0a9008908a8305adc201de8d9fc7",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081602/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081602/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081602/builddata/manifest/tizen-base-toolchain_20261130.081602_standard.xml",
+    "manifest_llvm": "96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90",
+    "build_xml_last_modified": "Mon, 30 Nov 2026 19:48:41 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081602/repos/standard/packages/repodata/7ad7719be119cd8125b3cad895af6cfbebe62a1c1a1305bb95857cc4abb62a57-primary.xml.gz",
+    "primary_sha256": "7ad7719be119cd8125b3cad895af6cfbebe62a1c1a1305bb95857cc4abb62a57",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.3",
+      "vcs": "platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf",
+      "sha256": "68994d69e98be8f0042a25340da3477087be089f5ecdb1757c9db5ab75a847be",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081602/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.3.armv7l.rpm"
+    },
+    "libicu-data": {
+      "version": "78.1",
+      "release": "1.1",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "sha256": "e6469b6be8570fcae81c6e04aa3f68f12942e5e57ed07074c31ed7ceaf1a6404",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081602/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081602/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "0d382e92d4601ad0a63ffd1ebe4e82e236da869be683432c61a5f92924ed53ee",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90",
+      "status": 200,
+      "sha256": "dcaa2bab176c7fba0c1fc2729a891206ac616cb9ad90679f81526a8b5409b85e",
+      "default_linker_lines": [
+        "L299: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261130.081629",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081629/builddata/manifest/tizen-base-toolchain_20261130.081629_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#3bf2e511e562a4b434ebe0cfffc84fb694c897f5",
+      "sha256": "ae36a8324d9be42fb4bee590d6353b65f6ded6af5df77120edf8845be9f61be2",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081629/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#3bf2e511e562a4b434ebe0cfffc84fb694c897f5",
+      "sha256": "ae458a47b47f24edf06adadef77f04b98578fed2c4e5ff9ae1f05712aa4a9999",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081629/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#3bf2e511e562a4b434ebe0cfffc84fb694c897f5",
+      "sha256": "07678876b6ebcf1cf870ca08ea8054402dfd71993d572b00f63cca17d7e5a7fe",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081629/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081629/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081629/builddata/manifest/tizen-base-toolchain_20261130.081629_standard.xml",
+    "manifest_llvm": "3bf2e511e562a4b434ebe0cfffc84fb694c897f5",
+    "build_xml_last_modified": "Mon, 30 Nov 2026 20:30:46 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081629/repos/standard/packages/repodata/2d6ecbe9b47fe0f21c2cd1549b63279696913a7fcaace00ccd916cee4ccd96b9-primary.xml.gz",
+    "primary_sha256": "2d6ecbe9b47fe0f21c2cd1549b63279696913a7fcaace00ccd916cee4ccd96b9",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "1.3",
+      "vcs": "platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf",
+      "sha256": "0bfec6dd6f7162e905948708290f29e93a44799399a184daebaeb612e2755106",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081629/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.3.armv7l.rpm"
+    },
+    "libicu-data": {
+      "version": "78.1",
+      "release": "1.1",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "sha256": "e6469b6be8570fcae81c6e04aa3f68f12942e5e57ed07074c31ed7ceaf1a6404",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081629/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.081629/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "49f08366bbebe3d2396c33517467ddcb8855aba72f6865a2adfc7bc17318b065",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=3bf2e511e562a4b434ebe0cfffc84fb694c897f5",
+      "status": 200,
+      "sha256": "dcaa2bab176c7fba0c1fc2729a891206ac616cb9ad90679f81526a8b5409b85e",
+      "default_linker_lines": [
+        "L299: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261130.105913",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.105913/builddata/manifest/tizen-base-toolchain_20261130.105913_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#660f674c17935bb7895ddf120a11fbc4ff754ca3",
+      "sha256": "5aa931f3f1378b9ec7fc95e7a69d3445cdb79ca5621f9668a9553f7342ec38fe",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.105913/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#660f674c17935bb7895ddf120a11fbc4ff754ca3",
+      "sha256": "9f779ce625c15c7ab1d5e0465b3a358d228387c536e8fa1a4d369aa39ee2d45d",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.105913/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#660f674c17935bb7895ddf120a11fbc4ff754ca3",
+      "sha256": "62a63206117cba87b75e0059cf9526bb6bbcc177287bacf3bf5c8f4b365a0aa4",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.105913/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.105913/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.105913/builddata/manifest/tizen-base-toolchain_20261130.105913_standard.xml",
+    "manifest_llvm": "61ef5d31ca91025c414c748477bef0c64ddfa67c",
+    "build_xml_last_modified": "Mon, 30 Nov 2026 20:17:06 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.105913/repos/standard/packages/repodata/9f9ba930110c44edd935b613c9fbec8e0a239aa93589b93eeeeff854c77e70be-primary.xml.gz",
+    "primary_sha256": "9f9ba930110c44edd935b613c9fbec8e0a239aa93589b93eeeeff854c77e70be",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "2.1",
+      "vcs": "platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf",
+      "sha256": "40212cb7a032672a33229fdd46ad4ac3b5ba5016eb1793d8bcf80faf22465c66",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.105913/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-2.1.armv7l.rpm"
+    },
+    "libicu-data": {
+      "version": "78.1",
+      "release": "1.1",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "sha256": "09a25abd17c1d8d2df96002a98f586447018a80a86a53a72d943e30ee02cf591",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.105913/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.105913/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "d12983a053768ee3157c0602cd3e5b78ee15f067a4815427d03164fe9c95ea24",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=660f674c17935bb7895ddf120a11fbc4ff754ca3",
+      "status": 200,
+      "sha256": "d77ba9b4b8e5fcf6b064695bfadd19513113866f58c29c1f7ae19c882f9ba838",
+      "default_linker_lines": [
+        "L483: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  },
+  {
+    "snapshot": "20261130.111407",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.111407/builddata/manifest/tizen-base-toolchain_20261130.111407_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#f43e4375d955da7460d66e1f8566b71b5e5d21c7",
+      "sha256": "3025a62c867636f84da856ccbec8ff90a242b328e6dd329eaf0a8b10d8e9e2d1",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.111407/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#f43e4375d955da7460d66e1f8566b71b5e5d21c7",
+      "sha256": "3ebbfb8c28a85b5f6376e32fe4460d24d504822cfe6b55ae19dbb5230cc1727d",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.111407/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#f43e4375d955da7460d66e1f8566b71b5e5d21c7",
+      "sha256": "5ad9386a4762165172f61b4315afb96a01a74b8dcbe04eee03eee03c08b30baa",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.111407/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.111407/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.111407/builddata/manifest/tizen-base-toolchain_20261130.111407_standard.xml",
+    "manifest_llvm": "f43e4375d955da7460d66e1f8566b71b5e5d21c7",
+    "build_xml_last_modified": "Tue, 01 Dec 2026 03:00:10 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.111407/repos/standard/packages/repodata/ddb0fe7d8f2f4c2b4d27d280e0095e05947a47164022d237ffd46893bba0b2e7-primary.xml.gz",
+    "primary_sha256": "ddb0fe7d8f2f4c2b4d27d280e0095e05947a47164022d237ffd46893bba0b2e7",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "2.2",
+      "vcs": "platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf",
+      "sha256": "d294709bb1aade579acc14c9891943142c6544f4c28d313741000f55df048b37",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.111407/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-2.2.armv7l.rpm"
+    },
+    "libicu-data": {
+      "version": "78.1",
+      "release": "1.1",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "sha256": "09a25abd17c1d8d2df96002a98f586447018a80a86a53a72d943e30ee02cf591",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.111407/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.111407/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "52e76d2f6d08c57c9978aae3d1c841a808ac619ee36f3425df831e9507e89de5",
+    "cmake_default_linker": [],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=f43e4375d955da7460d66e1f8566b71b5e5d21c7",
+      "status": 200,
+      "sha256": "f9771de7a3632deca0ae0d770e81cbcd2a56ba28b1ddf1b5de777336b9301f8b",
+      "default_linker_lines": []
+    }
+  },
+  {
+    "snapshot": "20261130.133648",
+    "roots": [
+      {
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.133648/builddata/manifest/tizen-base-toolchain_20261130.133648_standard.xml",
+        "status": 200
+      }
+    ],
+    "llvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#f048dbf831b3ccb3b46ca3bd57c43d517aa7137b",
+      "sha256": "b1dca125a92781ede414f67ef89991404b1631c31c628ccd734863366f4a011d",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.133648/repos/standard/packages/armv7l/llvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "clang": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#f048dbf831b3ccb3b46ca3bd57c43d517aa7137b",
+      "sha256": "b231267b7bb5922c5b64d05500f1c58d5b28523e9a38030aed68bdf5ce52e72c",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.133648/repos/standard/packages/armv7l/clang-22.1.8-2.1.armv7l.rpm"
+    },
+    "libllvm": {
+      "version": "22.1.8",
+      "release": "2.1",
+      "vcs": "platform/upstream/llvm#f048dbf831b3ccb3b46ca3bd57c43d517aa7137b",
+      "sha256": "5a015c27185128db39b829fbed18e9c3be947d1ca62e10adf6e9de87dd13faaa",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.133648/repos/standard/packages/armv7l/libllvm-22.1.8-2.1.armv7l.rpm"
+    },
+    "origin": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.133648/",
+    "manifest_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.133648/builddata/manifest/tizen-base-toolchain_20261130.133648_standard.xml",
+    "manifest_llvm": "f048dbf831b3ccb3b46ca3bd57c43d517aa7137b",
+    "build_xml_last_modified": "Mon, 30 Nov 2026 22:30:16 GMT",
+    "primary": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.133648/repos/standard/packages/repodata/88b78215977667c1f195735c1075a1bbe13e147088c5d3246b0f93b8fd4e8615-primary.xml.gz",
+    "primary_sha256": "88b78215977667c1f195735c1075a1bbe13e147088c5d3246b0f93b8fd4e8615",
+    "clang-accel-x86_64-armv7l": {
+      "version": "0.4",
+      "release": "2.2",
+      "vcs": "platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf",
+      "sha256": "e5290fd6ea67ad2a59b84ba724d6c2416d748a16f4127ba9765bf5b832a0c69d",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.133648/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-2.2.armv7l.rpm"
+    },
+    "libicu-data": {
+      "version": "78.1",
+      "release": "1.1",
+      "vcs": "platform/upstream/icu#d2a00c6f3ff80e6ad66bfea8687343656ac87327",
+      "sha256": "09a25abd17c1d8d2df96002a98f586447018a80a86a53a72d943e30ee02cf591",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.133648/repos/standard/packages/armv7l/libicu-data-78.1-1.1.armv7l.rpm"
+    },
+    "log_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261130.133648/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "log_status": 200,
+    "log_sha256": "7c3bf5e5a5f9c8465e831205f56eb1d7128ab73da3f2208af663b8d48070e48a",
+    "cmake_default_linker": [
+      "lld"
+    ],
+    "cmake_build_id": [],
+    "spec": {
+      "url": "https://git.tizen.org/cgit/platform/upstream/llvm/plain/packaging/llvm.spec?id=f048dbf831b3ccb3b46ca3bd57c43d517aa7137b",
+      "status": 200,
+      "sha256": "f211edc37c99eec59dd40af44902eb18742f6b22d59d25ee610d8ae54d9be9fc",
+      "default_linker_lines": [
+        "L494: -DCLANG_DEFAULT_LINKER=lld \\"
+      ]
+    }
+  }
+]

@@ -1,0 +1,19 @@
+https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/builddata/buildlogs/standard/armv7l/succeeded/toybox.buildlog.txt
+4623ccff43bdee9e27216a6e8f44eefeca41e3feaa7611cbc3bd959e5a8221b0  results/2026-11-30-unified-074219-lld-verification/evidence/targeted-logs/base-armv7l-toybox.full
+120:[   36s] [44/118] cumulate clang-accel-x86_64-armv7l-0.4-1.1
+188:[   36s] [112/118] cumulate clang-22.1.8-1.6
+237:[   57s] clang-22.1.8-1.6                      ########################################
+294:[   80s] clang-accel-x86_64-armv7l-0.4-1.1     ########################################
+373:[  108s] patching file scripts/make.sh
+392:[  108s] + LDFLAGS='-Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections'
+406:[  108s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+413:[  124s] scripts/make.sh
+478:[  155s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+2224:[  173s] WARNING: /usr/bin/acpi is already stripped!
+2225:[  173s] WARNING: /usr/bin/arch is already stripped!
+2226:[  173s] WARNING: /usr/bin/ascii is already stripped!
+2227:[  173s] WARNING: /usr/bin/base32 is already stripped!
+2228:[  173s] WARNING: /usr/bin/base64 is already stripped!
+2229:[  174s] WARNING: /usr/bin/basename is already stripped!
+2230:[  174s] WARNING: /usr/bin/cat is already stripped!
+2231:[  174s] WARNING: /usr/bin/chgrp is already stripped!

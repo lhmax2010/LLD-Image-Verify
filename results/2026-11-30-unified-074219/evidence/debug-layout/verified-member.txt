@@ -1,0 +1,12 @@
+/usr/lib/debug/usr/bin/dbus-daemon.debug
+
+Displaying notes found in: .note.ABI-tag
+  Owner                Data size 	Description
+  GNU                  0x00000010	NT_GNU_ABI_TAG (ABI version tag)
+    OS: Linux, ABI: 3.2.0
+
+
+String dump of section '.comment':
+  [     0]  GCC: (Tizen GCC 14.2.0 20240801 1.1) 14.2.0
+  [    2c]  clang version 22.1.8
+

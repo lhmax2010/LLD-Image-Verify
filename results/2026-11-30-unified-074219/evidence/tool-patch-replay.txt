@@ -1,0 +1,18 @@
+tool/lld-verify.tar.gz: OK
+tool/lld-verify/lld_verify.py: OK
+tool/patched/lld_verify.py: OK
+tool/patches/01-bounded-debug-output.patch: OK
+tool/patches/02-installed-rpm-ownership.patch: OK
+tool/patches/03-image-partition-coverage.patch: OK
+tool/patches/04-verified-debuglink.patch: OK
+tool/patches/05-reuse-buildlog-excerpts.patch: OK
+tool/patches/06-bound-log-excerpt-sweep.patch: OK
+tool/patches/07-resumable-large-debug-download.patch: OK
+patching file lld_verify.py
+patching file lld_verify.py
+patching file lld_verify.py
+patching file lld_verify.py
+patching file lld_verify.py
+patching file lld_verify.py
+patching file lld_verify.py
+Original plus 7 numbered patches is byte-identical to the scanner.

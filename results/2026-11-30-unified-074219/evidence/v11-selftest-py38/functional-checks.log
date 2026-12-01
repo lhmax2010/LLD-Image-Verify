@@ -1,0 +1,7 @@
+[23:04:23] resume at byte 501 http://127.0.0.1:46055/resume
+[23:04:23] resume at byte 501 http://127.0.0.1:46055/ignore
+[23:04:23] resume at byte 3400 http://127.0.0.1:46055/complete
+[23:04:23] download http://127.0.0.1:46055/bad
+HTTP 206 append, 200 replacement, verified 416 completion and checksum rejection passed
+Unknown and F2FS partitions are recorded, and missing extraction tools are named
+Log byte limits and distinct cache entries for both options passed

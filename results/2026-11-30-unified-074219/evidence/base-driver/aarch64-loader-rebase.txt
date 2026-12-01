@@ -1,0 +1,1 @@
+ld-linux-aarch64.so.1: guest /lib64/ld-linux-aarch64.so.1; equivalent scratch symlink ../lib64/ld-linux-aarch64.so.1

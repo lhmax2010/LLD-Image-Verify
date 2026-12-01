@@ -1,0 +1,11 @@
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1  468G  349G   95G  79% /
+/dev/sda1       1.8T  1.6T  114G  94% /home
+               total        used        free      shared  buff/cache   available
+Mem:            30Gi        10Gi       5.1Gi       640Mi        16Gi        20Gi
+Swap:          4.0Gi       2.4Gi       1.6Gi
+MemoryCurrent=1285300224
+MemoryPeak=2511093760
+CPUQuotaPerSecUSec=4s
+MemoryHigh=4294967296
+MemoryMax=7516192768

@@ -1,0 +1,106 @@
+--- a/selftest/make_fixture.py
++++ b/selftest/make_fixture.py
+@@ -1,6 +1,6 @@
+ #!/usr/bin/env python3
+ """Build a synthetic Tizen-like image + snapshot (Unified + Base) to test lld_verify.py."""
+-import gzip, hashlib, lzma, os, shutil, struct, subprocess, sys, tarfile
++import gzip, hashlib, lzma, os, platform, shutil, struct, subprocess, sys, tarfile
+ 
+ T = os.path.abspath(sys.argv[1])
+ shutil.rmtree(T, ignore_errors=True)
+@@ -27,6 +27,9 @@
+ open(f"{B}/rc", "wb").write(b"rustc version 1.90.0\0Linker: LLD 20.1.8 (/checkout/src/llvm-project/llvm abc)\0")
+ sh("objcopy", "--remove-section=.comment", "--add-section", f".comment={B}/rc",
+    "--set-section-flags", ".comment=contents,readonly", f"{B}/tool.so", f"{B}/tool-other.so")
++for name in ("libdebuglink-good.so", "libdebuglink-bad.so"):
++    sh("clang", "-shared", "-fuse-ld=lld", "-Wl,--build-id=none", f"{B}/a.o", "-o", f"{B}/{name}")
++    sh("objcopy", "--only-keep-debug", f"{B}/{name}", f"{B}/{name}.debug")
+ 
+ 
+ def buildid(p):
+@@ -49,6 +52,14 @@
+ os.makedirs(f"{R}/usr/lib/modules/6.6/extra"); shutil.copy(f"{B}/mod.ko", f"{R}/usr/lib/modules/6.6/extra/mod.ko")
+ shipped(f"{B}/libbad.so", f"{R}/usr/lib/libbad-keep.so.1", keep_comment=True)   # .comment survives, no marker
+ shipped(f"{B}/tool-other.so", f"{D}/apps/x/lib/libtool.so", keep_comment=True)  # mounted at /opt
++for name in ("libdebuglink-good.so", "libdebuglink-bad.so"):
++    path = f"{R}/usr/lib/{name}"
++    shipped(f"{B}/{name}", path)
++    sh("objcopy", f"--add-gnu-debuglink={B}/{name}.debug", path)
++    notes = subprocess.check_output(["readelf", "-n", path], text=True)
++    assert "Build ID:" not in notes, path
++with open(f"{B}/libdebuglink-bad.so.debug", "ab") as debug:
++    debug.write(b"wrong CRC\n")
+ os.makedirs(f"{R}/etc"); open(f"{R}/etc/fstab", "w").write("LABEL=rootfs / ext4 defaults 0 0\nLABEL=system-data /opt ext4 defaults 0 2\n")
+ os.symlink("libgood.so.1", f"{R}/usr/lib/libgood.so")
+ open(f"{R}/usr/lib/notelf.txt", "w").write("x")
+@@ -122,7 +133,6 @@
+        dict(name="kmod", arch="armv7l", ver="1", rel="1", href="armv7l/kmod-1-1.armv7l.rpm", srpm="linux-x-1-1.src.rpm",
+             files=["/lib/modules/6.6/extra/mod.ko"]),   # filelists uses /lib: tests path variants
+        dict(name="tool", arch="armv7l", ver="1", rel="1", href="armv7l/tool-1-1.armv7l.rpm", srpm="rust-tool-1-1.src.rpm", files=["/opt/apps/x/lib/libtool.so"])]
+-repodata(f"{U}/repos/standard/packages", upk)
+ dpk = []
+ for name, src, real, comp, srpm in (("good-debuginfo", "libgood.so", "/usr/lib/libgood.so.1", "gz", "good-1-1.src.rpm"),
+                                     ("gold-debuginfo", "libgold.so", "/usr/lib/libgold.so.1", "xz", "goldpkg-1-1.src.rpm"),
+@@ -131,6 +141,20 @@
+     href = f"armv7l/{name}-1-1.armv7l.rpm"
+     rpm(f"{U}/repos/standard/debug/{href}", ents, comp)
+     dpk.append(dict(name=name, arch="armv7l", ver="1", rel="1", href=href, srpm=srpm, files=[bpath, ents[1][0][1:]]))
++debug_arch = platform.machine()
++for variant in ("good", "bad"):
++    name = f"debuglink-{variant}"
++    runtime_path = f"/usr/lib/lib{name}.so"
++    debuginfo_path = f"/usr/lib/debug{runtime_path}.debug"
++    debug_name = name + "-debuginfo"
++    href = f"{debug_arch}/{debug_name}-1-1.{debug_arch}.rpm"
++    with open(f"{B}/lib{name}.so.debug", "rb") as debug:
++        rpm(f"{U}/repos/standard/debug/{href}", [("." + debuginfo_path, 0o100644, debug.read())], "gz")
++    dpk.append(dict(name=debug_name, arch=debug_arch, ver="1", rel="1", href=href,
++                    srpm=f"{name}-1-1.src.rpm", files=[debuginfo_path]))
++    upk.append(dict(name=name, arch="armv7l", ver="1", rel="1", href=f"armv7l/{name}-1-1.armv7l.rpm",
++                    srpm=f"{name}-1-1.src.rpm", files=[runtime_path]))
++repodata(f"{U}/repos/standard/packages", upk)
+ repodata(f"{U}/repos/standard/debug", dpk)
+ os.makedirs(U, exist_ok=True)
+ open(f"{U}/build.xml", "w").write(f'<?xml version="1.0"?><build><id>tizen-unified-toolchain_1</id>'
+--- a/selftest/run.sh
++++ b/selftest/run.sh
+@@ -0,0 +1,39 @@
++#!/usr/bin/env bash
++set -euo pipefail
++tool=$(cd -- "$(dirname -- "$0")/.." && pwd)
++python=${PYTHON:-python3}
++work=${1:?fixture working directory}
++out=${2:?output directory}
++mkdir -p "$out"
++"$python" --version
++clang --version | sed -n '1p'
++ld.lld --version
++"$python" "$tool/selftest/make_fixture.py" "$work"
++"$python" "$tool/lld_verify.py" --jobs 4 --keep-cache \
++    --image "$work/test-image_tizen-headed-armv7l.tar.gz" \
++    --snapshot "$work/snap/tizen-unified-toolchain_1" --out "$out" --work "$work/scan"
++"$python" - "$out/files.csv" <<'PY'
++from collections import Counter
++import csv
++import platform
++import sys
++
++with open(sys.argv[1], newline="") as stream:
++    files = {row["path"]: row for row in csv.DictReader(stream)}
++expected = {"LLD": 3, "LLD-OTHER": 1, "NOT-LLD": 2, "GOLD": 1, "RELOCATABLE": 1, "UNKNOWN": 2}
++observed = Counter(row["verdict"] for row in files.values())
++assert observed == expected, observed
++good = files["/usr/lib/libdebuglink-good.so"]
++bad = files["/usr/lib/libdebuglink-bad.so"]
++assert good["build_id"] == bad["build_id"] == ""
++assert good["comments"] == bad["comments"] == ""
++assert good["verdict"] == "LLD" and good["evidence"] == "debuginfo .comment (debuglink CRC)"
++assert good["debug_path"] == "/usr/lib/debug/usr/lib/libdebuglink-good.so.debug"
++assert good["debug_rpm"].endswith("." + platform.machine() + ".rpm")
++assert good["debug_crc"] and bad["debug_crc"]
++assert bad["verdict"] == "UNKNOWN" and bad["evidence"] == "no verified debuginfo match"
++assert not bad["debug_rpm"]
++print(good["path"], good["verdict"], good["evidence"], good["debug_rpm"])
++print(bad["path"], bad["verdict"], bad["evidence"])
++print("Self-test passed all 10 fixtures:", dict(observed))
++PY

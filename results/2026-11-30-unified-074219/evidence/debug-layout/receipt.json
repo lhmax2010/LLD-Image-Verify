@@ -1,0 +1,71 @@
+{
+  "sample": {
+    "image": "tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l",
+    "partition": "rootfs",
+    "path": "/usr/bin/dbus-daemon",
+    "verdict": "NOT-LLD",
+    "linker": "",
+    "evidence": "debuginfo compiler ident only (debuglink CRC)",
+    "hints": "",
+    "type": "DYN",
+    "machine": "arm",
+    "rpm": "dbus-1.12.20-3",
+    "rpm_arch": "armv7l",
+    "sourcerpm": "dbus-1.12.20-3.src.rpm",
+    "repo": "tizen-unified-toolchain_20261130.074219",
+    "debug_rpm": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/debug/dbus-debuginfo-1.12.20-3.armv7l.rpm",
+    "build_id": "",
+    "sha256": "42fda5b8ad5c32105ca3c0eead0f9f0db4a80b1ef002f9fde71e32aa7e54f5f8",
+    "comments": "",
+    "debug_comments": "GCC: (Tizen GCC 14.2.0 20240801 1.1) 14.2.0 | clang version 22.1.8",
+    "debuglink": "dbus-daemon.debug",
+    "debug_crc": "cb2ada4f",
+    "debug_path": "/usr/lib/debug/usr/bin/dbus-daemon.debug"
+  },
+  "expected_build_id_lookup": null,
+  "rpm_sha256": "71b7252505a8fe2f4775367c5137ca11e7669e6c3e4933785d636412c4cb62cc",
+  "rpm_contains_expected_path": false,
+  "rpm_contains_actual_path": true,
+  "matched_member_sha256": "05e484fa3fd53cebe5c586f342155731d50a6b2ff4ebc5c61276806b335ef950",
+  "rpm_build_id_namespace_entries": 0,
+  "computed_member_crc32": "cb2ada4f",
+  "filelists": [
+    {
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/debug/repodata/06ab4c961fa235fa1e94f2fbded7dc5c3a6c4c7c7b7706d5d1967bdb69daf383-filelists.xml.gz",
+      "sha256": "06ab4c961fa235fa1e94f2fbded7dc5c3a6c4c7c7b7706d5d1967bdb69daf383",
+      "packages": 6827,
+      "file_entries": 526081,
+      "build_id_namespace_entries": 1724,
+      "expected_path_matches": [],
+      "actual_path_matches": [
+        {
+          "pkgid": "f78b4b5205d330f5325769c5f5b8904e4716d7f8e7f620998dc4bebb270dd1c1",
+          "name": "dbus-debuginfo",
+          "arch": "aarch64",
+          "path": "/usr/lib/debug/usr/bin/dbus-daemon.debug"
+        },
+        {
+          "pkgid": "71b7252505a8fe2f4775367c5137ca11e7669e6c3e4933785d636412c4cb62cc",
+          "name": "dbus-debuginfo",
+          "arch": "armv7l",
+          "path": "/usr/lib/debug/usr/bin/dbus-daemon.debug"
+        },
+        {
+          "pkgid": "7c76cc8245a3c1d4ef0bfa3aa8dc018b3e06729e1ab4892d3cad66cc603ff8a1",
+          "name": "dbus-debuginfo",
+          "arch": "x86_64",
+          "path": "/usr/lib/debug/usr/bin/dbus-daemon.debug"
+        }
+      ]
+    },
+    {
+      "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/debug/repodata/2bda9767b9443a024aef9f40a32e0cb06afd67305c7ca75910f6d7f00fcceb0b-filelists.xml.gz",
+      "sha256": "2bda9767b9443a024aef9f40a32e0cb06afd67305c7ca75910f6d7f00fcceb0b",
+      "packages": 1528,
+      "file_entries": 184144,
+      "build_id_namespace_entries": 3423,
+      "expected_path_matches": [],
+      "actual_path_matches": []
+    }
+  ]
+}

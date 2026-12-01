@@ -1,0 +1,62 @@
+--- /home/claude/rev11/tool/v1.1/lld_verify.py	2026-11-30 23:04:11.000000000 -0800
++++ lld_verify.py	2026-11-30 23:30:09.416920504 -0800
+@@ -44,6 +44,7 @@
+ import os
+ import re
+ import shutil
++import socket
+ import struct
+ import subprocess
+ import tarfile
+@@ -56,7 +57,7 @@
+ from collections import Counter, OrderedDict, defaultdict
+ from concurrent.futures import ThreadPoolExecutor
+ 
+-VERSION = "1.1"
++VERSION = "1.1.1"
+ 
+ 
+ def log(msg):
+@@ -755,6 +756,9 @@
+     started = time.monotonic()
+     size = 0
+     i = 0
++    timed_out = False
++    # socket.timeout is only an alias of TimeoutError from Python 3.10 on.
++    timeouts = (TimeoutError, socket.timeout)
+     try:
+         it = fetcher.lines(url, timeout=timeout)
+         if it is None:
+@@ -763,20 +767,28 @@
+             try:
+                 for i, line in enumerate(it, 1):
+                     size += len(line.encode("utf-8")) + 1
+-                    if size > max_mb << 20 or time.monotonic() - started >= timeout:
+-                        hits["truncated"].append(f"L{i}: excerpt scan reached {max_mb} MiB or {timeout} s")
++                    if size > max_mb << 20:
++                        hits["truncated"].append(f"L{i}: excerpt scan reached {max_mb} MiB")
++                        break
++                    if time.monotonic() - started >= timeout:
++                        hits["truncated"].append(f"L{i}: excerpt scan reached {timeout} s")
++                        timed_out = True
+                         break
+                     for kind, rx in LOG_PATTERNS:
+                         if len(hits[kind]) < max_hits and rx.search(line):
+                             hits[kind].append(f"L{i}: {line.strip()[:240]}")
+             finally:
+                 it.close()
+-    except TimeoutError:
++    except timeouts:
+         hits["truncated"].append(f"after L{i}: request timed out ({timeout} s limit)")
++        timed_out = True
+     except urllib.error.URLError as exc:
+-        if not isinstance(exc.reason, TimeoutError):
++        if not isinstance(exc.reason, timeouts):
+             raise
+         hits["truncated"].append(f"after L{i}: request timed out ({timeout} s limit)")
++        timed_out = True
++    if timed_out:  # time limits depend on the network: do not cache, so a rerun can read further
++        return hits
+     temporary = cache + ".part"
+     with open(temporary, "w", encoding="utf-8") as output:
+         json.dump(hits, output)

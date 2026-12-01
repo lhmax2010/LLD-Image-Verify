@@ -1,0 +1,19 @@
+usr/bin/clang.cfg SHA256 673bd09421e71d3243bfd12bb73a8f163a7e926cc8b4cb3e09fd90a291011763
+-target armv7l-tizen-linux-gnueabi
+-resource-dir /usr/lib/clang/22
+
+usr/bin/clang++.cfg -> clang.cfg
+usr/bin/clang++.cfg SHA256 673bd09421e71d3243bfd12bb73a8f163a7e926cc8b4cb3e09fd90a291011763
+-target armv7l-tizen-linux-gnueabi
+-resource-dir /usr/lib/clang/22
+
+usr/bin/armv7l-tizen-linux-gnueabi-clang -> clang
+usr/bin/armv7l-tizen-linux-gnueabi-clang SHA256 991efbb92ca424abb14c097cb04c7e74c829af94a240dfea23d2aa4a086d1a9b
+usr/bin/ld SHA256 3cf6e5cb29b5f396ee8787b177d137c118824367bea88a6a3e4a4d9cb00b8182
+usr/bin/ld.lld -> lld
+usr/bin/ld.lld SHA256 54fc882953ca2cee85d7bd114f0ef39677ad198e66ee504611390120984e7a89
+usr/bin/ld.bfd SHA256 3cf6e5cb29b5f396ee8787b177d137c118824367bea88a6a3e4a4d9cb00b8182
+usr/armv7l-tizen-linux-gnueabi/bin/ld SHA256 3cf6e5cb29b5f396ee8787b177d137c118824367bea88a6a3e4a4d9cb00b8182
+usr/armv7l-tizen-linux-gnueabi/bin/ld.bfd SHA256 f767d2b8cece4ec0d5371c00d6137aaa1c104d23687f1cc2ee4bab8fdbc2bdbe
+usr/lib/rpm/macros:1052: #%build_ldflags -Wl,-z,relro
+usr/lib/rpm/macros:1060:   LDFLAGS="${LDFLAGS:-%{?build_ldflags}}" ; export LDFLAGS

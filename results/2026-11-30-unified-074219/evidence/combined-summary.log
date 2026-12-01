@@ -1,0 +1,186 @@
+{
+  "combined_consistency_checked": true,
+  "combined_hint_differences": 0,
+  "images": {
+    "tizen-boot-aarch64-rpi": {
+      "instances": 96,
+      "unique": 96,
+      "verdicts": {
+        "OTHER": 4,
+        "NOT-LLD": 19,
+        "UNKNOWN": 6,
+        "RELOCATABLE": 67
+      },
+      "verdict_unique": {
+        "OTHER": 4,
+        "NOT-LLD": 19,
+        "UNKNOWN": 6,
+        "RELOCATABLE": 67
+      },
+      "installed_rpms_in_package_list": 157
+    },
+    "tizen-boot-armv7l-rpi": {
+      "instances": 88,
+      "unique": 88,
+      "verdicts": {
+        "OTHER": 4,
+        "NOT-LLD": 19,
+        "UNKNOWN": 6,
+        "RELOCATABLE": 59
+      },
+      "verdict_unique": {
+        "OTHER": 4,
+        "NOT-LLD": 19,
+        "UNKNOWN": 6,
+        "RELOCATABLE": 59
+      },
+      "installed_rpms_in_package_list": 157
+    },
+    "tizen-headed-aarch64": {
+      "instances": 3189,
+      "unique": 2830,
+      "verdicts": {
+        "NOT-LLD": 2904,
+        "UNKNOWN": 250,
+        "LLD-OTHER": 13,
+        "LLD": 22
+      },
+      "verdict_unique": {
+        "NOT-LLD": 2751,
+        "UNKNOWN": 45,
+        "LLD-OTHER": 13,
+        "LLD": 21
+      },
+      "installed_rpms_in_package_list": 1247
+    },
+    "tizen-headed-armv7l": {
+      "instances": 3200,
+      "unique": 2838,
+      "verdicts": {
+        "NOT-LLD": 2909,
+        "UNKNOWN": 253,
+        "LLD-OTHER": 16,
+        "LLD": 22
+      },
+      "verdict_unique": {
+        "NOT-LLD": 2756,
+        "UNKNOWN": 45,
+        "LLD-OTHER": 16,
+        "LLD": 21
+      },
+      "installed_rpms_in_package_list": 1250
+    },
+    "tizen-headless-aarch64": {
+      "instances": 2349,
+      "unique": 2006,
+      "verdicts": {
+        "NOT-LLD": 2120,
+        "UNKNOWN": 229
+      },
+      "verdict_unique": {
+        "NOT-LLD": 1981,
+        "UNKNOWN": 25
+      },
+      "installed_rpms_in_package_list": 742
+    },
+    "tizen-headless-armv7l": {
+      "instances": 2351,
+      "unique": 2005,
+      "verdicts": {
+        "NOT-LLD": 2118,
+        "UNKNOWN": 233
+      },
+      "verdict_unique": {
+        "NOT-LLD": 1979,
+        "UNKNOWN": 26
+      },
+      "installed_rpms_in_package_list": 742
+    }
+  },
+  "overall": {
+    "instances": 11273,
+    "unique": 5856,
+    "verdicts": {
+      "OTHER": 8,
+      "NOT-LLD": 10089,
+      "UNKNOWN": 977,
+      "RELOCATABLE": 126,
+      "LLD-OTHER": 29,
+      "LLD": 44
+    },
+    "verdict_unique": {
+      "OTHER": 4,
+      "NOT-LLD": 5551,
+      "UNKNOWN": 104,
+      "RELOCATABLE": 126,
+      "LLD-OTHER": 29,
+      "LLD": 42
+    }
+  },
+  "by_repo": {
+    "(unattributed)": {
+      "instances": 36,
+      "unique": 32,
+      "verdicts": {
+        "NOT-LLD": 32,
+        "UNKNOWN": 4
+      },
+      "verdict_unique": {
+        "NOT-LLD": 28,
+        "UNKNOWN": 4
+      }
+    },
+    "tizen-base-toolchain_20261127.134540": {
+      "instances": 4448,
+      "unique": 1905,
+      "verdicts": {
+        "NOT-LLD": 3596,
+        "UNKNOWN": 852
+      },
+      "verdict_unique": {
+        "NOT-LLD": 1890,
+        "UNKNOWN": 15
+      }
+    },
+    "tizen-unified-toolchain_20261130.074219": {
+      "instances": 6789,
+      "unique": 3927,
+      "verdicts": {
+        "OTHER": 8,
+        "NOT-LLD": 6461,
+        "UNKNOWN": 121,
+        "RELOCATABLE": 126,
+        "LLD-OTHER": 29,
+        "LLD": 44
+      },
+      "verdict_unique": {
+        "OTHER": 4,
+        "NOT-LLD": 3641,
+        "UNKNOWN": 85,
+        "RELOCATABLE": 126,
+        "LLD-OTHER": 29,
+        "LLD": 42
+      }
+    }
+  },
+  "unassigned_file_instances": 36,
+  "source_package_verdicts": {
+    "NOT-LLD": 539,
+    "UNKNOWN": 10,
+    "RELOCATABLE-ONLY": 1,
+    "LLD-OTHER": 1,
+    "LLD": 2
+  },
+  "transitions": {
+    "same SHA256, still outside expected LLD": 67,
+    "potential regression, compiler-ident deduction": 6045,
+    "lost evidence, linker unresolved": 14,
+    "same SHA256": 548,
+    "changed SHA256, no proven transition": 3049,
+    "new path": 1218,
+    "still outside expected LLD": 332
+  },
+  "old_only_paths_in_scanned_images": 820,
+  "srpm_byte_match_instances": 103,
+  "historical_exact_byte_lld_instances_outside_current_marker_bucket": 0
+}

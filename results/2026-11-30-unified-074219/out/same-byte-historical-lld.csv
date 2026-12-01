@@ -1,0 +1,1 @@
+image,partition,path,sha256,verdict,linker,evidence,repo,rpm,rpm_arch,sourcerpm,project,commit,old_sha256,old_class,old_lld_markers,old_project,old_commit,old_evidence_reference,transition,exact_srpm_byte_match,debug_rpm,debug_path,historical_evidence_reference

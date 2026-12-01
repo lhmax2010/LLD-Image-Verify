@@ -1,0 +1,23 @@
+lld_verify 1.1  images: test-image_tizen-headed-armv7l
+repos: tizen-unified-toolchain_1, tizen-base-toolchain_1   expected Tizen LLD: 18.1.3
+partitions not scanned:
+  test-image_tizen-headed-armv7l: boot: unsupported partition format
+toolchain tizen-base-toolchain_1 armv7l: llvm Release 22.1.8-1.7, CLANG_DEFAULT_LINKER(cmake)=absent
+
+verdict        instances  unique
+LLD                    3       3
+LLD-OTHER              1       1
+NOT-LLD                2       2
+GOLD                   1       1
+RELOCATABLE            1       1
+UNKNOWN                2       2
+TOTAL                 10      10
+  test-image_tizen-headed-armv7l: LLD 3/10 (30.0%)  NOT-LLD 3  UNKNOWN 2  RELOCATABLE 1
+
+source packages: NOT-LLD 2, UNKNOWN 2, RELOCATABLE-ONLY 1, LLD-OTHER 1, LLD 3
+
+NOT-LLD / MIXED source packages (files not on LLD):
+  badpkg                               NOT-LLD     2  foreign-arch=2;foreign-toolchain=2
+  goldpkg                              NOT-LLD     1  foreign-arch=1
+
+outputs: evidence/v11-selftest-py38/files.csv  packages.csv  buildlog-evidence.csv

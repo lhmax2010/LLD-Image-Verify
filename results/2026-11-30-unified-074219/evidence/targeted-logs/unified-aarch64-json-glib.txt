@@ -1,0 +1,23 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/builddata/buildlogs/standard/aarch64/succeeded/json-glib.buildlog.txt
+L50 [toolchain] [   17s] [9/151] keeping glibc-2.40-1.8
+L93 [toolchain] [   17s] [52/151] keeping clang-accel-x86_64-aarch64-0.4-1.2
+L95 [toolchain] [   17s] [54/151] keeping binutils-libs-2.43-1.8
+L98 [toolchain] [   17s] [57/151] keeping gcc-c++-14.2.0-1.7
+L134 [toolchain] [   17s] [93/151] keeping glibc-locale-2.40-1.8
+L142 [toolchain] [   17s] [101/151] keeping binutils-2.43-1.8
+L156 [toolchain] [   17s] [115/151] keeping gcc-14.2.0-1.7
+L179 [toolchain] [   18s] [138/151] keeping llvm-22.1.8-1.7
+L182 [toolchain] [   18s] [141/151] keeping glibc-devel-2.40-1.8
+L184 [toolchain] [   18s] [143/151] keeping clang-22.1.8-1.7
+L185 [toolchain] [   18s] [144/151] keeping llvm-devel-22.1.8-1.7
+L266 [flags] [   23s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L283 [final-link] [   99s] C linker for the host machine: aarch64-tizen-linux-gnu-clang ld.bfd 2.43
+L380 [flags] [  101s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+L1175 [rpm] [  282s] Wrote: /home/abuild/rpmbuild/SRPMS/json-glib-1.8.0-0.src.rpm
+L1176 [rpm] [  283s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/json-glib-debugsource-1.8.0-0.aarch64.rpm
+L1177 [rpm] [  283s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libjson-glib-1.8.0-0.aarch64.rpm
+L1178 [rpm] [  283s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/typelib-Json-1.8.0-0.aarch64.rpm
+L1179 [rpm] [  284s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/json-glib-devel-1.8.0-0.aarch64.rpm
+L1180 [rpm] [  284s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/json-glib-locale-1.8.0-0.noarch.rpm
+L1181 [rpm] [  284s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libjson-glib-debuginfo-1.8.0-0.aarch64.rpm
+L1182 [rpm] [  285s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/json-glib-devel-debuginfo-1.8.0-0.aarch64.rpm

@@ -1,0 +1,93 @@
+{
+  "combined_consistency_checked": false,
+  "images": {
+    "tizen-headed-armv7l": {
+      "instances": 3200,
+      "unique": 2838,
+      "verdicts": {
+        "NOT-LLD": 2909,
+        "UNKNOWN": 253,
+        "LLD-OTHER": 16,
+        "LLD": 22
+      },
+      "verdict_unique": {
+        "NOT-LLD": 2756,
+        "UNKNOWN": 45,
+        "LLD-OTHER": 16,
+        "LLD": 21
+      },
+      "installed_rpms_in_package_list": 1250
+    }
+  },
+  "overall": {
+    "instances": 3200,
+    "unique": 2838,
+    "verdicts": {
+      "NOT-LLD": 2909,
+      "UNKNOWN": 253,
+      "LLD-OTHER": 16,
+      "LLD": 22
+    },
+    "verdict_unique": {
+      "NOT-LLD": 2756,
+      "UNKNOWN": 45,
+      "LLD-OTHER": 16,
+      "LLD": 21
+    }
+  },
+  "by_repo": {
+    "(unattributed)": {
+      "instances": 18,
+      "unique": 16,
+      "verdicts": {
+        "NOT-LLD": 16,
+        "UNKNOWN": 2
+      },
+      "verdict_unique": {
+        "NOT-LLD": 14,
+        "UNKNOWN": 2
+      }
+    },
+    "tizen-base-toolchain_20261127.134540": {
+      "instances": 1248,
+      "unique": 952,
+      "verdicts": {
+        "NOT-LLD": 1033,
+        "UNKNOWN": 215
+      },
+      "verdict_unique": {
+        "NOT-LLD": 944,
+        "UNKNOWN": 8
+      }
+    },
+    "tizen-unified-toolchain_20261130.074219": {
+      "instances": 1934,
+      "unique": 1870,
+      "verdicts": {
+        "NOT-LLD": 1860,
+        "LLD-OTHER": 16,
+        "UNKNOWN": 36,
+        "LLD": 22
+      },
+      "verdict_unique": {
+        "NOT-LLD": 1798,
+        "LLD-OTHER": 16,
+        "UNKNOWN": 35,
+        "LLD": 21
+      }
+    }
+  },
+  "unassigned_file_instances": 18,
+  "source_package_verdicts": {},
+  "transitions": {
+    "potential regression, compiler-ident deduction": 1739,
+    "changed SHA256, no proven transition": 671,
+    "new path": 327,
+    "still outside expected LLD": 68,
+    "same SHA256": 379,
+    "lost expected LLD, explicit alternative": 16
+  },
+  "old_only_paths_in_scanned_images": 234,
+  "srpm_byte_match_instances": 36,
+  "historical_exact_byte_lld_instances_outside_current_marker_bucket": 0
+}

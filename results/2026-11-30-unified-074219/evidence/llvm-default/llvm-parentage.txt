@@ -1,0 +1,4 @@
+2c661e1c3976c8108987e05049af5cafd665a18d 61ef5d31ca91025c414c748477bef0c64ddfa67c llvm: default to LLD in Clang toolchain projects
+83fc3e2a800afcbf298ecf13e870a3a74dc546e9 2c661e1c3976c8108987e05049af5cafd665a18d [LLD Optimization] Enable GC Sections by default for eligible ARM ELF links
+96bcbbe63379f1cb45e1c08f3ff7aa98abcb6a90 2c661e1c3976c8108987e05049af5cafd665a18d [LLD Optimization] Enable Safe ICF by default for eligible ARM ELF links
+3bf2e511e562a4b434ebe0cfffc84fb694c897f5 2c661e1c3976c8108987e05049af5cafd665a18d lld: default to RELR for compatible ARM DSOs

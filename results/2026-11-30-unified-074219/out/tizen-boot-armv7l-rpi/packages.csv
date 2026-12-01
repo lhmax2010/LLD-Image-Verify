@@ -1,0 +1,16 @@
+source_package,package_verdict,repo,elf_files,LLD,LLD-OTHER,NOT-LLD,GOLD,MOLD,OTHER,GO-LINKER,RELOCATABLE,UNKNOWN,UNREADABLE,hints,binary_rpms,example_non_lld_path
+audio-hal-bcm2837,NOT-LLD,tizen-unified-toolchain_20261130.074219,1,0,0,1,0,0,0,0,0,0,0,,audio-hal-bcm2837,/hal/lib/libhal-backend-audio.so
+bluetooth-firmware-bcm,NOT-LLD,tizen-unified-toolchain_20261130.074219,1,0,0,1,0,0,0,0,0,0,0,,bluetooth-firmware-bcm-rpi3,/hal/lib/libhal-backend-bluetooth.so
+hal-backend-camera-v4l2,NOT-LLD,tizen-unified-toolchain_20261130.074219,1,0,0,1,0,0,0,0,0,0,0,,hal-backend-camera-v4l2,/hal/lib/libhal-backend-camera.so
+hal-backend-codec-v4l2,NOT-LLD,tizen-unified-toolchain_20261130.074219,1,0,0,1,0,0,0,0,0,0,0,,hal-backend-codec-v4l2,/hal/lib/libhal-backend-codec.so
+hal-backend-device-rpi,NOT-LLD,tizen-unified-toolchain_20261130.074219,7,0,0,2,0,0,0,0,0,5,0,,hal-backend-device-rpi hal-backend-device-rpi4,/hal/lib/libhal-backend-device-display.rpi4.so
+hal-backend-drm-generic,NOT-LLD,tizen-unified-toolchain_20261130.074219,1,0,0,1,0,0,0,0,0,0,0,,hal-backend-drm-generic,/hal/lib/libhal-backend-drm.so
+hal-backend-hdcp-generic,NOT-LLD,tizen-unified-toolchain_20261130.074219,1,0,0,1,0,0,0,0,0,0,0,,hal-backend-hdcp-generic,/hal/lib/libhal-backend-hdcp.so
+hal-backend-security-keys,NOT-LLD,tizen-unified-toolchain_20261130.074219,1,0,0,1,0,0,0,0,0,0,0,,hal-backend-security-keys,/hal/lib/libhal-backend-security-keys.so
+hal-backend-tbm-vc4,NOT-LLD,tizen-unified-toolchain_20261130.074219,1,0,0,1,0,0,0,0,0,0,0,,hal-backend-tbm-vc4,/hal/lib/libhal-backend-tbm-vc4.so.0.0.0
+hal-backend-tdm-vc4,NOT-LLD,tizen-unified-toolchain_20261130.074219,1,0,0,1,0,0,0,0,0,0,0,,hal-backend-tdm-vc4,/hal/lib/libhal-backend-tdm-vc4.so
+lbs-server-plugin-replay,NOT-LLD,tizen-unified-toolchain_20261130.074219,1,0,0,1,0,0,0,0,0,0,0,,lbs-server-plugin-replay,/hal/lib/libhal-backend-location.so.0.2.10
+mesa,NOT-LLD,tizen-unified-toolchain_20261130.074219,7,0,0,7,0,0,0,0,0,0,0,,mesa,/hal/lib/libglapi.so.0.0.0
+rpi4-linux-kernel,NOT-LLD,tizen-unified-toolchain_20261130.074219,56,0,0,0,0,0,4,0,52,0,0,foreign-arch=4,arm-rpi4-linux-kernel arm-rpi4-linux-kernel-modules,/boot/start4x.elf
+pass-hal-rpi,UNKNOWN,tizen-unified-toolchain_20261130.074219,1,0,0,0,0,0,0,0,0,1,0,,pass-hal-rpi,/hal/lib/libhal-backend-power.so
+linux-tizen-modules,RELOCATABLE-ONLY,tizen-unified-toolchain_20261130.074219,7,0,0,0,0,0,0,0,7,0,0,,linux-tizen-modules-rpi4,/lib/modules/6.12.80-arm-rpi4-v7l/extra/inform-reboot.ko

@@ -1,0 +1,3 @@
+/usr/bin/gzip
+/usr/bin/zcat
+rmdir: /tmp/lld-board.XXjUMC2c: Directory not empty

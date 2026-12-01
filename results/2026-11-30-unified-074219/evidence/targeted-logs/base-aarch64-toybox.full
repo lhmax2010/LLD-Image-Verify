@@ -1,0 +1,2602 @@
+[    0s] on X86_64, no limit mem size
+[    0s] Using BUILD_ROOT=/root/gbsbuild-ROOT/NGBS-ROOT/worker/scratch.11
+[    0s] Using BUILD_ARCH=aarch64:aarch64_ilp32:armv8l
+[    0s] 
+[    0s] 
+[    0s] 69297c5134ee started "build toybox.spec" at Sat Nov 28 04:42:30 UTC 2026.
+[    0s] 
+[    0s] Building toybox for project 'Tizen-Base-Toolchain' repository 'standard' arch 'aarch64' srcmd5 '19a0d8aa06b7842df8b02667acc0e368'
+[    0s] 
+[    0s] processing recipe /root/gbsbuild-ROOT/NGBS-ROOT/worker/scratch.11/.build-srcdir/toybox.spec ...
+[    0s] running changelog2spec --target rpm --file /root/gbsbuild-ROOT/NGBS-ROOT/worker/scratch.11/.build-srcdir/toybox.spec
+[    0s] init_buildsystem --configdir /root/gbsbuild-ROOT/NGBS-ROOT/run/worker/11/build/configs --cachedir /var/cache/build --clean --rpmlist /root/gbsbuild-ROOT/NGBS-ROOT/worker/scratch.11/.build.rpmlist /root/gbsbuild-ROOT/NGBS-ROOT/worker/scratch.11/.build-srcdir/toybox.spec build ...
+[    1s] registering binfmt handlers for cross build
+[    1s] cycle: nss -> libsoftokn3
+[    1s]   breaking dependency nss -> libsoftokn3
+[    1s] [1/46] preinstalling filesystem...
+[    1s] [2/46] preinstalling libmagic-data...
+[    1s] [3/46] preinstalling libncurses...
+[    1s] [4/46] preinstalling glibc...
+[    1s] [5/46] preinstalling bash...
+[    2s] [6/46] preinstalling diffutils...
+[    2s] [7/46] preinstalling libarchive-tools...
+[    2s] [8/46] preinstalling libattr...
+[    2s] [9/46] preinstalling libblkid...
+[    2s] [10/46] preinstalling libbz2...
+[    2s] [11/46] preinstalling libcap...
+[    2s] [12/46] preinstalling libfreebl3...
+[    2s] [13/46] preinstalling libgcc...
+[    2s] [14/46] preinstalling liblua...
+[    2s] [15/46] preinstalling liblzma...
+[    2s] [16/46] preinstalling libopenssl3...
+[    2s] [17/46] preinstalling libpopt...
+[    2s] [18/46] preinstalling libreadline...
+[    2s] [19/46] preinstalling libsmack...
+[    2s] [20/46] preinstalling libsqlite...
+[    2s] [21/46] preinstalling libuuid...
+[    2s] [22/46] preinstalling libxcrypt...
+[    2s] [23/46] preinstalling libxml2...
+[    2s] [24/46] preinstalling libzstd1...
+[    2s] [25/46] preinstalling nspr...
+[    2s] [26/46] preinstalling zlib...
+[    2s] [27/46] preinstalling clang-accel-x86_64-aarch64...
+[    8s] [28/46] preinstalling qemu-accel-x86_64-aarch64...
+[   15s] [29/46] preinstalling qemu-linux-user-x86_64-cross...
+[   17s] [30/46] preinstalling dash...
+[   17s] [31/46] preinstalling libacl...
+[   17s] [32/46] preinstalling libelf...
+[   17s] [33/46] preinstalling libmount...
+[   17s] [34/46] preinstalling smack...
+[   17s] [35/46] preinstalling bzip2...
+[   17s] [36/46] preinstalling libmagic...
+[   17s] [37/46] preinstalling toybox...
+[   17s] [38/46] preinstalling coreutils...
+[   17s] [39/46] preinstalling grep...
+[   17s] [40/46] preinstalling sed...
+[   17s] [41/46] preinstalling tar...
+[   17s] [42/46] preinstalling rpm...
+[   18s] [43/46] preinstalling util-linux...
+[   18s] [44/46] preinstalling util-linux-su...
+[   18s] [45/46] preinstalling nss...
+[   18s] [46/46] preinstalling libsoftokn3...
+[   18s] running qemu-linux-user-x86_64-cross postinstall script
+[   19s] .init_b_cache/scripts/qemu-linux-user-x86_64-cross.post: line 22: /etc/profile.d/qemu_base.sh: No such file or directory
+[   19s] .init_b_cache/scripts/qemu-linux-user-x86_64-cross.post: line 23: /etc/profile.d/qemu_base.sh: No such file or directory
+[   19s] chmod: /etc/profile.d/qemu_base.sh: No such file or directory
+[   19s] running qemu-accel-x86_64-aarch64 postinstall script
+[   19s] mv: bad '/usr/lib64/gcc/aarch64-tizen-linux-gnu/14.2.0/liblto_plugin.so': No such file or directory
+[   19s] running clang-accel-x86_64-aarch64 postinstall script
+[   19s] initializing rpm db...
+[   19s] reordering...cycle: glibc-devel -> libxcrypt-devel
+[   19s]   breaking dependency libxcrypt-devel -> glibc-devel
+[   19s] cycle: libsoftokn3 -> nss
+[   19s]   breaking dependency nss -> libsoftokn3
+[   19s] cycle: clang -> llvm
+[   19s]   breaking dependency llvm -> clang
+[   19s] cycle: clang -> llvm -> lldb
+[   19s]   breaking dependency llvm -> lldb
+[   19s] done
+[   19s] querying package ids...
+[   20s] [1/119] cumulate libmagic-data-5.46-1.5
+[   20s] [2/119] cumulate linux-glibc-devel-6.6-1.7
+[   20s] [3/119] cumulate setup-0.9-1.7
+[   20s] [4/119] cumulate filesystem-3.1-1.1
+[   20s] [5/119] cumulate glibc-2.40-1.7
+[   20s] [6/119] cumulate bash-3.2.57-1.5
+[   20s] [7/119] cumulate cpio-2.8-1.1
+[   20s] [8/119] cumulate ctags-6.2.20251026.0-1.1
+[   20s] [9/119] cumulate diffutils-3.10-1.1
+[   20s] [10/119] cumulate gdbm-1.8.3-1.7
+[   20s] [11/119] cumulate hostname-3.23-1.1
+[   20s] [12/119] cumulate libatomic-14.2.0-1.6
+[   20s] [13/119] cumulate libattr-2.5.1-1.6
+[   20s] [14/119] cumulate libblkid-2.41.2-1.5
+[   20s] [15/119] cumulate libbz2-1.0.8-1.5
+[   20s] [16/119] cumulate libcap-2.78-1.7
+[   20s] [17/119] cumulate libfreebl3-3.109-1.1
+[   20s] [18/119] cumulate libgcc-14.2.0-1.6
+[   20s] [19/119] cumulate libgomp-14.2.0-1.6
+[   20s] [20/119] cumulate libitm-14.2.0-1.6
+[   20s] [21/119] cumulate libltdl-2.5.4-1.7
+[   20s] [22/119] cumulate liblua-5.1.5-1.5
+[   20s] [23/119] cumulate liblzma-5.8.1-1.6
+[   20s] [24/119] cumulate libopenssl3-3.5.9-1.6
+[   20s] [25/119] cumulate libpcre-8.45-1.6
+[   20s] [26/119] cumulate libpopt-1.16-1.5
+[   20s] [27/119] cumulate libpython3_141_0-3.14.10-1.6
+[   20s] [28/119] cumulate libsmack-1.3.1-1.5
+[   20s] [29/119] cumulate libsmartcols-2.41.2-1.5
+[   20s] [30/119] cumulate libsqlite-3.51.0-1.6
+[   20s] [31/119] cumulate libuuid-2.41.2-1.5
+[   20s] [32/119] cumulate libxcrypt-4.5.2-1.7
+[   20s] [33/119] cumulate libxml2-2.15.1-1.6
+[   20s] [34/119] cumulate libzstd1-1.5.7-1.5
+[   20s] [35/119] cumulate m4-1.4.20-1.1
+[   20s] [36/119] cumulate net-tools-2.0_20121208git-1.1
+[   20s] [37/119] cumulate nspr-4.36-1.1
+[   20s] [38/119] cumulate patch-2.8-1.5
+[   20s] [39/119] cumulate pkg-config-0.29.2-1.7
+[   20s] [40/119] cumulate update-alternatives-1.22.21-1.1
+[   20s] [41/119] cumulate zlib-1.3.1-1.7
+[   20s] [42/119] cumulate build-compare-2023.06.18-1.1
+[   20s] [43/119] cumulate clang-accel-x86_64-aarch64-0.4-1.1
+[   20s] [44/119] cumulate qemu-linux-user-x86_64-cross-9.2.3.1-3.1
+[   20s] [45/119] cumulate binutils-libs-2.43-1.7
+[   20s] [46/119] cumulate cpp-14.2.0-1.6
+[   20s] [47/119] cumulate dash-0.5.13.4-1.1
+[   20s] [48/119] cumulate gcc-c++-14.2.0-1.6
+[   20s] [49/119] cumulate libacl-2.3.2-1.6
+[   20s] [50/119] cumulate libelf-0.189-1.6
+[   20s] [51/119] cumulate libgfortran-14.2.0-1.6
+[   20s] [52/119] cumulate liblastlog2-2.41.2-1.5
+[   20s] [53/119] cumulate libmount-2.41.2-1.5
+[   20s] [54/119] cumulate libstdc++-14.2.0-1.6
+[   20s] [55/119] cumulate make-4.4.1-1.6
+[   20s] [56/119] cumulate nss-certs-3.109-1.1
+[   20s] [57/119] cumulate smack-1.3.1-1.5
+[   20s] [58/119] cumulate smack-devel-1.3.1-1.5
+[   20s] [59/119] cumulate unzip-610c25-1.6
+[   20s] [60/119] cumulate bzip2-1.0.8-1.5
+[   20s] [61/119] cumulate libfdisk-2.41.2-1.5
+[   20s] [62/119] cumulate libmagic-5.46-1.5
+[   20s] [63/119] cumulate toybox-0.8.14-5.1
+[   20s] [64/119] cumulate xz-5.8.1-1.6
+[   20s] [65/119] cumulate perl-5.42.0-1.6
+[   20s] [66/119] cumulate build-mkbaselibs-20120927-1.1
+[   20s] [67/119] cumulate libstdc++-devel-14.2.0-1.6
+[   20s] [68/119] cumulate abi-compliance-checker-2.3-1.1
+[   20s] [69/119] cumulate coreutils-6.9-16.1
+[   20s] [70/119] cumulate findutils-4.3.8-12.1
+[   20s] [71/119] cumulate sed-4.1c-6.6
+[   20s] [72/119] cumulate tar-1.17-1.1
+[   20s] [73/119] cumulate terminfo-base-full-6.6-1.7
+[   20s] [74/119] cumulate which-2.17-12.1
+[   20s] [75/119] cumulate autoconf-2.71-1.7
+[   20s] [76/119] cumulate file-5.46-1.5
+[   20s] [77/119] cumulate gawk-3.1.5-4.1
+[   20s] [78/119] cumulate glibc-locale-2.40-1.7
+[   20s] [79/119] cumulate grep-2.5.2-5.5
+[   20s] [80/119] cumulate gzip-1.3.12-3.5
+[   20s] [81/119] cumulate libcc1-14.2.0-1.6
+[   20s] [82/119] cumulate vtable-dumper-1.2-1.1
+[   20s] [83/119] cumulate binutils-2.43-1.7
+[   20s] [84/119] cumulate pam-1.7.2-1.5
+[   20s] [85/119] cumulate libdw-0.189-1.6
+[   20s] [86/119] cumulate libllvm-22.1.8-1.6
+[   20s] [87/119] cumulate libarchive-3.8.1-1.7
+[   20s] [88/119] cumulate libarchive-tools-3.8.1-1.7
+[   20s] [89/119] cumulate automake-1.16.5-1.7
+[   20s] [90/119] cumulate libasm-0.189-1.6
+[   20s] [91/119] cumulate rfcdiff-1.49-1.1
+[   20s] [92/119] cumulate libncurses6-6.6-1.7
+[   20s] [93/119] cumulate tzdata-2026d-1.1
+[   20s] [94/119] cumulate gcc-14.2.0-1.6
+[   20s] [95/119] cumulate rpm-4.14.1.1-1.7
+[   20s] [96/119] cumulate libncurses-6.6-1.7
+[   20s] [97/119] cumulate less-685-1.1
+[   20s] [98/119] cumulate libreadline-5.2-1.6
+[   20s] [99/119] cumulate qemu-accel-x86_64-aarch64-0.4-1.1
+[   20s] [100/119] cumulate libtool-2.5.4-1.7
+[   20s] [101/119] cumulate build-20120927-1.1
+[   20s] [102/119] cumulate elfutils-0.189-1.6
+[   20s] [103/119] cumulate abi-dumper-1.4-1.1
+[   20s] [104/119] cumulate util-linux-2.41.2-1.5
+[   20s] [105/119] cumulate util-linux-su-2.41.2-1.5
+[   20s] [106/119] cumulate abi-tracker-1.11-1.1
+[   20s] [107/119] cumulate hal-rootstrap-checker-1.0.0-5.1
+[   20s] [108/119] cumulate app-rootstrap-checker-1.0.0-1.1
+[   20s] [109/119] cumulate libxcrypt-devel-4.5.2-1.7
+[   20s] [110/119] cumulate nss-3.109-1.1
+[   20s] [111/119] cumulate llvm-22.1.8-1.6
+[   20s] [112/119] cumulate glibc-devel-2.40-1.7
+[   20s] [113/119] cumulate libsoftokn3-3.109-1.1
+[   20s] [114/119] cumulate clang-22.1.8-1.6
+[   20s] [115/119] cumulate llvm-devel-22.1.8-1.6
+[   20s] [116/119] cumulate libattr-devel-2.5.1-1.6
+[   20s] [117/119] cumulate zlib-devel-1.3.1-1.7
+[   20s] [118/119] cumulate lldb-22.1.8-1.6
+[   20s] [119/119] cumulate rpm-build-4.14.1.1-1.7
+[   20s] now installing cumulated packages
+[   20s] Preparing...                          ########################################
+[   20s] Updating / installing...
+[   20s] setup-0.9-1.7                         ########################################
+[   20s] filesystem-3.1-1.1                    ########################################
+[   20s] glibc-2.40-1.7                        ########################################
+[   21s] bash-3.2.57-1.5                       ########################################
+[   21s] zlib-1.3.1-1.7                        ########################################
+[   21s] libgcc-14.2.0-1.6                     ########################################
+[   21s] libstdc++-14.2.0-1.6                  ########################################
+[   21s] libelf-0.189-1.6                      ########################################
+[   22s] liblzma-5.8.1-1.6                     ########################################
+[   22s] libbz2-1.0.8-1.5                      ########################################
+[   22s] libxcrypt-4.5.2-1.7                   ########################################
+[   22s] libdw-0.189-1.6                       ########################################
+[   22s] ctags-6.2.20251026.0-1.1              ########################################
+[   22s] libxml2-2.15.1-1.6                    ########################################
+[   24s] libllvm-22.1.8-1.6                    ########################################
+[   24s] pkg-config-0.29.2-1.7                 ########################################
+[   24s] vtable-dumper-1.2-1.1                 ########################################
+[   24s] libblkid-2.41.2-1.5                   ########################################
+[   24s] libsmack-1.3.1-1.5                    ########################################
+[   24s] toybox-0.8.14-5.1                     ########################################
+[   24s] nspr-4.36-1.1                         ########################################
+[   24s] pam-1.7.2-1.5                         ########################################
+[   24s] libattr-2.5.1-1.6                     ########################################
+[   24s] libacl-2.3.2-1.6                      ########################################
+[   24s] libfreebl3-3.109-1.1                  ########################################
+[   25s] libopenssl3-3.5.9-1.6                 ########################################
+[   25s] libarchive-3.8.1-1.7                  ########################################
+[   25s] libpopt-1.16-1.5                      ########################################
+[   25s] libsqlite-3.51.0-1.6                  ########################################
+[   25s] libuuid-2.41.2-1.5                    ########################################
+[   25s] libfdisk-2.41.2-1.5                   ########################################
+[   26s] liblastlog2-2.41.2-1.5                ########################################
+[   26s] libarchive-tools-3.8.1-1.7            ########################################
+[   26s] nss-certs-3.109-1.1                   ########################################
+[   26s] libsoftokn3-3.109-1.1                 ########################################
+[   26s] nss-3.109-1.1                         ########################################
+[   26s] coreutils-6.9-16.1                    ########################################
+[   26s] sed-4.1c-6.6                          ########################################
+[   26s] terminfo-base-full-6.6-1.7            ########################################
+[   26s] libncurses6-6.6-1.7                   ########################################
+[   26s] libreadline-5.2-1.6                   ########################################
+[   31s] clang-22.1.8-1.6                      ########################################
+[   31s] lldb-22.1.8-1.6                       ########################################
+[   34s] llvm-22.1.8-1.6                       ########################################
+[   34s] gawk-3.1.5-4.1                        ########################################
+[   34s] gzip-1.3.12-3.5                       ########################################
+[   34s] libmount-2.41.2-1.5                   ########################################
+[   34s] libasm-0.189-1.6                      ########################################
+[   34s] elfutils-0.189-1.6                    ########################################
+[   34s] bzip2-1.0.8-1.5                       ########################################
+[   34s] xz-5.8.1-1.6                          ########################################
+[   34s] libcc1-14.2.0-1.6                     ########################################
+[   34s] libgfortran-14.2.0-1.6                ########################################
+[   35s] binutils-libs-2.43-1.7                ########################################
+[   35s] binutils-2.43-1.7                     ########################################
+[   35s] make-4.4.1-1.6                        ########################################
+[   35s] unzip-610c25-1.6                      ########################################
+[   35s] diffutils-3.10-1.1                    ########################################
+[   35s] rfcdiff-1.49-1.1                      ########################################
+[   35s] gdbm-1.8.3-1.7                        ########################################
+[   37s] perl-5.42.0-1.6                       ########################################
+[   37s] abi-compliance-checker-2.3-1.1        ########################################
+[   37s] abi-dumper-1.4-1.1                    ########################################
+[   37s] abi-tracker-1.11-1.1                  ########################################
+[   37s] build-mkbaselibs-20120927-1.1         ########################################
+[   37s] libatomic-14.2.0-1.6                  ########################################
+[   37s] libcap-2.78-1.7                       ########################################
+[   38s] libgomp-14.2.0-1.6                    ########################################
+[   38s] libitm-14.2.0-1.6                     ########################################
+[   40s] gcc-14.2.0-1.6                        ########################################
+[   41s] libltdl-2.5.4-1.7                     ########################################
+[   41s] liblua-5.1.5-1.5                      ########################################
+[   41s] libpcre-8.45-1.6                      ########################################
+[   41s] libpython3_141_0-3.14.10-1.6          ########################################
+[   41s] libsmartcols-2.41.2-1.5               ########################################
+[   42s] util-linux-2.41.2-1.5                 ########################################
+[   42s] libzstd1-1.5.7-1.5                    ########################################
+[   42s] m4-1.4.20-1.1                         ########################################
+[   42s] autoconf-2.71-1.7                     ########################################
+[   42s] automake-1.16.5-1.7                   ########################################
+[   42s] patch-2.8-1.5                         ########################################
+[   43s] linux-glibc-devel-6.6-1.7             ########################################
+[   43s] libxcrypt-devel-4.5.2-1.7             ########################################
+[   43s] glibc-devel-2.40-1.7                  ########################################
+[   43s] libmagic-data-5.46-1.5                ########################################
+[   43s] libmagic-5.46-1.5                     ########################################
+[   43s] rpm-4.14.1.1-1.7                      ########################################
+[   44s] rpm-build-4.14.1.1-1.7                ########################################
+[   44s] file-5.46-1.5                         ########################################
+[   44s] libattr-devel-2.5.1-1.6               ########################################
+[   44s] zlib-devel-1.3.1-1.7                  ########################################
+[   44s] libtool-2.5.4-1.7                     ########################################
+[   44s] util-linux-su-2.41.2-1.5              ########################################
+[   45s] llvm-devel-22.1.8-1.6                 ########################################
+[   45s] grep-2.5.2-5.5                        ########################################
+[   56s] qemu-accel-x86_64-aarch64-0.4-1.1     ########################################
+[   57s] build-20120927-1.1                    ########################################
+[   57s] hal-rootstrap-checker-1.0.0-5.1       ########################################
+[   57s] app-rootstrap-checker-1.0.0-1.1       ########################################
+[   57s] libncurses-6.6-1.7                    ########################################
+[   57s] less-685-1.1                          ########################################
+[   57s] tzdata-2026d-1.1                      ########################################
+[   58s] tar-1.17-1.1                          ########################################
+[   58s] findutils-4.3.8-12.1                  ########################################
+[   58s] which-2.17-12.1                       ########################################
+[   58s] glibc-locale-2.40-1.7                 ########################################
+[   58s] smack-1.3.1-1.5                       ########################################
+[   58s] smack-devel-1.3.1-1.5                 ########################################
+[   60s] libstdc++-devel-14.2.0-1.6            ########################################
+[   61s] cpp-14.2.0-1.6                        ########################################
+[   62s] gcc-c++-14.2.0-1.6                    ########################################
+[   62s] build-compare-2023.06.18-1.1          ########################################
+[   71s] clang-accel-x86_64-aarch64-0.4-1.1    ########################################
+[   76s] qemu-linux-user-x86_64-cross-9.2.3.1-3########################################
+[   76s] dash-0.5.13.4-1.1                     ########################################
+[   76s] cpio-2.8-1.1                          ########################################
+[   76s] hostname-3.23-1.1                     ########################################
+[   77s] net-tools-2.0_20121208git-1.1         ########################################
+[   77s] update-alternatives-1.22.21-1.1       ########################################
+[   77s] now finalizing build dir...
+[   78s] -----------------------------------------------------------------
+[   78s] I have the following modifications for toybox.spec:
+[   78s] 4c4
+[   78s] < Release: 9%{?dist}
+[   78s] ---
+[   78s] > Release: 9.1
+[   79s] build target is aarch64-tizen-linux
+[   79s] -----------------------------------------------------------------
+[   79s] ----- building toybox.spec (user abuild)
+[   79s] -----------------------------------------------------------------
+[   79s] -----------------------------------------------------------------
+[   79s] + exec rpmbuild -ba --define '_srcdefattr (-,root,root)' --nosignature --target=aarch64-tizen-linux --define '_build_create_debug 1' --define 'disturl obs://127.0.0.1/Tizen-Base-Toolchain/standard/19a0d8aa06b7842df8b02667acc0e368-toybox' /home/abuild/rpmbuild/SOURCES/toybox.spec
+[   79s] Building target platforms: aarch64-tizen-linux
+[   79s] Building for target aarch64-tizen-linux
+[   79s] Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.7a78Ck
+[   79s] + umask 022
+[   79s] + cd /home/abuild/rpmbuild/BUILD
+[   79s] + cd /home/abuild/rpmbuild/BUILD
+[   79s] + rm -rf toybox-0.8.14
+[   79s] + /bin/bzip2 -dc /home/abuild/rpmbuild/SOURCES/toybox-0.8.14.tar.bz2
+[   79s] + /bin/tar -xof -
+[   80s] + STATUS=0
+[   80s] + '[' 0 -ne 0 ']'
+[   80s] + cd toybox-0.8.14
+[   80s] + /bin/chmod -Rf a+rX,u+w,g-w,o-w .
+[   80s] + echo 'Patch #0 (0001-Fix-build-error.patch):'
+[   80s] Patch #0 (0001-Fix-build-error.patch):
+[   80s] + /bin/patch --no-backup-if-mismatch -p1 --fuzz=2
+[   80s] patching file scripts/genconfig.sh
+[   80s] patching file scripts/kconfig.c
+[   80s] + echo 'Patch #1 (0002-Replace-coreutils-toybox-owns-the-standard-command-n.patch):'
+[   80s] Patch #1 (0002-Replace-coreutils-toybox-owns-the-standard-command-n.patch):
+[   80s] + /bin/patch --no-backup-if-mismatch -p1 --fuzz=2
+[   80s] patching file toys/pending/expr.c
+[   80s] + echo 'Patch #2 (0003-tr-treat-unknown-escape-X-as-literal-X-like-GNU-tr.patch):'
+[   80s] Patch #2 (0003-tr-treat-unknown-escape-X-as-literal-X-like-GNU-tr.patch):
+[   80s] + /bin/patch --no-backup-if-mismatch -p1 --fuzz=2
+[   80s] patching file toys/pending/tr.c
+[   80s] + echo 'Patch #3 (0004-du-add-B-SIZE-option-for-block-size-output.patch):'
+[   80s] Patch #3 (0004-du-add-B-SIZE-option-for-block-size-output.patch):
+[   80s] + /bin/patch --no-backup-if-mismatch -p1 --fuzz=2
+[   80s] patching file toys/posix/du.c
+[   80s] + /bin/patch -p1
+[   80s] patching file tests/find.test
+[   80s] patching file toys/posix/find.c
+[   80s] + /bin/patch -p1
+[   80s] patching file toys/posix/ls.c
+[   80s] + /bin/patch -p1
+[   80s] patching file main.c
+[   80s] + /bin/patch -p1
+[   80s] patching file toys/posix/cp.c
+[   80s] + /bin/patch -p1
+[   80s] patching file toys/posix/date.c
+[   80s] patching file toys/posix/mkdir.c
+[   80s] + /bin/patch -p1
+[   80s] patching file scripts/make.sh
+[   80s] + /bin/patch -p1
+[   80s] patching file toys/pending/sh.c
+[   80s] + /bin/patch -p1
+[   80s] patching file toys/lsb/gzip.c
+[   80s] + /bin/patch -p1
+[   80s] patching file toys/posix/cat.c
+[   80s] + /bin/patch -p1
+[   80s] patching file toys/posix/chmod.c
+[   80s] + /bin/patch -p1
+[   80s] patching file toys/pending/awk.c
+[   80s] + exit 0
+[   80s] Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.JtUXmD
+[   80s] + umask 022
+[   80s] + cd /home/abuild/rpmbuild/BUILD
+[   80s] + CFLAGS='-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g'
+[   80s] + export CFLAGS
+[   80s] + CXXFLAGS='-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g'
+[   80s] + export CXXFLAGS
+[   80s] + LDFLAGS='-Wl,-z,relro,--as-needed -Wl,--gc-sections'
+[   80s] + export LDFLAGS
+[   80s] + cd toybox-0.8.14
+[   80s] + ref=/usr/lib/rpm
+[   80s] + mints=0
+[   80s] + case $(uname -m) in
+[   80s] ++ uname -m
+[   80s] + mints=20120610
+[   80s] + for s in guess sub
+[   80s] ++ find -maxdepth 8 -name config.guess
+[   80s] + for s in guess sub
+[   80s] ++ find -maxdepth 8 -name config.sub
+[   80s] + export AR=llvm-ar RANLIB=llvm-ranlib
+[   80s] + AR=llvm-ar
+[   80s] + RANLIB=llvm-ranlib
+[   80s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+[   80s] + CC=aarch64-tizen-linux-gnu-clang
+[   80s] + CXX=aarch64-tizen-linux-gnu-clang++
+[   80s] + cp /home/abuild/rpmbuild/SOURCES/toybox.manifest .
+[   80s] + KCONFIG_ALLCONFIG=/home/abuild/rpmbuild/SOURCES/config
+[   80s] + scripts/genconfig.sh -n
+[   99s] + make -j12 'CFLAGS= -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -Wno-nonnull -Wno-incompatible-pointer-types' 'LDOPTIMIZE= -Wl,--gc-sections -pie'
+[   99s] scripts/make.sh
+[  100s] 
+[  100s] [1;31mwarning: using unfinished code from toys/pending[0m
+[  102s] Compile toybox
+[  105s] ...............lib/xwrap.c:201:3: warning: ignoring return value of function declared with 'warn_unused_result' attribute [-Wunused-result]
+[  105s]   201 |   chdir("/");
+[  105s]       |   ^~~~~~~~~~
+[  105s] 1 warning generated.
+[  121s] ......................................................................................................................toys/pending/bootchartd.c:203:3: warning: ignoring return value of function declared with 'warn_unused_result' attribute [-Wunused-result]
+[  121s]   203 |   system(toybuf);
+[  121s]       |   ^~~~~~~~~~~~~~
+[  121s] 1 warning generated.
+[  121s] ..toys/pending/crontab.c:244:3: warning: ignoring return value of function declared with 'warn_unused_result' attribute [-Wunused-result]
+[  121s]   244 |   fchown(fdout, pwd->pw_uid, pwd->pw_gid);
+[  121s]       |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[  121s] 1 warning generated.
+[  122s] ....toys/pending/fdisk.c:639:7: warning: ignoring return value of function declared with 'warn_unused_result' attribute [-Wunused-result]
+[  122s]   639 |       fgets(toybuf, 80, stdin);
+[  122s]       |       ^~~~~~~~~~~~~~~~~~~~~~~~
+[  122s] toys/pending/fdisk.c:735:7: warning: ignoring return value of function declared with 'warn_unused_result' attribute [-Wunused-result]
+[  122s]   735 |       fgets(str, 80, stdin);
+[  122s]       |       ^~~~~~~~~~~~~~~~~~~~~
+[  122s] 2 warnings generated.
+[  122s] ..toys/pending/getty.c:76:5: warning: ignoring return value of function declared with 'warn_unused_result' attribute [-Wunused-result]
+[  122s]    76 |     chown(TT.tty_name, 0, 0); // change ownership, Hope login will change this
+[  122s]       |     ^~~~~~~~~~~~~~~~~~~~~~~~
+[  122s] 1 warning generated.
+[  123s] .....toys/pending/mdev.c:237:7: warning: misleading indentation; statement is not part of the previous 'else' [-Wmisleading-indentation]
+[  123s]   237 |       if ((temp=getenv("ACTION")) && !strcmp(temp, "remove")) {
+[  123s]       |       ^
+[  123s] toys/pending/mdev.c:234:5: note: previous statement is here
+[  123s]   234 |     else
+[  123s]       |     ^
+[  123s] 1 warning generated.
+[  126s] ........toys/pending/telnetd.c:284:19: warning: ignoring return value of function declared with 'warn_unused_result' attribute [-Wunused-result]
+[  126s]   284 |     if (!FLAG(F)) daemon(0, 0);
+[  126s]       |                   ^~~~~~~~~~~~
+[  126s] 1 warning generated.
+[  127s] .......toys/posix/chmod.c:106:5: warning: ignoring return value of function declared with 'warn_unused_result' attribute [-Wunused-result]
+[  127s]   106 |     pipe(pp);
+[  127s]       |     ^~~~~~~~
+[  127s] 1 warning generated.
+[  137s] ...................................................................
+[  137s] + exit 0
+[  137s] Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.e298d4
+[  137s] + umask 022
+[  137s] + cd /home/abuild/rpmbuild/BUILD
+[  137s] + /bin/rm -rf /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64
+[  137s] + /bin/mkdir -p /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64
+[  137s] + cd toybox-0.8.14
+[  137s] + export AR=llvm-ar RANLIB=llvm-ranlib
+[  137s] + AR=llvm-ar
+[  137s] + RANLIB=llvm-ranlib
+[  137s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+[  137s] + CC=aarch64-tizen-linux-gnu-clang
+[  137s] + CXX=aarch64-tizen-linux-gnu-clang++
+[  137s] + rm -rf /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64
+[  137s] + mkdir -p /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin
+[  137s] + mkdir -p /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/sbin
+[  137s] + install -m 755 toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox
+[  137s] + ./toybox
+[  137s] + tr ' ' '\n'
+[  137s] + sed '/^$/d'
+[  137s] + sort -u
+[  137s] + :
+[  137s] + :
+[  137s] + read -r a
+[  137s] + case "$a" in
+[  137s] + continue
+[  137s] + read -r a
+[  137s] + case "$a" in
+[  137s] + grep -qxF acpi /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  137s] + '[' acpi = telnetd ']'
+[  137s] + case "$a" in
+[  137s] + false
+[  137s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/acpi
+[  137s] + printf '%s\n' /usr/bin/acpi
+[  137s] + read -r a
+[  137s] + case "$a" in
+[  137s] + grep -qxF arch /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + '[' arch = telnetd ']'
+[  138s] + case "$a" in
+[  138s] + false
+[  138s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/arch
+[  138s] + printf '%s\n' /usr/bin/arch
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF ascii /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + '[' ascii = telnetd ']'
+[  138s] + case "$a" in
+[  138s] + false
+[  138s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ascii
+[  138s] + printf '%s\n' /usr/bin/ascii
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF awk /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + '[' awk = telnetd ']'
+[  138s] + case "$a" in
+[  138s] + true
+[  138s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/awk
+[  138s] + printf '%s\n' /usr/bin/awk
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF base32 /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + '[' base32 = telnetd ']'
+[  138s] + case "$a" in
+[  138s] + false
+[  138s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/base32
+[  138s] + printf '%s\n' /usr/bin/base32
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF base64 /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + '[' base64 = telnetd ']'
+[  138s] + case "$a" in
+[  138s] + false
+[  138s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/base64
+[  138s] + printf '%s\n' /usr/bin/base64
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF basename /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + '[' basename = telnetd ']'
+[  138s] + case "$a" in
+[  138s] + false
+[  138s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/basename
+[  138s] + printf '%s\n' /usr/bin/basename
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF bash /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-bash
+[  138s] + printf '%s\n' /usr/bin/toybox-bash
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF blkdiscard /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-blkdiscard
+[  138s] + printf '%s\n' /usr/bin/toybox-blkdiscard
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF blkid /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-blkid
+[  138s] + printf '%s\n' /usr/bin/toybox-blkid
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF bootchartd /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-bootchartd
+[  138s] + printf '%s\n' /usr/bin/toybox-bootchartd
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF bunzip2 /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-bunzip2
+[  138s] + printf '%s\n' /usr/bin/toybox-bunzip2
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF bzcat /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-bzcat
+[  138s] + printf '%s\n' /usr/bin/toybox-bzcat
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF cal /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  138s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-cal
+[  138s] + printf '%s\n' /usr/bin/toybox-cal
+[  138s] + read -r a
+[  138s] + case "$a" in
+[  138s] + grep -qxF cat /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + '[' cat = telnetd ']'
+[  139s] + case "$a" in
+[  139s] + false
+[  139s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/cat
+[  139s] + printf '%s\n' /usr/bin/cat
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF chgrp /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + '[' chgrp = telnetd ']'
+[  139s] + case "$a" in
+[  139s] + false
+[  139s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/chgrp
+[  139s] + printf '%s\n' /usr/bin/chgrp
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF chmod /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + '[' chmod = telnetd ']'
+[  139s] + case "$a" in
+[  139s] + false
+[  139s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/chmod
+[  139s] + printf '%s\n' /usr/bin/chmod
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF chown /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + '[' chown = telnetd ']'
+[  139s] + case "$a" in
+[  139s] + false
+[  139s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/chown
+[  139s] + printf '%s\n' /usr/bin/chown
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF chroot /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + '[' chroot = telnetd ']'
+[  139s] + case "$a" in
+[  139s] + false
+[  139s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/chroot
+[  139s] + printf '%s\n' /usr/bin/chroot
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF chrt /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-chrt
+[  139s] + printf '%s\n' /usr/bin/toybox-chrt
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF chvt /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-chvt
+[  139s] + printf '%s\n' /usr/bin/toybox-chvt
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF cksum /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + '[' cksum = telnetd ']'
+[  139s] + case "$a" in
+[  139s] + false
+[  139s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/cksum
+[  139s] + printf '%s\n' /usr/bin/cksum
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF clear /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-clear
+[  139s] + printf '%s\n' /usr/bin/toybox-clear
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF cmp /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-cmp
+[  139s] + printf '%s\n' /usr/bin/toybox-cmp
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF comm /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + '[' comm = telnetd ']'
+[  139s] + case "$a" in
+[  139s] + false
+[  139s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/comm
+[  139s] + printf '%s\n' /usr/bin/comm
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF count /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + '[' count = telnetd ']'
+[  139s] + case "$a" in
+[  139s] + false
+[  139s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/count
+[  139s] + printf '%s\n' /usr/bin/count
+[  139s] + read -r a
+[  139s] + case "$a" in
+[  139s] + grep -qxF cp /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  139s] + '[' cp = telnetd ']'
+[  139s] + case "$a" in
+[  139s] + false
+[  139s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/cp
+[  140s] + printf '%s\n' /usr/bin/cp
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF cpio /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-cpio
+[  140s] + printf '%s\n' /usr/bin/toybox-cpio
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF crc32 /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + '[' crc32 = telnetd ']'
+[  140s] + case "$a" in
+[  140s] + false
+[  140s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/crc32
+[  140s] + printf '%s\n' /usr/bin/crc32
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF crond /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + '[' crond = telnetd ']'
+[  140s] + case "$a" in
+[  140s] + false
+[  140s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/crond
+[  140s] + printf '%s\n' /usr/bin/crond
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF crontab /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + '[' crontab = telnetd ']'
+[  140s] + case "$a" in
+[  140s] + false
+[  140s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/crontab
+[  140s] + printf '%s\n' /usr/bin/crontab
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF csplit /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + '[' csplit = telnetd ']'
+[  140s] + case "$a" in
+[  140s] + false
+[  140s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/csplit
+[  140s] + printf '%s\n' /usr/bin/csplit
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF cut /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + '[' cut = telnetd ']'
+[  140s] + case "$a" in
+[  140s] + false
+[  140s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/cut
+[  140s] + printf '%s\n' /usr/bin/cut
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF date /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + '[' date = telnetd ']'
+[  140s] + case "$a" in
+[  140s] + false
+[  140s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/date
+[  140s] + printf '%s\n' /usr/bin/date
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF dd /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + '[' dd = telnetd ']'
+[  140s] + case "$a" in
+[  140s] + false
+[  140s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/dd
+[  140s] + printf '%s\n' /usr/bin/dd
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF devmem /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + '[' devmem = telnetd ']'
+[  140s] + case "$a" in
+[  140s] + false
+[  140s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/devmem
+[  140s] + printf '%s\n' /usr/bin/devmem
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF df /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + '[' df = telnetd ']'
+[  140s] + case "$a" in
+[  140s] + false
+[  140s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/df
+[  140s] + printf '%s\n' /usr/bin/df
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF diff /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-diff
+[  140s] + printf '%s\n' /usr/bin/toybox-diff
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF dirname /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + '[' dirname = telnetd ']'
+[  140s] + case "$a" in
+[  140s] + false
+[  140s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/dirname
+[  140s] + printf '%s\n' /usr/bin/dirname
+[  140s] + read -r a
+[  140s] + case "$a" in
+[  140s] + grep -qxF dmesg /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  140s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-dmesg
+[  141s] + printf '%s\n' /usr/bin/toybox-dmesg
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF dnsdomainname /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-dnsdomainname
+[  141s] + printf '%s\n' /usr/bin/toybox-dnsdomainname
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF dos2unix /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-dos2unix
+[  141s] + printf '%s\n' /usr/bin/toybox-dos2unix
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF du /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + '[' du = telnetd ']'
+[  141s] + case "$a" in
+[  141s] + false
+[  141s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/du
+[  141s] + printf '%s\n' /usr/bin/du
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF echo /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + '[' echo = telnetd ']'
+[  141s] + case "$a" in
+[  141s] + false
+[  141s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/echo
+[  141s] + printf '%s\n' /usr/bin/echo
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF egrep /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + '[' egrep = telnetd ']'
+[  141s] + case "$a" in
+[  141s] + true
+[  141s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/egrep
+[  141s] + printf '%s\n' /usr/bin/egrep
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF eject /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-eject
+[  141s] + printf '%s\n' /usr/bin/toybox-eject
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF env /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + '[' env = telnetd ']'
+[  141s] + case "$a" in
+[  141s] + false
+[  141s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/env
+[  141s] + printf '%s\n' /usr/bin/env
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF expand /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + '[' expand = telnetd ']'
+[  141s] + case "$a" in
+[  141s] + false
+[  141s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/expand
+[  141s] + printf '%s\n' /usr/bin/expand
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF expr /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + '[' expr = telnetd ']'
+[  141s] + case "$a" in
+[  141s] + false
+[  141s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/expr
+[  141s] + printf '%s\n' /usr/bin/expr
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF factor /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + '[' factor = telnetd ']'
+[  141s] + case "$a" in
+[  141s] + false
+[  141s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/factor
+[  141s] + printf '%s\n' /usr/bin/factor
+[  141s] + read -r a
+[  141s] + case "$a" in
+[  141s] + grep -qxF fallocate /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  141s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-fallocate
+[  142s] + printf '%s\n' /usr/bin/toybox-fallocate
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF false /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + '[' false = telnetd ']'
+[  142s] + case "$a" in
+[  142s] + false
+[  142s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/false
+[  142s] + printf '%s\n' /usr/bin/false
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF fdisk /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-fdisk
+[  142s] + printf '%s\n' /usr/bin/toybox-fdisk
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF fgrep /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + '[' fgrep = telnetd ']'
+[  142s] + case "$a" in
+[  142s] + true
+[  142s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/fgrep
+[  142s] + printf '%s\n' /usr/bin/fgrep
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF file /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-file
+[  142s] + printf '%s\n' /usr/bin/toybox-file
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF find /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + '[' find = telnetd ']'
+[  142s] + case "$a" in
+[  142s] + false
+[  142s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/find
+[  142s] + printf '%s\n' /usr/bin/find
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF flock /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-flock
+[  142s] + printf '%s\n' /usr/bin/toybox-flock
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF fmt /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + '[' fmt = telnetd ']'
+[  142s] + case "$a" in
+[  142s] + false
+[  142s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/fmt
+[  142s] + printf '%s\n' /usr/bin/fmt
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF fold /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + '[' fold = telnetd ']'
+[  142s] + case "$a" in
+[  142s] + false
+[  142s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/fold
+[  142s] + printf '%s\n' /usr/bin/fold
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF free /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-free
+[  142s] + printf '%s\n' /usr/bin/toybox-free
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF freeramdisk /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + '[' freeramdisk = telnetd ']'
+[  142s] + case "$a" in
+[  142s] + false
+[  142s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/freeramdisk
+[  142s] + printf '%s\n' /usr/bin/freeramdisk
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF fsck /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-fsck
+[  142s] + printf '%s\n' /usr/bin/toybox-fsck
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF fstype /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  142s] + '[' fstype = telnetd ']'
+[  142s] + case "$a" in
+[  142s] + false
+[  142s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/fstype
+[  142s] + printf '%s\n' /usr/bin/fstype
+[  142s] + read -r a
+[  142s] + case "$a" in
+[  142s] + grep -qxF fsync /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' fsync = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + false
+[  143s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/fsync
+[  143s] + printf '%s\n' /usr/bin/fsync
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF ftpput /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' ftpput = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + false
+[  143s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ftpput
+[  143s] + printf '%s\n' /usr/bin/ftpput
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF getconf /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-getconf
+[  143s] + printf '%s\n' /usr/bin/toybox-getconf
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF getopt /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-getopt
+[  143s] + printf '%s\n' /usr/bin/toybox-getopt
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF getty /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' getty = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + false
+[  143s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/getty
+[  143s] + printf '%s\n' /usr/bin/getty
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF gpiodetect /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' gpiodetect = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + false
+[  143s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gpiodetect
+[  143s] + printf '%s\n' /usr/bin/gpiodetect
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF gpiofind /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' gpiofind = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + false
+[  143s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gpiofind
+[  143s] + printf '%s\n' /usr/bin/gpiofind
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF gpioget /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' gpioget = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + false
+[  143s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gpioget
+[  143s] + printf '%s\n' /usr/bin/gpioget
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF gpioinfo /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' gpioinfo = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + false
+[  143s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gpioinfo
+[  143s] + printf '%s\n' /usr/bin/gpioinfo
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF gpioset /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' gpioset = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + false
+[  143s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gpioset
+[  143s] + printf '%s\n' /usr/bin/gpioset
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF grep /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' grep = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + true
+[  143s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/grep
+[  143s] + printf '%s\n' /usr/bin/grep
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF groups /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' groups = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + false
+[  143s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/groups
+[  143s] + printf '%s\n' /usr/bin/groups
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF gunzip /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' gunzip = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + true
+[  143s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gunzip
+[  143s] + printf '%s\n' /usr/bin/gunzip
+[  143s] + read -r a
+[  143s] + case "$a" in
+[  143s] + grep -qxF gzip /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  143s] + '[' gzip = telnetd ']'
+[  143s] + case "$a" in
+[  143s] + true
+[  143s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gzip
+[  144s] + printf '%s\n' /usr/bin/gzip
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF halt /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-halt
+[  144s] + printf '%s\n' /usr/bin/toybox-halt
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF hd /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + '[' hd = telnetd ']'
+[  144s] + case "$a" in
+[  144s] + false
+[  144s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/hd
+[  144s] + printf '%s\n' /usr/bin/hd
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF head /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + '[' head = telnetd ']'
+[  144s] + case "$a" in
+[  144s] + false
+[  144s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/head
+[  144s] + printf '%s\n' /usr/bin/head
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF help /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + '[' help = telnetd ']'
+[  144s] + case "$a" in
+[  144s] + false
+[  144s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/help
+[  144s] + printf '%s\n' /usr/bin/help
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF hexedit /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + '[' hexedit = telnetd ']'
+[  144s] + case "$a" in
+[  144s] + false
+[  144s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/hexedit
+[  144s] + printf '%s\n' /usr/bin/hexedit
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF host /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-host
+[  144s] + printf '%s\n' /usr/bin/toybox-host
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF hostid /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + '[' hostid = telnetd ']'
+[  144s] + case "$a" in
+[  144s] + false
+[  144s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/hostid
+[  144s] + printf '%s\n' /usr/bin/hostid
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF hostname /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-hostname
+[  144s] + printf '%s\n' /usr/bin/toybox-hostname
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF httpd /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + '[' httpd = telnetd ']'
+[  144s] + case "$a" in
+[  144s] + false
+[  144s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/httpd
+[  144s] + printf '%s\n' /usr/bin/httpd
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF hwclock /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-hwclock
+[  144s] + printf '%s\n' /usr/bin/toybox-hwclock
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF iconv /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-iconv
+[  144s] + printf '%s\n' /usr/bin/toybox-iconv
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF id /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + '[' id = telnetd ']'
+[  144s] + case "$a" in
+[  144s] + false
+[  144s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/id
+[  144s] + printf '%s\n' /usr/bin/id
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF ifconfig /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  144s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-ifconfig
+[  144s] + printf '%s\n' /usr/bin/toybox-ifconfig
+[  144s] + read -r a
+[  144s] + case "$a" in
+[  144s] + grep -qxF init /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-init
+[  145s] + printf '%s\n' /usr/bin/toybox-init
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF inotifyd /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + '[' inotifyd = telnetd ']'
+[  145s] + case "$a" in
+[  145s] + false
+[  145s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/inotifyd
+[  145s] + printf '%s\n' /usr/bin/inotifyd
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF insmod /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-insmod
+[  145s] + printf '%s\n' /usr/bin/toybox-insmod
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF install /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + '[' install = telnetd ']'
+[  145s] + case "$a" in
+[  145s] + false
+[  145s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/install
+[  145s] + printf '%s\n' /usr/bin/install
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF ionice /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-ionice
+[  145s] + printf '%s\n' /usr/bin/toybox-ionice
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF iorenice /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + '[' iorenice = telnetd ']'
+[  145s] + case "$a" in
+[  145s] + false
+[  145s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/iorenice
+[  145s] + printf '%s\n' /usr/bin/iorenice
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF iotop /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + '[' iotop = telnetd ']'
+[  145s] + case "$a" in
+[  145s] + false
+[  145s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/iotop
+[  145s] + printf '%s\n' /usr/bin/iotop
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF ipcrm /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-ipcrm
+[  145s] + printf '%s\n' /usr/bin/toybox-ipcrm
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF ipcs /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-ipcs
+[  145s] + printf '%s\n' /usr/bin/toybox-ipcs
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF kill /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + '[' kill = telnetd ']'
+[  145s] + case "$a" in
+[  145s] + false
+[  145s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/kill
+[  145s] + printf '%s\n' /usr/bin/kill
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF killall /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-killall
+[  145s] + printf '%s\n' /usr/bin/toybox-killall
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF killall5 /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + '[' killall5 = telnetd ']'
+[  145s] + case "$a" in
+[  145s] + false
+[  145s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/killall5
+[  145s] + printf '%s\n' /usr/bin/killall5
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF last /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  145s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-last
+[  145s] + printf '%s\n' /usr/bin/toybox-last
+[  145s] + read -r a
+[  145s] + case "$a" in
+[  145s] + grep -qxF link /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + '[' link = telnetd ']'
+[  146s] + case "$a" in
+[  146s] + false
+[  146s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/link
+[  146s] + printf '%s\n' /usr/bin/link
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF linux32 /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-linux32
+[  146s] + printf '%s\n' /usr/bin/toybox-linux32
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF ln /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + '[' ln = telnetd ']'
+[  146s] + case "$a" in
+[  146s] + false
+[  146s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ln
+[  146s] + printf '%s\n' /usr/bin/ln
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF login /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-login
+[  146s] + printf '%s\n' /usr/bin/toybox-login
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF logname /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + '[' logname = telnetd ']'
+[  146s] + case "$a" in
+[  146s] + false
+[  146s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/logname
+[  146s] + printf '%s\n' /usr/bin/logname
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF losetup /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-losetup
+[  146s] + printf '%s\n' /usr/bin/toybox-losetup
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF ls /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + '[' ls = telnetd ']'
+[  146s] + case "$a" in
+[  146s] + false
+[  146s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ls
+[  146s] + printf '%s\n' /usr/bin/ls
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF lsmod /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-lsmod
+[  146s] + printf '%s\n' /usr/bin/toybox-lsmod
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF lspci /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + '[' lspci = telnetd ']'
+[  146s] + case "$a" in
+[  146s] + false
+[  146s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/lspci
+[  146s] + printf '%s\n' /usr/bin/lspci
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF lsusb /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-lsusb
+[  146s] + printf '%s\n' /usr/bin/toybox-lsusb
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF makedevs /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + '[' makedevs = telnetd ']'
+[  146s] + case "$a" in
+[  146s] + false
+[  146s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/makedevs
+[  146s] + printf '%s\n' /usr/bin/makedevs
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF mcookie /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-mcookie
+[  146s] + printf '%s\n' /usr/bin/toybox-mcookie
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF md5sum /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + '[' md5sum = telnetd ']'
+[  146s] + case "$a" in
+[  146s] + false
+[  146s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/md5sum
+[  146s] + printf '%s\n' /usr/bin/md5sum
+[  146s] + read -r a
+[  146s] + case "$a" in
+[  146s] + grep -qxF mdev /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  146s] + '[' mdev = telnetd ']'
+[  146s] + case "$a" in
+[  146s] + false
+[  146s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mdev
+[  147s] + printf '%s\n' /usr/bin/mdev
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF memeater /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + '[' memeater = telnetd ']'
+[  147s] + case "$a" in
+[  147s] + false
+[  147s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/memeater
+[  147s] + printf '%s\n' /usr/bin/memeater
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF microcom /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + '[' microcom = telnetd ']'
+[  147s] + case "$a" in
+[  147s] + false
+[  147s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/microcom
+[  147s] + printf '%s\n' /usr/bin/microcom
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF mix /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + '[' mix = telnetd ']'
+[  147s] + case "$a" in
+[  147s] + false
+[  147s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mix
+[  147s] + printf '%s\n' /usr/bin/mix
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF mkdir /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + '[' mkdir = telnetd ']'
+[  147s] + case "$a" in
+[  147s] + false
+[  147s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mkdir
+[  147s] + printf '%s\n' /usr/bin/mkdir
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF mkfifo /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + '[' mkfifo = telnetd ']'
+[  147s] + case "$a" in
+[  147s] + false
+[  147s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mkfifo
+[  147s] + printf '%s\n' /usr/bin/mkfifo
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF mknod /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + '[' mknod = telnetd ']'
+[  147s] + case "$a" in
+[  147s] + false
+[  147s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mknod
+[  147s] + printf '%s\n' /usr/bin/mknod
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF mkpasswd /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + '[' mkpasswd = telnetd ']'
+[  147s] + case "$a" in
+[  147s] + false
+[  147s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mkpasswd
+[  147s] + printf '%s\n' /usr/bin/mkpasswd
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF mkswap /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-mkswap
+[  147s] + printf '%s\n' /usr/bin/toybox-mkswap
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF mktemp /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + '[' mktemp = telnetd ']'
+[  147s] + case "$a" in
+[  147s] + false
+[  147s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mktemp
+[  147s] + printf '%s\n' /usr/bin/mktemp
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF modinfo /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-modinfo
+[  147s] + printf '%s\n' /usr/bin/toybox-modinfo
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF modprobe /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-modprobe
+[  147s] + printf '%s\n' /usr/bin/toybox-modprobe
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF more /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-more
+[  147s] + printf '%s\n' /usr/bin/toybox-more
+[  147s] + read -r a
+[  147s] + case "$a" in
+[  147s] + grep -qxF mount /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  147s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-mount
+[  148s] + printf '%s\n' /usr/bin/toybox-mount
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF mountpoint /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-mountpoint
+[  148s] + printf '%s\n' /usr/bin/toybox-mountpoint
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF mv /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + '[' mv = telnetd ']'
+[  148s] + case "$a" in
+[  148s] + false
+[  148s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mv
+[  148s] + printf '%s\n' /usr/bin/mv
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF nbd-client /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-nbd-client
+[  148s] + printf '%s\n' /usr/bin/toybox-nbd-client
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF nbd-server /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-nbd-server
+[  148s] + printf '%s\n' /usr/bin/toybox-nbd-server
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF nc /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + '[' nc = telnetd ']'
+[  148s] + case "$a" in
+[  148s] + false
+[  148s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/nc
+[  148s] + printf '%s\n' /usr/bin/nc
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF netcat /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + '[' netcat = telnetd ']'
+[  148s] + case "$a" in
+[  148s] + false
+[  148s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/netcat
+[  148s] + printf '%s\n' /usr/bin/netcat
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF netstat /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-netstat
+[  148s] + printf '%s\n' /usr/bin/toybox-netstat
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF nice /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + '[' nice = telnetd ']'
+[  148s] + case "$a" in
+[  148s] + false
+[  148s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/nice
+[  148s] + printf '%s\n' /usr/bin/nice
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF nl /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + '[' nl = telnetd ']'
+[  148s] + case "$a" in
+[  148s] + false
+[  148s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/nl
+[  148s] + printf '%s\n' /usr/bin/nl
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF nohup /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + '[' nohup = telnetd ']'
+[  148s] + case "$a" in
+[  148s] + false
+[  148s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/nohup
+[  148s] + printf '%s\n' /usr/bin/nohup
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF nologin /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-nologin
+[  148s] + printf '%s\n' /usr/bin/toybox-nologin
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF nproc /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + '[' nproc = telnetd ']'
+[  148s] + case "$a" in
+[  148s] + false
+[  148s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/nproc
+[  148s] + printf '%s\n' /usr/bin/nproc
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF nsenter /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  148s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-nsenter
+[  148s] + printf '%s\n' /usr/bin/toybox-nsenter
+[  148s] + read -r a
+[  148s] + case "$a" in
+[  148s] + grep -qxF od /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + '[' od = telnetd ']'
+[  149s] + case "$a" in
+[  149s] + false
+[  149s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/od
+[  149s] + printf '%s\n' /usr/bin/od
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF oneit /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + '[' oneit = telnetd ']'
+[  149s] + case "$a" in
+[  149s] + false
+[  149s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/oneit
+[  149s] + printf '%s\n' /usr/bin/oneit
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF partprobe /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-partprobe
+[  149s] + printf '%s\n' /usr/bin/toybox-partprobe
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF passwd /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-passwd
+[  149s] + printf '%s\n' /usr/bin/toybox-passwd
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF paste /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + '[' paste = telnetd ']'
+[  149s] + case "$a" in
+[  149s] + false
+[  149s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/paste
+[  149s] + printf '%s\n' /usr/bin/paste
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF patch /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-patch
+[  149s] + printf '%s\n' /usr/bin/toybox-patch
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF pgrep /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-pgrep
+[  149s] + printf '%s\n' /usr/bin/toybox-pgrep
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF pidof /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-pidof
+[  149s] + printf '%s\n' /usr/bin/toybox-pidof
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF pivot_root /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-pivot_root
+[  149s] + printf '%s\n' /usr/bin/toybox-pivot_root
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF pkill /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-pkill
+[  149s] + printf '%s\n' /usr/bin/toybox-pkill
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF pmap /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-pmap
+[  149s] + printf '%s\n' /usr/bin/toybox-pmap
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF poweroff /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-poweroff
+[  149s] + printf '%s\n' /usr/bin/toybox-poweroff
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF printenv /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  149s] + '[' printenv = telnetd ']'
+[  149s] + case "$a" in
+[  149s] + false
+[  149s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/printenv
+[  149s] + printf '%s\n' /usr/bin/printenv
+[  149s] + read -r a
+[  149s] + case "$a" in
+[  149s] + grep -qxF printf /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + '[' printf = telnetd ']'
+[  150s] + case "$a" in
+[  150s] + false
+[  150s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/printf
+[  150s] + printf '%s\n' /usr/bin/printf
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF prlimit /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-prlimit
+[  150s] + printf '%s\n' /usr/bin/toybox-prlimit
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF ps /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-ps
+[  150s] + printf '%s\n' /usr/bin/toybox-ps
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF pwd /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + '[' pwd = telnetd ']'
+[  150s] + case "$a" in
+[  150s] + false
+[  150s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/pwd
+[  150s] + printf '%s\n' /usr/bin/pwd
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF pwdx /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-pwdx
+[  150s] + printf '%s\n' /usr/bin/toybox-pwdx
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF pwgen /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + '[' pwgen = telnetd ']'
+[  150s] + case "$a" in
+[  150s] + false
+[  150s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/pwgen
+[  150s] + printf '%s\n' /usr/bin/pwgen
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF readahead /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + '[' readahead = telnetd ']'
+[  150s] + case "$a" in
+[  150s] + false
+[  150s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/readahead
+[  150s] + printf '%s\n' /usr/bin/readahead
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF readelf /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-readelf
+[  150s] + printf '%s\n' /usr/bin/toybox-readelf
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF readlink /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + '[' readlink = telnetd ']'
+[  150s] + case "$a" in
+[  150s] + false
+[  150s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/readlink
+[  150s] + printf '%s\n' /usr/bin/readlink
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF realpath /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + '[' realpath = telnetd ']'
+[  150s] + case "$a" in
+[  150s] + false
+[  150s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/realpath
+[  150s] + printf '%s\n' /usr/bin/realpath
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF reboot /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-reboot
+[  150s] + printf '%s\n' /usr/bin/toybox-reboot
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF renice /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-renice
+[  150s] + printf '%s\n' /usr/bin/toybox-renice
+[  150s] + read -r a
+[  150s] + case "$a" in
+[  150s] + grep -qxF reset /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  150s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-reset
+[  151s] + printf '%s\n' /usr/bin/toybox-reset
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF rev /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-rev
+[  151s] + printf '%s\n' /usr/bin/toybox-rev
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF rfkill /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-rfkill
+[  151s] + printf '%s\n' /usr/bin/toybox-rfkill
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF rm /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + '[' rm = telnetd ']'
+[  151s] + case "$a" in
+[  151s] + false
+[  151s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/rm
+[  151s] + printf '%s\n' /usr/bin/rm
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF rmdir /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + '[' rmdir = telnetd ']'
+[  151s] + case "$a" in
+[  151s] + false
+[  151s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/rmdir
+[  151s] + printf '%s\n' /usr/bin/rmdir
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF rmmod /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-rmmod
+[  151s] + printf '%s\n' /usr/bin/toybox-rmmod
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF route /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-route
+[  151s] + printf '%s\n' /usr/bin/toybox-route
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF rtcwake /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-rtcwake
+[  151s] + printf '%s\n' /usr/bin/toybox-rtcwake
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF sed /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + '[' sed = telnetd ']'
+[  151s] + case "$a" in
+[  151s] + true
+[  151s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sed
+[  151s] + printf '%s\n' /usr/bin/sed
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF seq /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + '[' seq = telnetd ']'
+[  151s] + case "$a" in
+[  151s] + false
+[  151s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/seq
+[  151s] + printf '%s\n' /usr/bin/seq
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF setfattr /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-setfattr
+[  151s] + printf '%s\n' /usr/bin/toybox-setfattr
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF setsid /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-setsid
+[  151s] + printf '%s\n' /usr/bin/toybox-setsid
+[  151s] + read -r a
+[  151s] + case "$a" in
+[  151s] + grep -qxF sh /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  151s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-sh
+[  152s] + printf '%s\n' /usr/bin/toybox-sh
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF sha1sum /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' sha1sum = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha1sum
+[  152s] + printf '%s\n' /usr/bin/sha1sum
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF sha224sum /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' sha224sum = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha224sum
+[  152s] + printf '%s\n' /usr/bin/sha224sum
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF sha256sum /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' sha256sum = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha256sum
+[  152s] + printf '%s\n' /usr/bin/sha256sum
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF sha384sum /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' sha384sum = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha384sum
+[  152s] + printf '%s\n' /usr/bin/sha384sum
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF sha3sum /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' sha3sum = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha3sum
+[  152s] + printf '%s\n' /usr/bin/sha3sum
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF sha512sum /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' sha512sum = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha512sum
+[  152s] + printf '%s\n' /usr/bin/sha512sum
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF shred /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' shred = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/shred
+[  152s] + printf '%s\n' /usr/bin/shred
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF shuf /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' shuf = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/shuf
+[  152s] + printf '%s\n' /usr/bin/shuf
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF sleep /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' sleep = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sleep
+[  152s] + printf '%s\n' /usr/bin/sleep
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF sntp /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' sntp = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sntp
+[  152s] + printf '%s\n' /usr/bin/sntp
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF sort /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' sort = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sort
+[  152s] + printf '%s\n' /usr/bin/sort
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF split /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' split = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/split
+[  152s] + printf '%s\n' /usr/bin/split
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF stat /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + '[' stat = telnetd ']'
+[  152s] + case "$a" in
+[  152s] + false
+[  152s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/stat
+[  152s] + printf '%s\n' /usr/bin/stat
+[  152s] + read -r a
+[  152s] + case "$a" in
+[  152s] + grep -qxF strings /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  152s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-strings
+[  153s] + printf '%s\n' /usr/bin/toybox-strings
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF stty /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + '[' stty = telnetd ']'
+[  153s] + case "$a" in
+[  153s] + false
+[  153s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/stty
+[  153s] + printf '%s\n' /usr/bin/stty
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF su /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-su
+[  153s] + printf '%s\n' /usr/bin/toybox-su
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF sulogin /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-sulogin
+[  153s] + printf '%s\n' /usr/bin/toybox-sulogin
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF swapoff /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-swapoff
+[  153s] + printf '%s\n' /usr/bin/toybox-swapoff
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF swapon /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-swapon
+[  153s] + printf '%s\n' /usr/bin/toybox-swapon
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF switch_root /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-switch_root
+[  153s] + printf '%s\n' /usr/bin/toybox-switch_root
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF sync /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + '[' sync = telnetd ']'
+[  153s] + case "$a" in
+[  153s] + false
+[  153s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sync
+[  153s] + printf '%s\n' /usr/bin/sync
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF sysctl /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-sysctl
+[  153s] + printf '%s\n' /usr/bin/toybox-sysctl
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF tac /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + '[' tac = telnetd ']'
+[  153s] + case "$a" in
+[  153s] + false
+[  153s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tac
+[  153s] + printf '%s\n' /usr/bin/tac
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF tail /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + '[' tail = telnetd ']'
+[  153s] + case "$a" in
+[  153s] + false
+[  153s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tail
+[  153s] + printf '%s\n' /usr/bin/tail
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF tar /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-tar
+[  153s] + printf '%s\n' /usr/bin/toybox-tar
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF taskset /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-taskset
+[  153s] + printf '%s\n' /usr/bin/toybox-taskset
+[  153s] + read -r a
+[  153s] + case "$a" in
+[  153s] + grep -qxF tee /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  153s] + '[' tee = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tee
+[  154s] + printf '%s\n' /usr/bin/tee
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF telnet /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' telnet = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/telnet
+[  154s] + printf '%s\n' /usr/bin/telnet
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF telnetd /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' telnetd = telnetd ']'
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/sbin/telnetd
+[  154s] + printf '%s\n' /usr/sbin/telnetd
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF test /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' test = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/test
+[  154s] + printf '%s\n' /usr/bin/test
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF time /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' time = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/time
+[  154s] + printf '%s\n' /usr/bin/time
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF timeout /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' timeout = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/timeout
+[  154s] + printf '%s\n' /usr/bin/timeout
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF top /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-top
+[  154s] + printf '%s\n' /usr/bin/toybox-top
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF touch /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' touch = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/touch
+[  154s] + printf '%s\n' /usr/bin/touch
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF toysh /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' toysh = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toysh
+[  154s] + printf '%s\n' /usr/bin/toysh
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF tr /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' tr = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tr
+[  154s] + printf '%s\n' /usr/bin/tr
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF traceroute /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' traceroute = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/traceroute
+[  154s] + printf '%s\n' /usr/bin/traceroute
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF traceroute6 /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' traceroute6 = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/traceroute6
+[  154s] + printf '%s\n' /usr/bin/traceroute6
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF true /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  154s] + '[' true = telnetd ']'
+[  154s] + case "$a" in
+[  154s] + false
+[  154s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/true
+[  154s] + printf '%s\n' /usr/bin/true
+[  154s] + read -r a
+[  154s] + case "$a" in
+[  154s] + grep -qxF truncate /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + '[' truncate = telnetd ']'
+[  155s] + case "$a" in
+[  155s] + false
+[  155s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/truncate
+[  155s] + printf '%s\n' /usr/bin/truncate
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF ts /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + '[' ts = telnetd ']'
+[  155s] + case "$a" in
+[  155s] + false
+[  155s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ts
+[  155s] + printf '%s\n' /usr/bin/ts
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF tsort /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + '[' tsort = telnetd ']'
+[  155s] + case "$a" in
+[  155s] + false
+[  155s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tsort
+[  155s] + printf '%s\n' /usr/bin/tsort
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF tty /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + '[' tty = telnetd ']'
+[  155s] + case "$a" in
+[  155s] + false
+[  155s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tty
+[  155s] + printf '%s\n' /usr/bin/tty
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF tunctl /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + '[' tunctl = telnetd ']'
+[  155s] + case "$a" in
+[  155s] + false
+[  155s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tunctl
+[  155s] + printf '%s\n' /usr/bin/tunctl
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF uclampset /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + '[' uclampset = telnetd ']'
+[  155s] + case "$a" in
+[  155s] + false
+[  155s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/uclampset
+[  155s] + printf '%s\n' /usr/bin/uclampset
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF ulimit /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + '[' ulimit = telnetd ']'
+[  155s] + case "$a" in
+[  155s] + false
+[  155s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ulimit
+[  155s] + printf '%s\n' /usr/bin/ulimit
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF umount /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-umount
+[  155s] + printf '%s\n' /usr/bin/toybox-umount
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF uname /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + '[' uname = telnetd ']'
+[  155s] + case "$a" in
+[  155s] + false
+[  155s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/uname
+[  155s] + printf '%s\n' /usr/bin/uname
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF unicode /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + '[' unicode = telnetd ']'
+[  155s] + case "$a" in
+[  155s] + false
+[  155s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/unicode
+[  155s] + printf '%s\n' /usr/bin/unicode
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF uniq /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  155s] + '[' uniq = telnetd ']'
+[  155s] + case "$a" in
+[  155s] + false
+[  155s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/uniq
+[  155s] + printf '%s\n' /usr/bin/uniq
+[  155s] + read -r a
+[  155s] + case "$a" in
+[  155s] + grep -qxF unix2dos /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-unix2dos
+[  156s] + printf '%s\n' /usr/bin/toybox-unix2dos
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF unlink /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + '[' unlink = telnetd ']'
+[  156s] + case "$a" in
+[  156s] + false
+[  156s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/unlink
+[  156s] + printf '%s\n' /usr/bin/unlink
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF unshare /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-unshare
+[  156s] + printf '%s\n' /usr/bin/toybox-unshare
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF uptime /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-uptime
+[  156s] + printf '%s\n' /usr/bin/toybox-uptime
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF usleep /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + '[' usleep = telnetd ']'
+[  156s] + case "$a" in
+[  156s] + false
+[  156s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/usleep
+[  156s] + printf '%s\n' /usr/bin/usleep
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF uudecode /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + '[' uudecode = telnetd ']'
+[  156s] + case "$a" in
+[  156s] + false
+[  156s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/uudecode
+[  156s] + printf '%s\n' /usr/bin/uudecode
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF uuencode /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + '[' uuencode = telnetd ']'
+[  156s] + case "$a" in
+[  156s] + false
+[  156s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/uuencode
+[  156s] + printf '%s\n' /usr/bin/uuencode
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF uuidgen /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-uuidgen
+[  156s] + printf '%s\n' /usr/bin/toybox-uuidgen
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF vconfig /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + '[' vconfig = telnetd ']'
+[  156s] + case "$a" in
+[  156s] + false
+[  156s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/vconfig
+[  156s] + printf '%s\n' /usr/bin/vconfig
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF vmstat /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-vmstat
+[  156s] + printf '%s\n' /usr/bin/toybox-vmstat
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF w /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-w
+[  156s] + printf '%s\n' /usr/bin/toybox-w
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF watch /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-watch
+[  156s] + printf '%s\n' /usr/bin/toybox-watch
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF watchdog /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  156s] + '[' watchdog = telnetd ']'
+[  156s] + case "$a" in
+[  156s] + false
+[  156s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/watchdog
+[  156s] + printf '%s\n' /usr/bin/watchdog
+[  156s] + read -r a
+[  156s] + case "$a" in
+[  156s] + grep -qxF wc /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  157s] + '[' wc = telnetd ']'
+[  157s] + case "$a" in
+[  157s] + false
+[  157s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/wc
+[  157s] + printf '%s\n' /usr/bin/wc
+[  157s] + read -r a
+[  157s] + case "$a" in
+[  157s] + grep -qxF wget /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  157s] + '[' wget = telnetd ']'
+[  157s] + case "$a" in
+[  157s] + false
+[  157s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/wget
+[  157s] + printf '%s\n' /usr/bin/wget
+[  157s] + read -r a
+[  157s] + case "$a" in
+[  157s] + grep -qxF which /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  157s] + '[' which = telnetd ']'
+[  157s] + case "$a" in
+[  157s] + false
+[  157s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/which
+[  157s] + printf '%s\n' /usr/bin/which
+[  157s] + read -r a
+[  157s] + case "$a" in
+[  157s] + grep -qxF who /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  157s] + '[' who = telnetd ']'
+[  157s] + case "$a" in
+[  157s] + false
+[  157s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/who
+[  157s] + printf '%s\n' /usr/bin/who
+[  157s] + read -r a
+[  157s] + case "$a" in
+[  157s] + grep -qxF whoami /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  157s] + '[' whoami = telnetd ']'
+[  157s] + case "$a" in
+[  157s] + false
+[  157s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/whoami
+[  157s] + printf '%s\n' /usr/bin/whoami
+[  157s] + read -r a
+[  157s] + case "$a" in
+[  157s] + grep -qxF xargs /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  157s] + '[' xargs = telnetd ']'
+[  157s] + case "$a" in
+[  157s] + false
+[  157s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/xargs
+[  157s] + printf '%s\n' /usr/bin/xargs
+[  157s] + read -r a
+[  157s] + case "$a" in
+[  157s] + grep -qxF xxd /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  157s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox-xxd
+[  157s] + printf '%s\n' /usr/bin/toybox-xxd
+[  157s] + read -r a
+[  157s] + case "$a" in
+[  157s] + grep -qxF yes /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  157s] + '[' yes = telnetd ']'
+[  157s] + case "$a" in
+[  157s] + false
+[  157s] + ln /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/yes
+[  157s] + printf '%s\n' /usr/bin/yes
+[  157s] + read -r a
+[  157s] + case "$a" in
+[  157s] + grep -qxF zcat /home/abuild/rpmbuild/SOURCES/toybox-prefixed.list
+[  157s] + '[' zcat = telnetd ']'
+[  157s] + case "$a" in
+[  157s] + true
+[  157s] + ln -s toybox /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/zcat
+[  157s] + printf '%s\n' /usr/bin/zcat
+[  157s] + read -r a
+[  157s] + /usr/lib/rpm/find-debuginfo.sh -j12 --build-id-seed 0.8.14-9.1 --unique-debug-src-base toybox-0.8.14-9.1.aarch64 -S debugsourcefiles.list /home/abuild/rpmbuild/BUILD/toybox-0.8.14
+[  157s] WARNING: /usr/bin/acpi is already stripped!
+[  158s] WARNING: /usr/bin/arch is already stripped!
+[  158s] WARNING: /usr/bin/ascii is already stripped!
+[  158s] WARNING: /usr/bin/base32 is already stripped!
+[  158s] WARNING: /usr/bin/base64 is already stripped!
+[  158s] WARNING: /usr/bin/basename is already stripped!
+[  158s] WARNING: /usr/bin/cat is already stripped!
+[  158s] WARNING: /usr/bin/chgrp is already stripped!
+[  158s] WARNING: /usr/bin/chmod is already stripped!
+[  158s] WARNING: /usr/bin/chown is already stripped!
+[  158s] WARNING: /usr/bin/chroot is already stripped!
+[  158s] WARNING: /usr/bin/cksum is already stripped!
+[  159s] WARNING: /usr/bin/comm is already stripped!
+[  159s] WARNING: /usr/bin/count is already stripped!
+[  159s] WARNING: /usr/bin/cp is already stripped!
+[  159s] WARNING: /usr/bin/crc32 is already stripped!
+[  159s] WARNING: /usr/bin/crond is already stripped!
+[  159s] WARNING: /usr/bin/crontab is already stripped!
+[  159s] WARNING: /usr/bin/csplit is already stripped!
+[  159s] WARNING: /usr/bin/cut is already stripped!
+[  159s] WARNING: /usr/bin/date is already stripped!
+[  160s] WARNING: /usr/bin/dd is already stripped!
+[  160s] WARNING: /usr/bin/devmem is already stripped!
+[  160s] WARNING: /usr/bin/df is already stripped!
+[  160s] WARNING: /usr/bin/dirname is already stripped!
+[  160s] WARNING: /usr/bin/du is already stripped!
+[  160s] WARNING: /usr/bin/echo is already stripped!
+[  160s] WARNING: /usr/bin/env is already stripped!
+[  160s] WARNING: /usr/bin/expand is already stripped!
+[  160s] WARNING: /usr/bin/expr is already stripped!
+[  161s] WARNING: /usr/bin/factor is already stripped!
+[  161s] WARNING: /usr/bin/false is already stripped!
+[  161s] WARNING: /usr/bin/find is already stripped!
+[  161s] WARNING: /usr/bin/fmt is already stripped!
+[  161s] WARNING: /usr/bin/fold is already stripped!
+[  161s] WARNING: /usr/bin/freeramdisk is already stripped!
+[  161s] WARNING: /usr/bin/fstype is already stripped!
+[  161s] WARNING: /usr/bin/fsync is already stripped!
+[  161s] WARNING: /usr/bin/ftpput is already stripped!
+[  162s] WARNING: /usr/bin/getty is already stripped!
+[  162s] WARNING: /usr/bin/gpiodetect is already stripped!
+[  162s] WARNING: /usr/bin/gpiofind is already stripped!
+[  162s] WARNING: /usr/bin/gpioget is already stripped!
+[  162s] WARNING: /usr/bin/gpioinfo is already stripped!
+[  162s] WARNING: /usr/bin/gpioset is already stripped!
+[  162s] WARNING: /usr/bin/groups is already stripped!
+[  162s] WARNING: /usr/bin/hd is already stripped!
+[  162s] WARNING: /usr/bin/head is already stripped!
+[  162s] WARNING: /usr/bin/help is already stripped!
+[  162s] WARNING: /usr/bin/hexedit is already stripped!
+[  163s] WARNING: /usr/bin/hostid is already stripped!
+[  163s] WARNING: /usr/bin/httpd is already stripped!
+[  163s] WARNING: /usr/bin/id is already stripped!
+[  163s] WARNING: /usr/bin/inotifyd is already stripped!
+[  163s] WARNING: /usr/bin/install is already stripped!
+[  163s] WARNING: /usr/bin/iorenice is already stripped!
+[  163s] WARNING: /usr/bin/iotop is already stripped!
+[  163s] WARNING: /usr/bin/kill is already stripped!
+[  163s] WARNING: /usr/bin/killall5 is already stripped!
+[  163s] WARNING: /usr/bin/link is already stripped!
+[  163s] WARNING: /usr/bin/ln is already stripped!
+[  164s] WARNING: /usr/bin/logname is already stripped!
+[  164s] WARNING: /usr/bin/ls is already stripped!
+[  164s] WARNING: /usr/bin/lspci is already stripped!
+[  164s] WARNING: /usr/bin/makedevs is already stripped!
+[  164s] WARNING: /usr/bin/md5sum is already stripped!
+[  164s] WARNING: /usr/bin/mdev is already stripped!
+[  164s] WARNING: /usr/bin/memeater is already stripped!
+[  164s] WARNING: /usr/bin/microcom is already stripped!
+[  164s] WARNING: /usr/bin/mix is already stripped!
+[  164s] WARNING: /usr/bin/mkdir is already stripped!
+[  165s] WARNING: /usr/bin/mkfifo is already stripped!
+[  165s] WARNING: /usr/bin/mknod is already stripped!
+[  165s] WARNING: /usr/bin/mkpasswd is already stripped!
+[  165s] WARNING: /usr/bin/mktemp is already stripped!
+[  165s] WARNING: /usr/bin/mv is already stripped!
+[  165s] WARNING: /usr/bin/nc is already stripped!
+[  165s] WARNING: /usr/bin/netcat is already stripped!
+[  165s] WARNING: /usr/bin/nice is already stripped!
+[  165s] WARNING: /usr/bin/nl is already stripped!
+[  166s] WARNING: /usr/bin/nohup is already stripped!
+[  166s] WARNING: /usr/bin/nproc is already stripped!
+[  166s] WARNING: /usr/bin/od is already stripped!
+[  166s] WARNING: /usr/bin/oneit is already stripped!
+[  166s] WARNING: /usr/bin/paste is already stripped!
+[  166s] WARNING: /usr/bin/printenv is already stripped!
+[  166s] WARNING: /usr/bin/printf is already stripped!
+[  166s] WARNING: /usr/bin/pwd is already stripped!
+[  167s] WARNING: /usr/bin/pwgen is already stripped!
+[  167s] WARNING: /usr/bin/readahead is already stripped!
+[  167s] WARNING: /usr/bin/readlink is already stripped!
+[  167s] WARNING: /usr/bin/realpath is already stripped!
+[  167s] WARNING: /usr/bin/rm is already stripped!
+[  167s] WARNING: /usr/bin/rmdir is already stripped!
+[  167s] WARNING: /usr/bin/seq is already stripped!
+[  167s] WARNING: /usr/bin/sha1sum is already stripped!
+[  168s] WARNING: /usr/bin/sha224sum is already stripped!
+[  168s] WARNING: /usr/bin/sha256sum is already stripped!
+[  168s] WARNING: /usr/bin/sha384sum is already stripped!
+[  168s] WARNING: /usr/bin/sha3sum is already stripped!
+[  168s] WARNING: /usr/bin/sha512sum is already stripped!
+[  168s] WARNING: /usr/bin/shred is already stripped!
+[  168s] WARNING: /usr/bin/shuf is already stripped!
+[  168s] WARNING: /usr/bin/sleep is already stripped!
+[  168s] WARNING: /usr/bin/sntp is already stripped!
+[  169s] WARNING: /usr/bin/sort is already stripped!
+[  169s] WARNING: /usr/bin/split is already stripped!
+[  169s] WARNING: /usr/bin/stat is already stripped!
+[  169s] WARNING: /usr/bin/stty is already stripped!
+[  169s] WARNING: /usr/bin/sync is already stripped!
+[  169s] WARNING: /usr/bin/tac is already stripped!
+[  169s] WARNING: /usr/bin/tail is already stripped!
+[  169s] WARNING: /usr/bin/tee is already stripped!
+[  170s] WARNING: /usr/bin/telnet is already stripped!
+[  170s] WARNING: /usr/bin/test is already stripped!
+[  170s] WARNING: /usr/bin/time is already stripped!
+[  170s] WARNING: /usr/bin/timeout is already stripped!
+[  170s] WARNING: /usr/bin/touch is already stripped!
+[  170s] WARNING: /usr/bin/toybox is already stripped!
+[  170s] WARNING: /usr/bin/toysh is already stripped!
+[  170s] WARNING: /usr/bin/tr is already stripped!
+[  171s] WARNING: /usr/bin/traceroute is already stripped!
+[  171s] WARNING: /usr/bin/traceroute6 is already stripped!
+[  171s] WARNING: /usr/bin/true is already stripped!
+[  171s] WARNING: /usr/bin/truncate is already stripped!
+[  171s] WARNING: /usr/bin/ts is already stripped!
+[  171s] WARNING: /usr/bin/tsort is already stripped!
+[  171s] WARNING: /usr/bin/tty is already stripped!
+[  172s] WARNING: /usr/bin/tunctl is already stripped!
+[  172s] WARNING: /usr/bin/uclampset is already stripped!
+[  172s] WARNING: /usr/bin/ulimit is already stripped!
+[  172s] WARNING: /usr/bin/uname is already stripped!
+[  172s] WARNING: /usr/bin/unicode is already stripped!
+[  172s] WARNING: /usr/bin/uniq is already stripped!
+[  172s] WARNING: /usr/bin/unlink is already stripped!
+[  172s] WARNING: /usr/bin/usleep is already stripped!
+[  173s] WARNING: /usr/bin/uudecode is already stripped!
+[  173s] WARNING: /usr/bin/uuencode is already stripped!
+[  173s] WARNING: /usr/bin/vconfig is already stripped!
+[  173s] WARNING: /usr/bin/watchdog is already stripped!
+[  173s] WARNING: /usr/bin/wc is already stripped!
+[  173s] WARNING: /usr/bin/wget is already stripped!
+[  173s] WARNING: /usr/bin/which is already stripped!
+[  173s] WARNING: /usr/bin/who is already stripped!
+[  173s] WARNING: /usr/bin/whoami is already stripped!
+[  174s] WARNING: /usr/bin/xargs is already stripped!
+[  174s] WARNING: /usr/bin/yes is already stripped!
+[  174s] WARNING: /usr/sbin/telnetd is already stripped!
+[  174s] + cp /usr/lib/rpm/debug.manifest /home/abuild/rpmbuild/BUILD/toybox-0.8.14/toybox-debuginfo.manifest
+[  174s] + cp /usr/lib/rpm/debug.manifest /home/abuild/rpmbuild/BUILD/toybox-0.8.14/toybox-debugsource.manifest
+[  174s] + /usr/lib/rpm/check-buildroot
+[  177s] + /usr/lib/rpm//brp-compress
+[  177s] + /usr/lib/rpm/brp-strip-static-archive /bin/strip
+[  178s] + /usr/lib/rpm/brp-python-hardlink
+[  178s] + /usr/lib/rpm/tizen/find-docs.sh /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64
+[  178s] + /usr/lib/rpm/tizen/find-isufiles.sh /home/abuild/rpmbuild/BUILD/toybox-0.8.14/isu.list
+[  178s] ~/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64 ~/rpmbuild/BUILD/toybox-0.8.14
+[  178s] ~/rpmbuild/BUILD/toybox-0.8.14
+[  178s] + ABI_PROXY=
+[  178s] + /etc/hal/rootstrap/hal-rootstrap-checker.sh /home/abuild/rpmbuild/SOURCES /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64 aarch64
+[  178s] Package: toybox, Group: Base/Utilities
+[  179s] ##########################################################################################
+[  179s] # SUCCESS: hal-rootstrap-checker done                                                    #
+[  179s] ##########################################################################################
+[  179s] + ABI_PROXY=
+[  179s] + /etc/app-rootstrap/app-rootstrap-checker.sh /home/abuild/rpmbuild/SOURCES /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64 aarch64
+[  179s] Package: toybox, Group: Base/Utilities
+[  180s] # NOTICE: Config app-rootstrap-checker.yaml skipped                                      #
+[  180s] # NOTICE: Config web-plugin-rootstrap-checker.yaml skipped                               #
+[  180s] ##########################################################################################
+[  180s] # SUCCESS: app-rootstrap-checker done                                                    #
+[  180s] ##########################################################################################
+[  180s] Processing files: toybox-0.8.14-9.1.aarch64
+[  180s] Aptk: PG1hbmlmZXN0PgogICAgICAgIDxyZXF1ZXN0PgogICAgICAgICAgICAgICAgPGRv
+[  180s] bWFpbiBuYW1lPSJfIi8+CiAgICAgICAgPC9yZXF1ZXN0PgogICAgICAgIDxhc3Np
+[  180s] Z24+CiAgICAgICAgICAgICAgICA8ZmlsZXN5c3RlbSBwYXRoPSIvYmluLyoiIGV4
+[  180s] ZWNfbGFiZWw9Im5vbmUiIC8+CiAgICAgICAgPC9hc3NpZ24+CjwvbWFuaWZlc3Q+
+[  180s] Cg==
+[  180s] 
+[  180s] Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.CTfkt7
+[  180s] + umask 022
+[  180s] + cd /home/abuild/rpmbuild/BUILD
+[  180s] + cd toybox-0.8.14
+[  180s] + LICENSEDIR=/home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/share/licenses/toybox
+[  180s] + export LC_ALL=C
+[  180s] + LC_ALL=C
+[  180s] + export LICENSEDIR
+[  180s] + /bin/mkdir -p /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/share/licenses/toybox
+[  180s] + cp -pr LICENSE /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/share/licenses/toybox
+[  180s] + exit 0
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toybox
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/acpi
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/arch
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ascii
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/base32
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/base64
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/basename
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/cat
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/chgrp
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/chmod
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/chown
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/chroot
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/cksum
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/comm
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/count
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/cp
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/crc32
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/crond
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/crontab
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/csplit
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/cut
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/date
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/dd
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/devmem
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/df
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/dirname
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/du
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/echo
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/env
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/expand
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/expr
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/factor
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/false
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/find
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/fmt
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/fold
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/freeramdisk
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/fstype
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/fsync
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ftpput
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/getty
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gpiodetect
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gpiofind
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gpioget
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gpioinfo
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/gpioset
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/groups
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/hd
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/head
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/help
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/hexedit
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/hostid
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/httpd
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/id
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/inotifyd
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/install
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/iorenice
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/iotop
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/kill
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/killall5
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/link
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ln
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/logname
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ls
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/lspci
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/makedevs
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/md5sum
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mdev
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/memeater
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/microcom
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mix
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mkdir
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mkfifo
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mknod
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mkpasswd
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mktemp
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/mv
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/nc
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/netcat
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/nice
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/nl
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/nohup
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/nproc
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/od
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/oneit
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/paste
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/printenv
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/printf
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/pwd
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/pwgen
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/readahead
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/readlink
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/realpath
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/rm
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/rmdir
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/seq
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha1sum
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha224sum
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha256sum
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha384sum
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha3sum
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sha512sum
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/shred
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/shuf
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sleep
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sntp
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sort
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/split
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/stat
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/stty
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/sync
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tac
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tail
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tee
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/telnet
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/sbin/telnetd
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/test
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/time
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/timeout
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/touch
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/toysh
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tr
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/traceroute
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/traceroute6
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/true
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/truncate
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ts
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tsort
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tty
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/tunctl
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/uclampset
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/ulimit
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/uname
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/unicode
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/uniq
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/unlink
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/usleep
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/uudecode
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/uuencode
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/vconfig
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/watchdog
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/wc
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/wget
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/which
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/who
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/whoami
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/xargs
+[  180s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/bin/yes
+[  181s] Provides: /bin/basename /bin/cat /bin/chmod /bin/chown /bin/cp /bin/egrep /bin/env /bin/fgrep /bin/grep /bin/gunzip /bin/gzip /bin/ln /bin/ls /bin/mkdir /bin/mv /bin/pwd /bin/rm /bin/sed /bin/sort /bin/touch /bin/zcat awk mktemp toybox = 0.8.14-9.1 toybox(aarch-64) = 0.8.14-9.1
+[  181s] Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PartialHardlinkSets) <= 4.0.4-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+[  181s] Requires: ld-linux-aarch64.so.1()(64bit) ld-linux-aarch64.so.1(GLIBC_2.17)(64bit) libc.so.6()(64bit) libc.so.6(GLIBC_2.17)(64bit) libc.so.6(GLIBC_2.22)(64bit) libc.so.6(GLIBC_2.25)(64bit) libc.so.6(GLIBC_2.28)(64bit) libc.so.6(GLIBC_2.33)(64bit) libc.so.6(GLIBC_2.34)(64bit) libcrypt.so.1()(64bit) libcrypt.so.1(XCRYPT_2.0)(64bit) libm.so.6()(64bit) libm.so.6(GLIBC_2.17)(64bit) libm.so.6(GLIBC_2.29)(64bit) libm.so.6(GLIBC_2.38)(64bit) libsmack.so.1()(64bit) libsmack.so.1(LIBSMACK_1.0)(64bit) libz.so.1()(64bit) libz.so.1(ZLIB_1.2.2.3)(64bit) rtld(GNU_HASH)
+[  181s] Conflicts: findutils < 4.3.8-12 gawk < 3.1.5-4 grep < 2.5.2-5 gzip < 1.3.12-3 sed < 4.1c-6 which < 2.17-12
+[  181s] Obsoletes: toybox-full < 0.8.14-9.1 toybox-symlinks-nslookup < 0.8.14-9.1
+[  181s] Processing files: toybox-debugsource-0.8.14-9.1.aarch64
+[  181s] warning: Empty %files file /home/abuild/rpmbuild/BUILD/toybox-0.8.14/debugsourcefiles.list
+[  181s] Aptk: PG1hbmlmZXN0PgogPHJlcXVlc3Q+CiAgICA8ZG9tYWluIG5hbWU9Il8iLz4KIDwv
+[  181s] cmVxdWVzdD4KPC9tYW5pZmVzdD4K
+[  181s] 
+[  181s] Processing files: toybox-symlinks-compat-0.8.14-9.1.aarch64
+[  181s] Aptk: PG1hbmlmZXN0PgogICAgICAgIDxyZXF1ZXN0PgogICAgICAgICAgICAgICAgPGRv
+[  181s] bWFpbiBuYW1lPSJfIi8+CiAgICAgICAgPC9yZXF1ZXN0PgogICAgICAgIDxhc3Np
+[  181s] Z24+CiAgICAgICAgICAgICAgICA8ZmlsZXN5c3RlbSBwYXRoPSIvYmluLyoiIGV4
+[  181s] ZWNfbGFiZWw9Im5vbmUiIC8+CiAgICAgICAgPC9hc3NpZ24+CjwvbWFuaWZlc3Q+
+[  181s] Cg==
+[  181s] 
+[  181s] Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.11bei9
+[  181s] + umask 022
+[  181s] + cd /home/abuild/rpmbuild/BUILD
+[  181s] + cd toybox-0.8.14
+[  181s] + LICENSEDIR=/home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/share/licenses/toybox-symlinks-compat
+[  181s] + export LC_ALL=C
+[  181s] + LC_ALL=C
+[  181s] + export LICENSEDIR
+[  181s] + /bin/mkdir -p /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/share/licenses/toybox-symlinks-compat
+[  181s] + cp -pr LICENSE /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64/usr/share/licenses/toybox-symlinks-compat
+[  181s] + exit 0
+[  181s] Provides: toybox-symlinks-compat = 0.8.14-9.1 toybox-symlinks-compat(aarch-64) = 0.8.14-9.1
+[  181s] Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+[  181s] Obsoletes: toybox-symlinks-full < 0.8.14-9.1
+[  181s] Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64
+[  182s] Wrote: /home/abuild/rpmbuild/SRPMS/toybox-0.8.14-9.1.src.rpm
+[  182s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/toybox-0.8.14-9.1.aarch64.rpm
+[  182s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/toybox-debugsource-0.8.14-9.1.aarch64.rpm
+[  182s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/toybox-symlinks-compat-0.8.14-9.1.aarch64.rpm
+[  182s] Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.uNihyg
+[  182s] + umask 022
+[  182s] + cd /home/abuild/rpmbuild/BUILD
+[  182s] + /bin/rm -rf /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64
+[  182s] + cd toybox-0.8.14
+[  182s] + /bin/rm -rf /home/abuild/rpmbuild/BUILDROOT/toybox-0.8.14-9.1.aarch64
+[  182s] + exit 0
+[  183s] ... checking for files with abuild user/group
+[  183s] ... creating baselibs
+[  184s] 
+[  184s] 69297c5134ee finished "build toybox.spec" at Sat Nov 28 04:45:34 UTC 2026.
+[  184s] 

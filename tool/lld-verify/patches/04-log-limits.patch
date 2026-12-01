@@ -1,0 +1,108 @@
+--- a/lld_verify.py
++++ b/lld_verify.py
+@@ -176,7 +176,7 @@
+             if total is not None and size != total:
+                 raise OSError(f"partial HTTP range ({size}/{total} bytes)")
+ 
+-    def lines(self, loc, max_bytes=None):
++    def lines(self, loc, max_bytes=None, timeout=None):
+         """Stream text lines without caching (build logs can be tens of MB)."""
+         if not self.is_url(loc):
+             if not os.path.exists(loc):
+@@ -184,7 +184,7 @@
+             fh = open(loc, "rb")
+         else:
+             try:
+-                fh = urllib.request.urlopen(loc, timeout=self.timeout)
++                fh = urllib.request.urlopen(loc, timeout=self.timeout if timeout is None else timeout)
+             except urllib.error.HTTPError as e:
+                 if e.code == 404:
+                     return None
+@@ -738,33 +738,44 @@
+     ("libtool_ld", re.compile(r"checking for ld used by")),
+     ("gn_args", re.compile(r"\b(is_clang|use_lld|use_gold)\s*=\s*\w+")),
+     ("kbuild", re.compile(r"\bLLVM=1\b|\bLD=\S*ld(\.lld|\.bfd)?\b|\bLD \[M\]")),
+-    ("gcc_link", re.compile(r"\S+-g(cc|\+\+)\s.*\s-shared\b|collect2")),
++    ("gcc_link", re.compile(r"(?<!\S)\S+-g(cc|\+\+)\s.*\s-shared\b|collect2")),
+     ("rustc_linker", re.compile(r"-C linker=|link-self-contained")),
+     ("toolchain_root", re.compile(r"(keeping|installing|cumulate) (clang|llvm|clang-accel\S*|binutils|gcc|lld)-\d")),
+ ]
+ 
+ 
+-def sweep_log(fetcher, url, max_hits=3):
+-    key = hashlib.sha256(url.encode()).hexdigest()
+-    cache = os.path.join(fetcher.cache, f"log-excerpts-bounded-{max_hits}-{key}.json")
++def sweep_log(fetcher, url, max_mb, timeout, max_hits=3):
++    key = hashlib.sha256(f"{url}\n{max_mb}\n{timeout}\n{max_hits}".encode()).hexdigest()
++    cache = os.path.join(fetcher.cache, f"log-excerpts-v11-{key}.json")
+     if os.path.isfile(cache):
+         with open(cache, encoding="utf-8") as source:
+             return json.load(source)
+-    it = fetcher.lines(url)
+-    hits = None
+-    if it is not None:
+-        hits = defaultdict(list)
+-        size = 0
+-        started = time.monotonic()
+-        for i, line in enumerate(it, 1):
+-            size += len(line) + 1
+-            if size > 8 << 20 or time.monotonic() - started > 60:
+-                hits["truncated"].append(f"L{i}: excerpt scan reached 8 MiB or 60 s; inspect the source log for later links")
++    hits = defaultdict(list)
++    started = time.monotonic()
++    size = 0
++    i = 0
++    try:
++        it = fetcher.lines(url, timeout=timeout)
++        if it is None:
++            hits = None
++        else:
++            try:
++                for i, line in enumerate(it, 1):
++                    size += len(line.encode("utf-8")) + 1
++                    if size > max_mb << 20 or time.monotonic() - started >= timeout:
++                        hits["truncated"].append(f"L{i}: excerpt scan reached {max_mb} MiB or {timeout} s")
++                        break
++                    for kind, rx in LOG_PATTERNS:
++                        if len(hits[kind]) < max_hits and rx.search(line):
++                            hits[kind].append(f"L{i}: {line.strip()[:240]}")
++            finally:
+                 it.close()
+-                break
+-            for kind, rx in LOG_PATTERNS:
+-                if len(hits[kind]) < max_hits and rx.search(line):
+-                    hits[kind].append(f"L{i}: {line.strip()[:240]}")
++    except TimeoutError:
++        hits["truncated"].append(f"after L{i}: request timed out ({timeout} s limit)")
++    except urllib.error.URLError as exc:
++        if not isinstance(exc.reason, TimeoutError):
++            raise
++        hits["truncated"].append(f"after L{i}: request timed out ({timeout} s limit)")
+     temporary = cache + ".part"
+     with open(temporary, "w", encoding="utf-8") as output:
+         json.dump(hits, output)
+@@ -926,11 +937,15 @@
+     ap.add_argument("--jobs", type=int, default=6)
+     ap.add_argument("--no-debuginfo", action="store_true", help="skip debuginfo download (faster, more UNKNOWN)")
+     ap.add_argument("--no-buildlogs", action="store_true", help="skip the build-log sweep")
++    ap.add_argument("--log-max-mb", type=int, default=8, help="MiB read per package build log (default: 8)")
++    ap.add_argument("--log-timeout", type=int, default=60, help="seconds per package log excerpt scan (default: 60)")
+     ap.add_argument("--max-debug-rpm-mb", type=int, default=0,
+                     help="skip debuginfo RPMs larger than this (0 = no limit); skipped files stay UNKNOWN")
+     ap.add_argument("--keep-cache", action="store_true",
+                     help="keep downloaded debuginfo RPMs (default: delete each after extracting its .debug files)")
+     a = ap.parse_args()
++    if a.log_max_mb < 1 or a.log_timeout < 1:
++        ap.error("--log-max-mb and --log-timeout must be positive")
+     if a.package_list and len(a.package_list) != len(a.image):
+         ap.error("--package-list must be given once per --image")
+     if a.image_manifest and len(a.image_manifest) != len(a.image):
+@@ -1102,7 +1117,7 @@
+             root, arch, name = key
+             url = Fetcher.join(root, "builddata", "buildlogs", a.target, arch, "succeeded", f"{name}.buildlog.txt")
+             try:
+-                hits = sweep_log(fetcher, url)
++                hits = sweep_log(fetcher, url, a.log_max_mb, a.log_timeout)
+             except Exception as e:
+                 return [(name, arch, url, "error", str(e))]
+             if hits is None:

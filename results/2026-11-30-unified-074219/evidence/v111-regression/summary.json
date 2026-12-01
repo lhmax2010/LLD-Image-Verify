@@ -1,0 +1,20 @@
+{
+  "version": "1.1.1",
+  "images": [
+    "tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l"
+  ],
+  "expected_lld": "22.1.8",
+  "verdict_instances": {
+    "UNKNOWN": 253,
+    "NOT-LLD": 2909,
+    "LLD-OTHER": 16,
+    "LLD": 22
+  },
+  "partitions_not_scanned": [
+    {
+      "partition": "user",
+      "reason": "F2FS contents were not inspected (no recognized signature)",
+      "image": "tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l"
+    }
+  ]
+}

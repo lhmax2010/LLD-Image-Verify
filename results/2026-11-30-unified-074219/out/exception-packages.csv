@@ -1,0 +1,1100 @@
+source_package,arch,verdict_counts,cause_counts,closure_or_fix
+(unattributed),aarch64,"{""NOT-LLD"": 16, ""UNKNOWN"": 2}","{""prebuilt"": 5, ""undetermined"": 13}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping. || Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+(unattributed),armv7l,"{""NOT-LLD"": 16, ""UNKNOWN"": 2}","{""prebuilt"": 5, ""undetermined"": 13}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping. || Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+GraphicsMagick,aarch64,"{""NOT-LLD"": 28}","{""undetermined"": 28}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+GraphicsMagick,armv7l,"{""NOT-LLD"": 28}","{""undetermined"": 28}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+Open3D,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+SDL2,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+SDL2,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+abseil-cpp,aarch64,"{""NOT-LLD"": 180}","{""undetermined"": 180}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+abseil-cpp,armv7l,"{""NOT-LLD"": 180}","{""undetermined"": 180}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+account-common,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+account-common,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+account-manager,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+account-manager,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+account-parser,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+account-parser,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+acl,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+acl,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+activationd,aarch64,"{""NOT-LLD"": 26}","{""undetermined"": 26}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+activationd,armv7l,"{""NOT-LLD"": 26}","{""undetermined"": 26}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+alarm-manager,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+alarm-manager,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+alsa-lib,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+alsa-lib,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+alsa-utils,aarch64,"{""NOT-LLD"": 32}","{""undetermined"": 32}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+alsa-utils,armv7l,"{""NOT-LLD"": 32}","{""undetermined"": 32}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+alure,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+alure,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+amd,aarch64,"{""NOT-LLD"": 25}","{""undetermined"": 25}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+amd,armv7l,"{""NOT-LLD"": 25}","{""undetermined"": 25}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+anthy,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+anthy,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+app-core,aarch64,"{""NOT-LLD"": 24}","{""undetermined"": 24}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+app-core,armv7l,"{""NOT-LLD"": 24}","{""undetermined"": 24}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+app-installers,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+app-installers,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+app-svc,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+app-svc,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+app2sd,aarch64,"{""NOT-LLD"": 5}","{""undetermined"": 5}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+app2sd,armv7l,"{""NOT-LLD"": 5}","{""undetermined"": 5}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+appcore-agent,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+appcore-agent,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+appcore-widget,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+appcore-widget,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+argos_watchdog,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+argos_watchdog,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+askuser-notification,aarch64,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+askuser-notification,armv7l,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+asp-manager,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+asp-manager,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+at-spi2-atk,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+at-spi2-atk,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+at-spi2-core,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+at-spi2-core,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+atk,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+atk,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+attr,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+attr,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+audio-hal-bcm2837,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+audio-hal-bcm2837,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+aul,aarch64,"{""NOT-LLD"": 44}","{""undetermined"": 44}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+aul,armv7l,"{""NOT-LLD"": 44}","{""undetermined"": 44}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+aurum,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+aurum,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+badge,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+badge,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bash,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+bash,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+bind,aarch64,"{""NOT-LLD"": 66}","{""undetermined"": 66}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bind,armv7l,"{""NOT-LLD"": 66}","{""undetermined"": 66}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bluetooth-agent,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bluetooth-agent,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bluetooth-firmware-bcm,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bluetooth-firmware-bcm,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bluetooth-frwk,aarch64,"{""NOT-LLD"": 13}","{""undetermined"": 13}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bluetooth-frwk,armv7l,"{""NOT-LLD"": 13}","{""undetermined"": 13}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bluez,aarch64,"{""NOT-LLD"": 31}","{""undetermined"": 31}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bluez,armv7l,"{""NOT-LLD"": 31}","{""undetermined"": 31}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+boost,aarch64,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+boost,armv7l,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+boot-animation-dali,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+boot-animation-dali,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+brotli,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+brotli,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+btrfs-progs,aarch64,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+btrfs-progs,armv7l,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bubblewrap,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bubblewrap,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bundle,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bundle,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+buxton2,aarch64,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+buxton2,armv7l,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+bzip2,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+bzip2,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+c-ares,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+c-ares,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+cairo,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cairo,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+calendar-service,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+calendar-service,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-alarm,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-alarm,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-app-common,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-app-common,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-app-control,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-app-control,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-app-manager,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-app-manager,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-application,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-application,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-component-manager,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-component-manager,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-event,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-event,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-job-scheduler,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-job-scheduler,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-package-manager,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-package-manager,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-preference,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-appfw-preference,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-base-common,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-base-common,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-base-utils,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-base-utils,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-content-media-content,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-content-media-content,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-content-mime-type,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-content-mime-type,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-context,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-context,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-context-engine,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-context-engine,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-context-motion,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-context-motion,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-location-manager,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-location-manager,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-machine-learning-inference,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+capi-machine-learning-inference,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+capi-media-audio-io,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+capi-media-audio-io,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+capi-media-camera,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-camera,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-codec,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-codec,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-controller,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-controller,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-editor,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-editor,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-image-util,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-image-util,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-metadata-extractor,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-metadata-extractor,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-player,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-player,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-radio,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-recorder,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-recorder,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-screen-mirroring,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-screen-mirroring,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-sound-manager,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+capi-media-sound-manager,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+capi-media-sound-pool,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-sound-pool,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-thumbnail-util,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-thumbnail-util,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-tone-player,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-tone-player,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-tool,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-tool,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-transporter,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-transporter,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-vision,aarch64,"{""NOT-LLD"": 17}","{""undetermined"": 17}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-vision,armv7l,"{""NOT-LLD"": 17}","{""undetermined"": 17}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-wav-player,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+capi-media-wav-player,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+capi-media-webrtc,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-media-webrtc,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-mediademuxer,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-mediademuxer,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-mediamuxer,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-mediamuxer,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-asp,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-asp,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-bluetooth,aarch64,"{""NOT-LLD"": 9}","{""undetermined"": 9}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-bluetooth,armv7l,"{""NOT-LLD"": 9}","{""undetermined"": 9}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-connection,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-connection,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-http,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-http,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-inm,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-inm,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-mtp,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-mtp,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-nsd,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-nsd,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-smartcard,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-softap,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-softap,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-stc,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-stc,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-tethering,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-tethering,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-ua,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-ua,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-vine,aarch64,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-vine,armv7l,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-vpn-setting,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-vpn-setting,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-wifi-aware,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-wifi-aware,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-wifi-direct,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-wifi-direct,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-wifi-manager,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-network-wifi-manager,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-device,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-device,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-info,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-info,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-media-key,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-media-key,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-peripheral-io,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-peripheral-io,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-resource,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-resource,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-resource-monitor,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-resource-monitor,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-runtime-info,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-runtime-info,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-sensor,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-sensor,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-system-settings,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-system-settings,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-usbhost,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-system-usbhost,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-telephony,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-telephony,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-ui-autofill,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-ui-autofill,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-ui-efl-util,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-ui-efl-util,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-ui-inputmethod,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-ui-inputmethod,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-ui-inputmethod-manager,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-ui-inputmethod-manager,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-ui-sticker,aarch64,"{""NOT-LLD"": 5}","{""undetermined"": 5}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-ui-sticker,armv7l,"{""NOT-LLD"": 5}","{""undetermined"": 5}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-web-url-download,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+capi-web-url-download,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cbhm,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cbhm,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cert-svc,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cert-svc,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+chromium-efl,aarch64,"{""LLD-OTHER"": 13}","{""build-system linker override"": 13}",Keep vendor LLD and Tizen LLD counts separate; any switch requires Chromium GN toolchain and runtime validation.
+chromium-efl,armv7l,"{""LLD-OTHER"": 16}","{""build-system linker override"": 16}",Keep vendor LLD and Tizen LLD counts separate; any switch requires Chromium GN toolchain and runtime validation.
+cion,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cion,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+component-based,aarch64,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+component-based,armv7l,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+connman,aarch64,"{""NOT-LLD"": 9}","{""undetermined"": 9}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+connman,armv7l,"{""NOT-LLD"": 9}","{""undetermined"": 9}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+contacts-service,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+contacts-service,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+context-app-history,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+context-app-history,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+context-common,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+context-common,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+context-job-scheduler,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+context-job-scheduler,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+context-sensor-recorder,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+context-sensor-recorder,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+context-service,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+context-service,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cordova-api,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cordova-api,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+coregl,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+coregl,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+coreutils,aarch64,"{""NOT-LLD"": 22}","{""undetermined"": 22}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+coreutils,armv7l,"{""NOT-LLD"": 22}","{""undetermined"": 22}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+crash-worker,aarch64,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+crash-worker,armv7l,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cryptsetup,aarch64,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cryptsetup,armv7l,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+curl,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+curl,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+cynara,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+cynara,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dali-application,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dali-application,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dali3,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-adaptor,aarch64,"{""NOT-LLD"": 16}","{""undetermined"": 16}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-adaptor,armv7l,"{""NOT-LLD"": 16}","{""undetermined"": 16}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-csharp-binder,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-csharp-binder,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-extension,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-extension,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-toolkit,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-toolkit,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-ui-foundation,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-ui-foundation,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-widget-viewer,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+dali3-widget-viewer,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+data-control,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+data-control,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+data-provider-master,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+data-provider-master,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dbus,aarch64,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dbus,armv7l,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+device-certificate-manager,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+device-certificate-manager,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+device-mapper,aarch64,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+device-mapper,armv7l,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+deviced,aarch64,"{""NOT-LLD"": 45}","{""undetermined"": 45}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+deviced,armv7l,"{""NOT-LLD"": 45}","{""undetermined"": 45}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dfs-adaptation,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dfs-adaptation,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dfs-opencv,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dfs-opencv,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+diagnostics,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+diagnostics,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dlog,aarch64,"{""NOT-LLD"": 26}","{""undetermined"": 26}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dlog,armv7l,"{""NOT-LLD"": 26}","{""undetermined"": 26}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dnsmasq,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dnsmasq,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dotnet-launcher,aarch64,"{""NOT-LLD"": 18}","{""undetermined"": 18}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dotnet-launcher,armv7l,"{""NOT-LLD"": 18}","{""undetermined"": 18}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+download-provider,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+download-provider,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dumpsys,aarch64,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+dumpsys,armv7l,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e-mod-tizen-effect,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e-mod-tizen-effect,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e-mod-tizen-gesture,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e-mod-tizen-gesture,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e-mod-tizen-processmgr,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e-mod-tizen-processmgr,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e-mod-tizen-screen-reader,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e-mod-tizen-screen-reader,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e-mod-tizen-wl-textinput,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+e-mod-tizen-wl-textinput,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+e-mod-tizen-wm-policy,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e-mod-tizen-wm-policy,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+e2fsprogs,aarch64,"{""NOT-LLD"": 48, ""UNKNOWN"": 30}","{""undetermined"": 78}","Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker. || Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+e2fsprogs,armv7l,"{""NOT-LLD"": 48, ""UNKNOWN"": 30}","{""undetermined"": 78}","Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker. || Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+efl,aarch64,"{""NOT-LLD"": 169}","{""undetermined"": 169}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+efl,armv7l,"{""NOT-LLD"": 169}","{""undetermined"": 169}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+efl-config,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+efl-config,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+efl-extension,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+efl-extension,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+efl-modules,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+efl-modules,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+elfutils,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+elfutils,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+ell,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ell,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+enlightenment,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+enlightenment,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+esd,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+esd,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+esplusplayer,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+esplusplayer,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+eventsystem,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+eventsystem,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+expat,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+expat,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+f2fs-tools,aarch64,"{""NOT-LLD"": 18}","{""undetermined"": 18}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+f2fs-tools,armv7l,"{""NOT-LLD"": 18}","{""undetermined"": 18}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+factory-reset,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+factory-reset,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+feedbackd,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+feedbackd,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ffmpeg,aarch64,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ffmpeg,armv7l,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+file,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+file,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+findutils,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+findutils,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+flatbuffers,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+flatbuffers,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+fontconfig,aarch64,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+fontconfig,armv7l,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+freealut,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+freealut,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+freetype2,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+freetype2,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+fribidi,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+fribidi,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+fsck-msdos,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+fsck-msdos,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+fuse,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+fuse,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+gawk,aarch64,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+gawk,armv7l,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+gcc,aarch64,"{""NOT-LLD"": 17}","{""recipe forces GCC"": 17}","Test Clang for the affected C/C++ target, or retain the needed GCC frontend and validate its link with explicit LLD."
+gcc,armv7l,"{""NOT-LLD"": 17}","{""recipe forces GCC"": 17}","Test Clang for the affected C/C++ target, or retain the needed GCC frontend and validate its link with explicit LLD."
+giflib,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+giflib,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+glib-networking,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+glib-networking,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+glib2,aarch64,"{""NOT-LLD"": 18}","{""undetermined"": 18}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+glib2,armv7l,"{""NOT-LLD"": 18}","{""undetermined"": 18}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+glibc,aarch64,"{""NOT-LLD"": 325, ""UNKNOWN"": 8}","{""recipe forces GCC"": 325, ""undetermined"": 8}","Test Clang for the affected C/C++ target, or retain the needed GCC frontend and validate its link with explicit LLD. || Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+glibc,armv7l,"{""NOT-LLD"": 323, ""UNKNOWN"": 14}","{""recipe forces GCC"": 323, ""undetermined"": 14}","Test Clang for the affected C/C++ target, or retain the needed GCC frontend and validate its link with explicit LLD. || Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+grep,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+grep,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+grpc,aarch64,"{""NOT-LLD"": 23}","{""undetermined"": 23}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+grpc,armv7l,"{""NOT-LLD"": 23}","{""undetermined"": 23}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+gssdp,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+gssdp,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+gst-plugins-tizen,aarch64,"{""NOT-LLD"": 25}","{""undetermined"": 25}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+gst-plugins-tizen,armv7l,"{""NOT-LLD"": 25}","{""undetermined"": 25}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+gstreamer,aarch64,"{""NOT-LLD"": 307}","{""undetermined"": 307}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+gstreamer,armv7l,"{""NOT-LLD"": 307}","{""undetermined"": 307}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+gumd,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+gumd,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+gzip,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+gzip,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+hal-api-audio,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-audio,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-bluetooth,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-bluetooth,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-camera,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-camera,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-codec,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-codec,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-common,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-common,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-device,aarch64,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-device,armv7l,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-drm,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-drm,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-hdcp,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-hdcp,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-location,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-location,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-nfc,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-nfc,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-power,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-power,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-radio,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-radio,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-security,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-security,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-sensor,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-sensor,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-tbm,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-tbm,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-tdm,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-tdm,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-wifi,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-api-wifi,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-camera-v4l2,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-camera-v4l2,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-codec-v4l2,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-codec-v4l2,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-device-rpi,aarch64,"{""NOT-LLD"": 2, ""UNKNOWN"": 5}","{""undetermined"": 7}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping. || Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker."
+hal-backend-device-rpi,armv7l,"{""NOT-LLD"": 2, ""UNKNOWN"": 5}","{""undetermined"": 7}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping. || Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker."
+hal-backend-drm-generic,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-drm-generic,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-hdcp-generic,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-hdcp-generic,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-security-keys,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-security-keys,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-tbm-vc4,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-tbm-vc4,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-tdm-vc4,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hal-backend-tdm-vc4,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+harfbuzz,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+harfbuzz,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+headless-server,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+headless-server,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hyphen,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+hyphen,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+icu,aarch64,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+icu,armv7l,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+inference-engine-interface,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+inference-engine-interface,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+inference-engine-mlapi,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+inference-engine-mlapi,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+inference-engine-opencv,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+inference-engine-opencv,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+inference-engine-tflite,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+inference-engine-tflite,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+iniparser,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+iniparser,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+initrd,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+initrd,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+initrd-flash,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+initrd-flash,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+initrd-recovery,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+initrd-recovery,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+inm-manager,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+inm-manager,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+iotcon,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+iotcon,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+iotivity,aarch64,"{""NOT-LLD"": 16}","{""undetermined"": 16}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+iotivity,armv7l,"{""NOT-LLD"": 16}","{""undetermined"": 16}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+iproute2,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+iproute2,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+iptables,aarch64,"{""NOT-LLD"": 234}","{""undetermined"": 234}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+iptables,armv7l,"{""NOT-LLD"": 234}","{""undetermined"": 234}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+ise-default-dali,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-default-dali,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-anthy,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-anthy,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-default,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-default,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-glm,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-glm,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-hangul,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-hangul,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-sunpinyin,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-sunpinyin,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-tables,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-tables,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-thai,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-thai,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-unikey,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ise-engine-unikey,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+isf,aarch64,"{""NOT-LLD"": 15}","{""undetermined"": 15}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+isf,armv7l,"{""NOT-LLD"": 15}","{""undetermined"": 15}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+isu,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+isu,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+json-c,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+json-c,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+json-glib,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+json-glib,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+jsoncpp,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+jsoncpp,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+key-manager,aarch64,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+key-manager,armv7l,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+klay,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+klay,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+kmod,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+kmod,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+launchpad,aarch64,"{""NOT-LLD"": 11}","{""undetermined"": 11}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+launchpad,armv7l,"{""NOT-LLD"": 11}","{""undetermined"": 11}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+lbs-server,aarch64,"{""NOT-LLD"": 5}","{""undetermined"": 5}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+lbs-server,armv7l,"{""NOT-LLD"": 5}","{""undetermined"": 5}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+lbs-server-plugin-replay,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+lbs-server-plugin-replay,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+lcms2,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+lcms2,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+leveldb,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+leveldb,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libaccount-service,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libaccount-service,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libarchive,aarch64,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libarchive,armv7l,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libaudio-effect,aarch64,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libaudio-effect,armv7l,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libbpf,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libbpf,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libcap,aarch64,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libcap,armv7l,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libconfig,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libconfig,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libcryptsvc,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libcryptsvc,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libcynara-commons,aarch64,"{""NOT-LLD"": 24}","{""undetermined"": 24}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libcynara-commons,armv7l,"{""NOT-LLD"": 24}","{""undetermined"": 24}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libcynara-creds-dbus,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+libcynara-creds-dbus,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+libdatrie,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libdatrie,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libdbuspolicy,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libdbuspolicy,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libdrm,aarch64,"{""NOT-LLD"": 5}","{""undetermined"": 5}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libdrm,armv7l,"{""NOT-LLD"": 5}","{""undetermined"": 5}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libds,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libds,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libds-tizen,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libds-tizen,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libevdev,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libevdev,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libexif,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libexif,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libfeedback,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libfeedback,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libffi,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libffi,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libgbm,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libgbm,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libgcrypt,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libgcrypt,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libgpg-error,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libgpg-error,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libhangul,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libhangul,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libheif,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libheif,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libinput,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libinput,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libjpeg-turbo,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libjpeg-turbo,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libjxl,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libjxl,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+liblbs-dbus,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+liblbs-dbus,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+liblbs-location,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+liblbs-location,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmedia-service,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmedia-service,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmedia-thumbnail,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmedia-thumbnail,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-camcorder,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-camcorder,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-common,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-common,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-display,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-display,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-evas-renderer,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-evas-renderer,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-fileinfo,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-fileinfo,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-imgp-gstcs,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-imgp-gstcs,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-player,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-player,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-radio,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-sound,aarch64,"{""NOT-LLD"": 16}","{""undetermined"": 16}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libmm-sound,armv7l,"{""NOT-LLD"": 16}","{""undetermined"": 16}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libmm-utility,aarch64,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-utility,armv7l,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-wfd,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmm-wfd,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmtp,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libmtp,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libnet-client,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libnet-client,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libnice,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libnice,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libnl3,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libnl3,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+liboauth,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+liboauth,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libogg,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libogg,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libphonenumber,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libphonenumber,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libpng,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libpng,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libpsl,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libpsl,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+librua,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+librua,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libscl-core,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libscl-core,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libscl-ui,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libscl-ui,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libscreen_connector,aarch64,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libscreen_connector,armv7l,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libsessiond,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libsessiond,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libslp-db-util,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libslp-db-util,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libsndfile,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libsndfile,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libsoup,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libsoup,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libsrtp,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libsrtp,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libstorage,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libstorage,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libsyscommon,aarch64,"{""NOT-LLD"": 9}","{""undetermined"": 9}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libsyscommon,armv7l,"{""NOT-LLD"": 9}","{""undetermined"": 9}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtapi,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtapi,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtbb,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtbb,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtbm,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtbm,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtdm,aarch64,"{""NOT-LLD"": 11}","{""undetermined"": 11}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtdm,armv7l,"{""NOT-LLD"": 11}","{""undetermined"": 11}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libthai,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libthai,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtheora,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtheora,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtool,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libtool,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libtpl-egl,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtpl-egl,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtracker,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtracker,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtrackrenderer,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libtrackrenderer,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libunwind,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libunwind,armv7l,"{""NOT-LLD"": 8, ""UNKNOWN"": 2}","{""undetermined"": 10}","Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker. || Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+libusb,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libusb,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libusbgx,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libusbgx,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libvorbis,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libvorbis,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libvpx,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libvpx,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libwayland-tbm,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libwayland-tbm,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libwebappenc,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libwebappenc,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libwebp,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libwebp,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libwebsockets,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libwebsockets,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libwidget_service,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libwidget_service,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libxcrypt,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libxcrypt,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libxkbcommon,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libxkbcommon,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+libxml2,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libxml2,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libxslt,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libxslt,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+libzip,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+libzip,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+lightweight-web-engine,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+lightweight-web-engine,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+linux-tizen-modules,aarch64,"{""RELOCATABLE"": 7}","{""kernel Kbuild"": 7}",Keep the module out of the executable/DSO marker test and corroborate its loading on the matching board.
+linux-tizen-modules,armv7l,"{""RELOCATABLE"": 7}","{""kernel Kbuild"": 7}",Keep the module out of the executable/DSO marker test and corroborate its loading on the matching board.
+lottie-player,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+lottie-player,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+lua,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+lua,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+lzo,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+lzo,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+manifest-parser,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+manifest-parser,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mdnsresponder,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mdnsresponder,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+media-server,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+media-server,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+memps,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+memps,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mesa,aarch64,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+mesa,armv7l,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+message-port,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+message-port,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+minicoredumper,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+minicoredumper,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mlops-agent,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+mlops-agent,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+mmi,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+mmi,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+mmsvc-camera,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mmsvc-camera,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mmsvc-player,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mmsvc-player,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mmsvc-recorder,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mmsvc-recorder,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mobileap-agent,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mobileap-agent,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mosquitto,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mosquitto,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mtdev,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+mtdev,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+mtp-initiator,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mtp-initiator,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mtp-responder,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mtp-responder,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+multi-assistant,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+multi-assistant,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mused,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+mused,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+nan-manager,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+nan-manager,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+nbd,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+nbd,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ncurses,aarch64,"{""NOT-LLD"": 32}","{""undetermined"": 32}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+ncurses,armv7l,"{""NOT-LLD"": 32}","{""undetermined"": 32}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+net-config,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+net-config,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+net-tools,aarch64,"{""NOT-LLD"": 22}","{""undetermined"": 22}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+net-tools,armv7l,"{""NOT-LLD"": 22}","{""undetermined"": 22}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+newfs-msdos,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+newfs-msdos,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+nghttp2,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+nghttp2,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+nnfw,aarch64,"{""UNKNOWN"": 12}","{""undetermined"": 12}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+nnfw,armv7l,"{""UNKNOWN"": 12}","{""undetermined"": 12}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+nnstreamer,aarch64,"{""NOT-LLD"": 48}","{""undetermined"": 48}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+nnstreamer,armv7l,"{""NOT-LLD"": 48}","{""undetermined"": 48}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+nnstreamer-edge,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+nnstreamer-edge,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+nntrainer,aarch64,"{""NOT-LLD"": 7}","{""recipe forces GCC"": 7}","Test Clang for the affected C/C++ target, or retain the needed GCC frontend and validate its link with explicit LLD."
+nntrainer,armv7l,"{""NOT-LLD"": 7}","{""recipe forces GCC"": 7}","Test Clang for the affected C/C++ target, or retain the needed GCC frontend and validate its link with explicit LLD."
+notification,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+notification,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+nsjail,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+nsjail,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+nspr,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+nspr,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+nss,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+nss,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+oauth2,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+oauth2,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+openal-soft,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+openal-soft,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+openblas,aarch64,"{""NOT-LLD"": 4}","{""recipe forces GCC"": 4}","Test Clang for the affected C/C++ target, or retain the needed GCC frontend and validate its link with explicit LLD."
+openblas,armv7l,"{""NOT-LLD"": 4}","{""recipe forces GCC"": 4}","Test Clang for the affected C/C++ target, or retain the needed GCC frontend and validate its link with explicit LLD."
+opencore-amr,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+opencore-amr,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+opencv,aarch64,"{""NOT-LLD"": 38}","{""undetermined"": 38}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+opencv,armv7l,"{""NOT-LLD"": 38}","{""undetermined"": 38}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+openssl1.1,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+openssl1.1,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+openssl3,aarch64,"{""NOT-LLD"": 26}","{""undetermined"": 26}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+openssl3,armv7l,"{""NOT-LLD"": 26}","{""undetermined"": 26}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+openusd,aarch64,"{""NOT-LLD"": 19}","{""undetermined"": 19}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+openusd,armv7l,"{""NOT-LLD"": 19}","{""undetermined"": 19}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+openvpn,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+openvpn,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+opus,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+opus,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+orc,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+orc,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+org.tizen.autofill-setting,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.autofill-setting,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.autofilld,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.autofilld,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.inputdelegator,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.inputdelegator,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.inputmethod-setting,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.inputmethod-setting,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.multi-assistant-service,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.multi-assistant-service,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.screen-reader,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.screen-reader,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+org.tizen.stt-engine-default,aarch64,"{""UNKNOWN"": 18}","{""prebuilt"": 18}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+org.tizen.stt-engine-default,armv7l,"{""UNKNOWN"": 17}","{""prebuilt"": 17}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+org.tizen.tts-engine-default,aarch64,"{""UNKNOWN"": 4}","{""prebuilt"": 4}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+org.tizen.tts-engine-default,armv7l,"{""UNKNOWN"": 4}","{""prebuilt"": 4}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+org.tizen.vc-engine-default,aarch64,"{""UNKNOWN"": 10}","{""prebuilt"": 10}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+org.tizen.vc-engine-default,armv7l,"{""UNKNOWN"": 10}","{""prebuilt"": 10}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+paho-mqtt-c,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+paho-mqtt-c,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+pam,aarch64,"{""NOT-LLD"": 94}","{""undetermined"": 94}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+pam,armv7l,"{""NOT-LLD"": 94}","{""undetermined"": 94}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+pass,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pass,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pass-hal-rpi,aarch64,"{""UNKNOWN"": 1}","{""undetermined"": 1}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+pass-hal-rpi,armv7l,"{""UNKNOWN"": 1}","{""undetermined"": 1}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+pcre,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+pcre,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+pcre2,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+pcre2,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+pen-wave,aarch64,"{""NOT-LLD"": 1}","{""prebuilt"": 1}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+pen-wave,armv7l,"{""NOT-LLD"": 1}","{""prebuilt"": 1}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+phonenumber-utils,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+phonenumber-utils,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pims-ipc,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pims-ipc,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pipewire,aarch64,"{""NOT-LLD"": 148}","{""undetermined"": 148}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+pipewire,armv7l,"{""NOT-LLD"": 148}","{""undetermined"": 148}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+pipewire-modules-tizen,aarch64,"{""NOT-LLD"": 16}","{""undetermined"": 16}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+pipewire-modules-tizen,armv7l,"{""NOT-LLD"": 16}","{""undetermined"": 16}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+pixman,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pixman,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pkg-config,aarch64,"{""UNKNOWN"": 4}","{""undetermined"": 4}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+pkg-config,armv7l,"{""UNKNOWN"": 4}","{""undetermined"": 4}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+pkgmgr,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pkgmgr,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pkgmgr-info,aarch64,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pkgmgr-info,armv7l,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pkgmgr-server,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pkgmgr-server,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pkgmgr-tool,aarch64,"{""NOT-LLD"": 16}","{""undetermined"": 16}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pkgmgr-tool,armv7l,"{""NOT-LLD"": 16}","{""undetermined"": 16}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+platform-extension,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+platform-extension,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+podofo,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+podofo,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+popt,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+popt,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+privilege-checker,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+privilege-checker,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+privilege-info,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+privilege-info,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+procps-ng,aarch64,"{""NOT-LLD"": 36}","{""undetermined"": 36}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+procps-ng,armv7l,"{""NOT-LLD"": 36}","{""undetermined"": 36}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+protobuf,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+protobuf,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+psmisc,aarch64,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+psmisc,armv7l,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+pulseaudio,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+pulseaudio,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+push,aarch64,"{""UNKNOWN"": 4}","{""prebuilt"": 4}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+push,armv7l,"{""UNKNOWN"": 4}","{""prebuilt"": 4}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+re2,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+re2,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+readline,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+readline,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+resource-center-api,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+resource-center-api,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+resource-information,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+resource-information,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+resource-manager,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+resource-manager,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+resource-monitor-plugins,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+resource-monitor-plugins,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+resourced,aarch64,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+resourced,armv7l,"{""NOT-LLD"": 20}","{""undetermined"": 20}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+rive-tizen,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+rive-tizen,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+rnnoise,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+rnnoise,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+rpc-port,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+rpc-port,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+rpi4-linux-kernel,aarch64,"{""OTHER"": 4, ""RELOCATABLE"": 60}","{""kernel Kbuild"": 60, ""prebuilt"": 4}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD. || Keep the module out of the executable/DSO marker test and corroborate its loading on the matching board."
+rpi4-linux-kernel,armv7l,"{""OTHER"": 4, ""RELOCATABLE"": 52}","{""kernel Kbuild"": 52, ""prebuilt"": 4}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD. || Keep the module out of the executable/DSO marker test and corroborate its loading on the matching board."
+rpk-installer,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+rpk-installer,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+rpm,aarch64,"{""NOT-LLD"": 28}","{""undetermined"": 28}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+rpm,armv7l,"{""NOT-LLD"": 28}","{""undetermined"": 28}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+rscmgr-service,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+rscmgr-service,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sbc,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sbc,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sdbd,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sdbd,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+security-manager,aarch64,"{""NOT-LLD"": 28}","{""undetermined"": 28}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+security-manager,armv7l,"{""NOT-LLD"": 28}","{""undetermined"": 28}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sed,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+sed,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+sensord,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sensord,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sessiond,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sessiond,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+setup-adaptor,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+setup-adaptor,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+shadow-utils,aarch64,"{""NOT-LLD"": 38}","{""undetermined"": 38}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+shadow-utils,armv7l,"{""NOT-LLD"": 38}","{""undetermined"": 38}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+shared-mime-info,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+shared-mime-info,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+singleo,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+singleo,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+smack,aarch64,"{""NOT-LLD"": 16}","{""undetermined"": 16}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+smack,armv7l,"{""NOT-LLD"": 16}","{""undetermined"": 16}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+smartcard-service,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+soundtouch,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+soundtouch,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+speex,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+speex,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sqlcipher,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sqlcipher,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+sqlite,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+sqlite,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+srt,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+srt,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+stability-monitor,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+stability-monitor,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+starter,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+starter,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+stc-iptables,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+stc-iptables,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+stc-manager,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+stc-manager,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+storaged,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+storaged,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+strongswan,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+strongswan,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+stt,aarch64,"{""NOT-LLD"": 5, ""UNKNOWN"": 1}","{""prebuilt"": 1, ""undetermined"": 5}","Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker. || Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+stt,armv7l,"{""NOT-LLD"": 5, ""UNKNOWN"": 1}","{""prebuilt"": 1, ""undetermined"": 5}","Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker. || Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+sync-service,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+sync-service,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+syspopup,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+syspopup,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+system-plugin,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+system-plugin,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+system-plugin-backend-deviced-headed,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+system-plugin-backend-deviced-headed,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+system-plugin-backend-deviced-headless,aarch64,"{""UNKNOWN"": 1}","{""undetermined"": 1}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+system-plugin-backend-deviced-headless,armv7l,"{""UNKNOWN"": 1}","{""undetermined"": 1}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+system-plugin-backend-resourced-generic,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+system-plugin-backend-resourced-generic,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+system-plugin-backend-update-control-generic,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+system-plugin-backend-update-control-generic,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+system-servant,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+system-servant,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+systemd,aarch64,"{""NOT-LLD"": 132}","{""undetermined"": 132}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+systemd,armv7l,"{""NOT-LLD"": 132}","{""undetermined"": 132}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+tayga,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tayga,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+team-application,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+team-application,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+thorvg,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+thorvg,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+tiff,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+tiff,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+tizen-action,aarch64,"{""NOT-LLD"": 64}","{""undetermined"": 64}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-action,armv7l,"{""NOT-LLD"": 64}","{""undetermined"": 64}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-core,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-core,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-core-imf,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-core-imf,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-core-wl,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+tizen-core-wl,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+tizen-debug,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-debug,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-platform-config,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-platform-config,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-theme-manager,aarch64,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-theme-manager,armv7l,"{""NOT-LLD"": 12}","{""undetermined"": 12}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-watcher,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tizen-watcher,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+toybox,aarch64,"{""UNKNOWN"": 380}","{""undetermined"": 380}","Build the exact Toybox source recipe in its logged build root, record the final command from scripts/make.sh and inspect the executable before it is stripped."
+toybox,armv7l,"{""UNKNOWN"": 380}","{""undetermined"": 380}","Build the exact Toybox source recipe in its logged build root, record the final command from scripts/make.sh and inspect the executable before it is stripped."
+tpk-backend,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tpk-backend,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tpk-manifest-handlers,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tpk-manifest-handlers,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+training-engine-interface,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+training-engine-interface,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+training-engine-nntrainer,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+training-engine-nntrainer,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+trust-anchor,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+trust-anchor,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ttrace,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ttrace,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tts,aarch64,"{""NOT-LLD"": 8, ""UNKNOWN"": 2}","{""prebuilt"": 2, ""undetermined"": 8}","Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker. || Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+tts,armv7l,"{""NOT-LLD"": 8, ""UNKNOWN"": 2}","{""prebuilt"": 2, ""undetermined"": 8}","Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker. || Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+tzdata,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+tzdata,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+tzsh,aarch64,"{""NOT-LLD"": 17}","{""undetermined"": 17}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+tzsh,armv7l,"{""NOT-LLD"": 17}","{""undetermined"": 17}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ua-manager,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ua-manager,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ua-plugin-wifi-dummy,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+ua-plugin-wifi-dummy,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+unified-backend,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+unified-backend,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+united-service,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+united-service,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+unzip,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+unzip,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+update-alternatives,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+update-alternatives,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+update-control,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+update-control,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+upgrade,aarch64,"{""NOT-LLD"": 26}","{""undetermined"": 26}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+upgrade,armv7l,"{""NOT-LLD"": 26}","{""undetermined"": 26}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+util-linux,aarch64,"{""NOT-LLD"": 308}","{""undetermined"": 308}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+util-linux,armv7l,"{""NOT-LLD"": 308}","{""undetermined"": 308}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+v4l-utils,aarch64,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+v4l-utils,armv7l,"{""NOT-LLD"": 14}","{""undetermined"": 14}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+vision-source,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+vision-source,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+vision-source-v4l2,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+vision-source-v4l2,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+voice-control,aarch64,"{""NOT-LLD"": 14, ""UNKNOWN"": 2}","{""prebuilt"": 2, ""undetermined"": 14}","Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker. || Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+voice-control,armv7l,"{""NOT-LLD"": 14, ""UNKNOWN"": 2}","{""prebuilt"": 2, ""undetermined"": 14}","Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker. || Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+vpnsvc-pkg,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+vpnsvc-pkg,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}","Recover the exact runtime RPM and matching debuginfo, or record the verbose final link for this path before stripping."
+wakeup-engine-default,aarch64,"{""UNKNOWN"": 1}","{""prebuilt"": 1}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+wakeup-engine-default,armv7l,"{""UNKNOWN"": 1}","{""prebuilt"": 1}","Retain separately, or obtain the vendor source and rebuild if policy requires this payload to use Tizen LLD."
+wayland,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+wayland,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Pin the project Clang/LLD defaults and repeat the target-specific verbose link and ELF check.
+wayland-extension,aarch64,"{""NOT-LLD"": 148}","{""undetermined"": 148}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wayland-extension,armv7l,"{""NOT-LLD"": 148}","{""undetermined"": 148}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+webapi-plugins,aarch64,"{""NOT-LLD"": 41}","{""undetermined"": 41}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+webapi-plugins,armv7l,"{""NOT-LLD"": 45}","{""undetermined"": 45}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+webauthn,aarch64,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+webauthn,armv7l,"{""NOT-LLD"": 3}","{""undetermined"": 3}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+webauthn-ble,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+webauthn-ble,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+webrtc-audio-processing,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+webrtc-audio-processing,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wgt-backend,aarch64,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wgt-backend,armv7l,"{""NOT-LLD"": 7}","{""undetermined"": 7}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wgt-manifest-handlers,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wgt-manifest-handlers,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wifi-direct-manager,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wifi-direct-manager,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wifi-tethering-manager,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wifi-tethering-manager,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wpa_supplicant,aarch64,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wpa_supplicant,armv7l,"{""NOT-LLD"": 4}","{""undetermined"": 4}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wrtjs,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+wrtjs,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+xdelta3,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+xdelta3,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+xdgmime,aarch64,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+xdgmime,armv7l,"{""NOT-LLD"": 2}","{""undetermined"": 2}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+xmlsec1,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+xmlsec1,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+xz,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+xz,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+yaca,aarch64,"{""NOT-LLD"": 4}","{""recipe forces GCC"": 4}","Test Clang for the affected C/C++ target, or retain the needed GCC frontend and validate its link with explicit LLD."
+yaca,armv7l,"{""NOT-LLD"": 4}","{""recipe forces GCC"": 4}","Test Clang for the affected C/C++ target, or retain the needed GCC frontend and validate its link with explicit LLD."
+zbar,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+zbar,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+zint,aarch64,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+zint,armv7l,"{""NOT-LLD"": 1}","{""undetermined"": 1}",Compare the exact final link with the current and corrected Clang defaults and inspect the pre-strip ELF marker.
+zip,aarch64,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+zip,armv7l,"{""NOT-LLD"": 8}","{""undetermined"": 8}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+zlib,aarch64,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+zlib,armv7l,"{""NOT-LLD"": 10}","{""undetermined"": 10}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+zstd,aarch64,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.
+zstd,armv7l,"{""NOT-LLD"": 6}","{""undetermined"": 6}",Replay this Base target with the published BuildRoot toolchain and record the final linker path and pre-strip marker.

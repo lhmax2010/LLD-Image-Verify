@@ -1,0 +1,8 @@
+image,missing_gnu_build_id,scanned_elf_instances,share_percent
+tizen-headed-armv7l,2807,3200,87.72
+tizen-headed-aarch64,2800,3189,87.80
+tizen-headless-armv7l,2275,2351,96.77
+tizen-headless-aarch64,2275,2349,96.85
+tizen-boot-armv7l-rpi,27,88,30.68
+tizen-boot-aarch64-rpi,27,96,28.12
+Combined,10211,11273,90.58

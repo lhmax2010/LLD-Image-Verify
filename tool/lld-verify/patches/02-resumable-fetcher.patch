@@ -1,0 +1,140 @@
+--- a/lld_verify.py
++++ b/lld_verify.py
+@@ -35,6 +35,7 @@
+ import csv
+ import gzip
+ import hashlib
++import http.client
+ import io
+ import json
+ import lzma
+@@ -100,31 +101,81 @@
+         name = hashlib.sha1(loc.encode()).hexdigest()[:16] + "-" + os.path.basename(loc.rstrip("/"))[-80:]
+         return os.path.join(self.cache, name)
+ 
+-    def get(self, loc, quiet=False):
++    def get(self, loc, quiet=False, checksum=None):
+         """Return a local file path for loc, or None if it does not exist (404)."""
+         if not self.is_url(loc):
+             return loc if os.path.exists(loc) else None
+         dest = self.cache_path(loc)
++        partial = dest + ".part"
++
++        def verified(path):
++            return checksum is None or hash_file(path, checksum[0]) == checksum[1]
++
+         with self._lock(dest):
+             if os.path.exists(dest):
+-                return dest
++                if verified(dest):
++                    return dest
++                log(f"cached checksum mismatch; redownloading {loc}")
++                os.remove(dest)
+             for attempt in range(1, self.retries + 1):
+                 try:
++                    offset = os.path.getsize(partial) if os.path.exists(partial) else 0
+                     if not quiet:
+-                        log(f"download {loc}")
+-                    with urllib.request.urlopen(loc, timeout=self.timeout) as r, open(dest + ".part", "wb") as f:
+-                        shutil.copyfileobj(r, f, 1 << 20)
+-                    os.replace(dest + ".part", dest)
++                        action = f"resume at byte {offset}" if offset else "download"
++                        log(f"{action} {loc}")
++                    try:
++                        self._download(loc, partial, offset)
++                    except urllib.error.HTTPError as exc:
++                        with exc:
++                            if exc.code == 404:
++                                return None
++                            if exc.code != 416 or not offset:
++                                raise
++                            if exc.headers.get("Content-Range") != f"bytes */{offset}":
++                                os.remove(partial)
++                                raise
++                    if not verified(partial):
++                        os.remove(partial)
++                        raise ValueError("repository checksum mismatch")
++                    os.replace(partial, dest)
+                     return dest
+-                except urllib.error.HTTPError as e:
+-                    if e.code == 404:
+-                        return None
+-                    err = e
+-                except Exception as e:  # network hiccup
++                except (OSError, ValueError, http.client.HTTPException) as e:
+                     err = e
+-                time.sleep(2 * attempt)
++                if attempt < self.retries:
++                    time.sleep(2 * attempt)
+             raise RuntimeError(f"cannot fetch {loc}: {err}")
+ 
++    def _download(self, loc, partial, offset):
++        headers = {"Accept-Encoding": "identity"}
++        if offset:
++            headers["Range"] = f"bytes={offset}-"
++        request = urllib.request.Request(loc, headers=headers)
++        with urllib.request.urlopen(request, timeout=self.timeout) as response:
++            if response.status == 206:
++                span = re.fullmatch(r"bytes (\d+)-(\d+)/(\d+)", response.headers.get("Content-Range", ""))
++                if not span:
++                    raise ValueError("missing or malformed Content-Range")
++                start, end, total = map(int, span.groups())
++                if start != offset or not start <= end < total:
++                    raise ValueError("unexpected Content-Range")
++                mode = "ab"
++                expected = end + 1
++            elif response.status == 200:
++                mode = "wb"
++                length = response.headers.get("Content-Length")
++                total = expected = int(length) if length is not None else None
++            else:
++                raise ValueError(f"unexpected HTTP status {response.status}")
++            with open(partial, mode) as output:
++                shutil.copyfileobj(response, output, 1 << 20)
++            size = os.path.getsize(partial)
++            if expected is not None and size != expected:
++                if size > expected:
++                    os.remove(partial)
++                raise OSError(f"incomplete HTTP response ({size}/{expected} bytes)")
++            if total is not None and size != total:
++                raise OSError(f"partial HTTP range ({size}/{total} bytes)")
++
+     def lines(self, loc, max_bytes=None):
+         """Stream text lines without caching (build logs can be tens of MB)."""
+         if not self.is_url(loc):
+@@ -775,34 +826,13 @@
+                 if not args.max_debug_rpm_mb or info_by_url[url].get("size", 0) <= args.max_debug_rpm_mb << 20}
+     total = sum(info_by_url[url].get("size", 0) for url in selected)
+     log(f"debuginfo: {len(selected)}/{len(by_rpm)} RPMs, {total / (1 << 30):.2f} GiB before cache")
+-    # Range downloads run one RPM at a time before launching the ordinary
+-    # four-worker RPM pool. Both phases obey the same concurrent request limit.
+-    helper = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../scripts/download-image.py"))
+-    if os.path.isfile(helper) and args.jobs == 4:
+-        for url in selected:
+-            if not Fetcher.is_url(url) or info_by_url[url].get("size", 0) < 32 << 20:
+-                continue
+-            dest = fetcher.cache_path(url)
+-            checksum_type, digest = info_by_url[url]["checksum"]
+-            if os.path.exists(dest) or checksum_type != "sha256":
+-                continue
+-            log(f"debuginfo: bounded range acquisition of {url}")
+-            download = subprocess.run([sys.executable, helper, url, dest, digest],
+-                                      stdout=sys.stderr, stderr=sys.stderr, check=False)
+-            if download.returncode:
+-                log(f"range acquisition failed for {url}; using ordinary RPM retrieval")
+-
+     def job(item):
+         url, paths = item
+         result = {}
+         try:
+-            local = fetcher.get(url, quiet=True)
++            local = fetcher.get(url, quiet=True, checksum=info_by_url[url]["checksum"])
+             if not local:
+                 raise FileNotFoundError(url)
+-            if Fetcher.is_url(url):
+-                algorithm, digest = info_by_url[url]["checksum"]
+-                if hash_file(local, algorithm) != digest:
+-                    raise ValueError("RPM checksum mismatch")
+             extracted = extract_debug_files(local, paths, dbgdir)
+             for path, debug in extracted.items():
+                 try:

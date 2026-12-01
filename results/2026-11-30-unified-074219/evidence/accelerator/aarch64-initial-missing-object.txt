@@ -1,0 +1,8 @@
+Digest verified against both 0.4-1.2 RPM member tables: 7b6f64dfffaf149ba8857582f0ae97dd0748c5b584e0c1a4c5119f76cc36706e
+["/lib64/ld-linux-x86-64.so.2", "--argv0", "/tmp/tizen-074219-image-audit/accelerator/aarch64/aarch64-tizen-linux-gnu-clang", "/tmp/tizen-074219-image-audit/accelerator/clang-22", "-B/tmp/tizen-074219-image-audit/accelerator/aarch64", "--target=aarch64-tizen-linux-gnu", "-###", "/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o", "-o", "a"]
+clang version 22.1.8
+Target: aarch64-tizen-linux-gnu
+Thread model: posix
+InstalledDir: /usr/lib/x86_64-linux-gnu
+aarch64-tizen-linux-gnu-clang: error: no such file or directory: '/tmp/tizen-074219-image-audit/base-driver/aarch64-native/a.o'
+ exit=1

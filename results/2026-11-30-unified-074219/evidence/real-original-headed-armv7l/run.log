@@ -1,0 +1,29 @@
+[16:52:07] unpacking tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l.tar.gz
+[16:52:12] skip ramdisk-recovery.img: not ext4 (boot/vfat images hold no ELF userland)
+[16:52:12] skip ramdisk.img: not ext4 (boot/vfat images hold no ELF userland)
+[16:52:12] extracting rootfs.img (label rootfs)
+[16:52:17] extracting system-data.img (label system-data)
+[16:52:17] skip user.img: not ext4 (boot/vfat images hold no ELF userland)
+[16:52:17] no fstab entry for partition 'rootfs', using prefix /rootfs
+[16:52:17] no fstab entry for partition 'system-data', using prefix /system-data
+[16:52:17] tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l: 3001 ELF files in 2 partition(s)
+[16:52:17] owners: reading tizen-unified-toolchain_20261130.074219 filelists
+[16:52:18] download https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/packages/repodata/e7b3791cad66407a0e412408aa0af455dee56b1fad48a1b6a7187067cca4a39f-filelists.xml.gz
+[16:52:43] owners: reading tizen-base-toolchain_20261127.134540 filelists
+[16:52:43] download https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/repodata/ed51cfb1e0a8bd13f1a773425ce85b15acfd1c723afc9ee675eece712dcd0bfb-filelists.xml.gz
+lld_verify 1.0  images: tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l
+repos: tizen-unified-toolchain_20261130.074219, tizen-base-toolchain_20261127.134540   expected Tizen LLD: 22.1.8
+
+verdict        instances  unique
+NOT-LLD               14      13
+UNKNOWN             2987    2821
+TOTAL               3001    2834
+  tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l: LLD 0/3001 (0.0%)  NOT-LLD 14  UNKNOWN 2987  RELOCATABLE 0
+
+source packages: NOT-LLD 1
+
+NOT-LLD / MIXED source packages (files not on LLD):
+  (no rpm owner)                       NOT-LLD    14  no-rpm-owner=3001;old-tizen-gcc=2
+
+outputs: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/evidence/real-original-headed-armv7l/files.csv  packages.csv  buildlog-evidence.csv
+

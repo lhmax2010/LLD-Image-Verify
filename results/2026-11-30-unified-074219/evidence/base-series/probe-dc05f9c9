@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<title>platform/upstream/llvm - Domain: System / Toolchain;</title>
+<meta name='generator' content='cgit v1.2.3'/>
+<meta name='robots' content='index, nofollow'/>
+<link rel='stylesheet' type='text/css' href='/cgit-web/cgit.css'/>
+<link rel='shortcut icon' href='/favicon.ico'/>
+<link rel='alternate' title='Atom feed' href='https://git.tizen.org/cgit/platform/upstream/llvm/atom/?h=tizen' type='application/atom+xml'/>
+<link rel='vcs-git' href='https://git.tizen.org/cgit/platform/upstream/llvm' title='platform/upstream/llvm Git repository'/>
+<link rel='vcs-git' href='git://git.tizen.org/platform/upstream/llvm' title='platform/upstream/llvm Git repository'/>
+</head>
+<body>
+<div id='cgit'><table id='header'>
+<tr>
+<td class='logo' rowspan='2'><a href='/cgit/'><img src='/cgit-web/tizen-pinwheel.png' alt='cgit logo'/></a></td>
+<td class='main'><a href='/cgit/'>index</a> : <a title='platform/upstream/llvm' href='/cgit/platform/upstream/llvm/'>platform/upstream/llvm</a></td><td class='form'><form method='get'>
+<input type='hidden' name='id' value='f346dd75e87de324dc2abe61454ca1c49969d12d'/><select name='h' onchange='this.form.submit();'>
+<option value='5_0'>5_0</option>
+<option value='5_0_monorepo'>5_0_monorepo</option>
+<option value='aarch64_ilp32'>aarch64_ilp32</option>
+<option value='accepted/tizen/ivi/genivi'>accepted/tizen/ivi/genivi</option>
+<option value='accepted/tizen/ivi/stable'>accepted/tizen/ivi/stable</option>
+<option value='accepted/tizen_10.0_base'>accepted/tizen_10.0_base</option>
+<option value='accepted/tizen_10.0_base_mr'>accepted/tizen_10.0_base_mr</option>
+<option value='accepted/tizen_10.1_base'>accepted/tizen_10.1_base</option>
+<option value='accepted/tizen_3.0.2014.q3_common'>accepted/tizen_3.0.2014.q3_common</option>
+<option value='accepted/tizen_3.0.m14.3_ivi'>accepted/tizen_3.0.m14.3_ivi</option>
+<option value='accepted/tizen_3.0.m2_base'>accepted/tizen_3.0.m2_base</option>
+<option value='accepted/tizen_3.0_base'>accepted/tizen_3.0_base</option>
+<option value='accepted/tizen_3.0_ivi'>accepted/tizen_3.0_ivi</option>
+<option value='accepted/tizen_4.0_base'>accepted/tizen_4.0_base</option>
+<option value='accepted/tizen_5.0_base'>accepted/tizen_5.0_base</option>
+<option value='accepted/tizen_5.5_base'>accepted/tizen_5.5_base</option>
+<option value='accepted/tizen_5.5_base_mobile_hotfix'>accepted/tizen_5.5_base_mobile_hotfix</option>
+<option value='accepted/tizen_5.5_base_wearable_hotfix'>accepted/tizen_5.5_base_wearable_hotfix</option>
+<option value='accepted/tizen_6.0_base'>accepted/tizen_6.0_base</option>
+<option value='accepted/tizen_6.0_base_tool'>accepted/tizen_6.0_base_tool</option>
+<option value='accepted/tizen_6.0_base_tool_hotfix'>accepted/tizen_6.0_base_tool_hotfix</option>
+<option value='accepted/tizen_6.5_base'>accepted/tizen_6.5_base</option>
+<option value='accepted/tizen_6.5_base_tool'>accepted/tizen_6.5_base_tool</option>
+<option value='accepted/tizen_7.0_base'>accepted/tizen_7.0_base</option>
+<option value='accepted/tizen_7.0_base_hotfix'>accepted/tizen_7.0_base_hotfix</option>
+<option value='accepted/tizen_7.0_base_tool'>accepted/tizen_7.0_base_tool</option>
+<option value='accepted/tizen_7.0_base_tool_hotfix'>accepted/tizen_7.0_base_tool_hotfix</option>
+<option value='accepted/tizen_8.0_base'>accepted/tizen_8.0_base</option>
+<option value='accepted/tizen_9.0_base'>accepted/tizen_9.0_base</option>
+<option value='accepted/tizen_base'>accepted/tizen_base</option>
+<option value='accepted/tizen_base_asan'>accepted/tizen_base_asan</option>
+<option value='accepted/tizen_base_dev'>accepted/tizen_base_dev</option>
+<option value='accepted/tizen_base_riscv'>accepted/tizen_base_riscv</option>
+<option value='accepted/tizen_base_sc'>accepted/tizen_base_sc</option>
+<option value='accepted/tizen_base_test'>accepted/tizen_base_test</option>
+<option value='accepted/tizen_base_tool'>accepted/tizen_base_tool</option>
+<option value='accepted/tizen_base_tool_dev'>accepted/tizen_base_tool_dev</option>
+<option value='accepted/tizen_base_toolchain'>accepted/tizen_base_toolchain</option>
+<option value='accepted/tizen_base_x'>accepted/tizen_base_x</option>
+<option value='accepted/tizen_base_x_asan'>accepted/tizen_base_x_asan</option>
+<option value='accepted/tizen_common'>accepted/tizen_common</option>
+<option value='accepted/tizen_generic'>accepted/tizen_generic</option>
+<option value='accepted/tizen_ivi'>accepted/tizen_ivi</option>
+<option value='accepted/tizen_mobile'>accepted/tizen_mobile</option>
+<option value='accepted/tizen_tv'>accepted/tizen_tv</option>
+<option value='accepted/tizen_wearable'>accepted/tizen_wearable</option>
+<option value='backup/tizen_base'>backup/tizen_base</option>
+<option value='devel_backup'>devel_backup</option>
+<option value='develop_backup'>develop_backup</option>
+<option value='pristine-tar-3.8'>pristine-tar-3.8</option>
+<option value='sanbox/kaic/dev'>sanbox/kaic/dev</option>
+<option value='sandbox/Pusha/329225-4'>sandbox/Pusha/329225-4</option>
+<option value='sandbox/Pusha/330332-1'>sandbox/Pusha/330332-1</option>
+<option value='sandbox/Pusha/clang'>sandbox/Pusha/clang</option>
+<option value='sandbox/Pusha/test'>sandbox/Pusha/test</option>
+<option value='sandbox/Pusha/with_link'>sandbox/Pusha/with_link</option>
+<option value='sandbox/Pusha/with_ninja'>sandbox/Pusha/with_ninja</option>
+<option value='sandbox/adrians/upgrade-to-6.x'>sandbox/adrians/upgrade-to-6.x</option>
+<option value='sandbox/denis13/LTO'>sandbox/denis13/LTO</option>
+<option value='sandbox/dkson95/build'>sandbox/dkson95/build</option>
+<option value='sandbox/dkson95/clang'>sandbox/dkson95/clang</option>
+<option value='sandbox/dkson95/libc++'>sandbox/dkson95/libc++</option>
+<option value='sandbox/dkson95/lld'>sandbox/dkson95/lld</option>
+<option value='sandbox/dkson95/mlgo'>sandbox/dkson95/mlgo</option>
+<option value='sandbox/dkson95/tools'>sandbox/dkson95/tools</option>
+<option value='sandbox/fangyu.he/custom_mlgo_model'>sandbox/fangyu.he/custom_mlgo_model</option>
+<option value='sandbox/fangyu.he/dev_optimize_llvm'>sandbox/fangyu.he/dev_optimize_llvm</option>
+<option value='sandbox/fangyu.he/kubuds_optimize'>sandbox/fangyu.he/kubuds_optimize</option>
+<option value='sandbox/fangyu.he/llvm_opt'>sandbox/fangyu.he/llvm_opt</option>
+<option value='sandbox/fangyu.he/llvm_optmize'>sandbox/fangyu.he/llvm_optmize</option>
+<option value='sandbox/fangyu.he/mlgo_split_verify'>sandbox/fangyu.he/mlgo_split_verify</option>
+<option value='sandbox/fangyuhe/libomp'>sandbox/fangyuhe/libomp</option>
+<option value='sandbox/giuliana/x86_baselibs'>sandbox/giuliana/x86_baselibs</option>
+<option value='sandbox/hoegeun/devel'>sandbox/hoegeun/devel</option>
+<option value='sandbox/hoegeun/llvm-static'>sandbox/hoegeun/llvm-static</option>
+<option value='sandbox/jolfzverb/fix_5.1'>sandbox/jolfzverb/fix_5.1</option>
+<option value='sandbox/kaic/omp'>sandbox/kaic/omp</option>
+<option value='sandbox/lhmax2025/afdo_profgen'>sandbox/lhmax2025/afdo_profgen</option>
+<option value='sandbox/lhmax2025/bolt_pgo'>sandbox/lhmax2025/bolt_pgo</option>
+<option value='sandbox/lhmax2025/kubuds_optimize_r4k'>sandbox/lhmax2025/kubuds_optimize_r4k</option>
+<option value='sandbox/lhmax2025/libcxx-ehabi-backport'>sandbox/lhmax2025/libcxx-ehabi-backport</option>
+<option value='sandbox/lhmax2025/libcxx-migration'>sandbox/lhmax2025/libcxx-migration</option>
+<option value='sandbox/lhmax2025/lld'>sandbox/lhmax2025/lld</option>
+<option value='sandbox/lhmax2025/llvm-pgo-bolt-20261127-2'>sandbox/lhmax2025/llvm-pgo-bolt-20261127-2</option>
+<option value='sandbox/lhmax2025/llvm_only_clang'>sandbox/lhmax2025/llvm_only_clang</option>
+<option value='sandbox/lhmax2025/llvm_optimize'>sandbox/lhmax2025/llvm_optimize</option>
+<option value='sandbox/lhmax2025/mlgo'>sandbox/lhmax2025/mlgo</option>
+<option value='sandbox/lhmax2025/mlgo_aot'>sandbox/lhmax2025/mlgo_aot</option>
+<option value='sandbox/liushanshan/lld'>sandbox/liushanshan/lld</option>
+<option value='sandbox/liushanshan/lld-qb-gc'>sandbox/liushanshan/lld-qb-gc</option>
+<option value='sandbox/liushanshan/lld-qb-icf'>sandbox/liushanshan/lld-qb-icf</option>
+<option value='sandbox/liushanshan/lld-qb-relr'>sandbox/liushanshan/lld-qb-relr</option>
+<option value='sandbox/liushanshan/llvm_upgrade'>sandbox/liushanshan/llvm_upgrade</option>
+<option value='sandbox/lstelmach/tizen_riscv_base'>sandbox/lstelmach/tizen_riscv_base</option>
+<option value='sandbox/mkashkarov/disable_asan'>sandbox/mkashkarov/disable_asan</option>
+<option value='sandbox/mkashkarov/tizen_6.0_build'>sandbox/mkashkarov/tizen_6.0_build</option>
+<option value='sandbox/nmerinov/llvm'>sandbox/nmerinov/llvm</option>
+<option value='sandbox/rpietruch/bpf-support'>sandbox/rpietruch/bpf-support</option>
+<option value='sandbox/v.solomin/21.1'>sandbox/v.solomin/21.1</option>
+<option value='sandbox/v.solomin/21.1.1'>sandbox/v.solomin/21.1.1</option>
+<option value='sandbox/v.solomin/clang-links'>sandbox/v.solomin/clang-links</option>
+<option value='sandbox/v.solomin/clang-links-19'>sandbox/v.solomin/clang-links-19</option>
+<option value='sandbox/v.solomin/mb_len_max'>sandbox/v.solomin/mb_len_max</option>
+<option value='sandbox/v.solomin/ninja'>sandbox/v.solomin/ninja</option>
+<option value='sandbox/vbarinov/clang'>sandbox/vbarinov/clang</option>
+<option value='sandbox/vbarinov/clang-path'>sandbox/vbarinov/clang-path</option>
+<option value='sandbox/vbarinov/clean-clang'>sandbox/vbarinov/clean-clang</option>
+<option value='sandbox/vbarinov/fix-check'>sandbox/vbarinov/fix-check</option>
+<option value='sandbox/vbarinov/newspec'>sandbox/vbarinov/newspec</option>
+<option value='sandbox/vbarinov/tizen_base'>sandbox/vbarinov/tizen_base</option>
+<option value='sandbox/vbarinov/tizen_base_new'>sandbox/vbarinov/tizen_base_new</option>
+<option value='sandbox/vbarinov/upstream'>sandbox/vbarinov/upstream</option>
+<option value='tizen' selected='selected'>tizen</option>
+<option value='tizen_10.0_base'>tizen_10.0_base</option>
+<option value='tizen_10.1_base'>tizen_10.1_base</option>
+<option value='tizen_3.0.2014.q3_common'>tizen_3.0.2014.q3_common</option>
+<option value='tizen_3.0.2014.q4_common'>tizen_3.0.2014.q4_common</option>
+<option value='tizen_3.0.2015.q1_common'>tizen_3.0.2015.q1_common</option>
+<option value='tizen_3.0.2015.q2_common'>tizen_3.0.2015.q2_common</option>
+<option value='tizen_3.0.m14.2_ivi'>tizen_3.0.m14.2_ivi</option>
+<option value='tizen_3.0.m14.3_ivi'>tizen_3.0.m14.3_ivi</option>
+<option value='tizen_3.0.m1_mobile'>tizen_3.0.m1_mobile</option>
+<option value='tizen_3.0.m1_tv'>tizen_3.0.m1_tv</option>
+<option value='tizen_3.0.m2_base'>tizen_3.0.m2_base</option>
+<option value='tizen_3.0_base'>tizen_3.0_base</option>
+<option value='tizen_3.0_ivi'>tizen_3.0_ivi</option>
+<option value='tizen_4.0_base'>tizen_4.0_base</option>
+<option value='tizen_4.0_tv'>tizen_4.0_tv</option>
+<option value='tizen_5.0_base'>tizen_5.0_base</option>
+<option value='tizen_5.5_base'>tizen_5.5_base</option>
+<option value='tizen_5.5_base_mobile_hotfix'>tizen_5.5_base_mobile_hotfix</option>
+<option value='tizen_5.5_base_wearable_hotfix'>tizen_5.5_base_wearable_hotfix</option>
+<option value='tizen_5.5_tv'>tizen_5.5_tv</option>
+<option value='tizen_6.0_base'>tizen_6.0_base</option>
+<option value='tizen_6.0_base_hotfix'>tizen_6.0_base_hotfix</option>
+<option value='tizen_6.5_base'>tizen_6.5_base</option>
+<option value='tizen_7.0_base'>tizen_7.0_base</option>
+<option value='tizen_7.0_base_hotfix'>tizen_7.0_base_hotfix</option>
+<option value='tizen_8.0_base'>tizen_8.0_base</option>
+<option value='tizen_9.0_base'>tizen_9.0_base</option>
+<option value='tizen_base'>tizen_base</option>
+<option value='tizen_base_15.0.7'>tizen_base_15.0.7</option>
+<option value='tizen_base_19.1.4'>tizen_base_19.1.4</option>
+<option value='tizen_base_21.1.1'>tizen_base_21.1.1</option>
+<option value='tizen_base_dev'>tizen_base_dev</option>
+<option value='tizen_base_next'>tizen_base_next</option>
+<option value='tizen_ivi_genivi'>tizen_ivi_genivi</option>
+<option value='toolchain_upgrade'>toolchain_upgrade</option>
+<option value='upstream'>upstream</option>
+<option value='upstream-10.0.0'>upstream-10.0.0</option>
+<option value='upstream-3.8'>upstream-3.8</option>
+<option value='upstream-5.0.2'>upstream-5.0.2</option>
+</select> <input type='submit' value='switch'/></form></td></tr>
+<tr><td class='sub'>Domain: System / Toolchain;</td><td class='sub right'>Alexander Soldatov &lt;soldatov.a@samsung.com&gt;, Dmitri Botcharnikov &lt;dmitry.b@samsung.com&gt;, Igor Kulaychuk &lt;i.kulaychuk@samsung.com&gt;</td></tr></table>
+<table class='tabs'><tr><td>
+<a href='/cgit/platform/upstream/llvm/'>summary</a><a href='/cgit/platform/upstream/llvm/refs/?id=f346dd75e87de324dc2abe61454ca1c49969d12d'>refs</a><a href='/cgit/platform/upstream/llvm/log/'>log</a><a href='/cgit/platform/upstream/llvm/tree/?id=f346dd75e87de324dc2abe61454ca1c49969d12d'>tree</a><a class='active' href='/cgit/platform/upstream/llvm/commit/?id=f346dd75e87de324dc2abe61454ca1c49969d12d'>commit</a><a href='/cgit/platform/upstream/llvm/diff/?id=f346dd75e87de324dc2abe61454ca1c49969d12d'>diff</a></td><td class='form'><form class='right' method='get' action='/cgit/platform/upstream/llvm/log/'>
+<input type='hidden' name='id' value='f346dd75e87de324dc2abe61454ca1c49969d12d'/><select name='qt'>
+<option value='grep'>log msg</option>
+<option value='author'>author</option>
+<option value='committer'>committer</option>
+<option value='range'>range</option>
+</select>
+<input class='txt' type='search' size='10' name='q' value=''/>
+<input type='submit' value='search'/>
+</form>
+</td></tr></table>
+<div class='content'><div class='cgit-panel'><b>diff options</b><form method='get'><input type='hidden' name='id' value='f346dd75e87de324dc2abe61454ca1c49969d12d'/><table><tr><td colspan='2'/></tr><tr><td class='label'>context:</td><td class='ctrl'><select name='context' onchange='this.form.submit();'><option value='1'>1</option><option value='2'>2</option><option value='3' selected='selected'>3</option><option value='4'>4</option><option value='5'>5</option><option value='6'>6</option><option value='7'>7</option><option value='8'>8</option><option value='9'>9</option><option value='10'>10</option><option value='15'>15</option><option value='20'>20</option><option value='25'>25</option><option value='30'>30</option><option value='35'>35</option><option value='40'>40</option></select></td></tr><tr><td class='label'>space:</td><td class='ctrl'><select name='ignorews' onchange='this.form.submit();'><option value='0' selected='selected'>include</option><option value='1'>ignore</option></select></td></tr><tr><td class='label'>mode:</td><td class='ctrl'><select name='dt' onchange='this.form.submit();'><option value='0' selected='selected'>unified</option><option value='1'>ssdiff</option><option value='2'>stat only</option></select></td></tr><tr><td/><td class='ctrl'><noscript><input type='submit' value='reload'/></noscript></td></tr></table></form></div><table summary='commit info' class='commit-info'>
+<tr><th>author</th><td>liushanshan &lt;ss0217.liu@samsung.com&gt;</td><td class='right'>2026-11-17 03:30:12 -0800</td></tr>
+<tr><th>committer</th><td>Liu Shanshan &lt;ss0217.liu@samsung.com&gt;</td><td class='right'>2026-11-18 20:02:46 -0800</td></tr>
+<tr><th>commit</th><td colspan='2' class='sha1'><a href='/cgit/platform/upstream/llvm/commit/?id=f346dd75e87de324dc2abe61454ca1c49969d12d'>f346dd75e87de324dc2abe61454ca1c49969d12d</a> (<a href='/cgit/platform/upstream/llvm/patch/?id=f346dd75e87de324dc2abe61454ca1c49969d12d'>patch</a>)</td></tr>
+<tr><th>tree</th><td colspan='2' class='sha1'><a href='/cgit/platform/upstream/llvm/tree/?id=f346dd75e87de324dc2abe61454ca1c49969d12d'>eb3d08c7a7269732bd84fb906d8e8a71cd9193f8</a></td></tr>
+<tr><th>parent</th><td colspan='2' class='sha1'><a href='/cgit/platform/upstream/llvm/commit/?id=7b05a13744d1cf81a5e9cff22a27eb037bf1b6a8'>7b05a13744d1cf81a5e9cff22a27eb037bf1b6a8</a> (<a href='/cgit/platform/upstream/llvm/diff/?id=f346dd75e87de324dc2abe61454ca1c49969d12d&amp;id2=7b05a13744d1cf81a5e9cff22a27eb037bf1b6a8'>diff</a>)</td></tr><tr><th>download</th><td colspan='2' class='sha1'><a href='/cgit/platform/upstream/llvm/snapshot/llvm-f346dd75e87de324dc2abe61454ca1c49969d12d.tar.gz'>llvm-f346dd75e87de324dc2abe61454ca1c49969d12d.tar.gz</a><br/><a href='/cgit/platform/upstream/llvm/snapshot/llvm-f346dd75e87de324dc2abe61454ca1c49969d12d.tar.bz2'>llvm-f346dd75e87de324dc2abe61454ca1c49969d12d.tar.bz2</a><br/><a href='/cgit/platform/upstream/llvm/snapshot/llvm-f346dd75e87de324dc2abe61454ca1c49969d12d.zip'>llvm-f346dd75e87de324dc2abe61454ca1c49969d12d.zip</a><br/></td></tr></table>
+<div class='commit-subject'>llvm: default to LLD in Clang toolchain projects<span class='decoration'></span></div><div class='commit-msg'>Capture the project toolchain before llvm.spec selects its bootstrap
+compiler. Set CLANG_DEFAULT_LINKER=lld for Clang projects, while keeping
+the existing default for GCC projects, including x86_64 builds that use
+Clang to bootstrap LLVM.
+
+For the same Clang projects, add -z nostart-stop-gc to clang.cfg so
+sections referenced through __start_/__stop_ symbols are retained under
+--gc-sections, matching the GNU ld behavior expected by existing code.
+
+Change-Id: Id4658489575445908d8db82c8bad0820054e228e
+</div><div class='diffstat-header'><a href='/cgit/platform/upstream/llvm/diff/?id=f346dd75e87de324dc2abe61454ca1c49969d12d'>Diffstat</a></div><table summary='diffstat' class='diffstat'><tr><td class='mode'>-rw-r--r--</td><td class='upd'><a href='/cgit/platform/upstream/llvm/diff/packaging/llvm.spec?id=f346dd75e87de324dc2abe61454ca1c49969d12d'>packaging/llvm.spec</a></td><td class='right'>17</td><td class='graph'><table summary='file diffstat' width='17%'><tr><td class='add' style='width: 100.0%;'/><td class='rem' style='width: 0.0%;'/><td class='none' style='width: 0.0%;'/></tr></table></td></tr>
+</table><div class='diffstat-summary'>1 files changed, 17 insertions, 0 deletions</div><table summary='diff' class='diff'><tr><td><div class='head'>diff --git a/packaging/llvm.spec b/packaging/llvm.spec<br/>index ce6284ae26e5..62e30f78b48f 100644<br/>--- a/<a href='/cgit/platform/upstream/llvm/tree/packaging/llvm.spec?id=7b05a13744d1cf81a5e9cff22a27eb037bf1b6a8'>packaging/llvm.spec</a><br/>+++ b/<a href='/cgit/platform/upstream/llvm/tree/packaging/llvm.spec?id=f346dd75e87de324dc2abe61454ca1c49969d12d'>packaging/llvm.spec</a></div><div class='hunk'>@@ -17,6 +17,13 @@</div><div class='ctx'> %endif</div><div class='ctx'> %endif</div><div class='ctx'> </div><div class='add'>+# Capture the project toolchain before this spec selects a bootstrap compiler.</div><div class='add'>+# Base-Dev x86_64 may use Clang to build LLVM without changing its default linker.</div><div class='add'>+%global _tizen_clang_default_lld 0</div><div class='add'>+%if "%{?_toolchain}" == "clang"</div><div class='add'>+%global _tizen_clang_default_lld 1</div><div class='add'>+%endif</div><div class='add'>+</div><div class='ctx'> %define keepstatic 1</div><div class='ctx'> </div><div class='ctx'> # MLGO AOT support for LLVM MLGO (Ahead-of-Time compilation)</div><div class='hunk'>@@ -435,6 +442,9 @@ cmake \</div><div class='ctx'> %endif</div><div class='ctx'> %endif</div><div class='ctx'>     -DLLVM_ENABLE_PROJECTS="clang;lldb;clang-tools-extra;lld;compiler-rt;openmp" \</div><div class='add'>+%if %{_tizen_clang_default_lld}</div><div class='add'>+    -DCLANG_DEFAULT_LINKER=lld \</div><div class='add'>+%endif</div><div class='ctx'>     -DLLVM_ENABLE_PER_TARGET_RUNTIME_DIR=OFF \</div><div class='ctx'>     -DLLVM_BUILD_EXAMPLES=OFF \</div><div class='ctx'>     -DLLVM_INCLUDE_EXAMPLES=OFF \</div><div class='hunk'>@@ -695,6 +705,13 @@ cat &gt;&gt; %{buildroot}/%{_prefix}/bin/clang.cfg &lt;&lt; EOF</div><div class='ctx'> -target %{_host}</div><div class='ctx'> -resource-dir %{_prefix}/%{_lib}/clang/%{llvm_version}</div><div class='ctx'> EOF</div><div class='add'>+%if %{_tizen_clang_default_lld}</div><div class='add'>+# Match the default linker selected for this project; preserve Base-Dev configuration.</div><div class='add'>+# -z nostart-stop-gc: keep sections referenced only through __start_/__stop_ under --gc-sections, as GNU ld does.</div><div class='add'>+cat &gt;&gt; %{buildroot}/%{_prefix}/bin/clang.cfg &lt;&lt; EOF</div><div class='add'>+-Wl,-z,nostart-stop-gc</div><div class='add'>+EOF</div><div class='add'>+%endif</div><div class='ctx'> ln -sf clang.cfg %{buildroot}/%{_prefix}/bin/clang++.cfg</div><div class='ctx'> </div><div class='ctx'> # copy lldb for sdk</div></td></tr></table></div> <!-- class=content -->
+<div class='footer'>generated by <a href='https://git.zx2c4.com/cgit/about/'>cgit v1.2.3</a> (<a href='https://git-scm.com/'>git 2.25.1</a>) at 2026-12-01 06:46:40 +0000</div>
+</div> <!-- id=cgit -->
+</body>
+</html>

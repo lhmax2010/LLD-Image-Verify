@@ -1,0 +1,160 @@
+SECTION	processes
+/usr/bin/bash: line 48: local: -A: invalid option
+local: usage: local name[=value] ...
+COLLECTOR	20131	1
+PID	100	kworker/R-ipv6_addrconf
+EXE_FAIL	100	unavailable
+MAPS_READ	100
+PID	101	kworker/u16:1-v3d_bin
+EXE_FAIL	101	unavailable
+MAPS_READ	101
+PID	102	krfcommd
+EXE_FAIL	102	unavailable
+MAPS_READ	102
+PID	10238	kworker/2:2H
+EXE_FAIL	10238	unavailable
+MAPS_READ	10238
+PID	103	kworker/u17:3-events_unbound
+EXE_FAIL	103	unavailable
+MAPS_READ	103
+PID	105	irq/54-vc4 hdmi hpd connected
+EXE_FAIL	105	unavailable
+MAPS_READ	105
+PID	106	irq/55-vc4 hdmi hpd disconnected
+EXE_FAIL	106	unavailable
+MAPS_READ	106
+PID	107	cec-vc4-hdmi-0
+EXE_FAIL	107	unavailable
+MAPS_READ	107
+PID	108	irq/56-vc4 hdmi cec rx
+EXE_FAIL	108	unavailable
+MAPS_READ	108
+PID	109	irq/57-vc4 hdmi cec tx
+EXE_FAIL	109	unavailable
+MAPS_READ	109
+PID	110	irq/58-vc4 hdmi hpd connected
+EXE_FAIL	110	unavailable
+MAPS_READ	110
+PID	111	irq/59-vc4 hdmi hpd disconnected
+EXE_FAIL	111	unavailable
+MAPS_READ	111
+PID	112	cec-vc4-hdmi-1
+EXE_FAIL	112	unavailable
+MAPS_READ	112
+PID	113	irq/60-vc4 hdmi cec rx
+EXE_FAIL	113	unavailable
+MAPS_READ	113
+PID	114	irq/61-vc4 hdmi cec tx
+EXE_FAIL	114	unavailable
+MAPS_READ	114
+PID	115	card0-crtc0
+EXE_FAIL	115	unavailable
+MAPS_READ	115
+PID	116	card0-crtc1
+EXE_FAIL	116	unavailable
+MAPS_READ	116
+PID	117	card0-crtc2
+EXE_FAIL	117	unavailable
+MAPS_READ	117
+PID	118	card0-crtc3
+EXE_FAIL	118	unavailable
+MAPS_READ	118
+PID	119	card0-crtc4
+EXE_FAIL	119	unavailable
+MAPS_READ	119
+PID	120	card0-crtc5
+EXE_FAIL	120	unavailable
+MAPS_READ	120
+PID	121	kworker/R-sdhci
+EXE_FAIL	121	unavailable
+MAPS_READ	121
+PID	122	irq/68-mmc0
+EXE_FAIL	122	unavailable
+MAPS_READ	122
+PID	123	kworker/u20:2-events_unbound
+EXE_FAIL	123	unavailable
+MAPS_READ	123
+PID	125	kworker/R-v3d_bin
+EXE_FAIL	125	unavailable
+MAPS_READ	125
+PID	126	kworker/R-v3d_render
+EXE_FAIL	126	unavailable
+MAPS_READ	126
+PID	127	kworker/R-v3d_tfu
+EXE_FAIL	127	unavailable
+MAPS_READ	127
+PID	128	kworker/R-v3d_csd
+EXE_FAIL	128	unavailable
+MAPS_READ	128
+PID	129	kworker/R-v3d_cache_clean
+EXE_FAIL	129	unavailable
+MAPS_READ	129
+PID	13	kworker/R-mm_percpu_wq
+EXE_FAIL	13	unavailable
+MAPS_READ	13
+PID	130	kworker/R-v3d_cpu
+EXE_FAIL	130	unavailable
+MAPS_READ	130
+PID	131	kworker/3:2-rcu_gp
+EXE_FAIL	131	unavailable
+MAPS_READ	131
+PID	139	kworker/1:1H-kblockd
+EXE_FAIL	139	unavailable
+MAPS_READ	139
+PID	14	rcu_tasks_rude_kthread
+EXE_FAIL	14	unavailable
+MAPS_READ	14
+PID	147	kworker/R-mmc_complete
+EXE_FAIL	147	unavailable
+MAPS_READ	147
+PID	15	rcu_tasks_trace_kthread
+EXE_FAIL	15	unavailable
+MAPS_READ	15
+PID	16	ksoftirqd/0
+EXE_FAIL	16	unavailable
+MAPS_READ	16
+PID	17	rcu_sched
+EXE_FAIL	17	unavailable
+MAPS_READ	17
+PID	18	rcu_exp_par_gp_kthread_worker/0
+EXE_FAIL	18	unavailable
+MAPS_READ	18
+PID	182	kworker/2:1H-kblockd
+EXE_FAIL	182	unavailable
+MAPS_READ	182
+PID	183	jbd2/mmcblk0p6-8
+EXE_FAIL	183	unavailable
+MAPS_READ	183
+PID	184	kworker/R-ext4-rsv-conversion
+EXE_FAIL	184	unavailable
+MAPS_READ	184
+PID	19	rcu_exp_gp_kthread_worker
+EXE_FAIL	19	unavailable
+MAPS_READ	19
+PID	190	kworker/0:2H-mmc_complete
+EXE_FAIL	190	unavailable
+MAPS_READ	190
+PID	19253	kworker/u16:0-v3d_tfu
+EXE_FAIL	19253	unavailable
+MAPS_READ	19253
+PID	19450	kworker/2:2
+EXE_FAIL	19450	unavailable
+MAPS_READ	19450
+PID	19470	kworker/3:0H
+EXE_FAIL	19470	unavailable
+MAPS_READ	19470
+PID	19490	kworker/3:0-mm_percpu_wq
+EXE_FAIL	19490	unavailable
+MAPS_READ	19490
+PID	19872	kworker/1:0-events_power_efficient
+EXE_FAIL	19872	unavailable
+MAPS_READ	19872
+PID	2	kthreadd
+EXE_FAIL	2	unavailable
+MAPS_READ	2
+PID	20	migration/0
+EXE_FAIL	20	unavailable
+MAPS_READ	20
+PID	20131	bash
+EXE	20131	/usr/bin/bash
+/usr/bin/bash: line 25: /usr/bin/bash: syntax error: operand expected (error token is "/usr/bin/bash")

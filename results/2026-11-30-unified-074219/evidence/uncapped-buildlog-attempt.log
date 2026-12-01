@@ -1,0 +1,26 @@
+[16:56:46] unpacking tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l.tar.gz
+[16:56:50] extracting ramdisk-recovery with unmkinitramfs
+[16:56:50] extracting ramdisk with unmkinitramfs
+[16:56:51] skip user: no ELF or recognized archive signature in F2FS
+[16:56:52] tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l: 3200 ELF files in 4 partition(s)
+[16:56:52] owners: reading tizen-unified-toolchain_20261130.074219 filelists for tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l
+[16:56:53] download https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/packages/repodata/ae8f4c24e152e15110526084dcb1da74e1f57be15e9174e73c40afbbbfc9dbd2-primary.xml.gz
+[16:56:55] owners: reading tizen-base-toolchain_20261127.134540 filelists for tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l
+[16:56:55] download https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/repodata/acf116f5eb5e440517b98c07476d4792eef364161231d8a4a7980107b817f595-primary.xml.gz
+[16:56:57] debuginfo: reading tizen-unified-toolchain_20261130.074219 armv7l for 6007 candidate paths
+[16:56:58] download https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/debug/repodata/06ab4c961fa235fa1e94f2fbded7dc5c3a6c4c7c7b7706d5d1967bdb69daf383-filelists.xml.gz
+[16:57:00] download https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/debug/repodata/3b8ae7f16d3a1ff2476249b6f4e6baacc0d82104528d1eab8d3d559288fb09c4-primary.xml.gz
+[16:57:01] debuginfo: reading tizen-base-toolchain_20261127.134540 armv7l for 6007 candidate paths
+[16:57:02] download https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/debug/repodata/2bda9767b9443a024aef9f40a32e0cb06afd67305c7ca75910f6d7f00fcceb0b-filelists.xml.gz
+[16:57:04] download https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/debug/repodata/0d3f976098b74cf794577c1b6e008fd460eb121a075f2308d4e27150de867cba-primary.xml.gz
+[16:57:05] debuginfo: 810/810 RPMs, 0.73 GiB before cache
+[16:57:37] debuginfo: 100/810 RPMs processed
+[17:04:03] debuginfo: 200/810 RPMs processed
+[17:04:03] debuginfo: 300/810 RPMs processed
+[17:04:03] debuginfo: 400/810 RPMs processed
+[17:07:26] debuginfo: 500/810 RPMs processed
+[17:07:26] debuginfo: 600/810 RPMs processed
+[17:07:51] debuginfo: 700/810 RPMs processed
+[17:08:29] debuginfo: 800/810 RPMs processed
+[17:08:39] debuginfo: 810/810 RPMs processed
+[17:08:39] build logs: sweeping 533 source package/arch logs

@@ -1,0 +1,191 @@
+--- a/lld_verify.py
++++ b/lld_verify.py
+@@ -580,14 +580,23 @@
+ 
+ 
+ def extract_image(src, work, fetcher, mounts=None):
+-    """Return list of (partition_label, directory) holding extracted file trees."""
++    """Return extracted file trees and a list of partitions outside the scan."""
+     if fetcher.is_url(src):
+-        src = fetcher.get(src)
++        url = src
++        src = fetcher.get(url)
++        if src is None:
++            sys.exit(f"image not found: {url}")
+     if os.path.isdir(src):
+-        return [("rootfs", src)]
++        return [("rootfs", src)], []
+     parts = []
++    skipped = []
+     imgs = []
+-    if tarfile.is_tarfile(src):
++
++    def skip(partition, reason):
++        log(f"warning: partition {partition} not scanned: {reason}")
++        skipped.append({"partition": partition, "reason": reason})
++
++    if not src.endswith(".img") and tarfile.is_tarfile(src):
+         d = os.path.join(work, "imgs")
+         os.makedirs(d, exist_ok=True)
+         log(f"unpacking {os.path.basename(src)}")
+@@ -600,6 +609,8 @@
+                             shutil.copyfileobj(i, o, 1 << 20)
+                         os.replace(out + ".part", out)
+                     imgs.append(out)
++        if not imgs and mounts is None:
++            skip(os.path.basename(src), "archive contains no .img partitions")
+     else:
+         imgs.append(src)
+     def partition_name(img):
+@@ -608,43 +619,52 @@
+ 
+     if mounts is not None:
+         missing = set(mounts) - {partition_name(img) for img in imgs}
+-        if missing:
+-            raise ValueError(f"Published partitions missing from {src}: {sorted(missing)}")
+-    if not shutil.which("debugfs"):
+-        sys.exit("debugfs (e2fsprogs) is required to read ext4 images")
++        for partition in sorted(missing):
++            skip(partition, "partition declared in the image manifest is missing from the archive")
+     for img in sorted(imgs):
+         partition = partition_name(img)
+         label = ext4_label(img)
+         if mounts is not None and partition not in mounts:
+-            raise ValueError(f"Partition {partition} has no published mount mapping")
+-        if label is None and mounts is None:
+-            log(f"skip {partition}: not ext4 and no image manifest supplied")
++            skip(partition, "partition has no published mount mapping")
+             continue
++        with open(img, "rb") as source:
++            head = source.read(5124)
+         out = os.path.join(work, "fs", partition)
+         if label is not None:
+             cmd = ["debugfs", "-R", f'rdump / "{out}"', img]
+-        elif partition == "boot":
++            package = "e2fsprogs"
++        elif head[510:512] == b"\x55\xaa" and (head[54:62].startswith(b"FAT") or head[82:90].startswith(b"FAT")):
+             cmd = ["mcopy", "-s", "-i", img, "::*", out]
+-        elif partition.startswith("ramdisk"):
++            package = "mtools"
++        elif partition.startswith("ramdisk") and head.startswith(
++                (b"070701", b"070702", b"\x1f\x8b", b"BZh", b"\xfd7zXZ\0",
++                 b"\x28\xb5\x2f\xfd", b"\x02\x21\x4c\x18", b"\x04\x22\x4d\x18")):
+             cmd = ["unmkinitramfs", img, out]
+-        elif partition == "user":
++            package = "initramfs-tools-core"
++        elif b"\x10\x20\xf5\xf2" in (head[1024:1028], head[5120:5124]):
++            candidate = None
+             with open(img, "rb") as file, mmap.mmap(file.fileno(), 0, access=mmap.ACCESS_READ) as data:
+                 for signature in (b"\x7fELF", b"PK\x03\x04", b"!<arch>\n", b"\x1f\x8b\x08",
+                                   b"\xfd7zXZ\x00", b"\x28\xb5\x2f\xfd"):
+                     if data.find(signature) >= 0:
+-                        raise ValueError(f"Candidate native payload in F2FS image {img}: {signature.hex()}")
+-            log(f"skip {partition}: no ELF or recognized archive signature in F2FS")
++                        candidate = signature.hex()
++                        break
++            detail = f"candidate native or archive signature {candidate}" if candidate else "no recognized signature"
++            skip(partition, f"F2FS contents were not inspected ({detail})")
+             continue
+         else:
+-            raise ValueError(f"Unsupported partition format: {img}")
++            skip(partition, "unsupported partition format")
++            continue
+         if not os.path.isdir(out) or not os.listdir(out):
++            if not shutil.which(cmd[0]):
++                sys.exit(f"{cmd[0]} (install {package}) is required to extract partition {partition}")
+             os.makedirs(out, exist_ok=True)
+             log(f"extracting {partition} with {cmd[0]}")
+             result = subprocess.run(cmd, capture_output=True, text=True)
+             if result.returncode:
+                 raise RuntimeError(f"{cmd[0]} failed on {img}: {result.stderr[-3000:]}")
+         parts.append((partition if mounts is not None else label or partition, out))
+-    return parts
++    return parts, skipped
+ 
+ 
+ def mount_map(parts):
+@@ -937,6 +957,7 @@
+     files = []
+     image_arches = {}
+     installed = {}
++    partitions_not_scanned = []
+     for n, img in enumerate(a.image):
+         iname = os.path.basename(img.rstrip("/"))
+         for suf in (".tar.gz", ".tgz", ".tar", ".img"):
+@@ -956,7 +977,8 @@
+             with open(a.image_manifest[n], encoding="utf-8") as image_manifest:
+                 mounts = {partition: mount for mount, partition
+                           in json.load(image_manifest)["loop"]["partitions"].items()}
+-        parts = extract_image(img, os.path.join(a.work, f"img0-{iname[-60:]}"), fetcher, mounts)
++        parts, skipped = extract_image(img, os.path.join(a.work, f"img0-{iname[-60:]}"), fetcher, mounts)
++        partitions_not_scanned.extend(dict(partition, image=iname) for partition in skipped)
+         if mounts is None:
+             mounts = mount_map(parts)
+         cnt = 0
+@@ -978,7 +1000,7 @@
+             cnt += 1
+         log(f"{iname}: {cnt} ELF files in {len(parts)} partition(s)")
+     if not files:
+-        sys.exit("no ELF files found")
++        log("warning: no ELF files found in scanned partitions")
+ 
+     # 2. owners
+     wanted = defaultdict(set)
+@@ -1036,7 +1058,7 @@
+         if r["verdict"] == "LLD" and lld_build(r["linker"]) != (expected, ""):
+             r["verdict"] = "LLD-OTHER"
+     mc = Counter(r["machine"] for r in files if r["type"] in ("EXEC", "DYN")) or Counter(r["machine"] for r in files)
+-    main_machine = mc.most_common(1)[0][0]
++    main_machine = mc.most_common(1)[0][0] if mc else ""
+     gccv = Counter()
+     for r in files:
+         for s in r["comments"] + r.get("debug_comments", []):
+@@ -1093,7 +1115,7 @@
+ 
+     # 7. toolchain probe (clang default linker in each Base llvm build)
+     probes = []
+-    if repos and not a.no_buildlogs:
++    if files and repos and not a.no_buildlogs:
+         arches = sorted({r["owner"]["arch"] for r in files if r["owner"] and r["owner"]["arch"] != "noarch"}
+                         or {ARCH_OF_MACHINE.get(main_machine, main_machine)})
+         for repo in repos:
+@@ -1105,10 +1127,10 @@
+                 if p:
+                     probes.append((repo.label, arch, p))
+ 
+-    write_outputs(a, files, logrows, probes, expected, repos)
++    write_outputs(a, files, logrows, probes, expected, repos, image_arches, partitions_not_scanned)
+ 
+ 
+-def write_outputs(a, files, logrows, probes, expected, repos):
++def write_outputs(a, files, logrows, probes, expected, repos, images, partitions_not_scanned):
+     cols = ["image", "partition", "path", "verdict", "linker", "evidence", "hints", "type", "machine",
+             "rpm", "rpm_arch", "sourcerpm", "repo", "debug_rpm", "build_id", "sha256", "comments", "debug_comments", "debuglink", "debug_crc", "debug_path"]
+     with open(os.path.join(a.out, "files.csv"), "w", newline="") as fh:
+@@ -1167,8 +1189,13 @@
+ 
+     # summary (short enough to copy from a terminal)
+     L = []
+-    L.append(f"lld_verify {VERSION}  images: {', '.join(sorted({r['image'] for r in files}))}")
++    L.append(f"lld_verify {VERSION}  images: {', '.join(sorted(images))}")
+     L.append(f"repos: {', '.join(r.label for r in repos) or '(none)'}   expected Tizen LLD: {expected or '?'}")
++    L.append("partitions not scanned:")
++    if partitions_not_scanned:
++        L.extend("  {image}: {partition}: {reason}".format(**row) for row in partitions_not_scanned)
++    else:
++        L.append("  (none)")
+     for label, arch, p in probes:
+         L.append(f"toolchain {label} {arch}: llvm Release {p['release'] or '?'}, CLANG_DEFAULT_LINKER(cmake)={p['default_linker']}")
+     tot = Counter(r["verdict"] for r in files)
+@@ -1207,6 +1234,11 @@
+     txt = "\n".join(L) + "\n"
+     with open(os.path.join(a.out, "summary.txt"), "w") as fh:
+         fh.write(txt)
++    with open(os.path.join(a.out, "summary.json"), "w", encoding="utf-8") as fh:
++        json.dump({"version": VERSION, "images": sorted(images), "expected_lld": expected,
++                   "verdict_instances": dict(tot), "partitions_not_scanned": partitions_not_scanned},
++                  fh, indent=2)
++        fh.write("\n")
+     print(txt)
+ 
+ 

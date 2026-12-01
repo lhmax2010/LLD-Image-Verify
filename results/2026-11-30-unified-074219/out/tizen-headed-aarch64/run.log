@@ -1,0 +1,123 @@
+[17:27:03] unpacking tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64.tar.gz
+[17:27:33] extracting ramdisk-recovery with unmkinitramfs
+[17:27:33] extracting ramdisk with unmkinitramfs
+[17:27:34] extracting rootfs with debugfs
+[17:28:30] extracting system-data with debugfs
+[17:28:36] skip user: no ELF or recognized archive signature in F2FS
+[17:29:29] tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64: 3189 ELF files in 4 partition(s)
+[17:29:29] owners: reading tizen-unified-toolchain_20261130.074219 filelists for tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64
+[17:29:30] owners: reading tizen-base-toolchain_20261127.134540 filelists for tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64
+[17:29:30] debuginfo: reading tizen-unified-toolchain_20261130.074219 aarch64 for 5988 candidate paths
+[17:29:31] debuginfo: reading tizen-base-toolchain_20261127.134540 aarch64 for 5988 candidate paths
+[17:29:31] debuginfo: 806/806 RPMs, 0.78 GiB before cache
+[17:29:31] debuginfo: bounded range acquisition of https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/debug/chromium-efl-debuginfo-1.1.144-1.aarch64.rpm
+aa8cbd4c5b7ab40f-chromium-efl-debuginfo-1.1.144-1.aarch64.rpm: 0/177138023 bytes already received, 43 ranges
+20/43 ranges complete
+40/43 ranges complete
+43/43 ranges complete
+aa8cbd4c5b7ab40f-chromium-efl-debuginfo-1.1.144-1.aarch64.rpm: SHA256 verified (177138023 bytes)
+[17:31:08] debuginfo: bounded range acquisition of https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/debug/coreclr-debuginfo-10.0.10-0.aarch64.rpm
+a903d273d65660e3-coreclr-debuginfo-10.0.10-0.aarch64.rpm: 0/59781116 bytes already received, 15 ranges
+15/15 ranges complete
+a903d273d65660e3-coreclr-debuginfo-10.0.10-0.aarch64.rpm: SHA256 verified (59781116 bytes)
+[17:32:02] debuginfo: bounded range acquisition of https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/debug/libgrpc-debuginfo-1.76.0-0.aarch64.rpm
+866875eacc8ece30-libgrpc-debuginfo-1.76.0-0.aarch64.rpm: 0/74457472 bytes already received, 18 ranges
+18/18 ranges complete
+866875eacc8ece30-libgrpc-debuginfo-1.76.0-0.aarch64.rpm: SHA256 verified (74457472 bytes)
+[17:33:08] debuginfo: bounded range acquisition of https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/debug/nntrainer-core-debuginfo-0.5.0-0.aarch64.rpm
+7b8d1bf3b8a0ac36-nntrainer-core-debuginfo-0.5.0-0.aarch64.rpm: 0/37161114 bytes already received, 9 ranges
+9/9 ranges complete
+7b8d1bf3b8a0ac36-nntrainer-core-debuginfo-0.5.0-0.aarch64.rpm: SHA256 verified (37161114 bytes)
+[17:33:30] debuginfo: bounded range acquisition of https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/repos/standard/debug/openusd-debuginfo-24.03-0.aarch64.rpm
+dcf0aef18ee8c5fc-openusd-debuginfo-24.03-0.aarch64.rpm: 0/39711652 bytes already received, 10 ranges
+10/10 ranges complete
+dcf0aef18ee8c5fc-openusd-debuginfo-24.03-0.aarch64.rpm: SHA256 verified (39711652 bytes)
+[17:34:42] debuginfo: 100/806 RPMs processed
+[17:35:56] debuginfo: 200/806 RPMs processed
+[17:37:02] debuginfo: 300/806 RPMs processed
+[17:37:42] debuginfo: 400/806 RPMs processed
+[17:38:34] debuginfo: 500/806 RPMs processed
+[17:42:03] debuginfo: 600/806 RPMs processed
+[17:42:03] debuginfo: 700/806 RPMs processed
+[17:43:05] debuginfo: 800/806 RPMs processed
+[17:43:05] debuginfo: 806/806 RPMs processed
+[17:43:05] build logs: sweeping 530 source package/arch logs
+lld_verify 1.0  images: tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64
+repos: tizen-unified-toolchain_20261130.074219, tizen-base-toolchain_20261127.134540   expected Tizen LLD: 22.1.8
+toolchain tizen-base-toolchain_20261127.134540 aarch64: llvm Release 22.1.8-1.7, CLANG_DEFAULT_LINKER(cmake)=absent
+
+verdict        instances  unique
+LLD                   22      21
+LLD-OTHER             13      13
+NOT-LLD             2904    2751
+UNKNOWN              250      45
+TOTAL               3189    2830
+  tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64: LLD 22/3189 (0.7%)  NOT-LLD 2904  UNKNOWN 250  RELOCATABLE 0
+
+source packages: NOT-LLD 522, UNKNOWN 8, LLD-OTHER 1, LLD 2
+
+NOT-LLD / MIXED source packages (files not on LLD):
+  (no rpm owner)                       NOT-LLD    16  no-rpm-owner=18;old-tizen-gcc=1
+  GraphicsMagick                       NOT-LLD    14  
+  Open3D                               NOT-LLD     1  
+  SDL2                                 NOT-LLD     1  
+  abseil-cpp                           NOT-LLD    90  
+  account-common                       NOT-LLD     1  
+  account-manager                      NOT-LLD     1  
+  account-parser                       NOT-LLD     1  
+  acl                                  NOT-LLD     5  
+  activationd                          NOT-LLD    13  
+  alarm-manager                        NOT-LLD     3  
+  alsa-lib                             NOT-LLD     1  
+  alsa-utils                           NOT-LLD    16  
+  alure                                NOT-LLD     1  
+  amd                                  NOT-LLD    17  
+  anthy                                NOT-LLD     6  
+  app-core                             NOT-LLD    12  
+  app-installers                       NOT-LLD     4  
+  app-svc                              NOT-LLD     1  
+  app2sd                               NOT-LLD     4  
+  appcore-agent                        NOT-LLD     1  
+  appcore-widget                       NOT-LLD     3  
+  argos_watchdog                       NOT-LLD     1  
+  askuser-notification                 NOT-LLD     7  
+  asp-manager                          NOT-LLD     1  
+  at-spi2-atk                          NOT-LLD     2  
+  at-spi2-core                         NOT-LLD     4  
+  atk                                  NOT-LLD     1  
+  attr                                 NOT-LLD     2  
+  aul                                  NOT-LLD    22  
+  aurum                                NOT-LLD     4  
+  badge                                NOT-LLD     2  
+  bash                                 NOT-LLD     3  
+  bind                                 NOT-LLD    33  
+  bluetooth-agent                      NOT-LLD     1  
+  bluetooth-frwk                       NOT-LLD     7  
+  bluez                                NOT-LLD    16  
+  boost                                NOT-LLD     4  
+  boot-animation-dali                  NOT-LLD     1  
+  brotli                               NOT-LLD     3  
+  btrfs-progs                          NOT-LLD    10  
+  bubblewrap                           NOT-LLD     1  
+  bundle                               NOT-LLD     5  
+  buxton2                              NOT-LLD     7  
+  bzip2                                NOT-LLD     2  
+  c-ares                               NOT-LLD     1  
+  cairo                                NOT-LLD     2  
+  calendar-service                     NOT-LLD     2  
+  capi-appfw-alarm                     NOT-LLD     1  
+  capi-appfw-app-common                NOT-LLD     1  
+  capi-appfw-app-control               NOT-LLD     2  
+  capi-appfw-app-manager               NOT-LLD     2  
+  capi-appfw-application               NOT-LLD     3  
+  capi-appfw-component-manager         NOT-LLD     1  
+  capi-appfw-event                     NOT-LLD     1  
+  capi-appfw-job-scheduler             NOT-LLD     1  
+  capi-appfw-package-manager           NOT-LLD     1  
+  capi-appfw-preference                NOT-LLD     2  
+  capi-base-common                     NOT-LLD     2  
+  capi-base-utils                      NOT-LLD     1  
+  ... 462 more in packages.csv
+
+outputs: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/out/tizen-headed-aarch64/files.csv  packages.csv  buildlog-evidence.csv
+

@@ -1,0 +1,10 @@
+{
+  "number": 362074,
+  "url": "https://review.tizen.org/gerrit/c/platform/upstream/llvm/+/362074",
+  "status": "MERGED",
+  "branch": "tizen_base",
+  "revision": "f346dd75e87de324dc2abe61454ca1c49969d12d",
+  "merged_at_epoch": 1795061640,
+  "merged_at_utc": "2026-11-19T04:14:00+00:00",
+  "event": "Change has been successfully merged"
+}

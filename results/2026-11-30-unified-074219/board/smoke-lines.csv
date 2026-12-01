@@ -1,0 +1,2 @@
+source,section_line,kernel_severity,keyword_hits,exact_line_without_color,assessment
+kernel-log,489,3,,<3>[   12.374989] brcmfmac: brcmf_sdio_htclk: HT Avail timeout (1000000): clkctl 0x50,Broadcom SDIO clock readiness timeout during device initialization

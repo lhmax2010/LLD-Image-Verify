@@ -1,0 +1,24 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/builddata/buildlogs/standard/armv7l/succeeded/rust.buildlog.txt
+L203 [toolchain] [  505s] [5/115] cumulate glibc-2.40-1.8
+L242 [toolchain] [  506s] [44/115] cumulate clang-accel-x86_64-armv7l-0.4-1.2
+L246 [toolchain] [  506s] [48/115] cumulate gcc-c++-14.2.0-1.7
+L248 [toolchain] [  506s] [50/115] cumulate binutils-libs-2.43-1.8
+L271 [toolchain] [  506s] [73/115] cumulate glibc-locale-2.40-1.8
+L275 [toolchain] [  506s] [77/115] cumulate binutils-2.43-1.8
+L284 [toolchain] [  506s] [86/115] cumulate gcc-14.2.0-1.7
+L307 [toolchain] [  507s] [109/115] cumulate llvm-22.1.8-1.7
+L308 [toolchain] [  507s] [110/115] cumulate glibc-devel-2.40-1.8
+L309 [toolchain] [  507s] [111/115] cumulate clang-22.1.8-1.7
+L311 [toolchain] [  507s] [113/115] cumulate llvm-devel-22.1.8-1.7
+L476 [flags] [ 1115s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+L491 [flags] [ 1115s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+L520 [config] [ 1352s] + cp -av /home/abuild/rpmbuild/SOURCES/macros.rust-toolset /home/abuild/rpmbuild/BUILDROOT/rust-1.90.0-1.arm/etc/rpm/macros.rust-toolset
+L521 [config] [ 1352s] cp '/home/abuild/rpmbuild/SOURCES/macros.rust-toolset' -> '/home/abuild/rpmbuild/BUILDROOT/rust-1.90.0-1.arm/etc/rpm/macros.rust-toolset'
+L573 [final-link] [ 1416s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/rust-1.90.0-1.arm/usr/lib/rustlib/arm-unknown-linux-gnueabi/bin/gcc-ld/ld.lld
+L577 [rust] [ 1416s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/rust-1.90.0-1.arm/usr/lib/rustlib/arm-unknown-linux-gnueabi/bin/rust-lld
+L661 [rpm] [ 1570s] Wrote: /home/abuild/rpmbuild/SRPMS/rust-1.90.0-1.src.rpm
+L662 [rpm] [ 1655s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/rust-1.90.0-1.armv7l.rpm
+L663 [rpm] [ 1668s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/rust-std-shared-1.90.0-1.armv7l.rpm
+L664 [rpm] [ 1733s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/rust-devel-1.90.0-1.armv7l.rpm
+L665 [rpm] [ 1756s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/rust-std-static-1.90.0-1.armv7l.rpm
+L666 [rpm] [ 1792s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/cargo-1.90.0-1.armv7l.rpm

@@ -1,0 +1,729 @@
+[    0s] on X86_64, no limit mem size
+[    0s] Using BUILD_ROOT=/data/workspace/gbsbuild-ROOT/GBS-ROOT/local/BUILD-ROOTS/scratch.armv7l.2
+[    0s] Using BUILD_ARCH=armv7l:armv7el:armv6l:armv5tejl:armv5tel:armv5l:armv4tl:armv4l:armv3l:noarch
+[    0s] 
+[    0s] 
+[    0s] ip-192-168-56-223 started "build linux-tizen-modules.spec" at Mon Nov 30 10:25:29 UTC 2026.
+[    0s] 
+[    0s] 
+[    0s] processing recipe /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/sources/tizen_unified_toolchain_standard/linux-tizen-modules-11.0.0-0/linux-tizen-modules.spec ...
+[    0s] init_buildsystem --configdir /usr/lib/build/configs --cachedir /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/cache --define jobs 8 --define _smp_mflags -j8 --define _costomized_smp_mflags -j20 --repository /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/repos/tizen_unified_toolchain_standard/armv7l/RPMS --repository http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/ --repository http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/debug/ /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/sources/tizen_unified_toolchain_standard/linux-tizen-modules-11.0.0-0/linux-tizen-modules.spec build ...
+[    0s] initializing /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/BUILD-ROOTS/scratch.armv7l.2/.srcfiles.cache ...
+[    0s] /usr/lib/build/createdirdeps --oldfile /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/BUILD-ROOTS/scratch.armv7l.2/.srcfiles.cache /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/repos/tizen_unified_toolchain_standard/armv7l/RPMS
+[    0s] /usr/lib/build/createrepomddeps --cachedir=/data/workspace/gbsbuild-ROOT/GBS-ROOT/local/cache http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/
+[    1s] /usr/lib/build/createrepomddeps --cachedir=/data/workspace/gbsbuild-ROOT/GBS-ROOT/local/cache http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/debug/
+[    1s] expanding package dependencies...
+[    2s] Warning: spec file parser line 258: can't expand %(...)
+[    2s] copying qemu
+[    2s] 
+[    2s] registering binfmt handlers for cross build
+[    2s] calculating packages to download...
+[    4s] reordering...cycle: glibc-devel -> libxcrypt-devel
+[    4s]   breaking dependency libxcrypt-devel -> glibc-devel
+[    4s] cycle: clang -> llvm
+[    4s]   breaking dependency llvm -> clang
+[    4s] cycle: clang -> llvm -> lldb
+[    4s]   breaking dependency llvm -> lldb
+[    4s] cycle: libsoftokn3 -> nss
+[    4s]   breaking dependency nss -> libsoftokn3
+[    4s] reordering done
+[    5s] deleting acl
+[    5s] deleting app-installers
+[    5s] deleting app-installers-devel
+[    5s] deleting app-installers-tests
+[    5s] deleting app2sd
+[    5s] deleting app2sd-devel
+[    5s] deleting aul
+[    6s] deleting aul-devel
+[    6s] deleting boost-filesystem
+[    6s] deleting boost-license
+[    6s] deleting boost-program-options
+[    6s] deleting bundle
+[    7s] deleting bundle-devel
+[    7s] deleting buxton2
+[    7s] deleting ca-certificates
+[    7s] deleting ca-certificates-tizen
+[    7s] deleting capi-base-common
+[    7s] deleting capi-base-common-devel
+[    7s] deleting capi-system-info
+[    7s] deleting capi-system-resource
+[    8s] deleting capi-system-resource-devel
+[    8s] deleting cert-svc
+[    8s] deleting cert-svc-devel
+[    8s] deleting cmake
+[    8s] deleting cryptsetup
+[    8s] deleting cyad
+[    8s] deleting cynara
+[    8s] Running in chroot, ignoring request: stop
+[    8s] deleting cynara-db-migration
+[    8s] deleting dbus
+[    8s] deleting dbus-libs
+[    9s] deleting default-ac-domains
+[    9s] deleting device-mapper
+[    9s] deleting dlog
+[    9s] deleting dlog-config-persistent-logs
+[    9s] deleting dlog-logger
+[    9s] deleting gio-branding-upstream
+[    9s] deleting glib2-devel
+[    9s] deleting glib2-tools
+[    9s] deleting gtest
+[    9s] /sbin/ldconfig: relative path `0' used to build cache
+[    9s] warning: %postun(gtest-1.15.2-0.armv7l) scriptlet failed, exit status 1
+[    9s] deleting gtest-devel
+[    9s] deleting gumd
+[    9s] deleting iniparser
+[   10s] deleting klay
+[   10s] /sbin/ldconfig: relative path `0' used to build cache
+[   10s] warning: %postun(klay-0.0.2-0.armv7l) scriptlet failed, exit status 1
+[   10s] deleting libblkid-devel
+[   10s] deleting libcap-tools
+[   10s] deleting libcynara-admin
+[   10s] deleting libcynara-agent
+[   11s] deleting libcynara-client
+[   11s] deleting libcynara-client-helpers
+[   12s] deleting libcynara-commons
+[   12s] /var/tmp/rpm-tmp.7qnTTX: line 4: /usr/sbin/cynara-db-migration: No such file or directory
+[   12s] Running in chroot, ignoring request: daemon-reload
+[   12s] deleting libdevmapper
+[   13s] deleting libdlog
+[   13s] deleting libdlog-devel
+[   13s] deleting libexpat
+[   13s] deleting libffi
+[   14s] deleting libffi-devel
+[   14s] deleting libgcrypt
+[   14s] deleting libgio
+[   15s] deleting libgirepository2
+[   15s] deleting libglib
+[   15s] deleting libgmodule
+[   16s] deleting libgobject
+[   16s] deleting libgpg-error
+[   17s] deleting libgthread
+[   17s] deleting libgum
+[   18s] deleting libjson
+[   18s] deleting libjson-glib
+[   18s] deleting libkmod
+[   19s] deleting libmount-devel
+[   19s] deleting libncurses5
+[   19s] deleting libnss-security-manager
+[   19s] deleting libpcrecpp
+[   20s] deleting libpython3_141_0
+[   20s] deleting libsecurity-manager-client
+[   20s] deleting libsecurity-manager-client-devel
+[   20s] deleting libsessiond
+[   21s] deleting libstorage
+[   21s] deleting libsyscommon
+[   21s] deleting libsystemd
+[   21s] deleting libtzplatform-config
+[   21s] deleting libtzplatform-config-devel
+[   21s] deleting libxml2-devel
+[   22s] deleting libxml2-tools
+[   22s] deleting libxslt
+[   22s] deleting manifest-parser
+[   22s] deleting manifest-parser-devel
+[   22s] deleting minizip
+[   22s] deleting minizip-devel
+[   22s] deleting ncurses-devel
+[   22s] deleting openssl3
+[   22s] deleting parcel
+[   23s] deleting parcel-devel
+[   23s] deleting pcre2
+[   23s] deleting pcre2-devel
+[   23s] deleting pcre2-syntax
+[   23s] deleting pcre2-utf16
+[   23s] deleting pcre2-utf32
+[   23s] deleting pkgmgr
+[   23s] deleting pkgmgr-client
+[   23s] deleting pkgmgr-client-devel
+[   23s] deleting pkgmgr-devel
+[   23s] deleting pkgmgr-info
+[   23s] deleting pkgmgr-info-devel
+[   23s] deleting pkgmgr-info-parser
+[   24s] deleting pkgmgr-info-parser-devel
+[   24s] deleting pkgmgr-installer
+[   24s] deleting pkgmgr-installer-devel
+[   24s] deleting pkgmgr-types-devel
+[   24s] deleting python3
+[   24s] deleting python3-base
+[   24s] deleting python3-packaging
+[   24s] deleting python3-pyparsing
+[   24s] deleting python3-setuptools
+[   24s] deleting python3-six
+[   24s] deleting readline-devel
+[   24s] deleting rpc-port
+[   24s] deleting security-config
+[   24s] deleting security-license-manager
+[   24s] systemctl: error while loading shared libraries: libkmod.so.2: cannot open shared object file: No such file or directory
+[   24s] error: %preun(security-license-manager-2.6.5-0.armv7l) scriptlet failed, exit status 127
+[   24s] error: security-license-manager-2.6.5-0.armv7l: erase failed
+[   24s] re-try deleting security-license-manager using --noscripts
+[   24s] deleting security-manager
+[   25s] systemctl: error while loading shared libraries: libkmod.so.2: cannot open shared object file: No such file or directory
+[   25s] error: %preun(security-manager-2.6.5-0.armv7l) scriptlet failed, exit status 127
+[   25s] error: security-manager-2.6.5-0.armv7l: erase failed
+[   25s] re-try deleting security-manager using --noscripts
+[   25s] warning: /opt/dbspace/.security-manager.db-journal saved as /opt/dbspace/.security-manager.db-journal.rpmsave
+[   25s] warning: /opt/dbspace/.security-manager.db saved as /opt/dbspace/.security-manager.db.rpmsave
+[   25s] deleting security-manager-policy
+[   25s] warning: /opt/var/security-manager/policy-version saved as /opt/var/security-manager/policy-version.rpmsave
+[   25s] deleting security-privilege-manager
+[   25s] systemctl: error while loading shared libraries: libkmod.so.2: cannot open shared object file: No such file or directory
+[   25s] warning: %postun(security-privilege-manager-1.6.3-0.armv7l) scriptlet failed, exit status 127
+[   25s] deleting security-privilege-manager-devel
+[   25s] deleting shadow-utils
+[   25s] deleting shared-mime-info
+[   25s] deleting sqlite
+[   25s] deleting systemd
+[   26s] update-alternatives: warning: alternative /usr/lib/systemd/systemd-shutdown-original (part of link group systemd-shutdown) doesn't exist; removing from list of alternatives
+[   26s] update-alternatives: warning: /etc/alternatives/systemd-shutdown is dangling; it will be updated with best choice
+[   26s] update-alternatives: warning: alternative /usr/sbin/reboot-original (part of link group reboot) doesn't exist; removing from list of alternatives
+[   26s] update-alternatives: warning: /etc/alternatives/reboot is dangling; it will be updated with best choice
+[   26s] update-alternatives: warning: alternative /usr/sbin/halt-original (part of link group halt) doesn't exist; removing from list of alternatives
+[   26s] update-alternatives: warning: /etc/alternatives/halt is dangling; it will be updated with best choice
+[   26s] update-alternatives: warning: alternative /usr/sbin/poweroff-original (part of link group poweroff) doesn't exist; removing from list of alternatives
+[   26s] update-alternatives: warning: /etc/alternatives/poweroff is dangling; it will be updated with best choice
+[   26s] update-alternatives: warning: alternative /usr/sbin/shutdown-original (part of link group shutdown) doesn't exist; removing from list of alternatives
+[   26s] update-alternatives: warning: /etc/alternatives/shutdown is dangling; it will be updated with best choice
+[   26s] deleting systemd-devel
+[   26s] deleting tizen-core
+[   26s] deleting tizen-platform-config
+[   26s] deleting tizen-platform-config-tools
+[   26s] deleting tpk-manifest-handlers
+[   26s] deleting tpk-manifest-handlers-devel
+[   26s] deleting trust-anchor
+[   26s] /sbin/ldconfig: relative path `0' used to build cache
+[   26s] warning: %postun(trust-anchor-2.1.2-0.armv7l) scriptlet failed, exit status 1
+[   26s] deleting ttrace
+[   27s] deleting vconf-compat
+[   27s] deleting vconf-compat-devel
+[   27s] deleting vconf-internal-keys-devel
+[   27s] deleting xdelta3
+[   27s] deleting xdgmime
+[   27s] deleting xdgmime-devel
+[   27s] deleting xmlsec1
+[   27s] deleting xmlsec1-openssl
+[   27s] deleting xz-devel
+[   28s] deleting yaca
+[   28s] deleting zlib-devel
+[   28s] [1/126] cumulate arm-rpi4-linux-kernel-modules-6.12.80-0
+[   28s] [2/126] cumulate arm-rpi4-rt-linux-kernel-modules-6.12.80-0
+[   28s] [3/126] keeping libmagic-data-5.46-1.7
+[   28s] [4/126] keeping linux-glibc-devel-6.6-1.9
+[   28s] [5/126] cumulate linux-tizen-modules-source-11.0.0-0
+[   28s] [6/126] keeping setup-0.9-1.9
+[   28s] [7/126] keeping filesystem-3.1-1.1
+[   28s] [8/126] keeping glibc-2.40-1.8
+[   28s] [9/126] keeping libatomic-14.2.0-1.7
+[   28s] [10/126] keeping libgcc-14.2.0-1.7
+[   28s] [11/126] keeping bash-3.2.57-1.6
+[   28s] [12/126] keeping cpio-2.8-1.1
+[   28s] [13/126] keeping ctags-6.2.20251026.0-1.1
+[   28s] [14/126] keeping diffutils-3.10-1.1
+[   28s] [15/126] keeping gdbm-1.8.3-1.9
+[   28s] [16/126] keeping hostname-3.23-1.1
+[   28s] [17/126] keeping libattr-2.5.1-1.7
+[   28s] [18/126] keeping libblkid-2.41.2-1.7
+[   28s] [19/126] keeping libbz2-1.0.8-1.7
+[   28s] [20/126] keeping libcap-2.78-1.7
+[   28s] [21/126] keeping libfreebl3-3.132-1.1
+[   28s] [22/126] keeping libgfortran-14.2.0-1.7
+[   28s] [23/126] keeping libgomp-14.2.0-1.7
+[   28s] [24/126] keeping libitm-14.2.0-1.7
+[   28s] [25/126] keeping libltdl-2.5.4-1.8
+[   28s] [26/126] keeping liblua-5.1.5-1.7
+[   28s] [27/126] keeping liblzma-5.8.1-1.7
+[   28s] [28/126] keeping libopenssl3-3.5.9-1.7
+[   28s] [29/126] keeping libpcre-8.45-1.7
+[   28s] [30/126] keeping libpopt-1.16-1.7
+[   28s] [31/126] keeping libsmack-1.3.1-1.7
+[   28s] [32/126] keeping libsmartcols-2.41.2-1.7
+[   28s] [33/126] keeping libsqlite-3.51.0-1.7
+[   28s] [34/126] keeping libstdc++-14.2.0-1.7
+[   28s] [35/126] keeping libunwind-1.6.2-1.1
+[   28s] [36/126] keeping libuuid-2.41.2-1.7
+[   28s] [37/126] keeping libxcrypt-4.5.2-1.9
+[   28s] [38/126] keeping libxml2-2.15.1-1.9
+[   28s] [39/126] keeping libzstd1-1.5.7-1.7
+[   28s] [40/126] keeping m4-1.4.20-1.1
+[   28s] [41/126] keeping net-tools-2.0_20121208git-1.1
+[   28s] [42/126] keeping nspr-4.36-1.1
+[   28s] [43/126] keeping patch-2.8-1.7
+[   28s] [44/126] keeping pkg-config-0.29.2-1.8
+[   28s] [45/126] keeping update-alternatives-1.22.21-1.1
+[   28s] [46/126] keeping zlib-1.3.1-1.9
+[   28s] [47/126] keeping build-compare-2023.06.18-1.2
+[   28s] [48/126] keeping clang-accel-x86_64-armv7l-0.4-1.2
+[   28s] [49/126] keeping libstdc++-devel-14.2.0-1.7
+[   28s] [50/126] keeping qemu-linux-user-x86_64-cross-9.2.3.1-3.2
+[   28s] [51/126] keeping cpp-14.2.0-1.7
+[   28s] [52/126] keeping gcc-c++-14.2.0-1.7
+[   28s] [53/126] keeping unzip-610c25-1.7
+[   28s] [54/126] keeping binutils-libs-2.43-1.8
+[   28s] [55/126] keeping dash-0.5.13.4-1.1
+[   28s] [56/126] keeping libacl-2.3.2-1.7
+[   28s] [57/126] keeping libcc1-14.2.0-1.7
+[   28s] [58/126] keeping libelf-0.189-1.9
+[   28s] [59/126] keeping liblastlog2-2.41.2-1.7
+[   28s] [60/126] keeping libmount-2.41.2-1.7
+[   28s] [61/126] keeping make-4.4.1-1.6
+[   28s] [62/126] keeping nss-certs-3.132-1.1
+[   28s] [63/126] keeping smack-1.3.1-1.7
+[   28s] [64/126] keeping bzip2-1.0.8-1.7
+[   28s] [65/126] keeping libfdisk-2.41.2-1.7
+[   28s] [66/126] keeping libmagic-5.46-1.7
+[   28s] [67/126] keeping xz-5.8.1-1.7
+[   28s] [68/126] cumulate kmod-34.2-1.1
+[   28s] [69/126] keeping libllvm-22.1.8-1.7
+[   28s] [70/126] keeping perl-5.42.0-1.8
+[   28s] [71/126] keeping toybox-0.8.14-9.1
+[   28s] [72/126] keeping build-mkbaselibs-20120927-1.1
+[   28s] [73/126] keeping abi-compliance-checker-2.3-1.1
+[   28s] [74/126] cumulate kmod-compat-34.2-1.1
+[   28s] [75/126] keeping terminfo-base-full-6.6-1.9
+[   28s] [76/126] keeping autoconf-2.71-1.9
+[   28s] [77/126] keeping coreutils-6.9-16.1
+[   28s] [78/126] keeping findutils-4.3.8-12.1
+[   28s] [79/126] keeping glibc-locale-2.40-1.8
+[   28s] [80/126] keeping sed-4.1c-6.7
+[   28s] [81/126] keeping tar-1.17-1.1
+[   28s] [82/126] keeping which-2.17-12.1
+[   28s] [83/126] keeping binutils-2.43-1.8
+[   28s] [84/126] keeping file-5.46-1.7
+[   28s] [85/126] keeping gawk-3.1.5-4.1
+[   28s] [86/126] keeping grep-2.5.2-5.6
+[   28s] [87/126] keeping gzip-1.3.12-3.7
+[   28s] [88/126] cumulate libbpf-2:1.6.2-1.1
+[   28s] [89/126] keeping vtable-dumper-1.2-1.1
+[   28s] [90/126] keeping pam-1.7.2-1.7
+[   28s] [91/126] keeping tzdata-2026d-1.1
+[   28s] [92/126] keeping libdw-0.189-1.9
+[   28s] [93/126] keeping gcc-14.2.0-1.7
+[   28s] [94/126] keeping libarchive-3.8.1-1.9
+[   28s] [95/126] keeping qemu-accel-x86_64-armv7l-0.4-1.2
+[   28s] [96/126] keeping automake-1.16.5-1.8
+[   28s] [97/126] keeping libarchive-tools-3.8.1-1.9
+[   28s] [98/126] keeping rfcdiff-1.49-1.1
+[   28s] [99/126] keeping libasm-0.189-1.9
+[   28s] [100/126] keeping libncurses6-6.6-1.9
+[   28s] [101/126] cumulate libdwarves1-1.29-1
+[   28s] [102/126] cumulate arm-rpi4-rt-linux-kernel-devel-6.12.80-0
+[   28s] [103/126] cumulate arm-rpi4-linux-kernel-devel-6.12.80-0
+[   28s] [104/126] keeping rpm-4.14.1.1-1.8
+[   28s] [105/126] keeping libncurses-6.6-1.9
+[   28s] [106/126] keeping less-685-1.1
+[   28s] [107/126] keeping libreadline-5.2-1.8
+[   28s] [108/126] keeping libtool-2.5.4-1.8
+[   28s] [109/126] keeping build-20120927-1.1
+[   28s] [110/126] cumulate dwarves-1.29-1
+[   28s] [111/126] keeping elfutils-0.189-1.9
+[   28s] [112/126] keeping abi-dumper-1.4-1.1
+[   28s] [113/126] keeping util-linux-2.41.2-1.7
+[   28s] [114/126] keeping util-linux-su-2.41.2-1.7
+[   28s] [115/126] keeping abi-tracker-1.11-1.1
+[   28s] [116/126] keeping hal-rootstrap-checker-1.0.0-5.1
+[   28s] [117/126] keeping app-rootstrap-checker-1.0.0-1.1
+[   28s] [118/126] keeping libxcrypt-devel-4.5.2-1.9
+[   28s] [119/126] keeping nss-3.132-1.1
+[   28s] [120/126] keeping llvm-22.1.8-1.7
+[   28s] [121/126] keeping glibc-devel-2.40-1.8
+[   28s] [122/126] keeping clang-22.1.8-1.7
+[   28s] [123/126] keeping libsoftokn3-3.132-1.1
+[   28s] [124/126] keeping llvm-devel-22.1.8-1.7
+[   28s] [125/126] keeping lldb-22.1.8-1.7
+[   28s] [126/126] keeping rpm-build-4.14.1.1-1.8
+[   28s] now installing cumulated packages
+[   29s] Preparing...                          ########################################
+[   29s] Updating / installing...
+[   29s] linux-tizen-modules-source-11.0.0-0   ########################################
+[   29s] arm-rpi4-rt-linux-kernel-modules-6.12.########################################
+[   29s] arm-rpi4-linux-kernel-modules-6.12.80-########################################
+[   29s] libbpf-2:1.6.2-1.1                    ########################################
+[   30s] libdwarves1-1.29-1                    ########################################
+[   30s] kmod-34.2-1.1                         ########################################
+[   30s] kmod-compat-34.2-1.1                  ########################################
+[   30s] dwarves-1.29-1                        ########################################
+[   41s] arm-rpi4-linux-kernel-devel-6.12.80-0 ########################################
+[   52s] arm-rpi4-rt-linux-kernel-devel-6.12.80########################################
+[   53s] removing nis flags from /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/BUILD-ROOTS/scratch.armv7l.2/etc/nsswitch.conf...
+[   53s] now finalizing build dir...
+[   53s] Warning: spec file parser line 258: can't expand %(...)
+[   53s] -----------------------------------------------------------------
+[   53s] ----- building linux-tizen-modules.spec (user abuild)
+[   53s] -----------------------------------------------------------------
+[   53s] -----------------------------------------------------------------
+[   54s] + exec rpmbuild --define 'jobs 8' --define '_smp_mflags -j8' --define '_costomized_smp_mflags -j20' --define '_srcdefattr (-,root,root)' --nosignature --target=armv7l-tizen-linux --define '_build_create_debug 1' -ba /home/abuild/rpmbuild/SOURCES/linux-tizen-modules.spec
+[   54s] Building target platforms: armv7l-tizen-linux
+[   54s] Building for target armv7l-tizen-linux
+[   54s] Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.AWTAlB
+[   54s] + umask 022
+[   54s] + cd /home/abuild/rpmbuild/BUILD
+[   54s] + cd /home/abuild/rpmbuild/BUILD
+[   54s] + rm -rf linux-tizen-modules-11.0.0
+[   54s] + /bin/xz -dc /home/abuild/rpmbuild/SOURCES/linux-tizen-modules-11.0.0.tar.xz
+[   54s] + /bin/tar -xof -
+[   54s] + STATUS=0
+[   54s] + '[' 0 -ne 0 ']'
+[   54s] + cd linux-tizen-modules-11.0.0
+[   54s] + /bin/chmod -Rf a+rX,u+w,g-w,o-w .
+[   54s] + cp /home/abuild/rpmbuild/SOURCES/linux-tizen-modules.manifest ./linux-tizen-modules.manifest
+[   54s] + cp -a /usr/src/linux-tizen-modules-source ./kernel
+[   54s] + mkdir -p .//lib/modules
+[   54s] + find /lib/modules -type f -not -name '*.ko' -exec cp --parents '{}' . ';'
+[   54s] + exit 0
+[   54s] Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.iUBm5O
+[   54s] + umask 022
+[   54s] + cd /home/abuild/rpmbuild/BUILD
+[   54s] + CFLAGS='-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g'
+[   54s] + export CFLAGS
+[   54s] + CXXFLAGS='-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g'
+[   54s] + export CXXFLAGS
+[   54s] + LDFLAGS='-Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections'
+[   54s] + export LDFLAGS
+[   54s] + cd linux-tizen-modules-11.0.0
+[   54s] + ref=/usr/lib/rpm
+[   54s] + mints=0
+[   54s] + case $(uname -m) in
+[   54s] ++ uname -m
+[   54s] + for s in guess sub
+[   54s] ++ find -maxdepth 8 -name config.guess
+[   54s] + for s in guess sub
+[   54s] ++ find -maxdepth 8 -name config.sub
+[   54s] + export AR=llvm-ar RANLIB=llvm-ranlib
+[   54s] + AR=llvm-ar
+[   54s] + RANLIB=llvm-ranlib
+[   54s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+[   54s] + CC=armv7l-tizen-linux-gnueabi-clang
+[   54s] + CXX=armv7l-tizen-linux-gnueabi-clang++
+[   54s] + export 'MAKEFLAGS+= -k'
+[   54s] + MAKEFLAGS+=' -k'
+[   54s] + export LOGGER_MAIN_BUFFER_SIZE=256
+[   54s] + LOGGER_MAIN_BUFFER_SIZE=256
+[   54s] + export LOGGER_EVENTS_BUFFER_SIZE=256
+[   54s] + LOGGER_EVENTS_BUFFER_SIZE=256
+[   54s] + export LOGGER_RADIO_BUFFER_SIZE=256
+[   54s] + LOGGER_RADIO_BUFFER_SIZE=256
+[   54s] + export LOGGER_SYSTEM_BUFFER_SIZE=256
+[   54s] + LOGGER_SYSTEM_BUFFER_SIZE=256
+[   54s] + export TIZEN_INFORM_PATH=/mnt/inform/reboot-param.bin
+[   54s] + TIZEN_INFORM_PATH=/mnt/inform/reboot-param.bin
+[   54s] + export BUILD_dm_bow=m
+[   54s] + BUILD_dm_bow=m
+[   54s] + export BUILD_extcon_usb_fixed=m
+[   54s] + BUILD_extcon_usb_fixed=m
+[   54s] + export BUILD_inform_reboot=m
+[   54s] + BUILD_inform_reboot=m
+[   54s] + export BUILD_kdbus=m
+[   54s] + BUILD_kdbus=m
+[   54s] + export BUILD_logger=m
+[   54s] + BUILD_logger=m
+[   54s] + export BUILD_proc_tsm=m
+[   54s] + BUILD_proc_tsm=m
+[   54s] + export BUILD_zlogger=m
+[   54s] + BUILD_zlogger=m
+[   54s] + export THREAD_GROUP_CPUTIME_SUPPORT=1
+[   54s] + THREAD_GROUP_CPUTIME_SUPPORT=1
+[   54s] + export LLVM=1
+[   54s] + LLVM=1
+[   54s] + find kernel -name Makefile -exec sed -i s/-Wno-error=missing-attributes//g '{}' ';'
+[   54s] + make -C kernel clean KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4
+[   54s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   54s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4 M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel clean
+[   54s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+[   54s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+[   54s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   54s] + make -C kernel KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4
+[   54s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   54s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4 M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel CFLAGS_MODULE=-I/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/include modules
+[   54s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+[   55s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.o
+[   55s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.o
+[   56s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.o
+[   57s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.o
+[   57s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.o
+[   58s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/bus.o
+[   59s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/connection.o
+[   60s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/endpoint.o
+[   60s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/fs.o
+[   61s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/handle.o
+[   61s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/item.o
+[   62s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/main.o
+[   62s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/match.o
+[   63s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/message.o
+[   64s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/metadata.o
+[   64s] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/metadata.c:787:38: warning: implicit conversion from 'u64' (aka 'unsigned long long') to 'u32' (aka 'unsigned int') changes value from 2199023255551 to 4294967295 [-Wconstant-conversion]
+[   64s]   787 |                 out->set[1].caps[0] = CAP_FULL_SET.val;
+[   64s]       |                                     ~ ~~~~~~~~~~~~~^~~
+[   64s] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/metadata.c:789:38: warning: implicit conversion from 'u64' (aka 'unsigned long long') to 'u32' (aka 'unsigned int') changes value from 2199023255551 to 4294967295 [-Wconstant-conversion]
+[   64s]   789 |                 out->set[2].caps[0] = CAP_FULL_SET.val;
+[   64s]       |                                     ~ ~~~~~~~~~~~~~^~~
+[   64s] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/metadata.c:791:38: warning: implicit conversion from 'u64' (aka 'unsigned long long') to 'u32' (aka 'unsigned int') changes value from 2199023255551 to 4294967295 [-Wconstant-conversion]
+[   64s]   791 |                 out->set[3].caps[0] = CAP_FULL_SET.val;
+[   64s]       |                                     ~ ~~~~~~~~~~~~~^~~
+[   64s] 3 warnings generated.
+[   65s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/names.o
+[   65s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/node.o
+[   66s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/notify.o
+[   66s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/domain.o
+[   67s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/policy.o
+[   67s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/pool.o
+[   68s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/reply.o
+[   68s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/queue.o
+[   69s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/util.o
+[   69s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.o
+[   69s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.o
+[   70s] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.c:1072:13: warning: stack frame size (1080) exceeds limit (1024) in 'zlogger_dump_ioctl' [-Wframe-larger-than]
+[   70s]  1072 | static long zlogger_dump_ioctl(struct file *filp, unsigned int cmd, unsigned long arg)
+[   70s]       |             ^
+[   70s] 1 warning generated.
+[   70s]   MODPOST /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/Module.symvers
+[   70s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.mod.o
+[   71s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/.module-common.o
+[   71s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.ko
+[   71s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.ko
+[   71s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.mod.o
+[   72s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+[   72s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+[   72s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.mod.o
+[   72s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.ko
+[   72s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.ko
+[   73s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.mod.o
+[   73s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+[   73s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+[   73s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.mod.o
+[   74s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko
+[   74s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko
+[   74s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.mod.o
+[   74s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.ko
+[   74s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.ko
+[   75s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.mod.o
+[   75s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.ko
+[   75s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.ko
+[   76s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+[   76s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   76s] + make -C kernel modules_install KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4 INSTALL_MOD_STRIP=1 INSTALL_MOD_DIR=extra
+[   76s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   76s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4 M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel INSTALL_MOD_STRIP=1 INSTALL_MOD_PATH=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/../ modules_install
+[   76s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+[   76s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/dm-bow.ko
+[   76s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/dm-bow.ko
+[   76s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/extcon-usb-fixed.ko
+[   76s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/extcon-usb-fixed.ko
+[   76s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/inform-reboot.ko
+[   76s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/inform-reboot.ko
+[   76s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/logger.ko
+[   76s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/logger.ko
+[   76s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/proc-tsm.ko
+[   76s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/proc-tsm.ko
+[   76s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/kdbus/kdbus.ko
+[   76s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/kdbus/kdbus.ko
+[   76s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/zlogger/zlogger.ko
+[   76s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l/extra/zlogger/zlogger.ko
+[   76s]   DEPMOD  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-v7l
+[   76s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4'
+[   76s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   76s] + make -C kernel clean KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4-rt
+[   76s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   76s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4-rt M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel clean
+[   76s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+[   76s]   CLEAN   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/Module.symvers
+[   76s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+[   76s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   76s] + make -C kernel KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4-rt
+[   76s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   76s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4-rt M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel CFLAGS_MODULE=-I/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/include modules
+[   76s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+[   77s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.o
+[   78s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.o
+[   78s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.o
+[   79s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.o
+[   79s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.o
+[   80s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/bus.o
+[   81s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/connection.o
+[   82s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/endpoint.o
+[   82s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/fs.o
+[   83s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/handle.o
+[   83s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/item.o
+[   84s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/main.o
+[   84s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/match.o
+[   85s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/message.o
+[   86s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/metadata.o
+[   86s] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/metadata.c:787:38: warning: implicit conversion from 'u64' (aka 'unsigned long long') to 'u32' (aka 'unsigned int') changes value from 2199023255551 to 4294967295 [-Wconstant-conversion]
+[   86s]   787 |                 out->set[1].caps[0] = CAP_FULL_SET.val;
+[   86s]       |                                     ~ ~~~~~~~~~~~~~^~~
+[   86s] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/metadata.c:789:38: warning: implicit conversion from 'u64' (aka 'unsigned long long') to 'u32' (aka 'unsigned int') changes value from 2199023255551 to 4294967295 [-Wconstant-conversion]
+[   86s]   789 |                 out->set[2].caps[0] = CAP_FULL_SET.val;
+[   86s]       |                                     ~ ~~~~~~~~~~~~~^~~
+[   86s] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/metadata.c:791:38: warning: implicit conversion from 'u64' (aka 'unsigned long long') to 'u32' (aka 'unsigned int') changes value from 2199023255551 to 4294967295 [-Wconstant-conversion]
+[   86s]   791 |                 out->set[3].caps[0] = CAP_FULL_SET.val;
+[   86s]       |                                     ~ ~~~~~~~~~~~~~^~~
+[   86s] 3 warnings generated.
+[   86s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/names.o
+[   87s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/node.o
+[   87s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/notify.o
+[   88s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/domain.o
+[   88s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/policy.o
+[   89s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/pool.o
+[   90s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/reply.o
+[   90s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/queue.o
+[   91s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/util.o
+[   91s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.o
+[   91s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.o
+[   92s] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.c:1072:13: warning: stack frame size (1080) exceeds limit (1024) in 'zlogger_dump_ioctl' [-Wframe-larger-than]
+[   92s]  1072 | static long zlogger_dump_ioctl(struct file *filp, unsigned int cmd, unsigned long arg)
+[   92s]       |             ^
+[   92s] 1 warning generated.
+[   92s]   MODPOST /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/Module.symvers
+[   92s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.mod.o
+[   92s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/.module-common.o
+[   93s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.ko
+[   93s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.ko
+[   93s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.mod.o
+[   93s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+[   93s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko
+[   94s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.mod.o
+[   94s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.ko
+[   94s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.ko
+[   94s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.mod.o
+[   95s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+[   95s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko
+[   95s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.mod.o
+[   95s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko
+[   95s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko
+[   96s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.mod.o
+[   96s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.ko
+[   96s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.ko
+[   97s]   CC [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.mod.o
+[   97s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.ko
+[   97s]   BTF [M] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.ko
+[   97s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+[   97s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   97s] + make -C kernel modules_install KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4-rt INSTALL_MOD_STRIP=1 INSTALL_MOD_DIR=extra
+[   97s] make: Entering directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   97s] make -C /boot/kernel/devel/kernel-devel-arm-rpi4-rt M=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel INSTALL_MOD_STRIP=1 INSTALL_MOD_PATH=/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/../ modules_install
+[   97s] make[1]: Entering directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+[   98s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/dm-bow.ko
+[   98s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/dm-bow.ko
+[   98s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/extcon-usb-fixed.ko
+[   98s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/extcon-usb-fixed.ko
+[   98s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/inform-reboot.ko
+[   98s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/inform-reboot.ko
+[   98s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/logger.ko
+[   98s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/logger.ko
+[   98s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/proc-tsm.ko
+[   98s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/proc-tsm.ko
+[   98s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/kdbus/kdbus.ko
+[   98s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/kdbus/kdbus.ko
+[   98s]   INSTALL /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/zlogger/zlogger.ko
+[   98s]   STRIP   /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l/extra/zlogger/zlogger.ko
+[   98s]   DEPMOD  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/..//lib/modules/6.12.80-arm-rpi4-rt-v7l
+[   98s] make[1]: Leaving directory '/boot/kernel/devel/kernel-devel-arm-rpi4-rt'
+[   98s] make: Leaving directory '/home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel'
+[   98s] + unset LLVM
+[   98s] + exit 0
+[   98s] Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.UbMnFo
+[   98s] + umask 022
+[   98s] + cd /home/abuild/rpmbuild/BUILD
+[   98s] + /bin/rm -rf /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm
+[   98s] + /bin/mkdir -p /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm
+[   98s] + cd linux-tizen-modules-11.0.0
+[   98s] + export AR=llvm-ar RANLIB=llvm-ranlib
+[   98s] + AR=llvm-ar
+[   98s] + RANLIB=llvm-ranlib
+[   98s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+[   98s] + CC=armv7l-tizen-linux-gnueabi-clang
+[   98s] + CXX=armv7l-tizen-linux-gnueabi-clang++
+[   98s] + mkdir -p /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm//lib/modules
+[   98s] + cd lib/modules
+[   98s] + find -name '*.ko' -exec cp -a --parents '{}' /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm//lib/modules/ ';'
+[   98s] + cd -
+[   98s] /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0
+[   98s] + mkdir -p /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm//lib/modules/modprobe.d
+[   98s] + install -m 644 conf/tizen-modprobe-rpi4.conf /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm//lib/modules/modprobe.d
+[   98s] + mkdir -p /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm//lib/modules/modules-load.d
+[   98s] + install -m 644 conf/tizen-modules-rpi4.conf /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm//lib/modules/modules-load.d
+[   98s] + /usr/lib/rpm/find-debuginfo.sh -j8 --build-id-seed 11.0.0-0 --unique-debug-src-base linux-tizen-modules-11.0.0-0.arm -S debugsourcefiles.list /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0
+[   98s] + cp /usr/lib/rpm/debug.manifest /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/linux-tizen-modules-debuginfo.manifest
+[   98s] + cp /usr/lib/rpm/debug.manifest /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/linux-tizen-modules-debugsource.manifest
+[   98s] + /usr/lib/rpm/check-buildroot
+[   98s] + /usr/lib/rpm//brp-compress
+[   98s] + /usr/lib/rpm/brp-strip-static-archive /bin/strip
+[   99s] + /usr/lib/rpm/brp-python-hardlink
+[   99s] + /usr/lib/rpm/tizen/find-docs.sh /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm
+[   99s] + /usr/lib/rpm/tizen/find-isufiles.sh /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/isu.list
+[   99s] ~/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm ~/rpmbuild/BUILD/linux-tizen-modules-11.0.0
+[   99s] ~/rpmbuild/BUILD/linux-tizen-modules-11.0.0
+[   99s] + ABI_PROXY=
+[   99s] + /etc/hal/rootstrap/hal-rootstrap-checker.sh /home/abuild/rpmbuild/SOURCES /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm arm
+[   99s] Package: linux-tizen-modules, Group: System/Kernel
+[   99s] ##########################################################################################
+[   99s] # SUCCESS: hal-rootstrap-checker done                                                    #
+[   99s] ##########################################################################################
+[   99s] + ABI_PROXY=
+[   99s] + /etc/app-rootstrap/app-rootstrap-checker.sh /home/abuild/rpmbuild/SOURCES /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm arm
+[   99s] Package: linux-tizen-modules, Group: System/Kernel
+[   99s] # NOTICE: Config app-rootstrap-checker.yaml skipped                                      #
+[   99s] # NOTICE: Config web-plugin-rootstrap-checker.yaml skipped                               #
+[   99s] ##########################################################################################
+[   99s] # SUCCESS: app-rootstrap-checker done                                                    #
+[   99s] ##########################################################################################
+[   99s] Processing files: linux-tizen-modules-debugsource-11.0.0-0.armv7l
+[   99s] warning: Empty %files file /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/debugsourcefiles.list
+[   99s] Aptk: PG1hbmlmZXN0PgogPHJlcXVlc3Q+CiAgICA8ZG9tYWluIG5hbWU9Il8iLz4KIDwv
+[   99s] cmVxdWVzdD4KPC9tYW5pZmVzdD4K
+[   99s] 
+[   99s] Processing files: linux-tizen-modules-rpi4-11.0.0-0.armv7l
+[   99s] Aptk: PG1hbmlmZXN0PgoJPHJlcXVlc3Q+CgkJPGRvbWFpbiBuYW1lPSJfIiAvPgoJPC9y
+[   99s] ZXF1ZXN0Pgo8L21hbmlmZXN0Pgo=
+[   99s] 
+[   99s] Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.NOPR8a
+[   99s] + umask 022
+[   99s] + cd /home/abuild/rpmbuild/BUILD
+[   99s] + cd linux-tizen-modules-11.0.0
+[   99s] + LICENSEDIR=/home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm/usr/share/licenses/linux-tizen-modules-rpi4
+[   99s] + export LC_ALL=C
+[   99s] + LC_ALL=C
+[   99s] + export LICENSEDIR
+[   99s] + /bin/mkdir -p /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm/usr/share/licenses/linux-tizen-modules-rpi4
+[   99s] + cp -pr COPYING /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm/usr/share/licenses/linux-tizen-modules-rpi4
+[   99s] + exit 0
+[   99s] Provides: linux-tizen-modules-rpi4 = 11.0.0-0 linux-tizen-modules-rpi4(armv7l-32) = 11.0.0-0 stability-monitor-kernel-module
+[   99s] Requires(interp): /bin/sh
+[   99s] Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+[   99s] Requires(post): /bin/sh /bin/sh /usr/bin/find kmod-compat
+[   99s] Processing files: linux-tizen-modules-rpi4-rt-11.0.0-0.armv7l
+[   99s] Aptk: PG1hbmlmZXN0PgoJPHJlcXVlc3Q+CgkJPGRvbWFpbiBuYW1lPSJfIiAvPgoJPC9y
+[   99s] ZXF1ZXN0Pgo8L21hbmlmZXN0Pgo=
+[   99s] 
+[   99s] Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.SpJnI8
+[   99s] + umask 022
+[   99s] + cd /home/abuild/rpmbuild/BUILD
+[   99s] + cd linux-tizen-modules-11.0.0
+[   99s] + LICENSEDIR=/home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm/usr/share/licenses/linux-tizen-modules-rpi4-rt
+[   99s] + export LC_ALL=C
+[   99s] + LC_ALL=C
+[   99s] + export LICENSEDIR
+[   99s] + /bin/mkdir -p /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm/usr/share/licenses/linux-tizen-modules-rpi4-rt
+[   99s] + cp -pr COPYING /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm/usr/share/licenses/linux-tizen-modules-rpi4-rt
+[   99s] + exit 0
+[   99s] Provides: linux-tizen-modules-rpi4-rt = 11.0.0-0 linux-tizen-modules-rpi4-rt(armv7l-32) = 11.0.0-0 stability-monitor-kernel-module
+[   99s] Requires(interp): /bin/sh
+[   99s] Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+[   99s] Requires(post): /bin/sh /bin/sh /usr/bin/find kmod-compat
+[   99s] Checking for unpackaged file(s): /usr/lib/rpm/check-files /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm
+[   99s] Wrote: /home/abuild/rpmbuild/SRPMS/linux-tizen-modules-11.0.0-0.src.rpm
+[   99s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/linux-tizen-modules-debugsource-11.0.0-0.armv7l.rpm
+[   99s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/linux-tizen-modules-rpi4-11.0.0-0.armv7l.rpm
+[   99s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/linux-tizen-modules-rpi4-rt-11.0.0-0.armv7l.rpm
+[   99s] Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.Y6s7Px
+[   99s] + umask 022
+[   99s] + cd /home/abuild/rpmbuild/BUILD
+[   99s] + /bin/rm -rf /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm
+[   99s] + cd linux-tizen-modules-11.0.0
+[   99s] + rm -rf /home/abuild/rpmbuild/BUILDROOT/linux-tizen-modules-11.0.0-0.arm
+[   99s] + rm -rf /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/lib
+[   99s] + exit 0
+[   99s] ... checking for files with abuild user/group
+[   99s] ... creating baselibs
+[  100s] no targets for arch armv7l, nothing to do
+[  100s] 
+[  100s] ip-192-168-56-223 finished "build linux-tizen-modules.spec" at Mon Nov 30 10:27:09 UTC 2026.
+[  100s] 

@@ -1,0 +1,19 @@
+https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/builddata/buildlogs/standard/aarch64/succeeded/toybox.buildlog.txt
+91e30e1bd6f2322c96f8dd283392858324fba1ac7817cce7a3f5e0cdeff800e5  results/2026-11-30-unified-074219-lld-verification/evidence/targeted-logs/base-aarch64-toybox.full
+122:[   20s] [43/119] cumulate clang-accel-x86_64-aarch64-0.4-1.1
+193:[   20s] [114/119] cumulate clang-22.1.8-1.6
+243:[   31s] clang-22.1.8-1.6                      ########################################
+314:[   71s] clang-accel-x86_64-aarch64-0.4-1.1    ########################################
+377:[   80s] patching file scripts/make.sh
+396:[   80s] + LDFLAGS='-Wl,-z,relro,--as-needed -Wl,--gc-sections'
+411:[   80s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+418:[   99s] scripts/make.sh
+471:[  137s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++
+2217:[  157s] WARNING: /usr/bin/acpi is already stripped!
+2218:[  158s] WARNING: /usr/bin/arch is already stripped!
+2219:[  158s] WARNING: /usr/bin/ascii is already stripped!
+2220:[  158s] WARNING: /usr/bin/base32 is already stripped!
+2221:[  158s] WARNING: /usr/bin/base64 is already stripped!
+2222:[  158s] WARNING: /usr/bin/basename is already stripped!
+2223:[  158s] WARNING: /usr/bin/cat is already stripped!
+2224:[  158s] WARNING: /usr/bin/chgrp is already stripped!

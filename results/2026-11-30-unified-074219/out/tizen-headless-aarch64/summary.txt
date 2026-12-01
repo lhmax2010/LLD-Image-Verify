@@ -1,0 +1,76 @@
+lld_verify 1.0  images: tizen-unified-toolchain_20261130.074219_tizen-headless-aarch64
+repos: tizen-unified-toolchain_20261130.074219, tizen-base-toolchain_20261127.134540   expected Tizen LLD: 22.1.8
+toolchain tizen-base-toolchain_20261127.134540 aarch64: llvm Release 22.1.8-1.7, CLANG_DEFAULT_LINKER(cmake)=absent
+
+verdict        instances  unique
+NOT-LLD             2120    1981
+UNKNOWN              229      25
+TOTAL               2349    2006
+  tizen-unified-toolchain_20261130.074219_tizen-headless-aarch64: LLD 0/2349 (0.0%)  NOT-LLD 2120  UNKNOWN 229  RELOCATABLE 0
+
+source packages: NOT-LLD 357, UNKNOWN 7
+
+NOT-LLD / MIXED source packages (files not on LLD):
+  GraphicsMagick                       NOT-LLD    14  
+  abseil-cpp                           NOT-LLD    90  
+  account-common                       NOT-LLD     1  
+  account-manager                      NOT-LLD     1  
+  account-parser                       NOT-LLD     1  
+  acl                                  NOT-LLD     5  
+  activationd                          NOT-LLD    13  
+  alarm-manager                        NOT-LLD     3  
+  alsa-lib                             NOT-LLD     1  
+  alsa-utils                           NOT-LLD    16  
+  amd                                  NOT-LLD     8  
+  app-core                             NOT-LLD    12  
+  app-installers                       NOT-LLD     4  
+  app-svc                              NOT-LLD     1  
+  app2sd                               NOT-LLD     1  
+  appcore-agent                        NOT-LLD     1  
+  appcore-widget                       NOT-LLD     1  
+  argos_watchdog                       NOT-LLD     1  
+  attr                                 NOT-LLD     2  
+  aul                                  NOT-LLD    22  
+  bash                                 NOT-LLD     3  
+  bind                                 NOT-LLD    33  
+  bluetooth-agent                      NOT-LLD     1  
+  bluetooth-frwk                       NOT-LLD     6  
+  bluez                                NOT-LLD    15  
+  boost                                NOT-LLD     3  
+  brotli                               NOT-LLD     3  
+  btrfs-progs                          NOT-LLD    10  
+  bubblewrap                           NOT-LLD     1  
+  bundle                               NOT-LLD     5  
+  buxton2                              NOT-LLD     7  
+  bzip2                                NOT-LLD     2  
+  c-ares                               NOT-LLD     1  
+  calendar-service                     NOT-LLD     2  
+  capi-appfw-alarm                     NOT-LLD     1  
+  capi-appfw-app-common                NOT-LLD     1  
+  capi-appfw-app-control               NOT-LLD     2  
+  capi-appfw-app-manager               NOT-LLD     2  
+  capi-appfw-application               NOT-LLD     3  
+  capi-appfw-event                     NOT-LLD     1  
+  capi-appfw-package-manager           NOT-LLD     1  
+  capi-appfw-preference                NOT-LLD     2  
+  capi-base-common                     NOT-LLD     2  
+  capi-base-utils                      NOT-LLD     1  
+  capi-content-mime-type               NOT-LLD     1  
+  capi-machine-learning-inference      NOT-LLD     4  
+  capi-media-audio-io                  NOT-LLD     1  
+  capi-media-controller                NOT-LLD     3  
+  capi-media-image-util                NOT-LLD     1  
+  capi-media-player                    NOT-LLD     1  
+  capi-media-sound-manager             NOT-LLD     1  
+  capi-media-tool                      NOT-LLD     1  
+  capi-media-webrtc                    NOT-LLD     1  
+  capi-network-bluetooth               NOT-LLD     1  
+  capi-network-connection              NOT-LLD     1  
+  capi-network-softap                  NOT-LLD     2  
+  capi-network-tethering               NOT-LLD     1  
+  capi-network-ua                      NOT-LLD     1  
+  capi-network-vine                    NOT-LLD     7  
+  capi-network-wifi-aware              NOT-LLD     1  
+  ... 297 more in packages.csv
+
+outputs: /home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/out/tizen-headless-aarch64/files.csv  packages.csv  buildlog-evidence.csv

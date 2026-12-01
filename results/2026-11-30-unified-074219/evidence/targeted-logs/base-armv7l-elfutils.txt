@@ -1,0 +1,28 @@
+https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/builddata/buildlogs/standard/armv7l/succeeded/elfutils.buildlog.txt
+L81 [toolchain] [   30s] [5/121] cumulate glibc-2.40-1.8
+L120 [toolchain] [   30s] [44/121] cumulate clang-accel-x86_64-armv7l-0.4-1.1
+L124 [toolchain] [   30s] [48/121] cumulate gcc-c++-14.2.0-1.6
+L127 [toolchain] [   30s] [51/121] cumulate binutils-libs-2.43-1.8
+L153 [toolchain] [   30s] [77/121] cumulate glibc-locale-2.40-1.8
+L157 [toolchain] [   30s] [81/121] cumulate binutils-2.43-1.8
+L166 [toolchain] [   30s] [90/121] cumulate gcc-14.2.0-1.6
+L189 [toolchain] [   30s] [113/121] cumulate llvm-22.1.8-1.6
+L190 [toolchain] [   30s] [114/121] cumulate glibc-devel-2.40-1.8
+L191 [toolchain] [   30s] [115/121] cumulate clang-22.1.8-1.6
+L193 [toolchain] [   30s] [117/121] cumulate llvm-devel-22.1.8-1.6
+L403 [flags] [   81s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+L1924 [flags] [  173s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++
+L2296 [rpm] [  190s] Wrote: /home/abuild/rpmbuild/SRPMS/elfutils-0.189-1.9.src.rpm
+L2297 [rpm] [  191s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/elfutils-0.189-1.9.armv7l.rpm
+L2298 [rpm] [  193s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/elfutils-debugsource-0.189-1.9.armv7l.rpm
+L2299 [rpm] [  193s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libasm-0.189-1.9.armv7l.rpm
+L2300 [rpm] [  193s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libasm-devel-0.189-1.9.armv7l.rpm
+L2301 [rpm] [  193s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libelf-0.189-1.9.armv7l.rpm
+L2302 [rpm] [  194s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libelf-devel-0.189-1.9.armv7l.rpm
+L2303 [rpm] [  194s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdw-0.189-1.9.armv7l.rpm
+L2304 [rpm] [  198s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdw-devel-0.189-1.9.armv7l.rpm
+L2305 [rpm] [  198s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/elfutils-locale-0.189-1.9.noarch.rpm
+L2306 [rpm] [  201s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/elfutils-debuginfo-0.189-1.9.armv7l.rpm
+L2307 [rpm] [  201s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libasm-debuginfo-0.189-1.9.armv7l.rpm
+L2308 [rpm] [  202s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libelf-debuginfo-0.189-1.9.armv7l.rpm
+L2309 [rpm] [  203s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdw-debuginfo-0.189-1.9.armv7l.rpm

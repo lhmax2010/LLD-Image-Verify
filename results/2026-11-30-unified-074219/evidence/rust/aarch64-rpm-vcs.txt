@@ -1,0 +1,1 @@
+rust 1.90.0-1.aarch64 platform/upstream/rust#e7bd4d4b8811423852b61736cfafd74cc2abfd14

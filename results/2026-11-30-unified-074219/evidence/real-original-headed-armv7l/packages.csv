@@ -1,0 +1,2 @@
+source_package,package_verdict,repo,elf_files,LLD,LLD-OTHER,NOT-LLD,GOLD,MOLD,OTHER,GO-LINKER,RELOCATABLE,UNKNOWN,UNREADABLE,hints,binary_rpms,example_non_lld_path
+(no rpm owner),NOT-LLD,,3001,0,0,14,0,0,0,0,0,2987,0,no-rpm-owner=3001;old-tizen-gcc=2,,/rootfs/usr/apps/org.tizen.homescreen/bin/runner

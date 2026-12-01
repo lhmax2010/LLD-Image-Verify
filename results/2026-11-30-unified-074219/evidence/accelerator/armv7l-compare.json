@@ -1,0 +1,125 @@
+{
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/packages/armv7l/clang-accel-x86_64-armv7l-0.4-1.2.armv7l.rpm",
+  "http_status": 206,
+  "published_full_rpm_checksum": "08739fbfed077f7e7246e8934f7201703897131746141e4dba3a776835e6838b",
+  "header_read_bytes": 4194304,
+  "current_rpm": "clang-accel-x86_64-armv7l\t0.4-1.2.armv7l\tplatform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf\t8",
+  "previous_rpm": "clang-accel-x86_64-armv7l\t0.4-1.1.armv7l\tplatform/upstream/qemu-accel#419d8296b4073bbabab7123bec1abe4146087126\t8",
+  "files": {
+    "/emul/usr/bin/clang": {
+      "current": {
+        "file_digest": "",
+        "symlink": "clang-22"
+      },
+      "previous": {
+        "file_digest": "",
+        "symlink": "clang-22"
+      },
+      "identical": true
+    },
+    "/emul/usr/bin/clang++": {
+      "current": {
+        "file_digest": "",
+        "symlink": "clang-22"
+      },
+      "previous": {
+        "file_digest": "",
+        "symlink": "clang-22"
+      },
+      "identical": true
+    },
+    "/emul/usr/bin/clang-22": {
+      "current": {
+        "file_digest": "7b6f64dfffaf149ba8857582f0ae97dd0748c5b584e0c1a4c5119f76cc36706e",
+        "symlink": ""
+      },
+      "previous": {
+        "file_digest": "796d9c4650490199a50af32f3f1d56aa5e37f5516b6c6f959d4995dcd016325f",
+        "symlink": ""
+      },
+      "identical": false
+    },
+    "/emul/usr/bin/clang-linker-wrapper": {
+      "current": {
+        "file_digest": "5e8a5c18c97e7e4eccfac010368c114174f23730491436cbe8edd7a10b2e44a5",
+        "symlink": ""
+      },
+      "previous": {
+        "file_digest": "3746cdedd760b51b7ef058a5897c4e9c29f2de9512dc54fe2158bb57ce8f1d8e",
+        "symlink": ""
+      },
+      "identical": false
+    },
+    "/emul/usr/bin/clang-nvlink-wrapper": {
+      "current": {
+        "file_digest": "1e21700537ff9589bf9d23f2890bf50278182c01767ee2ff0c414c5b1d88f42f",
+        "symlink": ""
+      },
+      "previous": {
+        "file_digest": "1e5000ede9da540c6ea871af696a8a9a668b5a96d54a169e1082a4efb064db2b",
+        "symlink": ""
+      },
+      "identical": false
+    },
+    "/emul/usr/bin/ld.lld": {
+      "current": {
+        "file_digest": "c14b8b6ba210629401351f7763ce1fb5f3b6b072408122583e2a71b9c6cae9a0",
+        "symlink": ""
+      },
+      "previous": {
+        "file_digest": "9ecd1893b14dd19d8ffb8b582e48c1a4f1019b45019e1851e227c55b9ba57405",
+        "symlink": ""
+      },
+      "identical": false
+    },
+    "/emul/usr/bin/lld": {
+      "current": {
+        "file_digest": "c14b8b6ba210629401351f7763ce1fb5f3b6b072408122583e2a71b9c6cae9a0",
+        "symlink": ""
+      },
+      "previous": {
+        "file_digest": "9ecd1893b14dd19d8ffb8b582e48c1a4f1019b45019e1851e227c55b9ba57405",
+        "symlink": ""
+      },
+      "identical": false
+    },
+    "/emul/usr/bin/llvm-offload-wrapper": {
+      "current": {
+        "file_digest": "38858349fdbc3a4d7d575395eaf37f32359c9d48e15e47a101c3f44520778297",
+        "symlink": ""
+      },
+      "previous": {
+        "file_digest": "503016c36ab96c32bbcc5aeef5881fe8b7ec703777bfa3b06636f285364aaf17",
+        "symlink": ""
+      },
+      "identical": false
+    },
+    "/emul/usr/lib64/libLLVM.so.22.1": {
+      "current": null,
+      "previous": {
+        "file_digest": "871698b6bda9606af6fa003e794b612acd68c65818dbc845e6dba0fc2f8fe069",
+        "symlink": ""
+      },
+      "identical": false
+    },
+    "/emul/usr/lib64/libclang-cpp.so.22.1": {
+      "current": null,
+      "previous": {
+        "file_digest": "096a20966a7666400a84b596895e4721e751552985c290a66de83f842c465074",
+        "symlink": ""
+      },
+      "identical": false
+    },
+    "/usr/lib/baselibs-x86_64-armv7l/bin/llvm-config": {
+      "current": {
+        "file_digest": "dca5b290d49799c6e626a628a3d59110885a35e2fae42d6c1169226dade10eb4",
+        "symlink": ""
+      },
+      "previous": {
+        "file_digest": "2846a4014e241fef38bca330fdd46619c45358bb9c76531f076f4ed1e971ad68",
+        "symlink": ""
+      },
+      "identical": false
+    }
+  }
+}

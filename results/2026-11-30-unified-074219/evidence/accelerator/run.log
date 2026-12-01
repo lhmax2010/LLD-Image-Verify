@@ -1,0 +1,2 @@
+armv7l clang-accel-x86_64-armv7l	0.4-1.2.armv7l	platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf	8 {'/emul/usr/bin/clang-22': False, '/emul/usr/bin/ld.lld': False}
+aarch64 clang-accel-x86_64-aarch64	0.4-1.2.aarch64	platform/upstream/qemu-accel#d1efa2a638768b7083a1e6572bdfbba7340df7bf	8 {'/emul/usr/bin/clang-22': False, '/emul/usr/bin/ld.lld': False}

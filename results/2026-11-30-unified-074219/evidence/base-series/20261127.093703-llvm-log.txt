@@ -1,0 +1,12 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.093703/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt
+L1: [    0s] on X86_64, no limit mem size
+L2: [    0s] Using BUILD_ROOT=/root/gbsbuild-ROOT/NGBS-ROOT/worker/scratch.7
+L3: [    0s] Using BUILD_ARCH=armv7l:armv6l:armv5tel
+L4: [    0s] 
+L5: [    0s] 
+L6: [    0s] 8b1d135c95a1 started "build llvm.spec" at Fri Nov 27 09:54:39 UTC 2026.
+L7: [    0s] 
+L8: [    0s] Building llvm for project 'Tizen-Base-Toolchain' repository 'standard' arch 'armv7l' srcmd5 '86390422a462357934bf845d05913149'
+L15981: [ 3888s] Wrote: /home/abuild/rpmbuild/SRPMS/llvm-22.1.8-2.1.src.rpm
+L15982: [ 3895s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/llvm-22.1.8-2.1.armv7l.rpm
+L15987: [ 3981s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/clang-22.1.8-2.1.armv7l.rpm

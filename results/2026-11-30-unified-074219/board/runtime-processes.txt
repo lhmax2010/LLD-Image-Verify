@@ -1,0 +1,478 @@
+SECTION	processes
+COLLECTOR	21376	1
+PID	100	kworker/R-ipv6_addrconf
+EXE_FAIL	100	unavailable
+MAPS_READ	100
+PID	101	kworker/u16:1-v3d_bin
+EXE_FAIL	101	unavailable
+MAPS_READ	101
+PID	102	krfcommd
+EXE_FAIL	102	unavailable
+MAPS_READ	102
+PID	10238	kworker/2:2H
+EXE_FAIL	10238	unavailable
+MAPS_READ	10238
+PID	103	kworker/u17:3-events_unbound
+EXE_FAIL	103	unavailable
+MAPS_READ	103
+PID	105	irq/54-vc4 hdmi hpd connected
+EXE_FAIL	105	unavailable
+MAPS_READ	105
+PID	106	irq/55-vc4 hdmi hpd disconnected
+EXE_FAIL	106	unavailable
+MAPS_READ	106
+PID	107	cec-vc4-hdmi-0
+EXE_FAIL	107	unavailable
+MAPS_READ	107
+PID	108	irq/56-vc4 hdmi cec rx
+EXE_FAIL	108	unavailable
+MAPS_READ	108
+PID	109	irq/57-vc4 hdmi cec tx
+EXE_FAIL	109	unavailable
+MAPS_READ	109
+PID	110	irq/58-vc4 hdmi hpd connected
+EXE_FAIL	110	unavailable
+MAPS_READ	110
+PID	111	irq/59-vc4 hdmi hpd disconnected
+EXE_FAIL	111	unavailable
+MAPS_READ	111
+PID	112	cec-vc4-hdmi-1
+EXE_FAIL	112	unavailable
+MAPS_READ	112
+PID	113	irq/60-vc4 hdmi cec rx
+EXE_FAIL	113	unavailable
+MAPS_READ	113
+PID	114	irq/61-vc4 hdmi cec tx
+EXE_FAIL	114	unavailable
+MAPS_READ	114
+PID	115	card0-crtc0
+EXE_FAIL	115	unavailable
+MAPS_READ	115
+PID	116	card0-crtc1
+EXE_FAIL	116	unavailable
+MAPS_READ	116
+PID	117	card0-crtc2
+EXE_FAIL	117	unavailable
+MAPS_READ	117
+PID	118	card0-crtc3
+EXE_FAIL	118	unavailable
+MAPS_READ	118
+PID	119	card0-crtc4
+EXE_FAIL	119	unavailable
+MAPS_READ	119
+PID	120	card0-crtc5
+EXE_FAIL	120	unavailable
+MAPS_READ	120
+PID	121	kworker/R-sdhci
+EXE_FAIL	121	unavailable
+MAPS_READ	121
+PID	122	irq/68-mmc0
+EXE_FAIL	122	unavailable
+MAPS_READ	122
+PID	123	kworker/u20:2-kvfree_rcu_reclaim
+EXE_FAIL	123	unavailable
+MAPS_READ	123
+PID	125	kworker/R-v3d_bin
+EXE_FAIL	125	unavailable
+MAPS_READ	125
+PID	126	kworker/R-v3d_render
+EXE_FAIL	126	unavailable
+MAPS_READ	126
+PID	127	kworker/R-v3d_tfu
+EXE_FAIL	127	unavailable
+MAPS_READ	127
+PID	128	kworker/R-v3d_csd
+EXE_FAIL	128	unavailable
+MAPS_READ	128
+PID	129	kworker/R-v3d_cache_clean
+EXE_FAIL	129	unavailable
+MAPS_READ	129
+PID	13	kworker/R-mm_percpu_wq
+EXE_FAIL	13	unavailable
+MAPS_READ	13
+PID	130	kworker/R-v3d_cpu
+EXE_FAIL	130	unavailable
+MAPS_READ	130
+PID	131	kworker/3:2-events
+EXE_FAIL	131	unavailable
+MAPS_READ	131
+PID	139	kworker/1:1H-kblockd
+EXE_FAIL	139	unavailable
+MAPS_READ	139
+PID	14	rcu_tasks_rude_kthread
+EXE_FAIL	14	unavailable
+MAPS_READ	14
+PID	147	kworker/R-mmc_complete
+EXE_FAIL	147	unavailable
+MAPS_READ	147
+PID	15	rcu_tasks_trace_kthread
+EXE_FAIL	15	unavailable
+MAPS_READ	15
+PID	16	ksoftirqd/0
+EXE_FAIL	16	unavailable
+MAPS_READ	16
+PID	17	rcu_sched
+EXE_FAIL	17	unavailable
+MAPS_READ	17
+PID	18	rcu_exp_par_gp_kthread_worker/0
+EXE_FAIL	18	unavailable
+MAPS_READ	18
+PID	182	kworker/2:1H-kblockd
+EXE_FAIL	182	unavailable
+MAPS_READ	182
+PID	183	jbd2/mmcblk0p6-8
+EXE_FAIL	183	unavailable
+MAPS_READ	183
+PID	184	kworker/R-ext4-rsv-conversion
+EXE_FAIL	184	unavailable
+MAPS_READ	184
+PID	19	rcu_exp_gp_kthread_worker
+EXE_FAIL	19	unavailable
+MAPS_READ	19
+PID	190	kworker/0:2H-mmc_complete
+EXE_FAIL	190	unavailable
+MAPS_READ	190
+PID	19253	kworker/u16:0-v3d_tfu
+EXE_FAIL	19253	unavailable
+MAPS_READ	19253
+PID	19450	kworker/2:2-events
+EXE_FAIL	19450	unavailable
+MAPS_READ	19450
+PID	19470	kworker/3:0H
+EXE_FAIL	19470	unavailable
+MAPS_READ	19470
+PID	19490	kworker/3:0-mm_percpu_wq
+EXE_FAIL	19490	unavailable
+MAPS_READ	19490
+PID	19872	kworker/1:0-events
+EXE_FAIL	19872	unavailable
+MAPS_READ	19872
+PID	2	kthreadd
+EXE_FAIL	2	unavailable
+MAPS_READ	2
+PID	20	migration/0
+EXE_FAIL	20	unavailable
+MAPS_READ	20
+PID	202	kworker/u19:1-kvfree_rcu_reclaim
+EXE_FAIL	202	unavailable
+MAPS_READ	202
+PID	21	cpuhp/0
+EXE_FAIL	21	unavailable
+MAPS_READ	21
+PID	21265	kworker/1:0H
+EXE_FAIL	21265	unavailable
+MAPS_READ	21265
+PID	21376	bash
+EXE	21376	/usr/bin/bash
+STAT	ELF	45826 1307 447272 1795844532	5590ddd0718c5aa35a03555217813fdf455c3fb5a7d124f22b9ea644b15ad973	/usr/bin/bash
+MAP	21376	b3:02	1307	r-xp	00000000	/usr/bin/bash
+MAP	21376	b3:02	1307	r--p	00067000	/usr/bin/bash
+MAP	21376	b3:02	1307	rw-p	00069000	/usr/bin/bash
+MAP	21376	b3:02	1249	r-xp	00000000	/usr/lib/libnss_compat.so.2
+STAT	ELF	45826 1249 34364 1795840807	25d1f72780d2db1d2df0e8379d5204f26f1ce3b5693faa09f937d5a2fb08fccb	/usr/lib/libnss_compat.so.2
+MAP	21376	b3:02	1249	r--p	00007000	/usr/lib/libnss_compat.so.2
+MAP	21376	b3:02	1249	rw-p	00008000	/usr/lib/libnss_compat.so.2
+MAP	21376	b3:02	1244	r-xp	00000000	/usr/lib/libc.so.6
+STAT	ELF	45826 1244 1429532 1795840807	9f2ae4ee0d10374c7681a33b09b5a84dbfca82c3d1bc012edf81483f11202b96	/usr/lib/libc.so.6
+MAP	21376	b3:02	1244	r--p	00159000	/usr/lib/libc.so.6
+MAP	21376	b3:02	1244	rw-p	0015b000	/usr/lib/libc.so.6
+MAP	21376	b3:02	1302	r-xp	00000000	/usr/lib/libgcc_s.so.1
+STAT	ELF	45826 1302 106212 1795843469	7bb67d4b662f2008d802025d41becdcf762bb3fb13411772623c376ec41e0f52	/usr/lib/libgcc_s.so.1
+MAP	21376	b3:02	1302	rw-p	00019000	/usr/lib/libgcc_s.so.1
+MAP	21376	b3:02	1241	r-xp	00000000	/usr/lib/ld-linux.so.3
+STAT	ELF	45826 1241 191772 1795840807	b3965aa7c6075447c2456b0a28ed7e377239ed9686a5baac7c7cea3f2ad37f78	/usr/lib/ld-linux.so.3
+MAP	21376	b3:02	1241	r--p	0002c000	/usr/lib/ld-linux.so.3
+MAP	21376	b3:02	1241	rw-p	0002e000	/usr/lib/ld-linux.so.3
+MAPS_READ	21376
+PID	22	cpuhp/1
+EXE_FAIL	22	unavailable
+MAPS_READ	22
+PID	224	jbd2/mmcblk0p2-8
+EXE_FAIL	224	unavailable
+MAPS_READ	224
+PID	225	kworker/R-ext4-rsv-conversion
+EXE_FAIL	225	unavailable
+MAPS_READ	225
+PID	229	jbd2/mmcblk0p3-8
+EXE_FAIL	229	unavailable
+MAPS_READ	229
+PID	23	migration/1
+EXE_FAIL	23	unavailable
+MAPS_READ	23
+PID	230	kworker/R-ext4-rsv-conversion
+EXE_FAIL	230	unavailable
+MAPS_READ	230
+PID	232	jbd2/mmcblk0p10-8
+EXE_FAIL	232	unavailable
+MAPS_READ	232
+PID	233	kworker/R-ext4-rsv-conversion
+EXE_FAIL	233	unavailable
+MAPS_READ	233
+PID	24	ksoftirqd/1
+EXE_FAIL	24	unavailable
+MAPS_READ	24
+PID	2628	sh
+EXE_FAIL	2628	unavailable
+/usr/bin/bash: line 60: /proc/2628/maps: Permission denied
+MAPS_FAIL	2628	unavailable
+PID	27	cpuhp/2
+EXE_FAIL	27	unavailable
+MAPS_READ	27
+PID	278	jbd2/mmcblk0p9-8
+EXE_FAIL	278	unavailable
+MAPS_READ	278
+PID	279	kworker/R-ext4-rsv-conversion
+EXE_FAIL	279	unavailable
+MAPS_READ	279
+PID	28	migration/2
+EXE_FAIL	28	unavailable
+MAPS_READ	28
+PID	288	f2fs_ckpt-179:5
+EXE_FAIL	288	unavailable
+MAPS_READ	288
+PID	289	f2fs_flush-179:5
+EXE_FAIL	289	unavailable
+MAPS_READ	289
+PID	29	ksoftirqd/2
+EXE_FAIL	29	unavailable
+MAPS_READ	29
+PID	290	f2fs_discard-179:5
+EXE_FAIL	290	unavailable
+MAPS_READ	290
+PID	3	pool_workqueue_release
+EXE_FAIL	3	unavailable
+MAPS_READ	3
+PID	309	kworker/u19:2
+EXE_FAIL	309	unavailable
+MAPS_READ	309
+PID	3187	kworker/0:1-events
+EXE_FAIL	3187	unavailable
+MAPS_READ	3187
+PID	319	f2fs_gc-179:5
+EXE_FAIL	319	unavailable
+MAPS_READ	319
+PID	32	cpuhp/3
+EXE_FAIL	32	unavailable
+MAPS_READ	32
+PID	33	migration/3
+EXE_FAIL	33	unavailable
+MAPS_READ	33
+PID	34	ksoftirqd/3
+EXE_FAIL	34	unavailable
+MAPS_READ	34
+PID	37	kworker/u17:0-events_unbound
+EXE_FAIL	37	unavailable
+MAPS_READ	37
+PID	38	kworker/u18:0-ext4-rsv-conversion
+EXE_FAIL	38	unavailable
+MAPS_READ	38
+PID	384	kworker/u21:2-hci0
+EXE_FAIL	384	unavailable
+MAPS_READ	384
+PID	39	kworker/u19:0-events_unbound
+EXE_FAIL	39	unavailable
+MAPS_READ	39
+PID	4	kworker/R-kvfree_rcu_reclaim
+EXE_FAIL	4	unavailable
+MAPS_READ	4
+PID	40	kworker/u20:0-events_unbound
+EXE_FAIL	40	unavailable
+MAPS_READ	40
+PID	41	kdevtmpfs
+EXE_FAIL	41	unavailable
+MAPS_READ	41
+PID	42	kworker/R-inet_frag_wq
+EXE_FAIL	42	unavailable
+MAPS_READ	42
+PID	43	kauditd
+EXE_FAIL	43	unavailable
+MAPS_READ	43
+PID	44	khungtaskd
+EXE_FAIL	44	unavailable
+MAPS_READ	44
+PID	45	oom_reaper
+EXE_FAIL	45	unavailable
+MAPS_READ	45
+PID	454	kworker/u18:2-loop0
+EXE_FAIL	454	unavailable
+MAPS_READ	454
+PID	46	kworker/u20:1-kvfree_rcu_reclaim
+EXE_FAIL	46	unavailable
+MAPS_READ	46
+PID	47	kworker/R-writeback
+EXE_FAIL	47	unavailable
+MAPS_READ	47
+PID	48	kcompactd0
+EXE_FAIL	48	unavailable
+MAPS_READ	48
+PID	4825	kworker/0:1H
+EXE_FAIL	4825	unavailable
+MAPS_READ	4825
+PID	49	kworker/R-cryptd
+EXE_FAIL	49	unavailable
+MAPS_READ	49
+PID	4985	kworker/u18:1-events_unbound
+EXE_FAIL	4985	unavailable
+MAPS_READ	4985
+PID	5	kworker/R-rcu_gp
+EXE_FAIL	5	unavailable
+MAPS_READ	5
+PID	50	kworker/R-kblockd
+EXE_FAIL	50	unavailable
+MAPS_READ	50
+PID	504	kworker/R-ext4-rsv-conversion
+EXE_FAIL	504	unavailable
+MAPS_READ	504
+PID	51	kworker/R-blkcg_punt_bio
+EXE_FAIL	51	unavailable
+MAPS_READ	51
+PID	510	kworker/R-ext4-rsv-conversion
+EXE_FAIL	510	unavailable
+MAPS_READ	510
+PID	513	psimon
+EXE_FAIL	513	unavailable
+MAPS_READ	513
+PID	52	kworker/u17:1-events_unbound
+EXE_FAIL	52	unavailable
+MAPS_READ	52
+PID	54	watchdogd
+EXE_FAIL	54	unavailable
+MAPS_READ	54
+PID	56	kworker/R-rpciod
+EXE_FAIL	56	unavailable
+MAPS_READ	56
+PID	563	login
+EXE_FAIL	563	unavailable
+/usr/bin/bash: line 60: /proc/563/maps: Permission denied
+MAPS_FAIL	563	unavailable
+PID	57	kworker/R-xprtiod
+EXE_FAIL	57	unavailable
+MAPS_READ	57
+PID	58	kworker/R-cfg80211
+EXE_FAIL	58	unavailable
+MAPS_READ	58
+PID	59	kswapd0
+EXE_FAIL	59	unavailable
+MAPS_READ	59
+PID	6	kworker/R-sync_wq
+EXE_FAIL	6	unavailable
+MAPS_READ	6
+PID	60	kworker/R-nfsiod
+EXE_FAIL	60	unavailable
+MAPS_READ	60
+PID	61	kworker/u21:0-hci0
+EXE_FAIL	61	unavailable
+MAPS_READ	61
+PID	62	kworker/u22:0
+EXE_FAIL	62	unavailable
+MAPS_READ	62
+PID	63	kworker/u23:0
+EXE_FAIL	63	unavailable
+MAPS_READ	63
+PID	64	kworker/u24:0
+EXE_FAIL	64	unavailable
+MAPS_READ	64
+PID	65	kworker/u25:0
+EXE_FAIL	65	unavailable
+MAPS_READ	65
+PID	66	kworker/R-kthrotld
+EXE_FAIL	66	unavailable
+MAPS_READ	66
+PID	67	kworker/1:1-mm_percpu_wq
+EXE_FAIL	67	unavailable
+MAPS_READ	67
+PID	6769	kworker/u16:3-v3d_render
+EXE_FAIL	6769	unavailable
+MAPS_READ	6769
+PID	6816	kworker/1:2H
+EXE_FAIL	6816	unavailable
+MAPS_READ	6816
+PID	7	kworker/R-slub_flushwq
+EXE_FAIL	7	unavailable
+MAPS_READ	7
+PID	7012	kworker/3:1-events
+EXE_FAIL	7012	unavailable
+MAPS_READ	7012
+PID	71	kworker/1:5-events
+EXE_FAIL	71	unavailable
+MAPS_READ	71
+PID	77	hwrng
+EXE_FAIL	77	unavailable
+MAPS_READ	77
+PID	78	kworker/R-iscsi_conn_cleanup
+EXE_FAIL	78	unavailable
+MAPS_READ	78
+PID	792	kworker/u16:2-v3d_tfu
+EXE_FAIL	792	unavailable
+MAPS_READ	792
+PID	7990	kworker/3:2H
+EXE_FAIL	7990	unavailable
+MAPS_READ	7990
+PID	8	kworker/R-netns
+EXE_FAIL	8	unavailable
+MAPS_READ	8
+PID	80	kworker/R-uas
+EXE_FAIL	80	unavailable
+MAPS_READ	80
+PID	81	kworker/2:1-mm_percpu_wq
+EXE_FAIL	81	unavailable
+MAPS_READ	81
+PID	83	kworker/R-dm_bufio_cache
+EXE_FAIL	83	unavailable
+MAPS_READ	83
+PID	84	sugov:0
+EXE_FAIL	84	unavailable
+MAPS_READ	84
+PID	85	vchiq-slot/0
+EXE_FAIL	85	unavailable
+MAPS_READ	85
+PID	86	vchiq-recy/0
+EXE_FAIL	86	unavailable
+MAPS_READ	86
+PID	87	vchiq-sync/0
+EXE_FAIL	87	unavailable
+MAPS_READ	87
+PID	88	vchiq-keep/0
+EXE_FAIL	88	unavailable
+MAPS_READ	88
+PID	90	kworker/3:1H-kblockd
+EXE_FAIL	90	unavailable
+MAPS_READ	90
+PID	91	SMIO
+EXE_FAIL	91	unavailable
+MAPS_READ	91
+PID	9137	kworker/0:0
+EXE_FAIL	9137	unavailable
+MAPS_READ	9137
+PID	92	kworker/R-mmal-vchiq
+EXE_FAIL	92	unavailable
+MAPS_READ	92
+PID	93	kworker/R-mmal-vchiq
+EXE_FAIL	93	unavailable
+MAPS_READ	93
+PID	94	kworker/R-mmal-vchiq
+EXE_FAIL	94	unavailable
+MAPS_READ	94
+PID	95	kworker/R-mmal-vchiq
+EXE_FAIL	95	unavailable
+MAPS_READ	95
+PID	96	kworker/R-mmal-vchiq
+EXE_FAIL	96	unavailable
+MAPS_READ	96
+PID	97	kworker/R-mmal-vchiq
+EXE_FAIL	97	unavailable
+MAPS_READ	97
+PID	9766	kworker/2:0-events
+EXE_FAIL	9766	unavailable
+MAPS_READ	9766
+PID	98	kworker/R-mmal-vchiq
+EXE_FAIL	98	unavailable
+MAPS_READ	98
+PID	99	kworker/R-mld
+EXE_FAIL	99	unavailable
+MAPS_READ	99
+SECTION_END	processes	0
+SECTION	boot-id-end
+8b2dbb48-68b9-4781-a0c0-b4774ba49a3a
+SECTION_END	boot-id-end	0
+BOARD_RUNTIME_END

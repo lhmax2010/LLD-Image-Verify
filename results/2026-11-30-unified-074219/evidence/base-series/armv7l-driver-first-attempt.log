@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scripts/probe-base-series-arm.py", line 118, in <module>
+    results[name] = probe(rows[name], qemu)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scripts/probe-base-series-arm.py", line 97, in probe
+    execution = subprocess.run(command, cwd=root, capture_output=True, text=True, timeout=60)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/host-v11/sysroot/usr/bin/qemu-arm', '-L', '/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648', '-E', 'LD_LIBRARY_PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib', '-E', 'PATH=/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/bin', '/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/bin/armv7l-tizen-linux-gnueabi-clang', '--version']' timed out after 60 seconds

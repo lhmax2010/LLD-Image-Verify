@@ -1,0 +1,17 @@
+27170468c0be1865d86d1fce3076ef6af909262f6a74640012bb4eacea6ab4bd  lld_verify.py
+4490264789664004612344e656de6913a5bb990b7b15f8fc897f66d80778ebb8  README.md
+b9caa03135677c2a76dd2bc145ff3f32c257d85fbd9c94f2a0cae7b5bff6f1e9  selftest/make_fixture.py
+patching file lld_verify.py
+patching file lld_verify.py
+patching file lld_verify.py
+patching file lld_verify.py
+patching file selftest/make_fixture.py
+patching file selftest/run.sh
+patching file README.md
+patching file lld_verify.py
+patching file selftest/compare_scan.py
+patching file lld_verify.py
+patching file README.md
+lld_verify.py: OK
+README.md: OK
+Nine-patch replay reproduced all five final source files byte for byte.

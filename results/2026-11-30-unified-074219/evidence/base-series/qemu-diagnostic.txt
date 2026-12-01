@@ -1,0 +1,126 @@
+479585 brk(NULL) = 0x00441000
+479585 getpid() = 479585
+479585 readlink("/proc/479585/exe",0x407feae0,4095) = 143
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 mmap2(NULL,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x40831000
+479585 readlinkat(AT_FDCWD,"/proc/self/exe",0x407fd838,4096) = 143
+479585 access("/etc/ld.so.preload",R_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/libclang-cpp.so.22.1",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fd070,512) = 512
+479585 statx(3,"",AT_EMPTY_PATH|AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fcd80) = 0
+479585 mmap2(NULL,31731496,PROT_NONE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE,-1,0) = 0x40833000
+479585 mmap2(0x40840000,31665960,PROT_READ,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0) = 0x40840000
+479585 munmap(0x40833000,53248) = 0
+479585 munmap(0x42673000,12072) = 0
+479585 mprotect(0x41234000,21131264,PROT_NONE) = 0
+479585 mmap2(0x41243000,19660800,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x9f3) = 0x41243000
+479585 mmap2(0x42513000,1282048,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x1cb3) = 0x42513000
+479585 mmap2(0x4265b000,36864,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x1deb) = 0x4265b000
+479585 mmap2(0x42664000,61224,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_FIXED,-1,0) = 0x42664000
+479585 close(3) = 0
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/libLLVM.so.22.1",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fd060,512) = 512
+479585 statx(3,"",AT_EMPTY_PATH|AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fcd70) = 0
+479585 mmap2(NULL,32081294,PROT_NONE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE,-1,0) = 0x42673000
+479585 mmap2(0x42680000,32015758,PROT_READ,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0) = 0x42680000
+479585 munmap(0x42673000,53248) = 0
+479585 munmap(0x44509000,9614) = 0
+479585 mprotect(0x43023000,21577728,PROT_NONE) = 0
+479585 mmap2(0x43032000,20881408,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x9a2) = 0x43032000
+479585 mmap2(0x4442b000,512000,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x1d8b) = 0x4442b000
+479585 mmap2(0x444b7000,12288,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x1e07) = 0x444b7000
+479585 mmap2(0x444ba000,320910,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_FIXED,-1,0) = 0x444ba000
+479585 close(3) = 0
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/libstdc++.so.6",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fd050,512) = 512
+479585 statx(3,"",AT_EMPTY_PATH|AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fcd60) = 0
+479585 mmap2(NULL,1693056,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x44509000
+479585 mmap2(0x4469d000,28672,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x194) = 0x4469d000
+479585 mmap2(0x446a4000,9600,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_FIXED,-1,0) = 0x446a4000
+479585 close(3) = 0
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/libm.so.6",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/bin/../lib/libm.so.6",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+479585 statx(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/bin/../lib/",AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fccf8) = 0
+479585 openat(AT_FDCWD,"/etc/ld.so.cache",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 statx(3,"",AT_EMPTY_PATH|AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fcdb0) = 0
+479585 mmap2(NULL,70316,PROT_READ,MAP_PRIVATE,3,0) = 0x446a7000
+479585 close(3) = 0
+479585 openat(AT_FDCWD,"/lib32/libm.so.6",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fd040,512) = 512
+479585 close(3) = 0
+479585 openat(AT_FDCWD,"/lib/libm.so.6",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fd040,512) = 512
+479585 statx(3,"",AT_EMPTY_PATH|AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fcd50) = 0
+479585 mmap2(NULL,315408,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x446b9000
+479585 mmap2(0x44705000,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x4c) = 0x44705000
+479585 close(3) = 0
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/libgcc_s.so.1",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fd030,512) = 512
+479585 statx(3,"",AT_EMPTY_PATH|AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fcd40) = 0
+479585 mmap2(NULL,109020,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x44707000
+479585 mmap2(0x44721000,4096,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x19) = 0x44721000
+479585 close(3) = 0
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/libc.so.6",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/bin/../lib/libc.so.6",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/lib32/libc.so.6",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fd020,512) = 512
+479585 close(3) = 0
+479585 openat(AT_FDCWD,"/lib/libc.so.6",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fd020,512) = 512
+479585 statx(3,"",AT_EMPTY_PATH|AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fcd30) = 0
+479585 mmap2(NULL,1441996,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x44722000
+479585 mmap2(0x4487b000,12288,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x159) = 0x4487b000
+479585 mmap2(0x4487e000,16588,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS|MAP_FIXED,-1,0) = 0x4487e000
+479585 close(3) = 0
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/librt.so.1",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/../lib/librt.so.1",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+479585 statx(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/../lib/",AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fccb8) = 0
+479585 openat(AT_FDCWD,"/lib32/librt.so.1",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fd000,512) = 512
+479585 close(3) = 0
+479585 openat(AT_FDCWD,"/lib/librt.so.1",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fd000,512) = 512
+479585 statx(3,"",AT_EMPTY_PATH|AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fcd10) = 0
+479585 mmap2(NULL,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_ANONYMOUS,-1,0) = 0x40833000
+479585 mmap2(NULL,8200,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x40835000
+479585 mmap2(0x40836000,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x1) = 0x40836000
+479585 close(3) = 0
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/libdl.so.2",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/../lib/libdl.so.2",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/lib32/libdl.so.2",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fcff0,512) = 512
+479585 close(3) = 0
+479585 openat(AT_FDCWD,"/lib/libdl.so.2",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = 3
+479585 read(3,0x407fcff0,512) = 512
+479585 statx(3,"",AT_EMPTY_PATH|AT_NO_AUTOMOUNT|AT_STATX_SYNC_AS_STAT,STATX_BASIC_STATS,0x407fcd00) = 0
+479585 mmap2(NULL,12296,PROT_EXEC|PROT_READ,MAP_PRIVATE|MAP_DENYWRITE,3,0) = 0x40838000
+479585 mmap2(0x4083a000,8192,PROT_READ|PROT_WRITE,MAP_PRIVATE|MAP_DENYWRITE|MAP_FIXED,3,0x2) = 0x4083a000
+479585 close(3) = 0
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 access("/run/dlconf.dat",F_OK) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/libz.so.1",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/home/linhao/lss/LLD_Image_Check/results/2026-11-30-unified-074219-lld-verification/scratch/base-series-probes/20261130.133648/usr/lib/../lib/libz.so.1",O_RDONLY|O_LARGEFILE|O_CLOEXEC) = -1 errno=2 (No such file or directory)
+479585 openat(AT_FDCWD,"/lib/libz.so.1",O_RDONLY|O_LARGEFILE|O_CLOEXEC)
