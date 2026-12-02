@@ -1,0 +1,96 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "ise-engine-glm",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/ise-engine-glm.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 387,
+  "bytes": 26993,
+  "sha256": "dbc6873131a31759481de37a2943ac9f8b3d1a145348f3c3c732034bc9ea1df4",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        72,
+        "[   18s] [44/118] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        111,
+        "[   18s] [83/118] keeping binutils-2.43-1.17"
+      ],
+      [
+        115,
+        "[   18s] [87/118] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        122,
+        "[   18s] [94/118] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        140,
+        "[   18s] [112/118] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        143,
+        "[   18s] [115/118] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        195,
+        "[   33s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        196,
+        "[   33s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        197,
+        "[   33s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        222,
+        "[   34s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        223,
+        "[   34s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        268,
+        "[   35s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        269,
+        "[   35s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        270,
+        "[   35s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        372,
+        "[   42s] Wrote: /home/abuild/rpmbuild/SRPMS/ise-engine-glm-1.0.18-1.src.rpm"
+      ],
+      [
+        373,
+        "[   56s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/ise-engine-glm-1.0.18-1.aarch64.rpm"
+      ],
+      [
+        374,
+        "[   57s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/ise-engine-glm-debugsource-1.0.18-1.aarch64.rpm"
+      ],
+      [
+        375,
+        "[   65s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/ise-engine-glm-debuginfo-1.0.18-1.aarch64.rpm"
+      ]
+    ]
+  }
+}

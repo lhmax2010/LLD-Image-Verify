@@ -1,0 +1,123 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "zstd",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/zstd.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1087,
+  "bytes": 206963,
+  "sha256": "2839726ceb0da9cf93466ed6f6a907ac1200a99cb7de9d7e22c41f02b31b9642",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "final-link": 3,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[  177s] [44/118] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        162,
+        "[  177s] [83/118] cumulate binutils-2.43-1.17"
+      ],
+      [
+        166,
+        "[  177s] [87/118] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        173,
+        "[  177s] [94/118] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        191,
+        "[  177s] [112/118] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        194,
+        "[  177s] [115/118] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        372,
+        "[  570s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        373,
+        "[  570s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        374,
+        "[  570s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        389,
+        "[  570s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        392,
+        "[  570s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        785,
+        "[  637s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        786,
+        "[  637s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        787,
+        "[  637s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        548,
+        "[  602s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes -Qunused-arguments -Wa,--noexecstack -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/libzstd_shared.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,noexecstack -shared -Wl,-soname,libzstd.so.1 -o libzstd.so.1.5.7 \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/common/debug.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/common/entropy_common.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/common/error_private.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/common/fse_decompress.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/common/pool.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/common/threading.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/common/xxhash.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/common/zstd_common.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/fse_compress.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/hist.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/huf_compress.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/zstd_compress.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/zstd_compress_literals.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/zstd_compress_sequences.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/zstd_compress_superblock.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/zstd_double_fast.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/zstd_fast.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/zstd_lazy.c.o\" \"CMakeFiles/libzstd_shared.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/lib/compress/zstd_ldm.c"
+      ],
+      [
+        669,
+        "[  634s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes -Qunused-arguments -Wa,--noexecstack -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,noexecstack -Xlinker --dependency-file=CMakeFiles/zstd.dir/link.d \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/benchfn.c.o\" \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/benchzstd.c.o\" \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/datagen.c.o\" \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/dibio.c.o\" \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/fileio.c.o\" \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/fileio_asyncio.c.o\" \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/lorem.c.o\" \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/timefn.c.o\" \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/util.c.o\" \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/zstdcli.c.o\" \"CMakeFiles/zstd.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/zstdcli_trace.c.o\" -o zstd  ../lib/libzstd.a"
+      ],
+      [
+        760,
+        "[  636s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes -Qunused-arguments -Wa,--noexecstack -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,noexecstack -Xlinker --dependency-file=CMakeFiles/zstd-frugal.dir/link.d \"CMakeFiles/zstd-frugal.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/zstdcli.c.o\" \"CMakeFiles/zstd-frugal.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/util.c.o\" \"CMakeFiles/zstd-frugal.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/timefn.c.o\" \"CMakeFiles/zstd-frugal.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/fileio.c.o\" \"CMakeFiles/zstd-frugal.dir/home/abuild/rpmbuild/BUILD/zstd-1.5.7/programs/fileio_asyncio.c.o\" -o zstd-frugal  ../lib/libzstd.a"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1069,
+        "[  641s] Wrote: /home/abuild/rpmbuild/SRPMS/zstd-1.5.7-1.15.src.rpm"
+      ],
+      [
+        1070,
+        "[  641s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zstd-1.5.7-1.15.aarch64.rpm"
+      ],
+      [
+        1071,
+        "[  642s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zstd-debugsource-1.5.7-1.15.aarch64.rpm"
+      ],
+      [
+        1072,
+        "[  642s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libzstd1-1.5.7-1.15.aarch64.rpm"
+      ],
+      [
+        1073,
+        "[  646s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libzstd-devel-1.5.7-1.15.aarch64.rpm"
+      ],
+      [
+        1074,
+        "[  648s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zstd-debuginfo-1.5.7-1.15.aarch64.rpm"
+      ],
+      [
+        1075,
+        "[  650s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libzstd1-debuginfo-1.5.7-1.15.aarch64.rpm"
+      ]
+    ]
+  }
+}

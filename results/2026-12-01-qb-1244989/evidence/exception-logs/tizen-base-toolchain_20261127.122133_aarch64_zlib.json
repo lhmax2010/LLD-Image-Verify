@@ -1,0 +1,154 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "zlib",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/zlib.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 853,
+  "bytes": 86458,
+  "sha256": "dc7929a08257345ece4115ed3e245271e4395540814df95a8c565c0ae136a9f3",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "final-link": 9,
+    "configured-linker": 1,
+    "rpm-write": 9
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  255s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  255s] [82/116] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  255s] [86/116] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        172,
+        "[  255s] [93/116] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        189,
+        "[  255s] [110/116] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  255s] [113/116] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        375,
+        "[  691s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        376,
+        "[  691s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        377,
+        "[  691s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        602,
+        "[  742s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        603,
+        "[  742s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        604,
+        "[  742s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        507,
+        "[  729s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        435,
+        "[  702s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -Wl,-z,relro,-z,now -Wl,--undefined-version -o example example.o -L. libz.a"
+      ],
+      [
+        436,
+        "[  702s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -Wl,-z,relro,-z,now -Wl,--undefined-version -o minigzip minigzip.o -L. libz.a"
+      ],
+      [
+        437,
+        "[  702s] aarch64-tizen-linux-gnu-clang -shared -Wl,-soname,libz.so.1,--version-script,zlib.map -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -o libz.so.1.3.1 adler32.lo crc32.lo deflate.lo infback.lo inffast.lo inflate.lo inftrees.lo trees.lo zutil.lo compress.lo uncompr.lo gzclose.lo gzlib.lo gzread.lo gzwrite.lo  -lc -Wl,-z,relro,-z,now -Wl,--undefined-version"
+      ],
+      [
+        438,
+        "[  702s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -Wl,-z,relro,-z,now -Wl,--undefined-version -o example64 example64.o -L. libz.a"
+      ],
+      [
+        439,
+        "[  702s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -Wl,-z,relro,-z,now -Wl,--undefined-version -o minigzip64 minigzip64.o -L. libz.a"
+      ],
+      [
+        443,
+        "[  703s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -o examplesh example.o -Wl,-z,relro,-z,now -Wl,--undefined-version -L. libz.so.1.3.1"
+      ],
+      [
+        444,
+        "[  703s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_LARGEFILE64_SOURCE=1 -DHAVE_HIDDEN -o minigzipsh minigzip.o -Wl,-z,relro,-z,now -Wl,--undefined-version -L. libz.so.1.3.1"
+      ],
+      [
+        585,
+        "[  741s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -L./../.. -version-info 1:0:0 -lz -Wl,-z,relro,-z,now -Wl,--undefined-version -o libminizip.la -rpath /usr/lib64 ioapi.lo mztools.lo unzip.lo zip.lo"
+      ],
+      [
+        586,
+        "[  742s] libtool: link: aarch64-tizen-linux-gnu-clang -shared  -fPIC -DPIC  -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wl,-z -Wl,relro -Wl,-z -Wl,now -Wl,--undefined-version    .libs/ioapi.o .libs/mztools.o .libs/unzip.o .libs/zip.o   -L./../.. -lz -Wl,-soname -Wl,libminizip.so.1 -o .libs/libminizip.so.1.0.0"
+      ]
+    ],
+    "rpm-write": [
+      [
+        832,
+        "[  745s] Wrote: /home/abuild/rpmbuild/SRPMS/zlib-1.3.1-2.3.src.rpm"
+      ],
+      [
+        833,
+        "[  745s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zlib-1.3.1-2.3.aarch64.rpm"
+      ],
+      [
+        834,
+        "[  746s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zlib-debugsource-1.3.1-2.3.aarch64.rpm"
+      ],
+      [
+        835,
+        "[  746s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zlib-devel-1.3.1-2.3.aarch64.rpm"
+      ],
+      [
+        836,
+        "[  746s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zlib-devel-static-1.3.1-2.3.aarch64.rpm"
+      ],
+      [
+        837,
+        "[  746s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/minizip-1.3.1-2.3.aarch64.rpm"
+      ],
+      [
+        838,
+        "[  746s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/minizip-devel-1.3.1-2.3.aarch64.rpm"
+      ],
+      [
+        839,
+        "[  746s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zlib-debuginfo-1.3.1-2.3.aarch64.rpm"
+      ],
+      [
+        840,
+        "[  746s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/minizip-debuginfo-1.3.1-2.3.aarch64.rpm"
+      ]
+    ]
+  }
+}

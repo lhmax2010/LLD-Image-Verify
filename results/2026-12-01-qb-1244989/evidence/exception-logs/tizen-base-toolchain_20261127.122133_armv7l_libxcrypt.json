@@ -1,0 +1,122 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "libxcrypt",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/libxcrypt.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 914,
+  "bytes": 180232,
+  "sha256": "01aeab3a3be94c13cc2613c05e24f279791b78f681708f18c22aabbb4d469e13",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 4,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  247s] [46/115] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  247s] [66/115] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  247s] [79/115] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  247s] [88/115] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[  247s] [111/115] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        186,
+        "[  247s] [112/115] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        379,
+        "[  685s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        380,
+        "[  685s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        381,
+        "[  685s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        772,
+        "[  742s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        773,
+        "[  742s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        774,
+        "[  742s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        502,
+        "[  722s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        724,
+        "[  740s] /bin/sh ./libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -Walloca -Wbad-function-cast -Wcast-align -Wcast-qual -Wconversion -Wformat=2 -Wformat-signedness -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wnull-dereference -Wold-style-definition -Wpointer-arith -Wshadow -Wstrict-overflow=2 -Wstrict-prototypes -Wundef -Wvla -Wwrite-strings -Wpedantic -Werror -fno-plt -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wl,-z,relro -Wl,-z,now -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o lib/gen-des-tables lib/gen-des-tables.o"
+      ],
+      [
+        752,
+        "[  740s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -Walloca -Wbad-function-cast -Wcast-align -Wcast-qual -Wconversion -Wformat=2 -Wformat-signedness -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wnull-dereference -Wold-style-definition -Wpointer-arith -Wshadow -Wstrict-overflow=2 -Wstrict-prototypes -Wundef -Wvla -Wwrite-strings -Wpedantic -Werror -fno-plt -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wl,-z -Wl,relro -Wl,-z -Wl,now -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o lib/gen-des-tables lib/gen-des-tables.o"
+      ],
+      [
+        754,
+        "[  741s] /bin/sh ./libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -Walloca -Wbad-function-cast -Wcast-align -Wcast-qual -Wconversion -Wformat=2 -Wformat-signedness -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wnull-dereference -Wold-style-definition -Wpointer-arith -Wshadow -Wstrict-overflow=2 -Wstrict-prototypes -Wundef -Wvla -Wwrite-strings -Wpedantic -Werror -fno-plt -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -version-info 2:0:1 -Wl,--version-script,./libcrypt.map -Wl,-z,defs -Wl,-z,text -Wl,-z,relro -Wl,-z,now -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libcrypt.la -rpath /usr/lib lib/libcrypt_la-alg-des-tables.lo lib/libcrypt_la-alg-des.lo lib/libcrypt_la-alg-gost3411-2012-core.lo lib/libcrypt_la-alg-gost3411-2012-hmac.lo lib/libcrypt_la-alg-hmac-sha1.lo lib/libcrypt_la-alg-md4.lo lib/libcrypt_la-alg-md5.lo lib/libcrypt_la-alg-sha1.lo lib/libcrypt_la-alg-sha256.lo lib/libcrypt_la-alg-sha512.lo lib/libcrypt_la-alg-sm3.lo lib/libcrypt_la-alg-sm3-hmac.lo lib/libcrypt_la-alg-yescrypt-common.lo lib/libcrypt_la-alg-yescrypt-opt.lo lib/libcrypt_la-crypt-bcrypt.lo lib/libcrypt_la-crypt-des.lo lib/libcrypt_la-crypt-gensalt-static.lo lib/libcrypt_la-crypt-gost-yescrypt.lo lib/libcrypt_la-crypt-sm3-yescrypt.lo lib/libcrypt_la-crypt-md5.lo lib/libcrypt_la-crypt-nthash.lo lib/libcrypt_la-crypt-pbkdf1-sha1.lo lib/libcrypt_la-crypt-scrypt.lo lib/libcrypt_la-crypt-sha256.lo lib/libcrypt_la-crypt-sha512.lo lib/libcrypt_la-crypt-sm3.lo lib/libcrypt_la-crypt-static.lo lib/libcrypt_la-crypt-sunmd5.lo lib/libcrypt_la-crypt-yescrypt.lo lib/libcrypt_la-crypt.lo lib/libcrypt_la-util-base64.lo lib/libcrypt_la-util-gensalt-sha.lo lib/libcrypt_la-util-get-random-bytes.lo lib/libcrypt_la-util-make-failure-token.lo lib/libcrypt_la-util-xbzero.lo lib/libcrypt_la-util-xstrcpy.lo lib/libcrypt_la-crypt-des-obsolete.lo"
+      ],
+      [
+        755,
+        "[  742s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Wall -Wextra -Walloca -Wbad-function-cast -Wcast-align -Wcast-qual -Wconversion -Wformat=2 -Wformat-signedness -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wnull-dereference -Wold-style-definition -Wpointer-arith -Wshadow -Wstrict-overflow=2 -Wstrict-prototypes -Wundef -Wvla -Wwrite-strings -Wpedantic -Werror -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wl,--version-script -Wl,./libcrypt.map -Wl,-z -Wl,defs -Wl,-z -Wl,text -Wl,-z -Wl,relro -Wl,-z -Wl,now -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections    lib/.libs/libcrypt_la-alg-des-tables.o lib/.libs/libcrypt_la-alg-des.o lib/.libs/libcrypt_la-alg-gost3411-2012-core.o lib/.libs/libcrypt_la-alg-gost3411-2012-hmac.o lib/.libs/libcrypt_la-alg-hmac-sha1.o lib/.libs/libcrypt_la-alg-md4.o lib/.libs/libcrypt_la-alg-md5.o lib/.libs/libcrypt_la-alg-sha1.o lib/.libs/libcrypt_la-alg-sha256.o lib/.libs/libcrypt_la-alg-sha512.o lib/.libs/libcrypt_la-alg-sm3.o lib/.libs/libcrypt_la-alg-sm3-hmac.o lib/.libs/libcrypt_la-alg-yescrypt-common.o lib/.libs/libcrypt_la-alg-yescrypt-opt.o lib/.libs/libcrypt_la-crypt-bcrypt.o lib/.libs/libcrypt_la-crypt-des.o lib/.libs/libcrypt_la-crypt-gensalt-static.o lib/.libs/libcrypt_la-crypt-gost-yescrypt.o lib/.libs/libcrypt_la-crypt-sm3-yescrypt.o lib/.libs/libcrypt_la-crypt-md5.o lib/.libs/libcrypt_la-crypt-nthash.o lib/.libs/libcrypt_la-crypt-pbkdf1-sha1.o lib/.libs/libcrypt_la-crypt-scrypt.o lib/.libs/libcrypt_la-crypt-sha256.o lib/.libs/libcrypt_la-crypt-sha512.o lib/.libs/libcrypt_la-crypt-sm3.o lib/.libs/libcrypt_la-crypt-static.o lib/.libs/libcrypt_la-crypt-sunmd5.o lib/.libs/libcrypt_la-crypt-yescrypt.o lib/.libs/libcrypt_la-crypt.o lib/.libs/libcrypt_la-util-base64.o lib/.libs/libcrypt_la-util-gensalt-sha.o lib/.libs/libcrypt_la-util-get-random-bytes.o lib/.libs/libcrypt_la-util-make-failure-token.o lib/.libs/libcrypt_la-util-xbzero.o lib/.libs/libcrypt_la-util-xstrcpy.o lib/.libs/libcrypt_la-crypt-des-obsolete.o   -Wl,-soname -Wl,libcrypt.so.1 -o .libs/libcrypt.so.1.1.0"
+      ]
+    ],
+    "rpm-write": [
+      [
+        897,
+        "[  745s] Wrote: /home/abuild/rpmbuild/SRPMS/libxcrypt-4.5.2-1.17.src.rpm"
+      ],
+      [
+        898,
+        "[  745s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libxcrypt-4.5.2-1.17.armv7l.rpm"
+      ],
+      [
+        899,
+        "[  745s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libxcrypt-debugsource-4.5.2-1.17.armv7l.rpm"
+      ],
+      [
+        900,
+        "[  745s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libxcrypt-devel-4.5.2-1.17.armv7l.rpm"
+      ],
+      [
+        901,
+        "[  745s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libxcrypt-devel-static-4.5.2-1.17.armv7l.rpm"
+      ],
+      [
+        902,
+        "[  745s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libxcrypt-debuginfo-4.5.2-1.17.armv7l.rpm"
+      ]
+    ]
+  }
+}

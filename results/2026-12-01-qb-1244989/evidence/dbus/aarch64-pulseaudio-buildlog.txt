@@ -1,0 +1,39 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/pulseaudio.buildlog.txt
+L1: [    0s] on X86_64, no limit mem size
+L2: [    0s] Using BUILD_ROOT=/data/workspace/gbsbuild-ROOT/GBS-ROOT/local/BUILD-ROOTS/scratch.aarch64.2
+L3: [    0s] Using BUILD_ARCH=aarch64:noarch
+L4: [    0s] 
+L5: [    0s] 
+L6: [    0s] ip-192-168-56-97 started "build pulseaudio.spec" at Tue Dec  1 10:30:13 UTC 2026.
+L7: [    0s] 
+L8: [    0s] 
+L9: [    0s] processing recipe /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/sources/tizen_unified_toolchain_standard/pulseaudio-15.0-50/pulseaudio.spec ...
+L10: [    0s] init_buildsystem --configdir /usr/lib/build/configs --cachedir /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/cache --define jobs 8 --define _smp_mflags -j8 --define _costomized_smp_mflags -j20 --repository /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/repos/tizen_unified_toolchain_standard/aarch64/RPMS --repository http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/ --repository http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/debug/ /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/sources/tizen_unified_toolchain_standard/pulseaudio-15.0-50/pulseaudio.spec build ...
+L100: [   11s] [62/205] keeping clang-accel-x86_64-aarch64-0.4-2.2
+L171: [   11s] [133/205] keeping libllvm-22.1.8-2.3
+L222: [   12s] [184/205] keeping llvm-22.1.8-2.3
+L227: [   12s] [189/205] keeping clang-22.1.8-2.3
+L574: [  146s] C linker for the host machine: aarch64-tizen-linux-gnu-clang ld.lld 22.1.8
+L576: [  146s] C++ linker for the host machine: aarch64-tizen-linux-gnu-clang++ ld.lld 22.1.8
+L3185: [  214s] Wrote: /home/abuild/rpmbuild/SRPMS/pulseaudio-15.0-50.src.rpm
+L3186: [  215s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-15.0-50.aarch64.rpm
+L3187: [  218s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-debugsource-15.0-50.aarch64.rpm
+L3191: [  221s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-utils-15.0-50.aarch64.rpm
+L3192: [  221s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-bluetooth-15.0-50.aarch64.rpm
+L3193: [  221s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-config-15.0-50.aarch64.rpm
+L3194: [  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-raop-15.0-50.aarch64.rpm
+L3195: [  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-augment-properties-15.0-50.aarch64.rpm
+L3196: [  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-dbus-protocol-15.0-50.aarch64.rpm
+L3197: [  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-switch-on-connect-15.0-50.aarch64.rpm
+L3198: [  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-vala-bindings-15.0-50.aarch64.rpm
+L3199: [  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-realtime-scheduling-15.0-50.aarch64.rpm
+L3200: [  223s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-isu-15.0-50.aarch64.rpm
+L3201: [  224s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/pulseaudio-locale-15.0-50.noarch.rpm
+L3202: [  224s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-docs-15.0-50.aarch64.rpm
+L3203: [  228s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-debuginfo-15.0-50.aarch64.rpm
+L3206: [  230s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-utils-debuginfo-15.0-50.aarch64.rpm
+L3207: [  230s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-bluetooth-debuginfo-15.0-50.aarch64.rpm
+L3208: [  230s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-raop-debuginfo-15.0-50.aarch64.rpm
+L3209: [  230s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-augment-properties-debuginfo-15.0-50.aarch64.rpm
+L3210: [  231s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-dbus-protocol-debuginfo-15.0-50.aarch64.rpm
+L3211: [  231s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-switch-on-connect-debuginfo-15.0-50.aarch64.rpm

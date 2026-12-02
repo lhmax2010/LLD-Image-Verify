@@ -1,0 +1,124 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "voice-control",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/voice-control.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1107,
+  "bytes": 82401,
+  "sha256": "33e83081f63f6e6e5f2df599a44099a1b6d0bfc3f98d629393d16e3279c85a8b",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "rpm-write": 11
+  },
+  "evidence": {
+    "build-root": [
+      [
+        112,
+        "[    6s] [70/285] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        157,
+        "[    6s] [115/285] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        182,
+        "[    7s] [140/285] keeping binutils-2.43-1.18"
+      ],
+      [
+        193,
+        "[    7s] [151/285] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        263,
+        "[    7s] [221/285] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        268,
+        "[    7s] [226/285] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        584,
+        "[   56s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        585,
+        "[   56s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        586,
+        "[   56s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        599,
+        "[   56s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        600,
+        "[   56s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        819,
+        "[   78s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        820,
+        "[   78s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        821,
+        "[   78s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1085,
+        "[   84s] Wrote: /home/abuild/rpmbuild/SRPMS/voice-control-1.101.6-1.src.rpm"
+      ],
+      [
+        1086,
+        "[   84s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/voice-control-1.101.6-1.armv7l.rpm"
+      ],
+      [
+        1087,
+        "[   85s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/voice-control-debugsource-1.101.6-1.armv7l.rpm"
+      ],
+      [
+        1088,
+        "[   85s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/voice-control-devel-1.101.6-1.armv7l.rpm"
+      ],
+      [
+        1089,
+        "[   85s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/voice-control-widget-devel-1.101.6-1.armv7l.rpm"
+      ],
+      [
+        1090,
+        "[   85s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/voice-control-manager-devel-1.101.6-1.armv7l.rpm"
+      ],
+      [
+        1091,
+        "[   85s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/voice-control-setting-devel-1.101.6-1.armv7l.rpm"
+      ],
+      [
+        1092,
+        "[   85s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/voice-control-engine-devel-1.101.6-1.armv7l.rpm"
+      ],
+      [
+        1093,
+        "[   86s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/voice-control-unittests-1.101.6-1.armv7l.rpm"
+      ],
+      [
+        1094,
+        "[   87s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/voice-control-debuginfo-1.101.6-1.armv7l.rpm"
+      ],
+      [
+        1095,
+        "[   88s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/voice-control-unittests-debuginfo-1.101.6-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

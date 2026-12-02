@@ -1,0 +1,290 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "glibc",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/glibc.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 28752,
+  "bytes": 17441436,
+  "sha256": "8de4062bec9330e1f43207c8da2551ae6e52b90a46112a43ec5de36b8fc859ea",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 17,
+    "final-link": 310,
+    "configured-linker": 1,
+    "rpm-write": 16
+  },
+  "evidence": {
+    "build-root": [
+      [
+        125,
+        "[  257s] [46/124] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        166,
+        "[  257s] [87/124] cumulate binutils-2.43-1.16"
+      ],
+      [
+        170,
+        "[  257s] [91/124] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        179,
+        "[  257s] [100/124] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        197,
+        "[  257s] [118/124] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        200,
+        "[  257s] [121/124] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        485,
+        "[  698s] + export CC=aarch64-tizen-linux-gnu-gcc CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        486,
+        "[  698s] + CC=aarch64-tizen-linux-gnu-gcc"
+      ],
+      [
+        487,
+        "[  698s] + CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        526,
+        "[  698s] + CC=aarch64-tizen-linux-gnu-gcc"
+      ],
+      [
+        527,
+        "[  698s] + CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        777,
+        "[  744s] python3 -B ../scripts/gen-as-const.py --cc=\"aarch64-tizen-linux-gnu-gcc -std=gnu11 -fgnu89-inline  -O2 -fno-inline-functions -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -g -U_FORTIFY_SOURCE -U_LARGEFILE_SOURCE -U_LARGEFILE64_SOURCE -U_FILE_OFFSET_BITS -funwind-tables -fPIC -Wall -Wwrite-strings -Wundef -Werror -fmerge-all-constants -frounding-math -fno-stack-protector -fno-common -Wp,-U_FORTIFY_SOURCE -Wstrict-prototypes -Wold-style-definition -fmath-errno      -ftls-model=initial-exec     -I../include -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu  -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build  -I../sysdeps/unix/sysv/linux/aarch64  -I../sysdeps/aarch64/nptl  -I../sysdeps/unix/sysv/linux/wordsize-64  -I../sysdeps/unix/sysv/linux/include -I../sysdeps/unix/sysv/linux  -I../sysdeps/nptl  -I../sysdeps/pthread  -I../sysdeps/gnu  -I../sysdeps/unix/inet  -I../sysdeps/unix/sysv  -I../sysdeps/unix  -I../sysdeps/posix  -I../sysdeps/aarch64/fpu  -I../sysdeps/aarch64  -I../sysdeps/wordsize-64  -I../sysdeps/ieee754/ldbl-128  -I../sysdeps/ieee754/dbl-64  -I../sysdeps/ieee754/flt-32  -I../sysdeps/ieee754  -I../sysdeps/generic  -I.. -I../libio -I.  -D_LIBC_REENTRANT -include /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc-modules.h -DMODULE_NAME=libc -include ../include/libc-symbols.h       -DTOP_NAMESPACE=glibc -DGEN_AS_CONST_HEADERS \\"
+      ],
+      [
+        781,
+        "[  744s] python3 -B ../scripts/gen-as-const.py --cc=\"aarch64-tizen-linux-gnu-gcc -std=gnu11 -fgnu89-inline  -O2 -fno-inline-functions -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -g -U_FORTIFY_SOURCE -U_LARGEFILE_SOURCE -U_LARGEFILE64_SOURCE -U_FILE_OFFSET_BITS -funwind-tables -fPIC -Wall -Wwrite-strings -Wundef -Werror -fmerge-all-constants -frounding-math -fno-stack-protector -fno-common -Wp,-U_FORTIFY_SOURCE -Wstrict-prototypes -Wold-style-definition -fmath-errno      -ftls-model=initial-exec     -I../include -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu  -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build  -I../sysdeps/unix/sysv/linux/aarch64  -I../sysdeps/aarch64/nptl  -I../sysdeps/unix/sysv/linux/wordsize-64  -I../sysdeps/unix/sysv/linux/include -I../sysdeps/unix/sysv/linux  -I../sysdeps/nptl  -I../sysdeps/pthread  -I../sysdeps/gnu  -I../sysdeps/unix/inet  -I../sysdeps/unix/sysv  -I../sysdeps/unix  -I../sysdeps/posix  -I../sysdeps/aarch64/fpu  -I../sysdeps/aarch64  -I../sysdeps/wordsize-64  -I../sysdeps/ieee754/ldbl-128  -I../sysdeps/ieee754/dbl-64  -I../sysdeps/ieee754/flt-32  -I../sysdeps/ieee754  -I../sysdeps/generic  -I.. -I../libio -I.  -D_LIBC_REENTRANT -include /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc-modules.h -DMODULE_NAME=libc -include ../include/libc-symbols.h       -DTOP_NAMESPACE=glibc -DGEN_AS_CONST_HEADERS \\"
+      ],
+      [
+        785,
+        "[  744s] python3 -B ../scripts/gen-as-const.py --cc=\"aarch64-tizen-linux-gnu-gcc -std=gnu11 -fgnu89-inline  -O2 -fno-inline-functions -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -g -U_FORTIFY_SOURCE -U_LARGEFILE_SOURCE -U_LARGEFILE64_SOURCE -U_FILE_OFFSET_BITS -funwind-tables -fPIC -Wall -Wwrite-strings -Wundef -Werror -fmerge-all-constants -frounding-math -fno-stack-protector -fno-common -Wp,-U_FORTIFY_SOURCE -Wstrict-prototypes -Wold-style-definition -fmath-errno      -ftls-model=initial-exec     -I../include -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu  -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build  -I../sysdeps/unix/sysv/linux/aarch64  -I../sysdeps/aarch64/nptl  -I../sysdeps/unix/sysv/linux/wordsize-64  -I../sysdeps/unix/sysv/linux/include -I../sysdeps/unix/sysv/linux  -I../sysdeps/nptl  -I../sysdeps/pthread  -I../sysdeps/gnu  -I../sysdeps/unix/inet  -I../sysdeps/unix/sysv  -I../sysdeps/unix  -I../sysdeps/posix  -I../sysdeps/aarch64/fpu  -I../sysdeps/aarch64  -I../sysdeps/wordsize-64  -I../sysdeps/ieee754/ldbl-128  -I../sysdeps/ieee754/dbl-64  -I../sysdeps/ieee754/flt-32  -I../sysdeps/ieee754  -I../sysdeps/generic  -I.. -I../libio -I.  -D_LIBC_REENTRANT -include /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc-modules.h -DMODULE_NAME=libc -include ../include/libc-symbols.h       -DTOP_NAMESPACE=glibc -DGEN_AS_CONST_HEADERS \\"
+      ],
+      [
+        1373,
+        "[  752s] python3 -B ../scripts/gen-as-const.py --cc=\"aarch64-tizen-linux-gnu-gcc -std=gnu11 -fgnu89-inline  -O2 -fno-inline-functions -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -g -U_FORTIFY_SOURCE -U_LARGEFILE_SOURCE -U_LARGEFILE64_SOURCE -U_FILE_OFFSET_BITS -funwind-tables -fPIC -Wall -Wwrite-strings -Wundef -Werror -fmerge-all-constants -frounding-math -fno-stack-protector -fno-common -Wp,-U_FORTIFY_SOURCE -Wstrict-prototypes -Wold-style-definition -fmath-errno      -ftls-model=initial-exec     -I../include -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build/setjmp  -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build  -I../sysdeps/unix/sysv/linux/aarch64  -I../sysdeps/aarch64/nptl  -I../sysdeps/unix/sysv/linux/wordsize-64  -I../sysdeps/unix/sysv/linux/include -I../sysdeps/unix/sysv/linux  -I../sysdeps/nptl  -I../sysdeps/pthread  -I../sysdeps/gnu  -I../sysdeps/unix/inet  -I../sysdeps/unix/sysv  -I../sysdeps/unix  -I../sysdeps/posix  -I../sysdeps/aarch64/fpu  -I../sysdeps/aarch64  -I../sysdeps/wordsize-64  -I../sysdeps/ieee754/ldbl-128  -I../sysdeps/ieee754/dbl-64  -I../sysdeps/ieee754/flt-32  -I../sysdeps/ieee754  -I../sysdeps/generic  -I.. -I../libio -I.  -D_LIBC_REENTRANT -include /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc-modules.h -DMODULE_NAME=libc -include ../include/libc-symbols.h       -DTOP_NAMESPACE=glibc -DGEN_AS_CONST_HEADERS \\"
+      ],
+      [
+        1608,
+        "[  754s] python3 -B ../scripts/gen-as-const.py --cc=\"aarch64-tizen-linux-gnu-gcc -std=gnu11 -fgnu89-inline  -O2 -fno-inline-functions -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -g -U_FORTIFY_SOURCE -U_LARGEFILE_SOURCE -U_LARGEFILE64_SOURCE -U_FILE_OFFSET_BITS -funwind-tables -fPIC -Wall -Wwrite-strings -Wundef -Werror -fmerge-all-constants -frounding-math -fno-stack-protector -fno-common -Wp,-U_FORTIFY_SOURCE -Wstrict-prototypes -Wold-style-definition -fmath-errno      -ftls-model=initial-exec     -I../include -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build/stdlib  -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build  -I../sysdeps/unix/sysv/linux/aarch64  -I../sysdeps/aarch64/nptl  -I../sysdeps/unix/sysv/linux/wordsize-64  -I../sysdeps/unix/sysv/linux/include -I../sysdeps/unix/sysv/linux  -I../sysdeps/nptl  -I../sysdeps/pthread  -I../sysdeps/gnu  -I../sysdeps/unix/inet  -I../sysdeps/unix/sysv  -I../sysdeps/unix  -I../sysdeps/posix  -I../sysdeps/aarch64/fpu  -I../sysdeps/aarch64  -I../sysdeps/wordsize-64  -I../sysdeps/ieee754/ldbl-128  -I../sysdeps/ieee754/dbl-64  -I../sysdeps/ieee754/flt-32  -I../sysdeps/ieee754  -I../sysdeps/generic  -I.. -I../libio -I.  -D_LIBC_REENTRANT -include /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc-modules.h -DMODULE_NAME=libc -include ../include/libc-symbols.h       -DTOP_NAMESPACE=glibc -DGEN_AS_CONST_HEADERS \\"
+      ],
+      [
+        2492,
+        "[  764s] python3 -B ../scripts/gen-as-const.py --cc=\"aarch64-tizen-linux-gnu-gcc -std=gnu11 -fgnu89-inline  -O2 -fno-inline-functions -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -g -U_FORTIFY_SOURCE -U_LARGEFILE_SOURCE -U_LARGEFILE64_SOURCE -U_FILE_OFFSET_BITS -funwind-tables -fPIC -Wall -Wwrite-strings -Wundef -Werror -fmerge-all-constants -frounding-math -fno-stack-protector -fno-common -Wp,-U_FORTIFY_SOURCE -Wstrict-prototypes -Wold-style-definition -fmath-errno      -ftls-model=initial-exec     -I../include -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build/libio  -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build  -I../sysdeps/unix/sysv/linux/aarch64  -I../sysdeps/aarch64/nptl  -I../sysdeps/unix/sysv/linux/wordsize-64  -I../sysdeps/unix/sysv/linux/include -I../sysdeps/unix/sysv/linux  -I../sysdeps/nptl  -I../sysdeps/pthread  -I../sysdeps/gnu  -I../sysdeps/unix/inet  -I../sysdeps/unix/sysv  -I../sysdeps/unix  -I../sysdeps/posix  -I../sysdeps/aarch64/fpu  -I../sysdeps/aarch64  -I../sysdeps/wordsize-64  -I../sysdeps/ieee754/ldbl-128  -I../sysdeps/ieee754/dbl-64  -I../sysdeps/ieee754/flt-32  -I../sysdeps/ieee754  -I../sysdeps/generic  -I.. -I../libio -I.  -D_LIBC_REENTRANT -include /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc-modules.h -DMODULE_NAME=libc -include ../include/libc-symbols.h       -DTOP_NAMESPACE=glibc -D_IO_MTSAFE_IO -DGEN_AS_CONST_HEADERS \\"
+      ],
+      [
+        2942,
+        "[  769s] python3 -B ../scripts/gen-as-const.py --cc=\"aarch64-tizen-linux-gnu-gcc -std=gnu11 -fgnu89-inline  -O2 -fno-inline-functions -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -g -U_FORTIFY_SOURCE -U_LARGEFILE_SOURCE -U_LARGEFILE64_SOURCE -U_FILE_OFFSET_BITS -funwind-tables -fPIC -Wall -Wwrite-strings -Wundef -Werror -fmerge-all-constants -frounding-math -fno-stack-protector -fno-common -Wp,-U_FORTIFY_SOURCE -Wstrict-prototypes -Wold-style-definition -fmath-errno      -ftls-model=initial-exec     -I../include -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl  -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build  -I../sysdeps/unix/sysv/linux/aarch64  -I../sysdeps/aarch64/nptl  -I../sysdeps/unix/sysv/linux/wordsize-64  -I../sysdeps/unix/sysv/linux/include -I../sysdeps/unix/sysv/linux  -I../sysdeps/nptl  -I../sysdeps/pthread  -I../sysdeps/gnu  -I../sysdeps/unix/inet  -I../sysdeps/unix/sysv  -I../sysdeps/unix  -I../sysdeps/posix  -I../sysdeps/aarch64/fpu  -I../sysdeps/aarch64  -I../sysdeps/wordsize-64  -I../sysdeps/ieee754/ldbl-128  -I../sysdeps/ieee754/dbl-64  -I../sysdeps/ieee754/flt-32  -I../sysdeps/ieee754  -I../sysdeps/generic  -I.. -I../libio -I.  -D_LIBC_REENTRANT -include /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc-modules.h -DMODULE_NAME=libc -include ../include/libc-symbols.h       -DTOP_NAMESPACE=glibc -DGEN_AS_CONST_HEADERS \\"
+      ],
+      [
+        10610,
+        "[  808s] python3 -B ../scripts/gen-as-const.py --cc=\"aarch64-tizen-linux-gnu-gcc -std=gnu11 -fgnu89-inline  -O2 -fno-inline-functions -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -g -U_FORTIFY_SOURCE -U_LARGEFILE_SOURCE -U_LARGEFILE64_SOURCE -U_FILE_OFFSET_BITS -funwind-tables -fPIC -Wall -Wwrite-strings -Wundef -Werror -fmerge-all-constants -frounding-math -fno-stack-protector -fno-common -Wp,-U_FORTIFY_SOURCE -Wstrict-prototypes -Wold-style-definition -fmath-errno      -ftls-model=initial-exec     -I../include -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf  -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build  -I../sysdeps/unix/sysv/linux/aarch64  -I../sysdeps/aarch64/nptl  -I../sysdeps/unix/sysv/linux/wordsize-64  -I../sysdeps/unix/sysv/linux/include -I../sysdeps/unix/sysv/linux  -I../sysdeps/nptl  -I../sysdeps/pthread  -I../sysdeps/gnu  -I../sysdeps/unix/inet  -I../sysdeps/unix/sysv  -I../sysdeps/unix  -I../sysdeps/posix  -I../sysdeps/aarch64/fpu  -I../sysdeps/aarch64  -I../sysdeps/wordsize-64  -I../sysdeps/ieee754/ldbl-128  -I../sysdeps/ieee754/dbl-64  -I../sysdeps/ieee754/flt-32  -I../sysdeps/ieee754  -I../sysdeps/generic  -I.. -I../libio -I.  -D_LIBC_REENTRANT -include /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc-modules.h -DMODULE_NAME=libc -include ../include/libc-symbols.h       -DTOP_NAMESPACE=glibc -DGEN_AS_CONST_HEADERS \\"
+      ],
+      [
+        21784,
+        "[  889s] \t  --cc=\"aarch64-tizen-linux-gnu-gcc -std=gnu11 -fgnu89-inline  -O2 -fno-inline-functions -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -g -U_FORTIFY_SOURCE -U_LARGEFILE_SOURCE -U_LARGEFILE64_SOURCE -U_FILE_OFFSET_BITS -funwind-tables -fPIC -Wall -Wwrite-strings -Wundef -Werror -fmerge-all-constants -frounding-math -fno-stack-protector -fno-common -Wp,-U_FORTIFY_SOURCE -Wstrict-prototypes -Wold-style-definition -fmath-errno      -ftls-model=initial-exec     -I../include -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl  -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build  -I../sysdeps/unix/sysv/linux/aarch64  -I../sysdeps/aarch64/nptl  -I../sysdeps/unix/sysv/linux/wordsize-64  -I../sysdeps/unix/sysv/linux/include -I../sysdeps/unix/sysv/linux  -I../sysdeps/nptl  -I../sysdeps/pthread  -I../sysdeps/gnu  -I../sysdeps/unix/inet  -I../sysdeps/unix/sysv  -I../sysdeps/unix  -I../sysdeps/posix  -I../sysdeps/aarch64/fpu  -I../sysdeps/aarch64  -I../sysdeps/wordsize-64  -I../sysdeps/ieee754/ldbl-128  -I../sysdeps/ieee754/dbl-64  -I../sysdeps/ieee754/flt-32  -I../sysdeps/ieee754  -I../sysdeps/generic  -I.. -I../libio -I.  -D_LIBC_REENTRANT -include /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc-modules.h -DMODULE_NAME=libc -include ../include/libc-symbols.h       -DTOP_NAMESPACE=glibc\" nptl_lock_constants.pysym \\"
+      ],
+      [
+        24012,
+        "[  944s] + export CC=aarch64-tizen-linux-gnu-gcc CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        24013,
+        "[  944s] + CC=aarch64-tizen-linux-gnu-gcc"
+      ],
+      [
+        24014,
+        "[  944s] + CXX=aarch64-tizen-linux-gnu-g++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        754,
+        "[  744s]  ( echo ld=ld-linux-aarch64.so.1;  echo libdl=libdl.so.2;  echo libnss_files=libnss_files.so.2;  echo libnss_optfiles=libnss_optfiles.so.2;  echo libBrokenLocale=libBrokenLocale.so.1;  echo libm=libm.so.6;  echo libresolv=libresolv.so.2;  echo libanl=libanl.so.1;  echo libmvec=libmvec.so.1;  echo libnss_dns=libnss_dns.so.2;  echo libnss_db=libnss_db.so.2;  echo libc=libc.so.6;  echo libnss_ldap=libnss_ldap.so.2;  echo librt=librt.so.1;  echo libthread_db=libthread_db.so.1;  echo libnsl=libnsl.so.1;  echo libpthread=libpthread.so.0;  echo libutil=libutil.so.1;  echo libnss_compat=libnss_compat.so.2;  echo libc_malloc_debug=libc_malloc_debug.so.0;  echo libnss_hesiod=libnss_hesiod.so.2;  echo libgcc_s=libgcc_s.so.1;) \\"
+      ]
+    ],
+    "final-link": [
+      [
+        725,
+        "[  744s] aarch64-tizen-linux-gnu-gcc -std=gnu11 -fgnu89-inline  -O2 -fno-inline-functions -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -g -U_FORTIFY_SOURCE -U_LARGEFILE_SOURCE -U_LARGEFILE64_SOURCE -U_FILE_OFFSET_BITS -funwind-tables -fPIC -Wall -Wwrite-strings -Wundef -Werror -fmerge-all-constants -frounding-math -fno-stack-protector -fno-common -Wp,-U_FORTIFY_SOURCE -Wstrict-prototypes -Wold-style-definition -fmath-errno      -ftls-model=initial-exec     -I../include -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu  -I/home/abuild/rpmbuild/BUILD/glibc-2.40/build  -I../sysdeps/unix/sysv/linux/aarch64  -I../sysdeps/aarch64/nptl  -I../sysdeps/unix/sysv/linux/wordsize-64  -I../sysdeps/unix/sysv/linux/include -I../sysdeps/unix/sysv/linux  -I../sysdeps/nptl  -I../sysdeps/pthread  -I../sysdeps/gnu  -I../sysdeps/unix/inet  -I../sysdeps/unix/sysv  -I../sysdeps/unix  -I../sysdeps/posix  -I../sysdeps/aarch64/fpu  -I../sysdeps/aarch64  -I../sysdeps/wordsize-64  -I../sysdeps/ieee754/ldbl-128  -I../sysdeps/ieee754/dbl-64  -I../sysdeps/ieee754/flt-32  -I../sysdeps/ieee754  -I../sysdeps/generic  -I.. -I../libio -I.  -D_LIBC_REENTRANT -include /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc-modules.h -DMODULE_NAME=libc -include ../include/libc-symbols.h       -DTOP_NAMESPACE=glibc -E -dM -x c -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/gcc-macros.h.in /dev/null"
+      ],
+      [
+        848,
+        "[  746s] aarch64-tizen-linux-gnu-gcc -nostdlib -nostartfiles -r -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/Scrt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/start.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/init.o"
+      ],
+      [
+        849,
+        "[  746s] aarch64-tizen-linux-gnu-gcc -nostdlib -nostartfiles -r -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/rcrt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/start.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/init.o"
+      ],
+      [
+        850,
+        "[  746s] aarch64-tizen-linux-gnu-gcc -nostdlib -nostartfiles -r -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/grcrt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/rcrt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/gmon-start.o"
+      ],
+      [
+        851,
+        "[  746s] aarch64-tizen-linux-gnu-gcc -nostdlib -nostartfiles -r -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/crt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/start.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/init.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/static-reloc.o"
+      ],
+      [
+        852,
+        "[  746s] aarch64-tizen-linux-gnu-gcc -nostdlib -nostartfiles -r -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/crt1-2.0.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/start.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/static-reloc.o"
+      ],
+      [
+        855,
+        "[  746s] aarch64-tizen-linux-gnu-gcc -nostdlib -nostartfiles -r -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/gcrt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/Scrt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/gmon-start.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/static-reloc.os"
+      ],
+      [
+        12800,
+        "[  813s] a - login/getuteaarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -nostdlib -nostartfiles -r -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-allobjs.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-call-libc-early-init.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-call_fini.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-catch.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-close.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-debug.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-debug-symbols.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-deps.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-exception.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-execstack.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-fini.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-init.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-load.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-lookup.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-lookup-direct.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-minimal-malloc.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-misc.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-object.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-open.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-origin.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-printf.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-reloc.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-runtime.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-scope.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-setup_hash.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-sort-maps.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-thread_gscope_wait.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-tls.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-tls_init_tp.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-trampoline.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-tunables.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-version.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-write.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-cache.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dlconf.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dlconf-print.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-rseq-symbols.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-bti.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/tlsdesc.os /home/abuild/rp"
+      ],
+      [
+        12840,
+        "[  816s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -nostdlib -nostartfiles -r -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_pic.os \\"
+      ],
+      [
+        12846,
+        "[  816s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -nostdlib -nostartfiles -r -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/librtld.map.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/librtld.mapT.o '-Wl,-(' /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-allobjs.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_pic.a -lgcc '-Wl,-)' -Wl,-Map,/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/librtld.mapT"
+      ],
+      [
+        13099,
+        "[  838s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -nostdlib -nostartfiles -r -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/librtld.os '-Wl,-(' /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/dl-allobjs.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/rtld-libc.a -lgcc '-Wl,-)' \\"
+      ],
+      [
+        13101,
+        "[  838s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -nostdlib -nostartfiles -shared -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so.new\t\t\\"
+      ],
+      [
+        13110,
+        "[  838s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -shared -static-libgcc -Wl,-O1  -Wl,-z,defs -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,pack-relative-relocs  -B/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/  -Wl,--version-script=/home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.map -Wl,-soname=libc.so.6 -Wl,-z,relro -Wl,-z,now -nostdlib -nostartfiles -e __libc_main -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_pic.os.clean /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/interp.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -lgcc /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/sofini.os"
+      ],
+      [
+        13112,
+        "[  839s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -shared -static-libgcc  -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,defs -Wl,-z,pack-relative-relocs -B/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/  -Wl,-z,relro -Wl,-z,now  -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/sotruss-lib.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/sotruss-lib.os  -Wl,--no-as-needed -Wl,--start-group /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_nonshared.a -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -Wl,--no-as-needed -Wl,--end-group"
+      ],
+      [
+        17108,
+        "[  852s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -shared -static-libgcc -Wl,-O1  -Wl,-z,defs -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,pack-relative-relocs  -B/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/  -Wl,--version-script=/home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.map -Wl,-soname=libc.so.6 -Wl,-z,relro -Wl,-z,now -nostdlib -nostartfiles -e __libc_main -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/linkobj/libc.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o -Wl,--whole-archive /home/abuild/rpmbuild/BUILD/glibc-2.40/build/linkobj/libc_pic.a -Wl,--no-whole-archive /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/interp.os /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -lgcc /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/sofini.os"
+      ],
+      [
+        17133,
+        "[  854s] aarch64-tizen-linux-gnu-gcc -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/iconvconfig -pie -Wl,-z,pack-relative-relocs -Wl,-O1 -nostdlib -nostartfiles  -Wl,-z,relro,--as-needed   -Wl,-z,relro  /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/Scrt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/crti.o `aarch64-tizen-linux-gnu-gcc  --print-file-name=crtbeginS.o` /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/iconvconfig.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/strtab.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/xmalloc.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/xasprintf.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/xstrdup.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/hash-string.o  -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,now /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so.6 /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_nonshared.a -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -Wl,--no-as-needed -lgcc  `aarch64-tizen-linux-gnu-gcc  --print-file-name=crtendS.o` /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/crtn.o"
+      ],
+      [
+        17134,
+        "[  854s] aarch64-tizen-linux-gnu-gcc -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/iconv_prog -pie -Wl,-z,pack-relative-relocs -Wl,-O1 -nostdlib -nostartfiles  -Wl,-z,relro,--as-needed   -Wl,-z,relro  /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/Scrt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/crti.o `aarch64-tizen-linux-gnu-gcc  --print-file-name=crtbeginS.o` /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/iconv_prog.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/iconv_charmap.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/charmap.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/charmap-dir.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/linereader.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/dummy-repertoire.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/simple-hash.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/xstrdup.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/xmalloc.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconv/record-status.o  -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,now /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so.6 /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_nonshared.a -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -Wl,--no-as-needed -lgcc  `aarch64-tizen-linux-gnu-gcc  --print-file-name=crtendS.o` /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/crtn.o"
+      ],
+      [
+        17165,
+        "[  856s] aarch64-tizen-linux-gnu-gcc -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/locale -pie -Wl,-z,pack-relative-relocs -Wl,-O1 -nostdlib -nostartfiles  -Wl,-z,relro,--as-needed   -Wl,-z,relro  /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/Scrt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/crti.o `aarch64-tizen-linux-gnu-gcc  --print-file-name=crtbeginS.o` /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/locale.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/locale-spec.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/charmap-dir.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/record-status.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/simple-hash.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/xasprintf.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/xmalloc.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/xstrdup.o  -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,now /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so.6 /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_nonshared.a -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -Wl,--no-as-needed -lgcc  `aarch64-tizen-linux-gnu-gcc  --print-file-name=crtendS.o` /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/crtn.o"
+      ],
+      [
+        17173,
+        "[  856s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -shared -static-libgcc -Wl,-O1  -Wl,-z,defs -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,pack-relative-relocs  -B/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/  -Wl,--version-script=/home/abuild/rpmbuild/BUILD/glibc-2.40/build/libBrokenLocale.map -Wl,-soname=libBrokenLocale.so.1 -Wl,-z,relro -Wl,-z,now  -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/libBrokenLocale.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o -Wl,--whole-archive /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/libBrokenLocale_pic.a -Wl,--no-whole-archive   -Wl,--start-group /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_nonshared.a -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -Wl,--no-as-needed -Wl,--end-group"
+      ],
+      [
+        17178,
+        "[  857s] aarch64-tizen-linux-gnu-gcc -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/localedef -pie -Wl,-z,pack-relative-relocs -Wl,-O1 -nostdlib -nostartfiles  -Wl,-z,relro,--as-needed   -Wl,-z,relro  /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/Scrt1.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/crti.o `aarch64-tizen-linux-gnu-gcc  --print-file-name=crtbeginS.o` /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/localedef.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/charmap.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/linereader.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-address.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-collate.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-ctype.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-identification.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-measurement.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-messages.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-monetary.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-name.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-numeric.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-paper.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-telephone.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/ld-time.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/locarchive.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/locfile.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/repertoire.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/md5.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/charmap-dir.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/record-status.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/simple-hash.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/xasprintf.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/xmalloc.o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/locale/xstrdup.o  -Wl,-dynamic-linker=/lib64/ld-linux-a"
+      ],
+      [
+        17869,
+        "[  869s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -shared -static-libgcc  -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,defs -Wl,-z,pack-relative-relocs -B/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/ -Wl,--version-script=gconv.map -Wl,-z,relro -Wl,-z,now   -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconvdata/ISO8859-1.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconvdata/iso8859-1.os  -Wl,--no-as-needed -Wl,--start-group /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_nonshared.a -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -Wl,--no-as-needed -Wl,--end-group"
+      ],
+      [
+        17870,
+        "[  869s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -shared -static-libgcc  -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,defs -Wl,-z,pack-relative-relocs -B/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/ -Wl,--version-script=gconv.map -Wl,-z,relro -Wl,-z,now   -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconvdata/ISO8859-2.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconvdata/iso8859-2.os  -Wl,--no-as-needed -Wl,--start-group /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_nonshared.a -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -Wl,--no-as-needed -Wl,--end-group"
+      ],
+      [
+        17871,
+        "[  869s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -shared -static-libgcc  -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,defs -Wl,-z,pack-relative-relocs -B/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/ -Wl,--version-script=gconv.map -Wl,-z,relro -Wl,-z,now   -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconvdata/ISO8859-3.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconvdata/iso8859-3.os  -Wl,--no-as-needed -Wl,--start-group /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_nonshared.a -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -Wl,--no-as-needed -Wl,--end-group"
+      ],
+      [
+        17872,
+        "[  869s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -shared -static-libgcc  -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,defs -Wl,-z,pack-relative-relocs -B/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/ -Wl,--version-script=gconv.map -Wl,-z,relro -Wl,-z,now   -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconvdata/ISO8859-4.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconvdata/iso8859-4.os  -Wl,--no-as-needed -Wl,--start-group /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_nonshared.a -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -Wl,--no-as-needed -Wl,--end-group"
+      ],
+      [
+        17873,
+        "[  869s] aarch64-tizen-linux-gnu-gcc -Wl,-z,relro,--as-needed   -shared -static-libgcc  -Wl,-dynamic-linker=/lib64/ld-linux-aarch64.so.1 -Wl,-z,defs -Wl,-z,pack-relative-relocs -B/home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/ -Wl,--version-script=gconv.map -Wl,-z,relro -Wl,-z,now   -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support -L/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -Wl,-rpath-link=/home/abuild/rpmbuild/BUILD/glibc-2.40/build:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/math:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/dlfcn:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nss:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nis:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/rt:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/resolv:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/mathvec:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/support:/home/abuild/rpmbuild/BUILD/glibc-2.40/build/nptl -o /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconvdata/ISO8859-5.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/csu/abi-note.o -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/iconvdata/iso8859-5.os  -Wl,--no-as-needed -Wl,--start-group /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc.so /home/abuild/rpmbuild/BUILD/glibc-2.40/build/libc_nonshared.a -Wl,--as-needed /home/abuild/rpmbuild/BUILD/glibc-2.40/build/elf/ld.so -Wl,--no-as-needed -Wl,--end-group"
+      ]
+    ],
+    "rpm-write": [
+      [
+        28725,
+        "[ 1302s] Wrote: /home/abuild/rpmbuild/SRPMS/glibc-2.40-1.15.src.rpm"
+      ],
+      [
+        28726,
+        "[ 1305s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28727,
+        "[ 1313s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-debugsource-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28728,
+        "[ 1313s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/glibc-info-2.40-1.15.noarch.rpm"
+      ],
+      [
+        28729,
+        "[ 1318s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/glibc-i18ndata-2.40-1.15.noarch.rpm"
+      ],
+      [
+        28730,
+        "[ 1321s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-locale-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28731,
+        "[ 1329s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-profile-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28732,
+        "[ 1330s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-devel-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28733,
+        "[ 1339s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-devel-static-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28734,
+        "[ 1339s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-devel-utils-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28735,
+        "[ 1339s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-extra-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28736,
+        "[ 1340s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-docs-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28737,
+        "[ 1350s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-debuginfo-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28738,
+        "[ 1352s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-locale-debuginfo-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28739,
+        "[ 1352s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-devel-utils-debuginfo-2.40-1.15.aarch64.rpm"
+      ],
+      [
+        28740,
+        "[ 1352s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/glibc-extra-debuginfo-2.40-1.15.aarch64.rpm"
+      ]
+    ]
+  }
+}

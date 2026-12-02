@@ -1,0 +1,555 @@
+source_package,package_verdict,repo,elf_files,LLD,LLD-OTHER,NOT-LLD,GOLD,MOLD,OTHER,GO-LINKER,RELOCATABLE,UNKNOWN,UNREADABLE,hints,binary_rpms,example_non_lld_path
+abseil-cpp,NOT-LLD,tizen-base-toolchain_20261127.122133,360,0,0,360,0,0,0,0,0,0,0,,abseil-cpp,/usr/lib/libabsl_log_flags.so.2508.0.0
+acl,NOT-LLD,tizen-base-toolchain_20261127.122133,20,0,0,20,0,0,0,0,0,0,0,,acl libacl,/mnt/initrd-recovery/usr/lib/libacl.so.1.1.2302
+alsa-lib,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libasound,/usr/lib/libasound.so.2.0.0
+alsa-utils,NOT-LLD,tizen-base-toolchain_20261127.122133,64,0,0,64,0,0,0,0,0,0,0,,alsa-utils,/usr/bin/arecordmidi
+attr,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libattr,/mnt/initrd-recovery/usr/lib/libattr.so.1.1.2501
+bash,NOT-LLD,tizen-base-toolchain_20261127.122133,12,0,0,12,0,0,0,0,0,0,0,,bash,/mnt/initrd-recovery/usr/bin/bash
+boost,NOT-LLD,tizen-base-toolchain_20261127.122133,14,0,0,14,0,0,0,0,0,0,0,,boost-filesystem boost-program-options boost-system boost-thread,/usr/lib/libboost_program_options.so.1.83.0
+bzip2,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libbz2,/mnt/initrd-recovery/usr/lib/libbz2.so.1.0.8
+c-ares,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libcares,/usr/lib/libcares.so.2.19.2
+coreutils,NOT-LLD,tizen-base-toolchain_20261127.122133,44,0,0,44,0,0,0,0,0,0,0,,coreutils,/usr/bin/dircolors
+curl,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,curl libcurl,/usr/bin/curl
+e2fsprogs,NOT-LLD,tizen-base-toolchain_20261127.122133,156,0,0,96,0,0,0,0,0,60,0,,e2fsprogs libcom_err libext2fs,/mnt/initrd-recovery/usr/lib/libcom_err.so.2.1
+elfutils,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libdw libelf,/usr/lib/libelf-0.189.so
+expat,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libexpat,/mnt/initrd-recovery/usr/lib/libexpat.so.1.11.1
+file,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libmagic,/usr/lib/libmagic.so.1.0.0
+findutils,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,findutils,/usr/bin/gnu_find
+fribidi,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,fribidi,/usr/bin/fribidi
+gawk,NOT-LLD,tizen-base-toolchain_20261127.122133,24,0,0,24,0,0,0,0,0,0,0,,gawk,/mnt/initrd-recovery/usr/bin/gnu_gawk
+gcc,NOT-LLD,tizen-base-toolchain_20261127.122133,34,0,0,34,0,0,0,0,0,0,0,,libatomic libgcc libgfortran libgomp libstdc++,/mnt/initrd-recovery/usr/lib/libgcc_s.so.1
+giflib,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,giflib,/usr/lib/libgif.so.7.2.0
+glibc,NOT-LLD,tizen-base-toolchain_20261127.122133,670,0,0,648,0,0,0,0,0,22,0,,glibc glibc-locale,/mnt/initrd-recovery/usr/lib/ld-linux.so.3
+grep,NOT-LLD,tizen-base-toolchain_20261127.122133,12,0,0,12,0,0,0,0,0,0,0,,grep,/usr/bin/gnu_fgrep
+gzip,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,gzip,/usr/bin/gnu_gzip
+icu,NOT-LLD,tizen-base-toolchain_20261127.122133,24,0,0,24,0,0,0,0,0,0,0,,libicu,/usr/lib/libicutest.so.78.1
+iniparser,NOT-LLD,tizen-base-toolchain_20261127.122133,6,0,0,6,0,0,0,0,0,0,0,,iniparser,/mnt/initrd-recovery/usr/lib/libiniparser.so.4.2.6
+iproute2,NOT-LLD,tizen-base-toolchain_20261127.122133,20,0,0,20,0,0,0,0,0,0,0,,iproute2,/mnt/initrd-recovery/usr/sbin/ip
+iptables,NOT-LLD,tizen-base-toolchain_20261127.122133,468,0,0,468,0,0,0,0,0,0,0,,iptables,/usr/lib/libxtables.so.12.0.0
+ise-engine-glm,NOT-LLD,tizen-unified-toolchain_20261201.085118,2,0,0,2,0,0,0,0,0,0,0,old-tizen-gcc=2,ise-engine-glm,/usr/lib/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so
+jsoncpp,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,jsoncpp,/usr/lib/libjsoncpp.so.1.9.6
+kmod,NOT-LLD,tizen-base-toolchain_20261127.122133,16,0,0,16,0,0,0,0,0,0,0,,kmod libkmod,/mnt/initrd-recovery/usr/bin/kmod
+libarchive,NOT-LLD,tizen-base-toolchain_20261127.122133,28,0,0,28,0,0,0,0,0,0,0,,libarchive libarchive-tools,/mnt/initrd-recovery/usr/bin/bsdtar
+libbpf,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libbpf,/usr/lib/libbpf.so.1.6.2
+libcap,NOT-LLD,tizen-base-toolchain_20261127.122133,24,0,0,24,0,0,0,0,0,0,0,,libcap libcap-tools,/usr/lib/libpsx.so.2.78
+libdrm,NOT-LLD,tizen-base-toolchain_20261127.122133,10,0,0,10,0,0,0,0,0,0,0,,libdrm,/mnt/initrd-recovery/usr/lib/libdrm.so.2.131.0
+libffi,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libffi,/mnt/initrd-recovery/usr/lib/libffi.so.8.1.4
+libgcrypt,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libgcrypt,/usr/lib/libgcrypt.so.20.8.9
+libgpg-error,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libgpg-error,/usr/lib/libgpg-error.so.0.42.1
+libjpeg-turbo,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libjpeg,/usr/lib/libturbojpeg.so.0.3.0
+libnl3,NOT-LLD,tizen-base-toolchain_20261127.122133,16,0,0,16,0,0,0,0,0,0,0,,libnl3,/usr/lib/libnl-3.so.200.17.0
+libogg,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libogg,/usr/lib/libogg.so.0.8.2
+libpsl,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libpsl,/usr/lib/libpsl.so.5.3.2
+libsndfile,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libsndfile,/usr/lib/libsndfile.so.1.0.37
+libtool,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libltdl,/usr/lib/libltdl.so.7.3.3
+libunwind,NOT-LLD,tizen-base-toolchain_20261127.122133,20,0,0,18,0,0,0,0,0,2,0,,libunwind,/usr/lib/libunwind-arm.so.8.0.1
+libvorbis,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libvorbis libvorbisenc,/usr/lib/libvorbis.so.0.4.9
+libwebp,NOT-LLD,tizen-base-toolchain_20261127.122133,20,0,0,20,0,0,0,0,0,0,0,,libwebp,/usr/lib/libsharpyuv.so.0.1.0
+libxcrypt,NOT-LLD,tizen-base-toolchain_20261127.122133,12,0,0,12,0,0,0,0,0,0,0,,libxcrypt,/mnt/initrd-recovery/usr/lib/libcrypt.so.1.1.0
+libxml2,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libxml2,/mnt/initrd-recovery/usr/lib/libxml2.so.16.1.1
+libxslt,NOT-LLD,tizen-base-toolchain_20261127.122133,12,0,0,12,0,0,0,0,0,0,0,,libxslt libxslt-tools,/usr/bin/xsltproc
+lua,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,liblua,/usr/lib/liblua.so.5.1
+mtdev,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,libmtdev,/usr/lib/libmtdev.so.1.0.0
+ncurses,NOT-LLD,tizen-base-toolchain_20261127.122133,64,0,0,64,0,0,0,0,0,0,0,,libncurses6,/mnt/initrd-recovery/usr/lib/libtinfow.so.6.6
+net-tools,NOT-LLD,tizen-base-toolchain_20261127.122133,44,0,0,44,0,0,0,0,0,0,0,,net-tools,/mnt/initrd-recovery/usr/sbin/ifconfig
+nghttp2,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,nghttp2,/usr/lib/libnghttp2_asio.so.1.0.0
+nntrainer,NOT-LLD,tizen-unified-toolchain_20261201.085118,14,0,0,14,0,0,0,0,0,0,0,,capi-machine-learning-training nnstreamer-nntrainer nnstreamer-nntrainer-trainer nntrainer-core,/usr/lib/libnntrainer.so
+nspr,NOT-LLD,tizen-base-toolchain_20261127.122133,6,0,0,6,0,0,0,0,0,0,0,,nspr,/usr/lib/libplds4.so
+nss,NOT-LLD,tizen-base-toolchain_20261127.122133,16,0,0,16,0,0,0,0,0,0,0,,libfreebl3 libsoftokn3 nss nss-certs,/usr/lib/libnssdbm3.so
+openblas,NOT-LLD,tizen-unified-toolchain_20261201.085118,8,0,0,8,0,0,0,0,0,0,0,,libopenblas_openmp0 libopenblas_pthreads0,/usr/lib/libopenblas_pthreads.so.0
+openssl1.1,NOT-LLD,tizen-base-toolchain_20261127.122133,20,0,0,20,0,0,0,0,0,0,0,,libopenssl11,/mnt/initrd-recovery/usr/lib/libcrypto.so.1.1
+openssl3,NOT-LLD,tizen-base-toolchain_20261127.122133,52,0,0,52,0,0,0,0,0,0,0,,libopenssl3 openssl3,/mnt/initrd-recovery/usr/bin/openssl
+opus,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,opus,/usr/lib/libopus.so.0.8.0
+pam,NOT-LLD,tizen-base-toolchain_20261127.122133,188,0,0,188,0,0,0,0,0,0,0,,pam pam-modules-extra,/usr/lib/libpamc.so.0.82.1
+pcre,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libpcre libpcrecpp,/usr/lib/libpcrecpp.so.0.0.2
+pcre2,NOT-LLD,tizen-base-toolchain_20261127.122133,12,0,0,12,0,0,0,0,0,0,0,,pcre2,/mnt/initrd-recovery/usr/lib/libpcre2-8.so.0.15.0
+pen-wave,NOT-LLD,tizen-unified-toolchain_20261201.085118,2,0,0,2,0,0,0,0,0,0,0,old-tizen-gcc=2,pen-wave,/usr/lib/libpen-wave.so.1.4.0
+popt,NOT-LLD,tizen-base-toolchain_20261127.122133,12,0,0,12,0,0,0,0,0,0,0,,libpopt,/mnt/initrd-recovery/usr/lib/libpopt.so.0.0.0
+procps-ng,NOT-LLD,tizen-base-toolchain_20261127.122133,72,0,0,72,0,0,0,0,0,0,0,,procps-ng,/usr/bin/free
+readline,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libreadline,/usr/lib/libreadline.so.5.2
+rpi4-linux-kernel,NOT-LLD,tizen-unified-toolchain_20261201.085118,120,0,0,0,0,0,8,0,112,0,0,foreign-arch=8,arm-rpi4-linux-kernel arm-rpi4-linux-kernel-modules arm64-rpi4-linux-kernel arm64-rpi4-linux-kernel-modules,/boot/start4x.elf
+rpm,NOT-LLD,tizen-base-toolchain_20261127.122133,56,0,0,56,0,0,0,0,0,0,0,,rpm rpm-security-plugin,/usr/bin/rpmqpack
+sed,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,sed,/usr/bin/gnu_sed
+shadow-utils,NOT-LLD,tizen-base-toolchain_20261127.122133,76,0,0,76,0,0,0,0,0,0,0,,shadow-utils shadow-utils-adm,/usr/bin/chage
+smack,NOT-LLD,tizen-base-toolchain_20261127.122133,32,0,0,32,0,0,0,0,0,0,0,,libsmack smack,/mnt/initrd-recovery/usr/lib/libsmack.so.1.3.1
+sqlite,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libsqlite sqlite,/usr/bin/sqlite3
+tiff,NOT-LLD,tizen-base-toolchain_20261127.122133,8,0,0,8,0,0,0,0,0,0,0,,libtiff,/usr/lib/libtiffxx.so.6.1.0
+tizen-debug,NOT-LLD,tizen-unified-toolchain_20261201.085118,8,0,0,8,0,0,0,0,0,0,0,,tizen-debug,/usr/lib/debug/lib/ld-linux.so.3.debug
+tzdata,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,tzdata,/usr/sbin/zdump
+unzip,NOT-LLD,tizen-base-toolchain_20261127.122133,16,0,0,16,0,0,0,0,0,0,0,,unzip,/usr/bin/unzipsfx
+update-alternatives,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,update-alternatives,/usr/sbin/update-alternatives
+util-linux,NOT-LLD,tizen-base-toolchain_20261127.122133,616,0,0,616,0,0,0,0,0,0,0,,libblkid libfdisk liblastlog2 libmount libsmartcols libuuid util-linux,/mnt/initrd-recovery/usr/bin/mountpoint
+v4l-utils,NOT-LLD,tizen-base-toolchain_20261127.122133,28,0,0,28,0,0,0,0,0,0,0,,libv4l,/usr/lib/libv4l2.so.0.0.0
+xdgmime,NOT-LLD,tizen-base-toolchain_20261127.122133,4,0,0,4,0,0,0,0,0,0,0,,xdgmime,/usr/lib/libxdgmime.so.1.1.0
+xmlsec1,NOT-LLD,tizen-base-toolchain_20261127.122133,12,0,0,12,0,0,0,0,0,0,0,,xmlsec1 xmlsec1-openssl,/usr/bin/xmlsec1
+xz,NOT-LLD,tizen-base-toolchain_20261127.122133,12,0,0,12,0,0,0,0,0,0,0,,liblzma,/mnt/initrd-recovery/usr/lib/liblzma.so.5.8.1
+yaca,NOT-LLD,tizen-unified-toolchain_20261201.085118,8,0,0,8,0,0,0,0,0,0,0,,yaca,/mnt/initrd-recovery/usr/lib/libyaca.so.0.0.6
+zip,NOT-LLD,tizen-base-toolchain_20261127.122133,16,0,0,16,0,0,0,0,0,0,0,,zip,/usr/bin/zip
+zlib,NOT-LLD,tizen-base-toolchain_20261127.122133,20,0,0,20,0,0,0,0,0,0,0,,minizip zlib,/mnt/initrd-recovery/usr/lib/libminizip.so.1.0.0
+zstd,NOT-LLD,tizen-base-toolchain_20261127.122133,12,0,0,12,0,0,0,0,0,0,0,,libzstd1,/mnt/initrd-recovery/usr/lib/libzstd.so.1.5.7
+(no rpm owner),MIXED,,36,26,0,6,0,0,0,0,0,4,0,no-rpm-owner=36;old-tizen-gcc=2,,/usr/apps/org.tizen.homescreen/bin/runner
+nnfw,UNKNOWN,tizen-unified-toolchain_20261201.085118,24,0,0,0,0,0,0,0,0,24,0,,nnfw,/usr/lib/libonert_core.so
+org.tizen.stt-engine-default,UNKNOWN,tizen-unified-toolchain_20261201.085118,35,0,0,0,0,0,0,0,0,35,0,,org.tizen.stt-engine-default,/usr/apps/org.tizen.stt-engine-default/bin/org.tizen.stt-engine-default
+org.tizen.tts-engine-default,UNKNOWN,tizen-unified-toolchain_20261201.085118,8,0,0,0,0,0,0,0,0,8,0,,org.tizen.tts-engine-default,/usr/apps/org.tizen.tts-engine-default/bin/org.tizen.tts-engine-default
+org.tizen.vc-engine-default,UNKNOWN,tizen-unified-toolchain_20261201.085118,20,0,0,0,0,0,0,0,0,20,0,,org.tizen.vc-engine-default,/usr/apps/org.tizen.vc-engine-default/bin/org.tizen.vc-engine-default
+pass-hal-rpi,UNKNOWN,tizen-unified-toolchain_20261201.085118,2,0,0,0,0,0,0,0,0,2,0,,pass-hal-rpi,/hal/lib/libhal-backend-power.so
+pkg-config,UNKNOWN,tizen-base-toolchain_20261127.122133,8,0,0,0,0,0,0,0,0,8,0,,pkg-config,/usr/bin/armv7l-tizen-linux-gnueabi-pkg-config
+push,UNKNOWN,tizen-unified-toolchain_20261201.085118,8,0,0,0,0,0,0,0,0,8,0,,libpush push-bin,/usr/bin/pushd
+system-plugin-backend-deviced-headless,UNKNOWN,tizen-unified-toolchain_20261201.085118,2,0,0,0,0,0,0,0,0,2,0,,system-plugin-backend-deviced-headless,/usr/lib/system/plugin/libplugin-backend-deviced-input.so
+toybox,UNKNOWN,tizen-base-toolchain_20261127.122133,760,0,0,0,0,0,0,0,0,760,0,,toybox,/mnt/initrd-recovery/usr/bin/sleep
+wakeup-engine-default,UNKNOWN,tizen-unified-toolchain_20261201.085118,2,0,0,0,0,0,0,0,0,2,0,,wakeup-engine-default,/usr/share/multiassistant/engines/wakeup-engine-default/libwakeup-engine.so
+hal-backend-device-rpi,PARTLY-UNKNOWN,tizen-unified-toolchain_20261201.085118,14,4,0,0,0,0,0,0,0,10,0,,hal-backend-device-rpi hal-backend-device-rpi4,/hal/lib/libhal-backend-device-memory.so
+stt,PARTLY-UNKNOWN,tizen-unified-toolchain_20261201.085118,12,10,0,0,0,0,0,0,0,2,0,,stt,/usr/bin/voice_getengine
+tts,PARTLY-UNKNOWN,tizen-unified-toolchain_20261201.085118,20,16,0,0,0,0,0,0,0,4,0,,tts,/usr/bin/tts_getengine
+voice-control,PARTLY-UNKNOWN,tizen-unified-toolchain_20261201.085118,32,28,0,0,0,0,0,0,0,4,0,,voice-control,/usr/bin/vc_getengine
+linux-tizen-modules,RELOCATABLE-ONLY,tizen-unified-toolchain_20261201.085118,14,0,0,0,0,0,0,0,14,0,0,,linux-tizen-modules-rpi4,/lib/modules/6.12.80-arm-rpi4-v7l/extra/inform-reboot.ko
+chromium-efl,LLD-OTHER,tizen-unified-toolchain_20261201.085118,29,0,29,0,0,0,0,0,0,0,0,foreign-toolchain=3,chromium-efl,/usr/apps/org.tizen.chromium-efl/bin/efl_webview_app
+GraphicsMagick,LLD,tizen-unified-toolchain_20261201.085118,56,56,0,0,0,0,0,0,0,0,0,,GraphicsMagick,/usr/lib/libGraphicsMagickWand.so.2.10.1
+Open3D,LLD,tizen-unified-toolchain_20261201.085118,1,1,0,0,0,0,0,0,0,0,0,,Open3D,/usr/lib64/libOpen3D.so
+SDL2,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,SDL2,/usr/lib/libSDL2-2.0.so.0.14.0
+account-common,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,account-common,/usr/lib/libaccount-common.so.0.1.1
+account-manager,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,account-manager,/usr/bin/account-svcd
+account-parser,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,account-parser,/etc/package-manager/parserlib/libaccount.so
+activationd,LLD,tizen-unified-toolchain_20261201.085118,52,52,0,0,0,0,0,0,0,0,0,,activationd libactd,/usr/lib/libactd.so.0.0.0
+alarm-manager,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,alarm-server libalarm,/usr/bin/alarmmgr_tool
+alure,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,alure,/usr/lib/libalure.so.1.2.0
+amd,LLD,tizen-unified-toolchain_20261201.085118,50,50,0,0,0,0,0,0,0,0,0,,amd amd-mod-boost amd-mod-component-manager amd-mod-cynara-core amd-mod-extractor amd-mod-input amd-mod-job-scheduler amd-mod-light-user amd-mod-rpc-port amd-mod-rua amd-mod-share amd-mod-splash-screen amd-mod-ui-core amd-mod-watchdog amd-mod-wayland-core amd-mod-widget,/usr/bin/amd
+anthy,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,anthy,/usr/bin/anthy-morphological-analyzer
+app-core,LLD,tizen-unified-toolchain_20261201.085118,48,48,0,0,0,0,0,0,0,0,0,,app-core-common app-core-efl app-core-multicontext app-core-multiwindow app-core-multiwindow-tcore app-core-tcore app-core-ui,/usr/lib/libappcore-common.so.1.28.22
+app-installers,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,app-installers,/usr/bin/pkg_recovery
+app-svc,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,app-svc,/usr/lib/libappsvc.so.0.1.0
+app2sd,LLD,tizen-unified-toolchain_20261201.085118,10,10,0,0,0,0,0,0,0,0,0,,app2sd app2sd-plugin,/usr/bin/app2sd-server
+appcore-agent,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,appcore-agent,/usr/lib/libappcore-agent.so.1.7.10
+appcore-widget,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,appcore-widget appcore-widget-base appcore-widget-base-tcore,/usr/lib/libcapi-appfw-widget-application.so.1.6.10
+argos_watchdog,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,argos_watchdog,/usr/lib/libargos_watchdog.so.0.0.3
+askuser-notification,LLD,tizen-unified-toolchain_20261201.085118,14,14,0,0,0,0,0,0,0,0,0,,askuser-notification capi-privacy-privilege-manager libaskuser-notification-common,/usr/bin/askuser-notification
+asp-manager,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,asp-manager,/usr/bin/asp-manager
+at-spi2-atk,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libatk-bridge-2_0-0,/usr/lib/libatk-bridge-2.0.so.0.0.0
+at-spi2-core,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,at-spi2-core libatspi0,/usr/bin/at_spi2_tool
+atk,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libatk,/usr/lib/libatk-1.0.so.0.23609.1
+audio-hal-bcm2837,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,audio-hal-bcm2837,/hal/lib/libhal-backend-audio.so
+aul,LLD,tizen-unified-toolchain_20261201.085118,88,88,0,0,0,0,0,0,0,0,0,,aul aul-exec-checker-plugin aul-rsc-mgr aul-server,/mnt/initrd-recovery/usr/lib/libaul.so.0.85.17
+aurum,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,aurum aurum-bootstrap,/usr/apps/org.tizen.aurum-bootstrap/bin/aurum-bootstrap
+badge,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,badge,/usr/share/esd/mod/libesd-mod-badge.so
+bind,LLD,tizen-unified-toolchain_20261201.085118,132,132,0,0,0,0,0,0,0,0,0,,bind,/usr/bin/nsupdate
+bluetooth-agent,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,bluetooth-agent-hfp_ag,/usr/bin/bluetooth-ag-agent
+bluetooth-firmware-bcm,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,bluetooth-firmware-bcm-rpi3,/hal/lib/libhal-backend-bluetooth.so
+bluetooth-frwk,LLD,tizen-unified-toolchain_20261201.085118,26,26,0,0,0,0,0,0,0,0,0,,bluetooth-frwk bluetooth-frwk-core bluetooth-frwk-oal bluetooth-frwk-plugin-headed bluetooth-frwk-service,/usr/bin/bt-service
+bluez,LLD,tizen-unified-toolchain_20261201.085118,62,62,0,0,0,0,0,0,0,0,0,,bluez obexd,/usr/bin/btsnoop
+boot-animation-dali,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,boot-animation-dali,/usr/bin/boot-animation-dali
+brotli,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libbrotlicommon libbrotlidec libbrotlienc,/usr/lib/libbrotlidec.so.1.1.1
+btrfs-progs,LLD,tizen-unified-toolchain_20261201.085118,40,40,0,0,0,0,0,0,0,0,0,,btrfs-progs,/mnt/initrd/usr/sbin/btrfs
+bubblewrap,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,bubblewrap,/usr/bin/isu-sandbox
+bundle,LLD,tizen-unified-toolchain_20261201.085118,20,20,0,0,0,0,0,0,0,0,0,,bundle parcel tizen-dlog,/mnt/initrd-recovery/usr/lib/libparcel.so.0.18.16
+buxton2,LLD,tizen-unified-toolchain_20261201.085118,28,28,0,0,0,0,0,0,0,0,0,,buxton2 vconf-compat,/mnt/initrd-recovery/usr/lib/libvconf.so.0.3.1
+cairo,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libcairo libcairo-gobject,/usr/lib/libcairo.so.2.11400.2
+calendar-service,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,calendar-service libcalendar-service,/usr/bin/calendar-serviced
+capi-appfw-alarm,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-appfw-alarm,/usr/lib/libcapi-appfw-alarm.so.0.3.7
+capi-appfw-app-common,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-appfw-app-common,/usr/lib/libcapi-appfw-app-common.so.0.16.4
+capi-appfw-app-control,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,capi-appfw-app-control,/usr/lib/libcapi-appfw-app-control-uri.so.0.26.4
+capi-appfw-app-manager,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,capi-appfw-app-manager,/usr/bin/appmgr_tool
+capi-appfw-application,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,capi-appfw-application,/usr/lib/libcapi-appfw-application-efl.so.0.11.4
+capi-appfw-component-manager,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-appfw-component-manager,/usr/lib/libcapi-appfw-component-manager.so.1.2.6
+capi-appfw-event,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-appfw-event,/usr/lib/libcapi-appfw-event.so.0.6.22
+capi-appfw-job-scheduler,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-appfw-job-scheduler,/usr/lib/libcapi-appfw-job-scheduler.so.0.1.14
+capi-appfw-package-manager,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-appfw-package-manager,/usr/lib/libcapi-appfw-package-manager.so.0.15.3
+capi-appfw-preference,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,capi-appfw-preference,/usr/bin/preference_tool
+capi-base-common,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,capi-base-common,/mnt/initrd-recovery/usr/lib/libcapi-base-common.so.0.4.90
+capi-base-utils,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-base-utils,/usr/lib/libbase-utils-i18n.so.3.1.5
+capi-content-media-content,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-content-media-content,/usr/lib/libcapi-content-media-content.so.0.6.21
+capi-content-mime-type,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-content-mime-type,/usr/lib/libcapi-content-mime-type.so.0.1.9
+capi-context,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-context,/usr/lib/libcapi-context.so.1.0.6
+capi-context-engine,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-context-engine,/usr/lib/libcapi-context-engine.so.0.0.6
+capi-context-motion,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-context-motion,/usr/lib/libcapi-context-motion.so.2.0.3
+capi-location-manager,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-location-manager,/usr/lib/libcapi-location-manager.so.0.8.4
+capi-machine-learning-inference,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,capi-machine-learning-common capi-machine-learning-inference capi-machine-learning-inference-single capi-machine-learning-service,/usr/lib/libcapi-ml-common.so.1.8.8
+capi-media-audio-io,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-media-audio-io,/usr/lib/libcapi-media-audio-io.so.0.9.9
+capi-media-camera,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-media-camera,/usr/lib/libcapi-media-camera.so.0.5.0
+capi-media-codec,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-media-codec,/usr/lib/libcapi-media-codec.so.0.7.0
+capi-media-controller,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,capi-media-controller mediacontroller,/usr/bin/mediacontroller
+capi-media-editor,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-media-editor,/usr/lib/libcapi-media-editor.so.0.1.3
+capi-media-image-util,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-media-image-util,/usr/lib/libcapi-media-image-util.so.0.4.7
+capi-media-metadata-extractor,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-media-metadata-extractor,/usr/lib/libcapi-media-metadata-extractor.so
+capi-media-player,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,capi-media-player capi-media-player-utils,/usr/bin/player_es_push_test
+capi-media-radio,LLD,tizen-unified-toolchain_20261201.085118,1,1,0,0,0,0,0,0,0,0,0,,capi-media-radio,/usr/lib/libcapi-media-radio.so.0.1.21
+capi-media-recorder,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-media-recorder,/usr/lib/libcapi-media-recorder.so.0.4.0
+capi-media-screen-mirroring,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,capi-media-screen-mirroring,/usr/bin/miracast_server
+capi-media-sound-manager,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-media-sound-manager,/usr/lib/libcapi-media-sound-manager.so.0.9.10
+capi-media-sound-pool,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-media-sound-pool,/usr/lib/libcapi-media-sound-pool.so.0.0.28
+capi-media-thumbnail-util,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-media-thumbnail-util,/usr/lib/libcapi-media-thumbnail-util.so.0.2.3
+capi-media-tone-player,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-media-tone-player,/usr/lib/libcapi-media-tone-player.so.0.2.13
+capi-media-tool,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-media-tool,/usr/lib/libcapi-media-tool.so.0.2.0
+capi-media-transporter,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-media-transporter capi-media-transporter-tool,/usr/bin/mtpr_test
+capi-media-vision,LLD,tizen-unified-toolchain_20261201.085118,34,34,0,0,0,0,0,0,0,0,0,,capi-media-vision-3d capi-media-vision-barcode capi-media-vision-common capi-media-vision-face capi-media-vision-image capi-media-vision-machine_learning capi-media-vision-roi_tracker capi-media-vision-surveillance,/usr/lib/libmv_object_detection.so
+capi-media-wav-player,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-media-wav-player,/usr/lib/libcapi-media-wav-player.so.0.9.3
+capi-media-webrtc,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-media-webrtc,/usr/lib/libcapi-media-webrtc.so.1.3.17
+capi-mediademuxer,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-mediademuxer,/usr/lib/libcapi-mediademuxer.so.0.2.4
+capi-mediamuxer,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-mediamuxer,/usr/lib/libcapi-mediamuxer.so.0.2.4
+capi-network-asp,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-network-asp,/usr/lib/libasp.so.0.1.23
+capi-network-bluetooth,LLD,tizen-unified-toolchain_20261201.085118,18,18,0,0,0,0,0,0,0,0,0,,capi-network-bluetooth capi-network-bluetooth-test,/usr/bin/bt_infinite_spp_test
+capi-network-connection,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-network-connection,/usr/lib/libcapi-network-connection.so.1.0.126
+capi-network-http,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-network-http,/usr/lib/libcapi-network-http.so.0.1.0
+capi-network-inm,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-network-inm,/usr/lib/libcapi-network-inm.so.0.1.24
+capi-network-mtp,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-network-mtp,/usr/lib/libcapi-network-mtp.so.1.3.21
+capi-network-nsd,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libnsd-dns-sd libnsd-ssdp,/usr/lib/libnsd-ssdp.so.0.2.8
+capi-network-smartcard,LLD,tizen-unified-toolchain_20261201.085118,1,1,0,0,0,0,0,0,0,0,0,,capi-network-smartcard,/usr/lib/libcapi-network-smartcard.so.0.0.16
+capi-network-softap,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,capi-network-softap capi-network-softap-tool,/usr/bin/softap_test
+capi-network-stc,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-network-stc,/usr/bin/stc_test
+capi-network-tethering,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-network-tethering,/usr/lib/libcapi-network-tethering.so.0.1.0
+capi-network-ua,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-network-ua,/usr/lib/libcapi-network-ua.so.0.14.6
+capi-network-vine,LLD,tizen-unified-toolchain_20261201.085118,28,28,0,0,0,0,0,0,0,0,0,,capi-network-vine,/usr/lib/libvine-plugin-ble-gatt.so.1
+capi-network-vpn-setting,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-network-vpn-setting,/usr/lib/libcapi-network-vpn-setting.so.0.1.5
+capi-network-wifi-aware,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-network-wifi-aware,/usr/lib/libcapi-network-wifi-aware.so.0.2.0
+capi-network-wifi-direct,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-network-wifi-direct,/usr/lib/libwifi-direct.so.1.4.0
+capi-network-wifi-manager,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,capi-network-wifi-manager capi-network-wifi-manager-tool,/usr/bin/wifi_mgr_tool
+capi-system-device,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-system-device,/usr/lib/libcapi-system-device.so.0.1.0
+capi-system-info,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,capi-system-info capi-system-info-tool,/usr/bin/system_info_init_db
+capi-system-media-key,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-system-media-key,/usr/lib/libcapi-system-media-key.so.0.2.17
+capi-system-peripheral-io,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-system-peripheral-io,/usr/lib/libcapi-system-peripheral-io.so.0.4.3
+capi-system-resource,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,capi-system-resource capi-system-resource-plugin,/mnt/initrd-recovery/usr/lib/libcapi-system-resource.so.1.0.0
+capi-system-resource-monitor,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-system-resource-monitor,/usr/lib/libcapi-system-resource-monitor.so.0.0.1
+capi-system-runtime-info,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-system-runtime-info,/usr/lib/libcapi-system-runtime-info.so.0.5.2
+capi-system-sensor,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-system-sensor,/usr/lib/libcapi-system-sensor.so.0.2.5
+capi-system-system-settings,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,capi-system-system-settings capi-system-system-settings-util-lib,/usr/lib/libcapi-system-system-settings.so.0.0.5
+capi-system-usbhost,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-system-usbhost,/usr/lib/libcapi-system-usbhost.so.0.1.0
+capi-telephony,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-telephony,/usr/lib/libcapi-telephony.so.0.3.0
+capi-ui-autofill,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,capi-ui-autofill,/usr/lib/libcapi-ui-autofill-service.so.0.11.2
+capi-ui-efl-util,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-ui-efl-util,/usr/lib/libcapi-ui-efl-util.so.0.9.1
+capi-ui-inputmethod,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-ui-inputmethod-core,/usr/lib/libcapi-ui-inputmethod-core.so.0.11.15
+capi-ui-inputmethod-manager,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,capi-ui-inputmethod-manager,/usr/lib/libcapi-ui-inputmethod-manager.so.0.10.1
+capi-ui-sticker,LLD,tizen-unified-toolchain_20261201.085118,10,10,0,0,0,0,0,0,0,0,0,,capi-ui-sticker,/usr/bin/sticker-server
+capi-web-url-download,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-web-url-download,/usr/lib/libcapi-web-url-download.so.0.1.0
+cbhm,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,cbhm,/usr/apps/org.tizen.cbhm/bin/cbhm-service
+cert-svc,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,cert-svc,/usr/lib/libcert-svc-vcore.so.3.0.0
+cion,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,cion cion-mqtt-plugin esd-mod-cion,/usr/share/esd/mod/libesd-mod-cion.so
+component-based,LLD,tizen-unified-toolchain_20261201.085118,14,14,0,0,0,0,0,0,0,0,0,,component-based component-based-application component-based-port component-based-tcore,/usr/lib/libcomponent-based-core-base.so.1.6.14
+connman,LLD,tizen-unified-toolchain_20261201.085118,18,18,0,0,0,0,0,0,0,0,0,,connman connman-connman-vpnd connman-plugin-ipsec connman-plugin-openvpn,/usr/bin/connmand
+contacts-service,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,contacts-service libcontacts-service,/usr/bin/contacts-service-ipcd
+context-app-history,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,context-app-history,/usr/lib/libcontext-app-history-server-genuine.so.4.0.2
+context-common,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,context-common,/usr/lib/libcontext-client.so.4.0.3
+context-job-scheduler,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,context-job-scheduler,/usr/lib/libcontext-job-scheduler-client-genuine.so.4.0.5
+context-sensor-recorder,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,context-sensor-recorder context-sensor-recorder-dummy,/usr/lib/libcontext-sensor-recorder-client-genuine.so.4.0.1
+context-service,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,context-agent context-service,/usr/bin/contextd
+cordova-api,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,cordova-api,/usr/lib/tizen-extensions-crosswalk/libtizen_cordova_globalization.so
+coreclr,LLD,tizen-unified-toolchain_20261201.085118,38,38,0,0,0,0,0,0,0,0,0,foreign-toolchain=1,coreclr corefx-native,/usr/share/dotnet/shared/Microsoft.NETCore.App/10.0.10/libSystem.Native.so
+coreclr-diagnostics,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,coreclr-dbgshim coreclr-diagnostics,/usr/share/dotnet/shared/Microsoft.NETCore.App/10.0.10/libdbgshim.so
+coregl,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,coregl,/usr/lib/libCOREGL.so.4.0
+crash-worker,LLD,tizen-unified-toolchain_20261201.085118,40,40,0,0,0,0,0,0,0,0,0,,bugreport-service crash-worker-dumpsystemstate-service crash-worker-dumpsystemstate-util crash-worker-support-common crash-worker-support-livecoredump crash-worker-support-regdump,/usr/bin/dump_systemstate-service
+cryptsetup,LLD,tizen-unified-toolchain_20261201.085118,28,28,0,0,0,0,0,0,0,0,0,,cryptsetup,/mnt/initrd-recovery/usr/lib/libcryptsetup.so.12.9.0
+cynara,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,cynara,/usr/bin/cynara
+dali-application,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,app-core-dali-cpp dali-application,/usr/lib/libapp-core-dali-cpp.so.1.2.1
+dali3,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,dali3,/usr/lib/libdali3-core.so.3.0.0
+dali3-adaptor,LLD,tizen-unified-toolchain_20261201.085118,32,32,0,0,0,0,0,0,0,0,0,,dali3-adaptor,/usr/lib/libdali3-adaptor-application-normal.so
+dali3-csharp-binder,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,dali3-csharp-binder dali3-csharp-binder-scene3d,/usr/lib/libdali3-csharp-binder-widget-viewer-dali.so
+dali3-extension,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,dali3-extension-camera-player-plugin dali3-extension-key-extension dali3-extension-rive-animation-view dali3-extension-vector-animation-renderer-plugin dali3-extension-video-player-plugin dali3-extension-web-engine-chromium-plugin,/usr/lib/libdali3-extension-rive-animation-view.so.0.0.0
+dali3-toolkit,LLD,tizen-unified-toolchain_20261201.085118,20,20,0,0,0,0,0,0,0,0,0,,dali3-physics-2d dali3-physics-3d dali3-scene3d dali3-toolkit dali3-usd-loader,/usr/lib/libdali3-physics-2d.so
+dali3-ui-foundation,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,dali3-ui-components dali3-ui-foundation,/usr/lib/libdali3-ui-components.so.3.0.0
+dali3-widget-viewer,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,dali3-widget-viewer,/usr/lib/libdali3-widget-viewer.so.3.0.0
+data-control,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,data-control,/usr/lib/libdata-control.so.0.4.34
+data-provider-master,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,data-provider-master,/usr/bin/notification_init
+dbus,LLD,tizen-unified-toolchain_20261201.085118,40,40,0,0,0,0,0,0,0,0,0,,dbus dbus-libs,/usr/bin/dbus-send
+device-certificate-manager,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,device-certificate-manager,/usr/bin/device-certificate-managerd
+device-mapper,LLD,tizen-unified-toolchain_20261201.085118,24,24,0,0,0,0,0,0,0,0,0,,device-mapper libdevmapper,/mnt/initrd-recovery/usr/lib/libdevmapper.so.1.02
+deviced,LLD,tizen-unified-toolchain_20261201.085118,90,90,0,0,0,0,0,0,0,0,0,,deviced deviced-tools libdeviced,/usr/bin/device_board_switch_partition
+dfs-adaptation,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,dfs-adaptation,/usr/lib/libdfs-adaptation.so.1.0.10
+dfs-opencv,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,dfs-opencv,/usr/lib/libdfs-opencv.so
+diagnostics,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,diagnostics libbugreport,/usr/lib/libbugreport.so.1
+dlog,LLD,tizen-unified-toolchain_20261201.085118,52,52,0,0,0,0,0,0,0,0,0,,dlog dlog-logger dlogutil libdlog,/mnt/initrd-recovery/usr/lib/libdlog.so.0.0.0
+dnsmasq,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,dnsmasq,/usr/bin/dnsmasq
+dotnet-launcher,LLD,tizen-unified-toolchain_20261201.085118,36,36,0,0,0,0,0,0,0,0,0,,dotnet-launcher,/usr/bin/dotnet-hydra-loader
+download-provider,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,download-provider,/usr/bin/download-provider
+dumpsys,LLD,tizen-unified-toolchain_20261201.085118,14,14,0,0,0,0,0,0,0,0,0,,dumpsys libdumpsys-system libdumpsys-user,/usr/lib/libdumpsys-user.so.1
+e-mod-tizen-effect,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,e-mod-tizen-effect,/usr/lib/enlightenment/modules/e-mod-tizen-effect/linux-gnueabi-armv7l-0.20.0/module.so
+e-mod-tizen-gesture,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,e-mod-tizen-gesture,/usr/lib/enlightenment/modules/e-mod-tizen-gesture/linux-gnueabi-armv7l-0.20.0/module.so
+e-mod-tizen-processmgr,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,e-mod-tizen-processmgr,/usr/lib/enlightenment/modules/e-mod-tizen-processmgr/linux-gnueabi-armv7l-0.20.0/module.so
+e-mod-tizen-screen-reader,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,e-mod-tizen-screen-reader,/usr/lib/enlightenment/modules/e-mod-tizen-screen-reader/linux-gnueabi-armv7l-0.20.0/module.so
+e-mod-tizen-wl-textinput,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,e-mod-tizen-wl-textinput,/usr/lib/enlightenment/modules/e-mod-tizen-wl-textinput/linux-gnueabi-armv7l-0.20.0/module.so
+e-mod-tizen-wm-policy,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,e-mod-tizen-wm-policy,/usr/lib/enlightenment/modules/e-mod-tizen-wm-policy/linux-gnueabi-armv7l-0.20.0/module.so
+efl,LLD,tizen-unified-toolchain_20261201.085118,338,338,0,0,0,0,0,0,0,0,0,,ecore-audio ecore-buffer ecore-con ecore-core ecore-evas ecore-file ecore-imf ecore-imf-evas ecore-input ecore-input-evas ecore-ipc ecore-wl2 ector edje eet eeze efl efreet eina eio eldbus elementary elementary-tizen elementary-tools embryo emile emotion eo ethumb evas,/usr/bin/eldbus-codegen
+efl-config,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,efl-config,/usr/bin/efl_config
+efl-extension,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,efl-extension,/usr/lib/libefl-extension.so.0.1.0
+efl-modules,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,efl-modules-profile_common,/usr/lib/ecore_audio/modules/tizen/v-1.25/module.so
+ell,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,ell,/usr/lib/libell.so.0.0.2
+enlightenment,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,enlightenment,/usr/bin/enlightenment_info
+esd,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,esd,/usr/bin/esd
+esplusplayer,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,esplusplayer,/usr/lib/libesplusplayer.so
+eventsystem,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,esd-mod-group eventsystem,/usr/share/esd/mod/libesd-mod-group.so
+f2fs-tools,LLD,tizen-unified-toolchain_20261201.085118,36,36,0,0,0,0,0,0,0,0,0,,f2fs-tools libf2fs,/mnt/initrd/usr/lib/libf2fs.so.11.0.0
+factory-reset,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,factory-reset rstsmack,/usr/bin/rstsmack
+feedbackd,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,feedbackd,/usr/bin/feedbackd
+ffmpeg,LLD,tizen-unified-toolchain_20261201.085118,24,24,0,0,0,0,0,0,0,0,0,,libavcodec libavfilter libavformat libavutil libswresample libswscale,/usr/lib/libavcodec.so.62.11.100
+flatbuffers,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,flatbuffers,/usr/lib/libflatbuffers.so.24.3.25
+fontconfig,LLD,tizen-unified-toolchain_20261201.085118,40,40,0,0,0,0,0,0,0,0,0,,fontconfig,/usr/bin/fc-scan
+freealut,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,freealut,/usr/lib/libalut.so.0.1.0
+freetype2,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libfreetype,/usr/lib/libfreetype.so.6.20.1
+fsck-msdos,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,fsck-msdos,/usr/bin/fsck_msdosfs
+fuse,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libfuse,/usr/lib/libfuse.so.2.9.9
+glib-networking,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,glib-networking,/usr/lib/gio/modules/libgioopenssl.so
+glib2,LLD,tizen-unified-toolchain_20261201.085118,36,36,0,0,0,0,0,0,0,0,0,,libgio libglib libgmodule libgobject libgthread,/mnt/initrd-recovery/usr/lib/libgmodule-2.0.so.0.8000.5
+grpc,LLD,tizen-unified-toolchain_20261201.085118,46,46,0,0,0,0,0,0,0,0,0,,libgrpc,/usr/lib/libupb_lex_lib.so.51.0.0
+gssdp,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,gssdp,/usr/lib/libgssdp-1.0.so.3.0.0
+gst-plugins-tizen,LLD,tizen-unified-toolchain_20261201.085118,50,50,0,0,0,0,0,0,0,0,0,,gst-plugins-tizen gst-plugins-tizen-camera gst-plugins-tizen-codec,/usr/lib/libgstwfdbase.so
+gstreamer,LLD,tizen-unified-toolchain_20261201.085118,614,614,0,0,0,0,0,0,0,0,0,,gst-editing-services gst-libav gst-plugins-bad gst-plugins-base gst-plugins-good gst-plugins-good-cairo gst-plugins-good-v4l2 gst-plugins-ugly gst-rtsp-server gstreamer gstreamer-utils,/usr/bin/gst-inspect-1.0
+gumd,LLD,tizen-unified-toolchain_20261201.085118,20,20,0,0,0,0,0,0,0,0,0,,gum-utils gumd libgum,/usr/bin/gum-utils
+hal-api-audio,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-audio,/usr/lib/hal/libhal-api-audio.so.0.1.0
+hal-api-bluetooth,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-bluetooth,/usr/lib/hal/libhal-api-bluetooth.so.0.1.0
+hal-api-camera,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-camera,/usr/lib/hal/libhal-api-camera.so.0.1.0
+hal-api-codec,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-codec,/usr/lib/hal/libhal-api-codec.so.1.10.2
+hal-api-common,LLD,tizen-unified-toolchain_20261201.085118,20,20,0,0,0,0,0,0,0,0,0,,hal-api-common,/mnt/initrd-recovery/usr/lib/hal/libhal-api-common.so.0.1.0
+hal-api-device,LLD,tizen-unified-toolchain_20261201.085118,28,28,0,0,0,0,0,0,0,0,0,,hal-api-device,/mnt/initrd-recovery/usr/lib/hal/libhal-api-device.so.1.0.0
+hal-api-drm,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,hal-api-drm,/usr/lib/hal/libhal-api-drm.so.1.0.5
+hal-api-hdcp,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,hal-api-hdcp,/usr/lib/hal/libhal-backend-service-hdcp.so
+hal-api-location,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-location,/usr/lib/hal/libhal-api-location.so.0.1.0
+hal-api-nfc,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-nfc,/usr/lib/hal/libhal-api-nfc.so.0.1.0
+hal-api-power,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-power,/usr/lib/hal/libhal-api-power.so.0.1.0
+hal-api-radio,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-radio,/usr/lib/hal/libhal-api-radio.so.0.1.0
+hal-api-security,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-security,/usr/lib/hal/libhal-api-security.so.1.1.0
+hal-api-sensor,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-sensor,/usr/lib/hal/libhal-api-sensor.so.0.1.0
+hal-api-tbm,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,hal-api-tbm,/mnt/initrd-recovery/usr/lib/hal/libhal-api-tbm.so.1.1
+hal-api-tdm,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,hal-api-tdm,/mnt/initrd-recovery/usr/lib/hal/libhal-api-tdm.so.0.1.0
+hal-api-wifi,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,hal-api-wifi,/usr/lib/hal/libhal-api-wifi.so.0.1.0
+hal-backend-camera-v4l2,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,hal-backend-camera-v4l2,/hal/lib/libhal-backend-camera.so
+hal-backend-codec-v4l2,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,hal-backend-codec-v4l2,/hal/lib/libhal-backend-codec.so
+hal-backend-drm-generic,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,hal-backend-drm-generic,/hal/lib/libhal-backend-drm.so
+hal-backend-hdcp-generic,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,hal-backend-hdcp-generic,/hal/lib/libhal-backend-hdcp.so
+hal-backend-security-keys,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,hal-backend-security-keys,/hal/lib/libhal-backend-security-keys.so
+hal-backend-tbm-vc4,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,hal-backend-tbm-vc4,/hal/lib/libhal-backend-tbm-vc4.so.0.0.0
+hal-backend-tdm-vc4,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,hal-backend-tdm-vc4,/hal/lib/libhal-backend-tdm-vc4.so
+harfbuzz,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,libharfbuzz,/usr/lib/libharfbuzz-cairo.so.0.60822.0
+headless-server,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,headless-server,/usr/bin/headless_server
+hyphen,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libhyphen,/usr/lib/libhyphen.so.0.3.0
+inference-engine-interface,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,inference-engine-interface-common,/usr/lib/libinference-engine-interface-common.so.0.5.2
+inference-engine-mlapi,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,inference-engine-mlapi,/usr/lib/libinference-engine-mlapi.so
+inference-engine-opencv,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,inference-engine-opencv,/usr/lib/libinference-engine-opencv.so
+inference-engine-tflite,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,inference-engine-tflite,/usr/lib/libinference-engine-tflite.so
+initrd,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,verity-tools,/mnt/initrd/initrd/usr/sbin/reboot
+initrd-flash,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,initrd-flash,/mnt/initrd-recovery/usr/bin/flash-manager
+initrd-recovery,LLD,tizen-unified-toolchain_20261201.085118,20,20,0,0,0,0,0,0,0,0,0,,bow-restore initrd-recovery,/mnt/initrd-recovery/usr/sbin/bow-restore
+inm-manager,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,inm-manager,/usr/bin/inm-manager
+iotcon,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,iotcon,/usr/lib/libiotcon.so.0.4.0
+iotivity,LLD,tizen-unified-toolchain_20261201.085118,32,32,0,0,0,0,0,0,0,0,0,,iotivity,/usr/lib/liboc_logger.so
+ise-default-dali,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,ise-default-dali,/usr/apps/ise-default-dali/bin/ise-default-dali-setting
+ise-engine-anthy,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,ise-engine-anthy,/usr/lib/scim-1.0/1.4.0/IMEngine/ise-engine-anthy.so
+ise-engine-default,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,ise-engine-default,/usr/lib/scim-1.0/1.4.0/IMEngine/ise-engine-default.so
+ise-engine-hangul,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,ise-engine-hangul,/usr/lib/scim-1.0/1.4.0/IMEngine/hangul.so
+ise-engine-sunpinyin,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,ise-engine-sunpinyin,/usr/lib/libsunpinyin.so
+ise-engine-tables,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,ise-engine-tables,/usr/bin/scim-make-table
+ise-engine-thai,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,ise-engine-thai,/usr/lib/scim-1.0/1.4.0/IMEngine/ise-engine-thai.so
+ise-engine-unikey,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,ise-engine-unikey,/usr/lib/libunikey-scim.so.1.0.0
+isf,LLD,tizen-unified-toolchain_20261201.085118,30,30,0,0,0,0,0,0,0,0,0,,ise-engine-loader isf isf-ecore-imf-immodule,/usr/bin/ise-engine-loader
+isu,LLD,tizen-unified-toolchain_20261201.085118,20,20,0,0,0,0,0,0,0,0,0,,isu isu-plugin-parser libisu,/usr/bin/ablc
+json-c,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libjson,/mnt/initrd-recovery/usr/lib/libjson-c.so.5.4.0
+json-glib,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,libjson-glib,/mnt/initrd-recovery/usr/lib/libjson-glib-1.0.so.0.800.0
+key-manager,LLD,tizen-unified-toolchain_20261201.085118,24,24,0,0,0,0,0,0,0,0,0,,key-manager libkey-manager-client libkey-manager-common,/usr/bin/ckm_tool
+klay,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,klay,/usr/lib/libklay.so.0.0.2
+launchpad,LLD,tizen-unified-toolchain_20261201.085118,22,22,0,0,0,0,0,0,0,0,0,,launchpad launchpad-loader liblaunchpad,/usr/bin/launchpad-loader
+lbs-server,LLD,tizen-unified-toolchain_20261201.085118,10,10,0,0,0,0,0,0,0,0,0,,lbs-server location-lbs-server,/usr/bin/lbs-server
+lbs-server-plugin-replay,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,lbs-server-plugin-replay,/hal/lib/libhal-backend-location.so.0.2.10
+lcms2,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libcms2,/usr/lib/liblcms2.so.2.0.16
+leveldb,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libleveldb,/usr/lib/libleveldb.so.1.23.0
+libaccount-service,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libaccount-service,/usr/lib/libaccounts-svc.so.0.4.5
+libaudio-effect,LLD,tizen-unified-toolchain_20261201.085118,24,24,0,0,0,0,0,0,0,0,0,,libaudio-effect,/usr/lib/libaudio-effect.so.0.0.1
+libconfig,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libconfig,/mnt/initrd-recovery/usr/lib/libconfig.so.8.3.1
+libcryptsvc,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,libcryptsvc,/usr/lib/libdevice_info.so.0.0.2
+libcynara-commons,LLD,tizen-unified-toolchain_20261201.085118,48,48,0,0,0,0,0,0,0,0,0,,cyad cynara-db-migration libcynara-admin libcynara-agent libcynara-client libcynara-client-helpers libcynara-commons,/mnt/initrd-recovery/usr/lib/libcynara-client.so.0.27.0
+libcynara-creds-dbus,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libcynara-creds-gdbus,/usr/lib/libcynara-creds-gdbus.so.0.27.0
+libdatrie,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libdatrie,/usr/lib/libdatrie.so.1.4.0
+libdbuspolicy,LLD,tizen-unified-toolchain_20261201.085118,20,20,0,0,0,0,0,0,0,0,0,,libdbuspolicy libdbuspolicy-serializer,/mnt/initrd-recovery/usr/lib/libdbuspolicy1.so.1.1.0
+libds,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,libds libds-xdg-shell-v6,/usr/lib/libds-xdg-shell-v6.so.0.1.33
+libds-tizen,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libds-tizen,/usr/lib/libds-tizen.so.0.1.21
+libevdev,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libevdev,/usr/lib/libevdev.so.2.3.0
+libexif,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libexif,/usr/lib/libexif.so.12.3.4
+libfeedback,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libfeedback,/usr/lib/libfeedback.so.0.1.4
+libgbm,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libgbm,/usr/lib/libgbm.so.1.0.0
+libhangul,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libhangul,/usr/lib/libhangul.so.1.1.0
+libheif,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libheif,/usr/lib/libheif.so.1.0.0
+libinput,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libinput,/usr/lib/libinput.so.10.13.0
+libjxl,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libjxl,/usr/lib/libjxl_cms.so.0.11.1
+liblbs-dbus,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,liblbs-dbus,/usr/lib/liblbs-dbus-server.so.0.1.0
+liblbs-location,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,liblbs-location,/usr/lib/liblbs-location.so.1.4.9
+libmedia-service,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,libmedia-service,/usr/lib/libmedia-content-plugin.so.1.0.0
+libmedia-thumbnail,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libmedia-thumbnail,/usr/lib/libmedia-thumbnail.so.2.0.0
+libmm-camcorder,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libmm-camcorder,/usr/lib/libmmfcamcorder.so.0.11.0
+libmm-common,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libmm-common,/usr/lib/libmmfcommon.so.0.0.0
+libmm-display,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,libmm-display libmm-display-interface,/usr/lib/libmmfdisplay.so.0.0.0
+libmm-evas-renderer,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libmm-evas-renderer,/usr/lib/libmmfevasrenderer.so.0.0.0
+libmm-fileinfo,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libmm-fileinfo,/usr/lib/libmmffile.so.0.0.0
+libmm-imgp-gstcs,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libmm-imgp-gstcs,/usr/lib/libmmutil_imgp_gstcs.so.0.0.0
+libmm-player,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libmm-player,/usr/lib/libmmfplayer.so.0.0.0
+libmm-radio,LLD,tizen-unified-toolchain_20261201.085118,1,1,0,0,0,0,0,0,0,0,0,,libmm-radio,/usr/lib/libmmfradio.so.0.0.0
+libmm-sound,LLD,tizen-unified-toolchain_20261201.085118,32,32,0,0,0,0,0,0,0,0,0,,libmm-sound,/usr/bin/focus_server
+libmm-utility,LLD,tizen-unified-toolchain_20261201.085118,40,40,0,0,0,0,0,0,0,0,0,,libmm-utility,/usr/lib/libmmutil_common.so.0.5.6
+libmm-wfd,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libmm-wfd,/usr/lib/libmmfwfdsink.so.0.0.0
+libmtp,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libmtp,/usr/lib/libmtp.so.9.3.0
+libnet-client,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libnet-client,/usr/lib/libnetwork.so.0.0.0
+libnice,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libnice,/usr/lib/libnice.so.10.14.0
+liboauth,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,liboauth,/usr/lib/liboauth.so.0.8.7
+libphonenumber,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,libphonenumber,/usr/lib/libgeocoding.so.7.0
+libpng,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,libpng,/mnt/initrd-recovery/usr/lib/libpng16.so.16.44.0
+librua,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,librua,/usr/lib/librua.so.0.5.17
+libscl-core,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libscl-core,/usr/lib/libscl-core.so
+libscl-ui,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libscl-ui-dali,/usr/lib/libscl-ui-dali.so
+libscreen_connector,LLD,tizen-unified-toolchain_20261201.085118,14,14,0,0,0,0,0,0,0,0,0,,libscreen_connector_input libscreen_connector_provider libscreen_connector_provider_tcore libscreen_connector_remote_surface libscreen_connector_watcher,/usr/lib/libscreen_connector_remote_surface.so.1.9.17
+libsessiond,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libsessiond,/usr/lib/libsessiond.so.11.0.1
+libslp-db-util,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libslp-db-util,/usr/lib/libSLP-db-util.so.0.1.2
+libsoup,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libsoup,/usr/lib/libsoup-2.4.so.1.11.0
+libsrtp,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libsrtp,/usr/lib/libsrtp2.so
+libstorage,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libstorage,/usr/lib/libstorage.so.0.1
+libsyscommon,LLD,tizen-unified-toolchain_20261201.085118,18,18,0,0,0,0,0,0,0,0,0,,libsyscommon libsyscommon-plugin-api-deviced libsyscommon-plugin-api-resourced libsyscommon-plugin-api-sessiond libsyscommon-plugin-api-update-control,/usr/lib/libsyscommon.so.5.0.0
+libtapi,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libtapi,/usr/lib/libSLP-tapi.so.0.0.0
+libtbb,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,libtbb,/usr/lib/libtbbmalloc_proxy.so.2
+libtbm,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,libtbm,/mnt/initrd-recovery/usr/lib/libtbm.so.1.0.0
+libtdm,LLD,tizen-unified-toolchain_20261201.085118,22,22,0,0,0,0,0,0,0,0,0,,libtdm libtdm-client,/mnt/initrd-recovery/usr/lib/libtdm.so.1.0.0
+libthai,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libthai,/usr/lib/libthai.so.0.1.7
+libtheora,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libtheora,/usr/lib/libtheora.so.0.3.10
+libtpl-egl,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,libtpl-egl libwayland-egl-tizen,/usr/lib/libtpl-egl.so.1.13.5
+libtracker,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libtracker,/usr/lib/libtracker.so.1.0.1
+libtrackrenderer,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libtrackrenderer,/usr/lib/libtrackrenderer.so
+libusb,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libusb,/usr/lib/libusb-1.0.so.0.3.0
+libusbgx,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,libusbgx,/mnt/initrd-recovery/usr/lib/libusbgx.so.1.0.0
+libvpx,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libvpx,/usr/lib/libvpx.so.7.1.0
+libwayland-tbm,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libwayland-tbm-client libwayland-tbm-server,/usr/bin/wayland-tbm-monitor
+libwebappenc,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,libwebappenc,/usr/bin/wae_initializer
+libwebsockets,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libwebsockets,/usr/lib/libwebsockets.so.19
+libwidget_service,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,libwidget_service,/usr/bin/widget_recovery
+libxkbcommon,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libxkbcommon,/usr/lib/libxkbcommon.so.0.13.2
+libzip,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libzip,/usr/lib/libzip.so.5.5
+lightweight-web-engine,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,lightweight-web-engine-profile_common,/usr/lib/lwe/common/libskia_matrix.so
+lottie-player,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,lottie-player,/usr/lib/librlottie-image-loader.so
+lzo,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,lzo,/mnt/initrd/usr/lib/liblzo2.so.2.0.0
+manifest-parser,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,manifest-parser,/usr/lib/libmanifest-parser.so.1.9.3
+mdnsresponder,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libdns_sd mdnsresponder,/usr/bin/dns-sd
+media-server,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,libmedia-utils media-server,/usr/bin/mediadb-update
+memps,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,memps,/usr/bin/memps
+mesa,LLD,tizen-unified-toolchain_20261201.085118,14,14,0,0,0,0,0,0,0,0,0,,mesa,/hal/lib/libglapi.so.0.0.0
+message-port,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,message-port,/usr/lib/libmessage-port.so.1.5.3
+minicoredumper,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,minicoredumper,/usr/sbin/minicoredumper
+mlops-agent,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libmlops-agent mlops-agent,/usr/bin/mlops-agent
+mmi,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,mmi,/usr/bin/mmi-manager
+mmsvc-camera,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,mmsvc-camera,/usr/lib/liblegacy-camera.so
+mmsvc-player,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,mmsvc-player,/usr/lib/libmuse-player.so
+mmsvc-recorder,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,mmsvc-recorder,/usr/lib/libmuse-recorder.so
+mobileap-agent,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,mobileap-agent,/usr/bin/mobileap-agent
+mosquitto,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libmosquitto1,/usr/lib/libmosquitto.so.1
+mtp-initiator,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,mtp-initiator,/usr/bin/mtp-initiator
+mtp-responder,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,mtp-responder,/usr/bin/mtp-responder
+multi-assistant,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,multi-assistant,/usr/lib/libma_ui.so
+mused,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,mused,/usr/bin/muse-server
+nan-manager,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,nan-manager,/usr/bin/nan-manager
+nbd,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,nbd-client,/mnt/initrd/usr/sbin/nbd-client
+net-config,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,net-config,/usr/bin/net-config
+newfs-msdos,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,newfs-msdos,/usr/bin/newfs_msdos
+nnstreamer,LLD,tizen-unified-toolchain_20261201.085118,96,96,0,0,0,0,0,0,0,0,0,,nnstreamer-core nnstreamer-datarepo nnstreamer-flatbuf nnstreamer-nnfw nnstreamer-protobuf nnstreamer-single nnstreamer-tensorflow2-lite,/usr/lib/libnnstreamer-converter-util.so
+nnstreamer-edge,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,nnstreamer-edge,/usr/lib/libnnstreamer-edge.so.0.2.8
+notification,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,notification notification-ex,/usr/lib/libnotification.so.0.13.0
+nsjail,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,nsjail,/usr/bin/cgroup_remount
+oauth2,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,oauth2,/usr/lib/liboauth2.so.0.0.1
+openal-soft,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,openal-soft,/usr/bin/altonegen
+opencore-amr,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,opencore-amr,/usr/lib/libopencore-amrnb.so.0.0.3
+opencv,LLD,tizen-unified-toolchain_20261201.085118,76,76,0,0,0,0,0,0,0,0,0,,opencv,/usr/lib/libopencv_videoio.so.4.7.0
+openusd,LLD,tizen-unified-toolchain_20261201.085118,38,38,0,0,0,0,0,0,0,0,0,,openusd,/usr/lib/libusd_sdr.so
+openvpn,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,openvpn,/usr/bin/openvpn
+orc,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,liborc,/usr/lib/liborc-0.4.so.0.40.0
+org.tizen.autofill-setting,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,org.tizen.autofill-setting,/usr/apps/org.tizen.autofill-setting/bin/autofill-setting
+org.tizen.autofilld,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,org.tizen.autofilld,/usr/apps/org.tizen.autofilld/bin/autofilld
+org.tizen.inputdelegator,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,org.tizen.inputdelegator,/usr/apps/org.tizen.inputdelegator/bin/inputdelegator
+org.tizen.inputmethod-setting,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,org.tizen.inputmethod-setting,/usr/apps/org.tizen.inputmethod-setting/bin/inputmethod-setting
+org.tizen.multi-assistant-service,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,org.tizen.multi-assistant-service,/usr/apps/org.tizen.multi-assistant-service/bin/org.tizen.multi-assistant-service
+org.tizen.screen-reader,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,org.tizen.screen-reader,/usr/apps/org.tizen.screen-reader/bin/screen-reader
+paho-mqtt-c,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,libpaho-mqtt-c,/usr/lib/libpaho-mqtt3as.so.1.3
+pass,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libpass-resource-monitor pass,/usr/bin/pass
+phonenumber-utils,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,phonenumber-utils,/usr/bin/phonenumber-utils-daemon
+pims-ipc,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,pims-ipc,/usr/lib/libpims-ipc.so.0.1.23
+pipewire,LLD,tizen-unified-toolchain_20261201.085118,296,296,0,0,0,0,0,0,0,0,0,,pipewire pipewire-libs pipewire-utils,/usr/bin/spa-json-dump
+pipewire-modules-tizen,LLD,tizen-unified-toolchain_20261201.085118,32,32,0,0,0,0,0,0,0,0,0,,pipewire-modules-tizen,/usr/lib/spa-0.2/tizen/libspa-tizen-pcm.so
+pixman,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,pixman,/mnt/initrd-recovery/usr/lib/libpixman-1.so.0.38.4
+pkgmgr,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,pkgmgr pkgmgr-client pkgmgr-installer,/usr/bin/pkgmgr-installer-signal-agent
+pkgmgr-info,LLD,tizen-unified-toolchain_20261201.085118,28,28,0,0,0,0,0,0,0,0,0,,pkgmgr-info pkgmgr-info-parser,/mnt/initrd-recovery/usr/lib/libpkgmgr-info.so.0.37.7
+pkgmgr-server,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,pkgmgr-server,/usr/bin/pkgmgr-server
+pkgmgr-tool,LLD,tizen-unified-toolchain_20261201.085118,32,32,0,0,0,0,0,0,0,0,0,,pkgmgr-tool,/usr/bin/pkgcmd
+platform-extension,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,platform-extension,/usr/bin/platform-extension-merge-generic-db
+podofo,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,podofo,/usr/lib/libpodofo.so.0.9.7
+privilege-checker,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,security-privilege-manager,/usr/lib/libsecurity-privilege-manager.so.1.6.3
+privilege-info,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,privilege-info,/usr/lib/libprivilege-info.so.1.0.0
+protobuf,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,protobuf protobuf-lite,/usr/lib/libprotobuf.so.33.1.0
+psmisc,LLD,tizen-unified-toolchain_20261201.085118,24,24,0,0,0,0,0,0,0,0,0,,psmisc,/usr/bin/prtstat
+pulseaudio,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,libpulse,/usr/lib/libpulse-simple.so.0.1.1
+re2,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,libre2,/usr/lib/libre2.so.11.0.0
+resource-center-api,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,resource-center-api,/usr/lib/libresource-center-api.so.0.1
+resource-information,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,resource-information,/usr/lib/libresource-information.so.0.1
+resource-manager,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,resource-manager,/usr/lib/libresource-manager.so.0.1
+resource-monitor-plugins,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,resource-monitor-plugin-network,/usr/lib/resource-monitor/plugins/libresource-monitor-plugin-network.so
+resourced,LLD,tizen-unified-toolchain_20261201.085118,40,40,0,0,0,0,0,0,0,0,0,,resourced resourced-bin resourced-watchdog-handler,/usr/bin/resourced-watchdog-handler
+rive-tizen,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,rive-tizen,/usr/lib/librive_tizen.so.0.2.0
+rnnoise,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,rnnoise,/usr/lib/librnnoise.so.0.4.1
+rpc-port,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,rpc-port,/mnt/initrd-recovery/usr/lib/librpc-port.so.1.21.24
+rpk-installer,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,rpk-installer,/usr/lib/librpk-manifest-handlers.so.0.5.8
+rscmgr-service,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,rscmgr-service,/usr/bin/rscmgr-service
+sbc,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,sbc,/usr/bin/sbcenc
+sdbd,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,sdbd,/usr/sbin/sdbd-service
+security-manager,LLD,tizen-unified-toolchain_20261201.085118,56,56,0,0,0,0,0,0,0,0,0,,libnss-security-manager libsecurity-manager-client security-license-manager security-manager,/usr/bin/security-manager-rules-loader
+sensord,LLD,tizen-unified-toolchain_20261201.085118,20,20,0,0,0,0,0,0,0,0,0,,sensord,/usr/bin/sensord
+sessiond,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,sessiond,/usr/bin/sessiond
+setup-adaptor,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,setup-adaptor,/usr/bin/setup-adaptor
+shared-mime-info,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,shared-mime-info,/usr/bin/update-mime-database
+singleo,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,singleo,/usr/lib/libsingleo_service.so
+smartcard-service,LLD,tizen-unified-toolchain_20261201.085118,1,1,0,0,0,0,0,0,0,0,0,,smartcard-service-common,/usr/lib/libsmartcard-service-common.so.1.0.0
+soundtouch,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,soundtouch,/usr/lib/libSoundTouch.so.1.0.0
+speex,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libspeexdsp,/usr/lib/libspeexdsp.so.1.5.2
+sqlcipher,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libsqlcipher,/usr/lib/libsqlcipher-3.46.1.so.0.8.6
+srt,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,srt,/usr/lib/libsrt.so.1.5.0
+stability-monitor,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,stability-monitor,/usr/sbin/stability-monitor
+starter,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,starter-profile_common,/usr/bin/starter
+stc-iptables,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,stc-iptables,/usr/bin/stc_ipt_test
+stc-manager,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,stc-manager,/usr/bin/stc-manager
+storaged,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,storaged storaged-module_block storaged-module_storage,/usr/bin/storaged
+strongswan,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,strongswan,/usr/bin/xfrmi
+sync-service,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,libcore-sync-client sync-service,/usr/bin/sync-service
+syspopup,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,syspopup syspopup-caller syspopup-tcore,/usr/bin/sp_initdb
+system-plugin,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,system-plugin-feature-session-bind,/usr/bin/session-bind
+system-plugin-backend-deviced-headed,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,system-plugin-backend-deviced-headed,/usr/lib/system/plugin/libplugin-backend-deviced-display.so
+system-plugin-backend-resourced-generic,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,system-plugin-backend-resourced-generic,/usr/lib/system/plugin/libplugin-backend-resourced-memory-lmk.so
+system-plugin-backend-update-control-generic,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,system-plugin-backend-update-control-generic,/usr/lib/system/plugin/libplugin-backend-update-control.so.1.0.6
+system-servant,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,org.tizen.system-signal-sender system-servant-profile_common,/usr/apps/org.tizen.system-signal-sender/bin/system-signal-sender
+systemd,LLD,tizen-unified-toolchain_20261201.085118,264,264,0,0,0,0,0,0,0,0,0,,libsystemd systemd systemd-extension-kdbus,/mnt/initrd-recovery/usr/lib/libudev.so.1.6.16
+tayga,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,tayga,/usr/sbin/tayga
+team-application,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,team-application team-engine-dali,/usr/bin/team-launcher
+thorvg,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,thorvg,/usr/lib/libthorvg.so.1.1.0
+tizen-action,LLD,tizen-unified-toolchain_20261201.085118,128,128,0,0,0,0,0,0,0,0,0,,amd-mod-tizen-action capi-appfw-tizen-action org.tizen.action-framework.platform-actions tizen-action tizen-action-plugin-launcher tizen-action-tool,/usr/apps/org.tizen.action-framework.platform-actions/lib/libaction-change-screen-backlight-time.so
+tizen-core,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,tizen-core,/usr/lib/libtizen-core.so.0.4.2
+tizen-core-imf,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,tizen-core-imf,/usr/lib/libtizen-core-imf.so.1.0.0
+tizen-core-wl,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,tizen-core-wl,/usr/lib/libtizen-core-wl.so.0.1.1
+tizen-platform-config,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,libtzplatform-config tizen-platform-config-tools,/mnt/initrd-recovery/usr/lib/libtzplatform-config-2.0.so.2.0.0
+tizen-theme-manager,LLD,tizen-unified-toolchain_20261201.085118,24,24,0,0,0,0,0,0,0,0,0,,capi-appfw-tizen-theme tizen-theme-manager,/usr/bin/theme-cmd
+tizen-watcher,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,tizen-watcher,/usr/bin/tizen-watcherd
+tpk-backend,LLD,tizen-unified-toolchain_20261201.085118,12,12,0,0,0,0,0,0,0,0,0,,tpk-backend tpk-installer,/usr/bin/tpk-backend
+tpk-manifest-handlers,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,tpk-manifest-handlers,/usr/lib/libtpk-manifest-handlers.so.1.15.0
+training-engine-interface,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,training-engine-interface-common,/usr/lib/libtraining-engine-interface-common.so.0.3.2
+training-engine-nntrainer,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,training-engine-nntrainer,/usr/lib/libtraining-engine-nntrainer.so
+trust-anchor,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,trust-anchor trust-anchor-runtime,/usr/lib/libtanchor-runtime.so.2.1.2
+ttrace,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,ttrace,/mnt/initrd-recovery/usr/lib/libttrace.so.1.1.0
+tzsh,LLD,tizen-unified-toolchain_20261201.085118,34,34,0,0,0,0,0,0,0,0,0,,tzsh tzsh-backend-efl,/usr/lib/libtzsh_server.so.0.0.0
+ua-manager,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,ua-manager,/usr/bin/ua-manager
+ua-plugin-wifi-dummy,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,ua-plugin-wifi-dummy,/usr/share/network/ua/lib/sensor/wifi-plugin.so
+unified-backend,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,unified-backend unified-installer,/usr/bin/unified-backend
+united-service,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,united-service,/usr/lib/libunited-service.so.1.3.4
+update-control,LLD,tizen-unified-toolchain_20261201.085118,16,16,0,0,0,0,0,0,0,0,0,,update-control update-control-daemon,/usr/bin/osu
+upgrade,LLD,tizen-unified-toolchain_20261201.085118,52,52,0,0,0,0,0,0,0,0,0,,upgrade-parse-dynparts upgrade-resize-dynparts upgrade-ro,/mnt/initrd-recovery/usr/bin/resize-dynparts
+vision-source,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,vision-source,/usr/lib/libvision-source.so
+vision-source-v4l2,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,vision-source-v4l2,/usr/lib/libvision-source-v4l2.so
+vpnsvc-pkg,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,capi-vpnsvc,/usr/bin/vpnsvc_test
+wayland,LLD,tizen-unified-toolchain_20261201.085118,20,20,0,0,0,0,0,0,0,0,0,,libwayland-client libwayland-cursor libwayland-egl libwayland-server,/mnt/initrd-recovery/usr/lib/libwayland-server.so.0.23.1
+wayland-extension,LLD,tizen-unified-toolchain_20261201.085118,296,296,0,0,0,0,0,0,0,0,0,,libwayland-extension-client libwayland-extension-server,/usr/lib/libtizen-text-input-server.so.0.0.0
+webapi-plugins,LLD,tizen-unified-toolchain_20261201.085118,86,86,0,0,0,0,0,0,0,0,0,,webapi-plugins-profile_common,/usr/lib/tizen-extensions-crosswalk/common/libtizen_systemsetting.so
+webauthn,LLD,tizen-unified-toolchain_20261201.085118,6,6,0,0,0,0,0,0,0,0,0,,libwebauthn-client libwebauthn-common webauthn,/usr/bin/webauthn-server
+webauthn-ble,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,webauthn-ble,/usr/lib/libwebauthn-ble.so.1.0.8
+webrtc-audio-processing,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,webrtc-audio-processing,/usr/lib/libwebrtc_audio_processing.so.1.0.0
+wgt-backend,LLD,tizen-unified-toolchain_20261201.085118,14,14,0,0,0,0,0,0,0,0,0,,wgt-backend wgt-installer,/usr/bin/wgt-backend
+wgt-manifest-handlers,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,wgt-manifest-handlers,/usr/lib/libwgt-manifest-handlers.so.1.11.4
+wifi-direct-manager,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,wifi-direct-manager wifi-direct-plugin-wpasupplicant,/usr/bin/wfd-manager
+wifi-tethering-manager,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,wifi-tethering-manager,/usr/bin/wifi-tethering-manager
+wpa_supplicant,LLD,tizen-unified-toolchain_20261201.085118,8,8,0,0,0,0,0,0,0,0,0,,wpa_supplicant wpa_supplicant-profile_common,/usr/bin/wpa_supplicant
+wrtjs,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,wrtjs,/usr/bin/wrt-loader
+xdelta3,LLD,tizen-unified-toolchain_20261201.085118,4,4,0,0,0,0,0,0,0,0,0,,xdelta3,/usr/bin/xdelta3
+zbar,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,zbar,/usr/lib/libzbar.so.0.2.0
+zint,LLD,tizen-unified-toolchain_20261201.085118,2,2,0,0,0,0,0,0,0,0,0,,zint,/usr/lib/libzint.so.2.6.7

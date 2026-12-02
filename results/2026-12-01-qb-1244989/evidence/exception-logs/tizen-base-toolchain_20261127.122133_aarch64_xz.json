@@ -1,0 +1,234 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "xz",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/xz.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 4259,
+  "bytes": 887360,
+  "sha256": "6ce9b4deca172e11c4457c490b16f1a1e963fdd5db79a664f36b6b2bfb5f6512",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "configured-linker": 4,
+    "final-link": 57,
+    "rpm-write": 9
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  256s] [43/118] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  256s] [82/118] cumulate binutils-2.43-1.16"
+      ],
+      [
+        166,
+        "[  256s] [87/118] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        174,
+        "[  256s] [95/118] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        191,
+        "[  256s] [112/118] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        194,
+        "[  256s] [115/118] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        455,
+        "[  673s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        456,
+        "[  673s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        457,
+        "[  673s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        746,
+        "[  746s] running CONFIG_SHELL=/bin/sh /bin/sh ./configure --build=aarch64-tizen-linux-gnu --host=aarch64-tizen-linux-gnu --program-prefix= --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/libexec --localstatedir=/var --sharedstatedir=/usr/com --mandir=/usr/share/man --infodir=/usr/share/info --disable-static --with-pic --docdir=/usr/share/doc/packages/xz SKIP_WERROR_CHECK=yes build_alias=aarch64-tizen-linux-gnu host_alias=aarch64-tizen-linux-gnu CC=aarch64-tizen-linux-gnu-clang CFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC LDFLAGS=-Wl,-z,relro,--as-needed -Wl,--gc-sections --no-create --no-recursion"
+      ],
+      [
+        3793,
+        "[ 1111s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        3794,
+        "[ 1111s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        3795,
+        "[ 1111s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        549,
+        "[  680s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        824,
+        "[  752s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        1913,
+        "[  983s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        2889,
+        "[ 1052s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        1347,
+        "[  820s] /bin/sh ../../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -Wl,--as-needed -no-undefined -version-info 13:1:8  -Wl,--version-script=../../src/liblzma/liblzma_linux.map  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o liblzma.la -rpath /usr/lib64 liblzma_la-tuklib_physmem.lo liblzma_la-tuklib_cpucores.lo liblzma_la-common.lo liblzma_la-block_util.lo liblzma_la-easy_preset.lo liblzma_la-filter_common.lo liblzma_la-hardware_physmem.lo liblzma_la-index.lo liblzma_la-stream_flags_common.lo liblzma_la-string_conversion.lo liblzma_la-vli_size.lo liblzma_la-hardware_cputhreads.lo liblzma_la-outqueue.lo liblzma_la-alone_encoder.lo liblzma_la-block_buffer_encoder.lo liblzma_la-block_encoder.lo liblzma_la-block_header_encoder.lo liblzma_la-easy_buffer_encoder.lo liblzma_la-easy_encoder.lo liblzma_la-easy_encoder_memusage.lo liblzma_la-filter_buffer_encoder.lo liblzma_la-filter_encoder.lo liblzma_la-filter_flags_encoder.lo liblzma_la-index_encoder.lo liblzma_la-stream_buffer_encoder.lo liblzma_la-stream_encoder.lo liblzma_la-stream_flags_encoder.lo liblzma_la-vli_encoder.lo liblzma_la-stream_encoder_mt.lo liblzma_la-microlzma_encoder.lo liblzma_la-alone_decoder.lo liblzma_la-auto_decoder.lo liblzma_la-block_buffer_decoder.lo liblzma_la-block_decoder.lo liblzma_la-block_header_decoder.lo liblzma_la-easy_decoder_memusage.lo liblzma_la-file_info.lo liblzma_la-filter_buffer_decoder.lo liblzma_la-filter_decoder.lo liblzma_la-filter_flags_decoder.lo liblzma_la-index_decoder.lo liblzma_la-index_hash.lo liblzma_la-stream_buffer_decoder.lo liblzma_la-stream_decoder.lo liblzma_la-stream_flags_decoder.lo liblzma_la-vli_decoder.lo liblzma_la-stream_decoder_mt.lo liblzma_la-microlzma_decoder.lo liblzma_la-lzip_decoder.lo liblzma_la-check.lo  liblzma_la-crc32_fast.lo   liblzma_la-crc64_fast.lo  liblzma_la-sha256.lo liblzma_la-lz_encoder.lo liblzma_la-lz_encoder_mf.lo liblzma_la-lz_decoder.lo liblzma_la-lzma_encoder_presets.lo liblzma_la-lzma_encoder.lo liblzma_la-lzma_encoder_optimum_fast.lo liblzma_la-lzma_encoder_optimum_normal.lo liblzma_la-fastpos_table.lo liblzma_la-lzma_decoder.lo liblzma_la-lzma2_encoder.lo l"
+      ],
+      [
+        1348,
+        "[  820s] libtool: link: aarch64-tizen-linux-gnu-clang -shared  -fPIC -DPIC  .libs/liblzma_la-tuklib_physmem.o .libs/liblzma_la-tuklib_cpucores.o .libs/liblzma_la-common.o .libs/liblzma_la-block_util.o .libs/liblzma_la-easy_preset.o .libs/liblzma_la-filter_common.o .libs/liblzma_la-hardware_physmem.o .libs/liblzma_la-index.o .libs/liblzma_la-stream_flags_common.o .libs/liblzma_la-string_conversion.o .libs/liblzma_la-vli_size.o .libs/liblzma_la-hardware_cputhreads.o .libs/liblzma_la-outqueue.o .libs/liblzma_la-alone_encoder.o .libs/liblzma_la-block_buffer_encoder.o .libs/liblzma_la-block_encoder.o .libs/liblzma_la-block_header_encoder.o .libs/liblzma_la-easy_buffer_encoder.o .libs/liblzma_la-easy_encoder.o .libs/liblzma_la-easy_encoder_memusage.o .libs/liblzma_la-filter_buffer_encoder.o .libs/liblzma_la-filter_encoder.o .libs/liblzma_la-filter_flags_encoder.o .libs/liblzma_la-index_encoder.o .libs/liblzma_la-stream_buffer_encoder.o .libs/liblzma_la-stream_encoder.o .libs/liblzma_la-stream_flags_encoder.o .libs/liblzma_la-vli_encoder.o .libs/liblzma_la-stream_encoder_mt.o .libs/liblzma_la-microlzma_encoder.o .libs/liblzma_la-alone_decoder.o .libs/liblzma_la-auto_decoder.o .libs/liblzma_la-block_buffer_decoder.o .libs/liblzma_la-block_decoder.o .libs/liblzma_la-block_header_decoder.o .libs/liblzma_la-easy_decoder_memusage.o .libs/liblzma_la-file_info.o .libs/liblzma_la-filter_buffer_decoder.o .libs/liblzma_la-filter_decoder.o .libs/liblzma_la-filter_flags_decoder.o .libs/liblzma_la-index_decoder.o .libs/liblzma_la-index_hash.o .libs/liblzma_la-stream_buffer_decoder.o .libs/liblzma_la-stream_decoder.o .libs/liblzma_la-stream_flags_decoder.o .libs/liblzma_la-vli_decoder.o .libs/liblzma_la-stream_decoder_mt.o .libs/liblzma_la-microlzma_decoder.o .libs/liblzma_la-lzip_decoder.o .libs/liblzma_la-check.o .libs/liblzma_la-crc32_fast.o .libs/liblzma_la-crc64_fast.o .libs/liblzma_la-sha256.o .libs/liblzma_la-lz_encoder.o .libs/liblzma_la-lz_encoder_mf.o .libs/liblzma_la-lz_decoder.o .libs/liblzma_la-lzma_encoder_presets.o .libs/liblzma_la-lzma_encoder.o .libs/liblzma_la-lzma_encoder_optimum_fast.o .libs/liblzma_la-lzma_encoder_optimum_normal.o .libs/liblzma_la-fastpos_table.o .libs/liblzma_la-lzma_decoder.o .libs/liblzma_la-lzma2_encoder.o .libs/liblzma_la-lzma2_decoder.o .libs/liblzma_la-price_table.o .libs/liblzma_la-delta_common.o .libs/liblzma_la-delta_encoder.o .libs/liblzma_la-delta_decoder.o .libs/liblzma_la-simple_coder.o .libs/liblzma_la-simple_encoder.o .libs/liblzma_la-simple_decoder.o .libs/liblzma_la-x86.o .libs/liblzma_la-powerpc.o .libs/liblzma_la-ia64"
+      ],
+      [
+        1379,
+        "[  821s] /bin/sh ../../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -pie -Wl,-z,relro,--as-needed -Wl,--gc-sections -o xzdec xzdec-xzdec.o xzdec-tuklib_progname.o xzdec-tuklib_mbstr_nonprint.o xzdec-tuklib_exit.o  ../../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1380,
+        "[  822s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/xzdec xzdec-xzdec.o xzdec-tuklib_progname.o xzdec-tuklib_mbstr_nonprint.o xzdec-tuklib_exit.o  ../../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1393,
+        "[  822s] /bin/sh ../../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -pie -Wl,-z,relro,--as-needed -Wl,--gc-sections -o lzmadec lzmadec-xzdec.o lzmadec-tuklib_progname.o lzmadec-tuklib_mbstr_nonprint.o lzmadec-tuklib_exit.o  ../../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1394,
+        "[  823s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/lzmadec lzmadec-xzdec.o lzmadec-tuklib_progname.o lzmadec-tuklib_mbstr_nonprint.o lzmadec-tuklib_exit.o  ../../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1458,
+        "[  826s] /bin/sh ../../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -pie -Wl,-z,relro,--as-needed -Wl,--gc-sections -o xz xz-args.o xz-coder.o xz-file_io.o xz-hardware.o xz-main.o xz-message.o xz-mytime.o xz-options.o xz-sandbox.o xz-signals.o xz-suffix.o xz-util.o xz-tuklib_open_stdxxx.o xz-tuklib_progname.o xz-tuklib_exit.o xz-tuklib_mbstr_fw.o xz-tuklib_mbstr_nonprint.o xz-tuklib_mbstr_width.o xz-tuklib_mbstr_wrap.o xz-list.o  ../../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1459,
+        "[  827s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/xz xz-args.o xz-coder.o xz-file_io.o xz-hardware.o xz-main.o xz-message.o xz-mytime.o xz-options.o xz-sandbox.o xz-signals.o xz-suffix.o xz-util.o xz-tuklib_open_stdxxx.o xz-tuklib_progname.o xz-tuklib_exit.o xz-tuklib_mbstr_fw.o xz-tuklib_mbstr_nonprint.o xz-tuklib_mbstr_width.o xz-tuklib_mbstr_wrap.o xz-list.o  ../../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1481,
+        "[  828s] /bin/sh ../../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -pie -Wl,-z,relro,--as-needed -Wl,--gc-sections -o lzmainfo lzmainfo-lzmainfo.o lzmainfo-tuklib_progname.o lzmainfo-tuklib_mbstr_nonprint.o lzmainfo-tuklib_mbstr_width.o lzmainfo-tuklib_mbstr_wrap.o lzmainfo-tuklib_exit.o  ../../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1482,
+        "[  829s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/lzmainfo lzmainfo-lzmainfo.o lzmainfo-tuklib_progname.o lzmainfo-tuklib_mbstr_nonprint.o lzmainfo-tuklib_mbstr_width.o lzmainfo-tuklib_mbstr_wrap.o lzmainfo-tuklib_exit.o  ../../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1720,
+        "[  839s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o create_compress_files create_compress_files.o ../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1721,
+        "[  841s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/create_compress_files create_compress_files.o  ../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1725,
+        "[  841s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test_check test_check.o ../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1726,
+        "[  842s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/test_check test_check.o  ../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1730,
+        "[  842s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test_hardware test_hardware.o ../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1731,
+        "[  843s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/test_hardware test_hardware.o  ../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1735,
+        "[  844s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test_stream_flags test_stream_flags.o ../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1736,
+        "[  844s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/test_stream_flags test_stream_flags.o  ../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1740,
+        "[  845s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test_filter_flags test_filter_flags.o ../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1741,
+        "[  845s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/test_filter_flags test_filter_flags.o  ../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1745,
+        "[  846s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test_filter_str test_filter_str.o ../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1746,
+        "[  847s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/test_filter_str test_filter_str.o  ../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1750,
+        "[  847s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test_block_header test_block_header.o ../src/liblzma/liblzma.la   -lpthread"
+      ],
+      [
+        1751,
+        "[  848s] libtool: link: aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/test_block_header test_block_header.o  ../src/liblzma/.libs/liblzma.so -lpthread -pthread -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        1755,
+        "[  849s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -pthread -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fprofile-generate=/tmp/tmp.XXXXPJla3I -fprofile-correction -fPIC  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test_index test_index.o ../src/liblzma/liblzma.la   -lpthread"
+      ]
+    ],
+    "rpm-write": [
+      [
+        4238,
+        "[ 1125s] Wrote: /home/abuild/rpmbuild/SRPMS/xz-5.8.1-1.14.src.rpm"
+      ],
+      [
+        4239,
+        "[ 1125s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xz-5.8.1-1.14.aarch64.rpm"
+      ],
+      [
+        4240,
+        "[ 1126s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xz-debugsource-5.8.1-1.14.aarch64.rpm"
+      ],
+      [
+        4241,
+        "[ 1126s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/liblzma-5.8.1-1.14.aarch64.rpm"
+      ],
+      [
+        4242,
+        "[ 1126s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/liblzma-static-5.8.1-1.14.aarch64.rpm"
+      ],
+      [
+        4243,
+        "[ 1126s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xz-devel-5.8.1-1.14.aarch64.rpm"
+      ],
+      [
+        4244,
+        "[ 1126s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/xz-locale-5.8.1-1.14.noarch.rpm"
+      ],
+      [
+        4245,
+        "[ 1126s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xz-debuginfo-5.8.1-1.14.aarch64.rpm"
+      ],
+      [
+        4246,
+        "[ 1126s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/liblzma-debuginfo-5.8.1-1.14.aarch64.rpm"
+      ]
+    ]
+  }
+}

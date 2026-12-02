@@ -1,0 +1,226 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "pam",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/pam.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1545,
+  "bytes": 403445,
+  "sha256": "119a93c2a0d913c44f510815cab14cd81dcc67a2e2ef335556254cdbdd38ac52",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 94,
+    "rpm-write": 11
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[  253s] [47/126] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        145,
+        "[  253s] [69/126] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        158,
+        "[  253s] [82/126] cumulate binutils-2.43-1.15"
+      ],
+      [
+        168,
+        "[  253s] [92/126] cumulate gcc-14.2.0-1.10"
+      ],
+      [
+        195,
+        "[  253s] [119/126] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        197,
+        "[  253s] [121/126] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        382,
+        "[  503s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        383,
+        "[  503s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        384,
+        "[  503s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        876,
+        "[  532s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        877,
+        "[  532s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        878,
+        "[  532s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        394,
+        "[  527s] C linker for the host machine: armv7l-tizen-linux-gnueabi-clang ld.bfd 2.43"
+      ]
+    ],
+    "final-link": [
+      [
+        632,
+        "[  530s] [115/346] armv7l-tizen-linux-gnueabi-clang  -o libpam/libpam.so.0.85.1 libpam/libpam.so.0.85.1.p/pam_account.c.o libpam/libpam.so.0.85.1.p/pam_audit.c.o libpam/libpam.so.0.85.1.p/pam_auth.c.o libpam/libpam.so.0.85.1.p/pam_data.c.o libpam/libpam.so.0.85.1.p/pam_delay.c.o libpam/libpam.so.0.85.1.p/pam_dispatch.c.o libpam/libpam.so.0.85.1.p/pam_dynamic.c.o libpam/libpam.so.0.85.1.p/pam_end.c.o libpam/libpam.so.0.85.1.p/pam_env.c.o libpam/libpam.so.0.85.1.p/pam_get_authtok.c.o libpam/libpam.so.0.85.1.p/pam_handlers.c.o libpam/libpam.so.0.85.1.p/pam_item.c.o libpam/libpam.so.0.85.1.p/pam_misc.c.o libpam/libpam.so.0.85.1.p/pam_modutil_check_user.c.o libpam/libpam.so.0.85.1.p/pam_modutil_cleanup.c.o libpam/libpam.so.0.85.1.p/pam_modutil_getgrgid.c.o libpam/libpam.so.0.85.1.p/pam_modutil_getgrnam.c.o libpam/libpam.so.0.85.1.p/pam_modutil_getlogin.c.o libpam/libpam.so.0.85.1.p/pam_modutil_getpwnam.c.o libpam/libpam.so.0.85.1.p/pam_modutil_getpwuid.c.o libpam/libpam.so.0.85.1.p/pam_modutil_getspnam.c.o libpam/libpam.so.0.85.1.p/pam_modutil_ingroup.c.o libpam/libpam.so.0.85.1.p/pam_modutil_ioloop.c.o libpam/libpam.so.0.85.1.p/pam_modutil_priv.c.o libpam/libpam.so.0.85.1.p/pam_modutil_sanitize.c.o libpam/libpam.so.0.85.1.p/pam_modutil_searchkey.c.o libpam/libpam.so.0.85.1.p/pam_password.c.o libpam/libpam.so.0.85.1.p/pam_prelude.c.o libpam/libpam.so.0.85.1.p/pam_session.c.o libpam/libpam.so.0.85.1.p/pam_start.c.o libpam/libpam.so.0.85.1.p/pam_strerror.c.o libpam/libpam.so.0.85.1.p/pam_syslog.c.o libpam/libpam.so.0.85.1.p/pam_vprompt.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libpam.so.0 -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g libpam_internal/libpam_internal.a -Wl,--version-script=/home/abuild/rpmbuild/BUILD/Linux-PAM-1.7.2/libpam/libpam.map"
+      ],
+      [
+        766,
+        "[  530s] [249/346] armv7l-tizen-linux-gnueabi-clang  -o libpamc/libpamc.so.0.82.1 libpamc/libpamc.so.0.82.1.p/pamc_client.c.o libpamc/libpamc.so.0.82.1.p/pamc_converse.c.o libpamc/libpamc.so.0.82.1.p/pamc_load.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libpamc.so.0 -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g libpam_internal/libpam_internal.a -Wl,--version-script=/home/abuild/rpmbuild/BUILD/Linux-PAM-1.7.2/libpamc/libpamc.map"
+      ],
+      [
+        771,
+        "[  531s] [254/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-dlopen tests/tst-dlopen.p/tst-dlopen.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        772,
+        "[  531s] [255/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_get_authtok tests/tst-pam_get_authtok.p/tst-pam_get_authtok.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        773,
+        "[  531s] [256/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_get_item tests/tst-pam_get_item.p/tst-pam_get_item.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        774,
+        "[  531s] [257/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_getenvlist tests/tst-pam_getenvlist.p/tst-pam_getenvlist.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        775,
+        "[  531s] [258/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_set_data tests/tst-pam_set_data.p/tst-pam_set_data.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        776,
+        "[  531s] [259/346] armv7l-tizen-linux-gnueabi-clang  -o modules/pam_canonicalize_user/pam_canonicalize_user.so modules/pam_canonicalize_user/pam_canonicalize_user.so.p/pam_canonicalize_user.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,--version-script=/home/abuild/rpmbuild/BUILD/Linux-PAM-1.7.2/modules/pam_canonicalize_user/module.map"
+      ],
+      [
+        777,
+        "[  531s] [260/346] armv7l-tizen-linux-gnueabi-clang  -o libpam_misc/libpam_misc.so.0.82.1 libpam_misc/libpam_misc.so.0.82.1.p/help_env.c.o libpam_misc/libpam_misc.so.0.82.1.p/misc_conv.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libpam_misc.so.0 -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,--version-script=/home/abuild/rpmbuild/BUILD/Linux-PAM-1.7.2/libpam_misc/libpam_misc.map"
+      ],
+      [
+        778,
+        "[  531s] [261/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_start tests/tst-pam_start.p/tst-pam_start.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        779,
+        "[  531s] [262/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_close_session tests/tst-pam_close_session.p/tst-pam_close_session.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        780,
+        "[  531s] [263/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_acct_mgmt tests/tst-pam_acct_mgmt.p/tst-pam_acct_mgmt.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        781,
+        "[  531s] [264/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_set_item tests/tst-pam_set_item.p/tst-pam_set_item.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        782,
+        "[  531s] [265/346] armv7l-tizen-linux-gnueabi-clang  -o modules/pam_deny/pam_deny.so modules/pam_deny/pam_deny.so.p/pam_deny.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,--version-script=/home/abuild/rpmbuild/BUILD/Linux-PAM-1.7.2/modules/pam_deny/module.map"
+      ],
+      [
+        783,
+        "[  531s] [266/346] armv7l-tizen-linux-gnueabi-clang  -o modules/pam_deny/tst-pam_deny-retval modules/pam_deny/tst-pam_deny-retval.p/tst-pam_deny-retval.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group"
+      ],
+      [
+        784,
+        "[  531s] [267/346] armv7l-tizen-linux-gnueabi-clang  -o modules/pam_echo/pam_echo.so modules/pam_echo/pam_echo.so.p/pam_echo.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,--version-script=/home/abuild/rpmbuild/BUILD/Linux-PAM-1.7.2/modules/pam_echo/module.map"
+      ],
+      [
+        785,
+        "[  531s] [268/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_fail_delay tests/tst-pam_fail_delay.p/tst-pam_fail_delay.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        786,
+        "[  531s] [269/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_open_session tests/tst-pam_open_session.p/tst-pam_open_session.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        787,
+        "[  531s] [270/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_authenticate tests/tst-pam_authenticate.p/tst-pam_authenticate.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        788,
+        "[  531s] [271/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_setcred tests/tst-pam_setcred.p/tst-pam_setcred.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        789,
+        "[  531s] [272/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_get_user tests/tst-pam_get_user.p/tst-pam_get_user.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        790,
+        "[  531s] [273/346] armv7l-tizen-linux-gnueabi-clang  -o tests/tst-pam_get_data tests/tst-pam_get_data.p/tst-pam_get_data.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,-z,relro -Wl,-z,now"
+      ],
+      [
+        791,
+        "[  531s] [274/346] armv7l-tizen-linux-gnueabi-clang  -o modules/pam_access/pam_access.so modules/pam_access/pam_access.so.p/pam_access.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group -Wl,--version-script=/home/abuild/rpmbuild/BUILD/Linux-PAM-1.7.2/modules/pam_access/module.map"
+      ],
+      [
+        792,
+        "[  531s] [275/346] armv7l-tizen-linux-gnueabi-clang  -o modules/pam_debug/tst-pam_debug-retval modules/pam_debug/tst-pam_debug-retval.p/tst-pam_debug-retval.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group"
+      ],
+      [
+        793,
+        "[  531s] [276/346] armv7l-tizen-linux-gnueabi-clang  -o modules/pam_env/tst-pam_env-retval modules/pam_env/tst-pam_env-retval.p/tst-pam_env-retval.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,--fatal-warnings -Wl,--no-undefined-version -Wl,-O1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g '-Wl,-rpath,$ORIGIN/../../libpam' -Wl,--start-group libpam_internal/libpam_internal.a libpam/libpam.so.0.85.1 -Wl,--end-group"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1522,
+        "[  544s] Wrote: /home/abuild/rpmbuild/SRPMS/pam-1.7.2-1.11.src.rpm"
+      ],
+      [
+        1523,
+        "[  544s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pam-1.7.2-1.11.armv7l.rpm"
+      ],
+      [
+        1524,
+        "[  544s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pam-debugsource-1.7.2-1.11.armv7l.rpm"
+      ],
+      [
+        1525,
+        "[  544s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pam-modules-extra-1.7.2-1.11.armv7l.rpm"
+      ],
+      [
+        1526,
+        "[  544s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pam-modules-debug-1.7.2-1.11.armv7l.rpm"
+      ],
+      [
+        1527,
+        "[  545s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pam-devel-1.7.2-1.11.armv7l.rpm"
+      ],
+      [
+        1528,
+        "[  545s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/pam-locale-1.7.2-1.11.noarch.rpm"
+      ],
+      [
+        1529,
+        "[  545s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pam-docs-1.7.2-1.11.armv7l.rpm"
+      ],
+      [
+        1530,
+        "[  545s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pam-debuginfo-1.7.2-1.11.armv7l.rpm"
+      ],
+      [
+        1531,
+        "[  545s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pam-modules-extra-debuginfo-1.7.2-1.11.armv7l.rpm"
+      ],
+      [
+        1532,
+        "[  545s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pam-modules-debug-debuginfo-1.7.2-1.11.armv7l.rpm"
+      ]
+    ]
+  }
+}

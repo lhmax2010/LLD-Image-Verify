@@ -1,0 +1,119 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "kmod",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/kmod.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 892,
+  "bytes": 61597,
+  "sha256": "48d552bb1abbfe1994a7548b1a536d95f4c7caa6c0a75e1a713cf754a7707eb0",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 10
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[   60s] [44/111] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        143,
+        "[   60s] [67/111] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        154,
+        "[   60s] [78/111] cumulate binutils-2.43-1.7"
+      ],
+      [
+        159,
+        "[   60s] [83/111] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        179,
+        "[   60s] [103/111] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        181,
+        "[   60s] [105/111] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        364,
+        "[  165s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        365,
+        "[  165s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        366,
+        "[  165s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        657,
+        "[  246s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        658,
+        "[  246s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        659,
+        "[  246s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        456,
+        "[  202s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        867,
+        "[  254s] Wrote: /home/abuild/rpmbuild/SRPMS/kmod-34.2-1.1.src.rpm"
+      ],
+      [
+        868,
+        "[  254s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/kmod-34.2-1.1.armv7l.rpm"
+      ],
+      [
+        869,
+        "[  254s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/kmod-debugsource-34.2-1.1.armv7l.rpm"
+      ],
+      [
+        870,
+        "[  254s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/kmod-compat-34.2-1.1.armv7l.rpm"
+      ],
+      [
+        871,
+        "[  254s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/kmod-conf-34.2-1.1.armv7l.rpm"
+      ],
+      [
+        872,
+        "[  254s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libkmod-34.2-1.1.armv7l.rpm"
+      ],
+      [
+        873,
+        "[  254s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libkmod-devel-34.2-1.1.armv7l.rpm"
+      ],
+      [
+        874,
+        "[  254s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/kmod-docs-34.2-1.1.armv7l.rpm"
+      ],
+      [
+        875,
+        "[  254s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/kmod-debuginfo-34.2-1.1.armv7l.rpm"
+      ],
+      [
+        876,
+        "[  254s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libkmod-debuginfo-34.2-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

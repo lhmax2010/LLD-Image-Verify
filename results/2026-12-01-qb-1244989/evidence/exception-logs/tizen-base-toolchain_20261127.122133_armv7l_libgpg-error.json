@@ -1,0 +1,210 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "libgpg-error",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/libgpg-error.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1112,
+  "bytes": 140508,
+  "sha256": "709c5bd0943823d8de465e33c30810832dc4129d632e1b9383e1e5b6b2516fb0",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 36,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[   23s] [45/110] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        145,
+        "[   23s] [69/110] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        154,
+        "[   23s] [78/110] cumulate binutils-2.43-1.7"
+      ],
+      [
+        160,
+        "[   23s] [84/110] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        180,
+        "[   23s] [104/110] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        182,
+        "[   23s] [106/110] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        370,
+        "[   82s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        371,
+        "[   82s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        372,
+        "[   82s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        866,
+        "[  189s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        867,
+        "[  189s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        868,
+        "[  189s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        488,
+        "[  146s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        685,
+        "[  178s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o gen-posix-lock-obj gen-posix-lock-obj.o"
+      ],
+      [
+        686,
+        "[  178s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o gen-posix-lock-obj gen-posix-lock-obj.o"
+      ],
+      [
+        764,
+        "[  179s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-undefined  -Wl,--version-script=./gpg-error.vers  -version-info 42:1:42 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libgpg-error.la -rpath /usr/lib libgpg_error_la-posix-lock.lo libgpg_error_la-posix-thread.lo libgpg_error_la-spawn-posix.lo libgpg_error_la-init.lo libgpg_error_la-version.lo libgpg_error_la-estream.lo libgpg_error_la-estream-printf.lo libgpg_error_la-strsource.lo libgpg_error_la-strerror.lo libgpg_error_la-code-to-errno.lo libgpg_error_la-code-from-errno.lo libgpg_error_la-visibility.lo libgpg_error_la-sysutils.lo libgpg_error_la-stringutils.lo libgpg_error_la-strlist.lo libgpg_error_la-name-value.lo libgpg_error_la-syscall-clamp.lo libgpg_error_la-logging.lo libgpg_error_la-b64dec.lo libgpg_error_la-b64enc.lo libgpg_error_la-argparse.lo"
+      ],
+      [
+        765,
+        "[  179s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wall -Wpointer-arith -Wl,--version-script=./gpg-error.vers -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections    .libs/libgpg_error_la-posix-lock.o .libs/libgpg_error_la-posix-thread.o .libs/libgpg_error_la-spawn-posix.o .libs/libgpg_error_la-init.o .libs/libgpg_error_la-version.o .libs/libgpg_error_la-estream.o .libs/libgpg_error_la-estream-printf.o .libs/libgpg_error_la-strsource.o .libs/libgpg_error_la-strerror.o .libs/libgpg_error_la-code-to-errno.o .libs/libgpg_error_la-code-from-errno.o .libs/libgpg_error_la-visibility.o .libs/libgpg_error_la-sysutils.o .libs/libgpg_error_la-stringutils.o .libs/libgpg_error_la-strlist.o .libs/libgpg_error_la-name-value.o .libs/libgpg_error_la-syscall-clamp.o .libs/libgpg_error_la-logging.o .libs/libgpg_error_la-b64dec.o .libs/libgpg_error_la-b64enc.o .libs/libgpg_error_la-argparse.o   -Wl,-soname -Wl,libgpg-error.so.0 -o .libs/libgpg-error.so.0.42.1"
+      ],
+      [
+        769,
+        "[  180s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o gpg-error gpg_error-strsource-sym.o gpg_error-strerror-sym.o gpg_error-gpg-error.o libgpg-error.la"
+      ],
+      [
+        770,
+        "[  180s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o .libs/gpg-error gpg_error-strsource-sym.o gpg_error-strerror-sym.o gpg_error-gpg-error.o  ./.libs/libgpg-error.so"
+      ],
+      [
+        804,
+        "[  188s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-strerror t-strerror.o ../src/libgpg-error.la"
+      ],
+      [
+        805,
+        "[  188s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-syserror t-syserror.o ../src/libgpg-error.la"
+      ],
+      [
+        806,
+        "[  188s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-argparse t-argparse.o ../src/libgpg-error.la"
+      ],
+      [
+        807,
+        "[  188s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-logging t-logging.o ../src/libgpg-error.la"
+      ],
+      [
+        808,
+        "[  189s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-malloc t-malloc.o ../src/libgpg-error.la"
+      ],
+      [
+        810,
+        "[  189s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-spawn t-spawn.o ../src/libgpg-error.la"
+      ],
+      [
+        812,
+        "[  189s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-version t-version.o ../src/libgpg-error.la"
+      ],
+      [
+        813,
+        "[  189s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-lock t-lock.o ../src/libgpg-error.la"
+      ],
+      [
+        814,
+        "[  189s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-printf t-printf.o ../src/libgpg-error.la"
+      ],
+      [
+        816,
+        "[  189s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-poll t-poll.o ../src/libgpg-error.la"
+      ],
+      [
+        817,
+        "[  189s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-b64 t-b64.o ../src/libgpg-error.la"
+      ],
+      [
+        818,
+        "[  189s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-stringutils t-stringutils.o ../src/libgpg-error.la"
+      ],
+      [
+        819,
+        "[  189s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o t-argparse t-argparse.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs"
+      ],
+      [
+        820,
+        "[  189s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o t-strerror t-strerror.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs"
+      ],
+      [
+        821,
+        "[  189s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o t-logging t-logging.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs"
+      ],
+      [
+        822,
+        "[  189s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o t-version t-version.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs"
+      ],
+      [
+        823,
+        "[  189s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o t-syserror t-syserror.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs"
+      ],
+      [
+        824,
+        "[  189s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o t-lock t-lock.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs"
+      ],
+      [
+        825,
+        "[  189s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o t-printf t-printf.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1087,
+        "[  200s] Wrote: /home/abuild/rpmbuild/SRPMS/libgpg-error-1.61-1.1.src.rpm"
+      ],
+      [
+        1088,
+        "[  200s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgpg-error-1.61-1.1.armv7l.rpm"
+      ],
+      [
+        1089,
+        "[  200s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgpg-error-debugsource-1.61-1.1.armv7l.rpm"
+      ],
+      [
+        1090,
+        "[  200s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgpg-error-devel-1.61-1.1.armv7l.rpm"
+      ],
+      [
+        1091,
+        "[  200s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/libgpg-error-locale-1.61-1.1.noarch.rpm"
+      ],
+      [
+        1092,
+        "[  201s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgpg-error-debuginfo-1.61-1.1.armv7l.rpm"
+      ],
+      [
+        1093,
+        "[  201s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgpg-error-devel-debuginfo-1.61-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

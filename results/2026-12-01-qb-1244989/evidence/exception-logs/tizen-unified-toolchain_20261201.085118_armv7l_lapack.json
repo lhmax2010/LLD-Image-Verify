@@ -1,0 +1,263 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "lapack",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/lapack.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 30819,
+  "bytes": 6270012,
+  "sha256": "e26bf926d2dae9ce1ab82d128f9d0e381db64c2ddcf3e672c0fa6bffc5060fc7",
+  "matches": {
+    "build-root": 7,
+    "compiler-export": 8,
+    "final-link": 45,
+    "rpm-write": 19
+  },
+  "evidence": {
+    "build-root": [
+      [
+        76,
+        "[    5s] [45/118] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        84,
+        "[    5s] [53/118] cumulate gcc-fortran-14.2.0-1.12"
+      ],
+      [
+        97,
+        "[    5s] [66/118] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        110,
+        "[    5s] [79/118] keeping binutils-2.43-1.18"
+      ],
+      [
+        119,
+        "[    5s] [88/118] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        143,
+        "[    6s] [112/118] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        145,
+        "[    6s] [114/118] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        199,
+        "[   18s] + export CC=armv7l-tizen-linux-gnueabi-gcc CXX=armv7l-tizen-linux-gnueabi-g++"
+      ],
+      [
+        200,
+        "[   18s] + CC=armv7l-tizen-linux-gnueabi-gcc"
+      ],
+      [
+        201,
+        "[   18s] + CXX=armv7l-tizen-linux-gnueabi-g++"
+      ],
+      [
+        223,
+        "[   18s] -- The Fortran compiler identification is GNU 14.2.0"
+      ],
+      [
+        224,
+        "[   18s] -- The C compiler identification is GNU 14.2.0"
+      ],
+      [
+        30134,
+        "[  352s] + export CC=armv7l-tizen-linux-gnueabi-gcc CXX=armv7l-tizen-linux-gnueabi-g++"
+      ],
+      [
+        30135,
+        "[  352s] + CC=armv7l-tizen-linux-gnueabi-gcc"
+      ],
+      [
+        30136,
+        "[  352s] + CXX=armv7l-tizen-linux-gnueabi-g++"
+      ]
+    ],
+    "final-link": [
+      [
+        1363,
+        "[   27s] /bin/gfortran -fPIC -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 -Wl,--dependency-file=CMakeFiles/blas.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -shared -Wl,-soname,libblas.so.3 -o ../../lib/libblas.so.3.7.1 CMakeFiles/blas.dir/isamax.f.o CMakeFiles/blas.dir/sasum.f.o CMakeFiles/blas.dir/saxpy.f.o CMakeFiles/blas.dir/scopy.f.o CMakeFiles/blas.dir/sdot.f.o CMakeFiles/blas.dir/snrm2.f.o CMakeFiles/blas.dir/srot.f.o CMakeFiles/blas.dir/srotg.f.o CMakeFiles/blas.dir/sscal.f.o CMakeFiles/blas.dir/sswap.f.o CMakeFiles/blas.dir/sdsdot.f.o CMakeFiles/blas.dir/srotmg.f.o CMakeFiles/blas.dir/srotm.f.o CMakeFiles/blas.dir/lsame.f.o CMakeFiles/blas.dir/xerbla.f.o CMakeFiles/blas.dir/xerbla_array.f.o CMakeFiles/blas.dir/sgemv.f.o CMakeFiles/blas.dir/sgbmv.f.o CMakeFiles/blas.dir/ssymv.f.o CMakeFiles/blas.dir/ssbmv.f.o CMakeFiles/blas.dir/sspmv.f.o CMakeFiles/blas.dir/strmv.f.o CMakeFiles/blas.dir/stbmv.f.o CMakeFiles/blas.dir/stpmv.f.o CMakeFiles/blas.dir/strsv.f.o CMakeFiles/blas.dir/stbsv.f.o CMakeFiles/blas.dir/stpsv.f.o CMakeFiles/blas.dir/sger.f.o CMakeFiles/blas.dir/ssyr.f.o CMakeFiles/blas.dir/sspr.f.o CMakeFiles/blas.dir/ssyr2.f.o CMakeFiles/blas.dir/sspr2.f.o CMakeFiles/blas.dir/sgemm.f.o CMakeFiles/blas.dir/ssymm.f.o CMakeFiles/blas.dir/ssyrk.f.o CMakeFiles/blas.dir/ssyr2k.f.o CMakeFiles/blas.dir/strmm.f.o CMakeFiles/blas.dir/strsm.f.o CMakeFiles/blas.dir/idamax.f.o CMakeFiles/blas.dir/dasum.f.o CMakeFiles/blas.dir/daxpy.f.o CMakeFiles/blas.dir/dcopy.f.o CMakeFiles/blas.dir/ddot.f.o CMakeFiles/blas.dir/dnrm2.f.o CMakeFiles/blas.dir/drot.f.o CMakeFiles/blas.dir/drotg.f.o CMakeFiles/blas.dir/dscal.f.o CMakeFiles/blas.dir/dsdot.f.o CMakeFiles/blas.dir/dswap.f.o CMakeFiles/blas.dir/drotmg.f.o CMakeFiles/blas.dir/drotm.f.o CMakeFiles/blas.dir/dgemv.f.o CMakeFiles/blas.dir/dgbmv.f.o CMakeFiles/blas.dir/dsymv.f.o CMakeFiles/blas.dir/dsbmv.f.o CMakeFiles/blas.dir/dspmv.f.o CMakeFiles/blas.dir/dtrmv.f.o CMakeFiles/blas.dir/dtbmv.f.o CMakeFiles/blas.dir/dtpmv.f.o CMakeFiles/blas.dir/dtrsv.f.o CMakeFiles/blas.dir/dtbsv.f.o CMakeFiles/blas.dir/dtpsv.f.o CMakeFiles/blas.dir/dger.f.o CMakeFiles/blas.dir/dsyr.f.o CMakeFiles/blas.dir/dspr.f.o CMakeFiles/blas.dir/dsyr2.f.o CMakeFiles/blas.dir/dspr2.f.o CMakeFiles"
+      ],
+      [
+        1526,
+        "[   27s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat1c.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat1c.dir/cblat1.f.o -o ../../bin/xblat1c  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        1535,
+        "[   27s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat1s.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat1s.dir/sblat1.f.o -o ../../bin/xblat1s  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        1554,
+        "[   27s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat1d.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat1d.dir/dblat1.f.o -o ../../bin/xblat1d  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        1604,
+        "[   28s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat1z.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat1z.dir/zblat1.f.o -o ../../bin/xblat1z  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        1844,
+        "[   29s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat3d.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat3d.dir/dblat3.f.o -o ../../bin/xblat3d  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        1876,
+        "[   29s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat3s.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat3s.dir/sblat3.f.o -o ../../bin/xblat3s  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        1884,
+        "[   29s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat2d.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat2d.dir/dblat2.f.o -o ../../bin/xblat2d  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        1927,
+        "[   30s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat2s.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat2s.dir/sblat2.f.o -o ../../bin/xblat2s  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        1948,
+        "[   30s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat2c.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat2c.dir/cblat2.f.o -o ../../bin/xblat2c  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        1957,
+        "[   30s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat2z.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat2z.dir/zblat2.f.o -o ../../bin/xblat2z  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        2210,
+        "[   31s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat3z.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat3z.dir/zblat3.f.o -o ../../bin/xblat3z  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        2234,
+        "[   31s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xblat3c.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xblat3c.dir/cblat3.f.o -o ../../bin/xblat3c  ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        2865,
+        "[   33s] /bin/armv7l-tizen-linux-gnueabi-gcc -fPIC -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/cblas.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -shared -Wl,-soname,libcblas.so.3 -o ../../lib/libcblas.so.3.7.1 CMakeFiles/cblas.dir/cblas_srotg.c.o CMakeFiles/cblas.dir/cblas_srotmg.c.o CMakeFiles/cblas.dir/cblas_srot.c.o CMakeFiles/cblas.dir/cblas_srotm.c.o CMakeFiles/cblas.dir/cblas_sswap.c.o CMakeFiles/cblas.dir/cblas_sscal.c.o CMakeFiles/cblas.dir/cblas_scopy.c.o CMakeFiles/cblas.dir/cblas_saxpy.c.o CMakeFiles/cblas.dir/cblas_sdot.c.o CMakeFiles/cblas.dir/cblas_sdsdot.c.o CMakeFiles/cblas.dir/cblas_snrm2.c.o CMakeFiles/cblas.dir/cblas_sasum.c.o CMakeFiles/cblas.dir/cblas_isamax.c.o CMakeFiles/cblas.dir/sdotsub.f.o CMakeFiles/cblas.dir/sdsdotsub.f.o CMakeFiles/cblas.dir/snrm2sub.f.o CMakeFiles/cblas.dir/sasumsub.f.o CMakeFiles/cblas.dir/isamaxsub.f.o CMakeFiles/cblas.dir/cblas_scasum.c.o CMakeFiles/cblas.dir/scasumsub.f.o CMakeFiles/cblas.dir/cblas_scnrm2.c.o CMakeFiles/cblas.dir/scnrm2sub.f.o CMakeFiles/cblas.dir/cblas_sgemv.c.o CMakeFiles/cblas.dir/cblas_sgbmv.c.o CMakeFiles/cblas.dir/cblas_sger.c.o CMakeFiles/cblas.dir/cblas_ssbmv.c.o CMakeFiles/cblas.dir/cblas_sspmv.c.o CMakeFiles/cblas.dir/cblas_sspr.c.o CMakeFiles/cblas.dir/cblas_sspr2.c.o CMakeFiles/cblas.dir/cblas_ssymv.c.o CMakeFiles/cblas.dir/cblas_ssyr.c.o CMakeFiles/cblas.dir/cblas_ssyr2.c.o CMakeFiles/cblas.dir/cblas_stbmv.c.o CMakeFiles/cblas.dir/cblas_stbsv.c.o CMakeFiles/cblas.dir/cblas_stpmv.c.o CMakeFiles/cblas.dir/cblas_stpsv.c.o CMakeFiles/cblas.dir/cblas_strmv.c.o CMakeFiles/cblas.dir/cblas_strsv.c.o CMakeFiles/cblas.dir/cblas_sgemm.c.o CMakeFiles/cblas.dir/cblas_ssymm.c.o CMakeFiles/cblas.dir/cblas_ssyrk.c.o CMakeFiles/cblas.dir/cblas_ssyr2k.c.o CMakeFiles/cblas.dir/cblas_strmm.c.o CMakeFiles/cblas.dir/cblas_strsm.c.o CMakeFiles/cblas.dir/cblas_globals.c.o CMakeFiles/cblas.dir/cblas_xerbla.c.o CMakeFiles/cblas.dir/xerbla.c.o CMakeFiles/cblas.dir/cblas_drotg.c.o CMakeFiles/cblas.dir/cblas_drotmg.c.o CMakeFiles/cblas.dir/cblas_drot.c.o CMakeFiles/cblas.dir/cblas_drotm.c.o CMakeFiles/cblas.dir/cblas_dswap.c.o CMakeFiles/cblas.dir/cblas_dscal.c.o CMakeFiles/cblas.dir/cblas_dcopy.c.o CMakeFiles/cblas.dir/cblas_daxpy.c.o "
+      ],
+      [
+        3224,
+        "[   33s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xscblat1.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xscblat1.dir/c_sblat1.f.o CMakeFiles/xscblat1.dir/c_sblas1.c.o -o ../../bin/xscblat1  ../../lib/libcblas.so.3.7.1 -Wl,-rpath-link,/home/abuild/rpmbuild/BUILD/lapack-3.7.1/build/lib"
+      ],
+      [
+        3563,
+        "[   34s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xdcblat1.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xdcblat1.dir/c_dblat1.f.o CMakeFiles/xdcblat1.dir/c_dblas1.c.o -o ../../bin/xdcblat1  ../../lib/libcblas.so.3.7.1 -Wl,-rpath-link,/home/abuild/rpmbuild/BUILD/lapack-3.7.1/build/lib"
+      ],
+      [
+        3618,
+        "[   34s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xccblat1.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xccblat1.dir/c_cblat1.f.o CMakeFiles/xccblat1.dir/c_cblas1.c.o -o ../../bin/xccblat1  ../../lib/libcblas.so.3.7.1 ../../lib/libblas.so.3.7.1"
+      ],
+      [
+        3834,
+        "[   36s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xscblat3.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xscblat3.dir/c_sblat3.f.o CMakeFiles/xscblat3.dir/c_sblas3.c.o CMakeFiles/xscblat3.dir/c_s3chke.c.o CMakeFiles/xscblat3.dir/auxiliary.c.o CMakeFiles/xscblat3.dir/c_xerbla.c.o -o ../../bin/xscblat3  ../../lib/libcblas.so.3.7.1 -Wl,-rpath-link,/home/abuild/rpmbuild/BUILD/lapack-3.7.1/build/lib"
+      ],
+      [
+        3884,
+        "[   36s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xzcblat1.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xzcblat1.dir/c_zblat1.f.o CMakeFiles/xzcblat1.dir/c_zblas1.c.o -o ../../bin/xzcblat1  ../../lib/libcblas.so.3.7.1 -Wl,-rpath-link,/home/abuild/rpmbuild/BUILD/lapack-3.7.1/build/lib"
+      ],
+      [
+        3900,
+        "[   36s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xscblat2.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xscblat2.dir/c_sblat2.f.o CMakeFiles/xscblat2.dir/c_sblas2.c.o CMakeFiles/xscblat2.dir/c_s2chke.c.o CMakeFiles/xscblat2.dir/auxiliary.c.o CMakeFiles/xscblat2.dir/c_xerbla.c.o -o ../../bin/xscblat2  ../../lib/libcblas.so.3.7.1 -Wl,-rpath-link,/home/abuild/rpmbuild/BUILD/lapack-3.7.1/build/lib"
+      ],
+      [
+        3994,
+        "[   37s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xdcblat2.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xdcblat2.dir/c_dblat2.f.o CMakeFiles/xdcblat2.dir/c_dblas2.c.o CMakeFiles/xdcblat2.dir/c_d2chke.c.o CMakeFiles/xdcblat2.dir/auxiliary.c.o CMakeFiles/xdcblat2.dir/c_xerbla.c.o -o ../../bin/xdcblat2  ../../lib/libcblas.so.3.7.1 -Wl,-rpath-link,/home/abuild/rpmbuild/BUILD/lapack-3.7.1/build/lib"
+      ],
+      [
+        4061,
+        "[   37s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xccblat2.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xccblat2.dir/c_cblat2.f.o CMakeFiles/xccblat2.dir/c_cblas2.c.o CMakeFiles/xccblat2.dir/c_c2chke.c.o CMakeFiles/xccblat2.dir/auxiliary.c.o CMakeFiles/xccblat2.dir/c_xerbla.c.o -o ../../bin/xccblat2  ../../lib/libcblas.so.3.7.1 -Wl,-rpath-link,/home/abuild/rpmbuild/BUILD/lapack-3.7.1/build/lib"
+      ],
+      [
+        4063,
+        "[   37s] /bin/gfortran -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--dependency-file=CMakeFiles/xdcblat3.dir/link.d -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fallow-argument-mismatch -O2 CMakeFiles/xdcblat3.dir/c_dblat3.f.o CMakeFiles/xdcblat3.dir/c_dblas3.c.o CMakeFiles/xdcblat3.dir/c_d3chke.c.o CMakeFiles/xdcblat3.dir/auxiliary.c.o CMakeFiles/xdcblat3.dir/c_xerbla.c.o -o ../../bin/xdcblat3  ../../lib/libcblas.so.3.7.1 -Wl,-rpath-link,/home/abuild/rpmbuild/BUILD/lapack-3.7.1/build/lib"
+      ],
+      [
+        4181,
+        "[   37s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/xexample1_CBLAS.dir/link.d CMakeFiles/xexample1_CBLAS.dir/cblas_example1.c.o -o ../../bin/xexample1_CBLAS  ../../lib/libcblas.so.3.7.1 -Wl,-rpath-link,/home/abuild/rpmbuild/BUILD/lapack-3.7.1/build/lib"
+      ],
+      [
+        4192,
+        "[   37s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/xexample2_CBLAS.dir/link.d CMakeFiles/xexample2_CBLAS.dir/cblas_example2.c.o -o ../../bin/xexample2_CBLAS  ../../lib/libcblas.so.3.7.1 ../../lib/libblas.so.3.7.1"
+      ]
+    ],
+    "rpm-write": [
+      [
+        30789,
+        "[  426s] Wrote: /home/abuild/rpmbuild/SRPMS/lapack-3.7.1-1.src.rpm"
+      ],
+      [
+        30790,
+        "[  431s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/lapack-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30791,
+        "[  446s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/lapack-debugsource-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30792,
+        "[  446s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/lapack-devel-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30793,
+        "[  448s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/liblapacke3-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30794,
+        "[  449s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/lapacke-devel-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30795,
+        "[  449s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/blas-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30796,
+        "[  450s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/blas-devel-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30797,
+        "[  450s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/cblas-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30798,
+        "[  451s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/cblas-devel-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30799,
+        "[  457s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/liblapack3-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30800,
+        "[  457s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libblas3-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30801,
+        "[  480s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/lapack-debuginfo-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30802,
+        "[  480s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/lapack-devel-debuginfo-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30803,
+        "[  490s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/liblapacke3-debuginfo-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30804,
+        "[  491s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/blas-debuginfo-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30805,
+        "[  491s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/cblas-debuginfo-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30806,
+        "[  515s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/liblapack3-debuginfo-3.7.1-1.armv7l.rpm"
+      ],
+      [
+        30807,
+        "[  516s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libblas3-debuginfo-3.7.1-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

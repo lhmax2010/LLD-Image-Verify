@@ -1,0 +1,311 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "ncurses",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/ncurses.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 51966,
+  "bytes": 5184852,
+  "sha256": "7ed367fa5dd09a32716210c3b2e4fd31f325030b86578d605c617f2dfc6265fd",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 94,
+    "final-link": 511,
+    "rpm-write": 15
+  },
+  "evidence": {
+    "build-root": [
+      [
+        125,
+        "[  253s] [46/114] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        163,
+        "[  253s] [84/114] cumulate binutils-2.43-1.16"
+      ],
+      [
+        167,
+        "[  253s] [88/114] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        173,
+        "[  253s] [94/114] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        187,
+        "[  253s] [108/114] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        190,
+        "[  253s] [111/114] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        384,
+        "[  677s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        385,
+        "[  677s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        386,
+        "[  677s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        25862,
+        "[ 1115s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        25863,
+        "[ 1115s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        25864,
+        "[ 1115s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        27042,
+        "[ 1129s] \t:FC=\\0]:FD=\\0\\207:FE=\\0\\210:FF=\\0\\136:FG=\\0_:FH=\\0`:FI=\\0a:\\"
+      ],
+      [
+        27045,
+        "[ 1129s] \t:FY=\\0o:FZ=\\0p:Fa=\\0q:Fb=\\0\\213:Fc=\\0\\214:K1=\\0G:K2=\\0L:\\"
+      ],
+      [
+        27073,
+        "[ 1129s] \t:FC=\\0]:FD=\\0\\207:FE=\\0\\210:FF=\\0\\136:FG=\\0_:FH=\\0`:FI=\\0a:\\"
+      ],
+      [
+        27076,
+        "[ 1129s] \t:FY=\\0o:FZ=\\0p:Fa=\\0q:Fb=\\0\\213:Fc=\\0\\214:K1=\\0G:K2=\\0L:\\"
+      ],
+      [
+        27963,
+        "[ 1129s] \t:F9=\\E[33~:FA=\\E[34~:FB=\\E[35~:FC=\\E[36~:FD=\\E[37~:\\"
+      ],
+      [
+        28001,
+        "[ 1129s] \t:F9=\\E[33~:FA=\\E[34~:FB=\\E[35~:FC=\\E[36~:FD=\\E[37~:\\"
+      ],
+      [
+        28034,
+        "[ 1129s] \t:F9=\\E[33~:FA=\\E[34~:FB=\\E[35~:FC=\\E[36~:FD=\\E[37~:\\"
+      ],
+      [
+        31395,
+        "[ 1130s] \t:F6=\\E[b:F7=\\E[c:F8=\\E[d:F9=\\E[e:FA=\\E[f:FB=\\E[g:FC=\\E[h:\\"
+      ],
+      [
+        31399,
+        "[ 1130s] \t:FY=\\E[]:FZ=\\E[\\136:Fa=\\E[_:Fb=\\E[`:Fc=\\E[{:k1=\\E[M:\\"
+      ],
+      [
+        32102,
+        "[ 1130s] \t:FB=\\E[20;2~:FC=\\E[21;2~:FD=\\E[23;2~:FE=\\E[24;2~:\\"
+      ],
+      [
+        32108,
+        "[ 1130s] \t:Fa=\\E[21;6~:Fb=\\E[23;6~:Fc=\\E[24;6~:Fd=\\E[1;3P:\\"
+      ],
+      [
+        32120,
+        "[ 1130s] \t:FB=\\E[42~:FC=\\E[43~:FD=\\E[44~:FE=\\E[45~:FF=\\E[46~:\\"
+      ],
+      [
+        32157,
+        "[ 1130s] \t:FB=\\E[20;2~:FC=\\E[21;2~:FD=\\E[23;2~:FE=\\E[24;2~:\\"
+      ],
+      [
+        32163,
+        "[ 1130s] \t:Fc=\\E[24;6~:Fd=\\EO3P:Fe=\\EO3Q:Ff=\\EO3R:Fg=\\EO3S:\\"
+      ],
+      [
+        32172,
+        "[ 1130s] \t:FA=\\E[19;2~:FB=\\E[20;2~:FC=\\E[21;2~:FD=\\E[23;2~:\\"
+      ],
+      [
+        32178,
+        "[ 1130s] \t:Fa=\\E[21;6~:Fb=\\E[23;6~:Fc=\\E[24;6~:Fd=\\E[1;3P:\\"
+      ],
+      [
+        32223,
+        "[ 1130s] \t:FA=\\E[19;2~:FB=\\E[20;2~:FC=\\E[21;2~:FD=\\E[23;2~:\\"
+      ],
+      [
+        32230,
+        "[ 1130s] \t:Fc=\\E[24;6~:Fd=\\E[11;3~:Fe=\\E[12;3~:Ff=\\E[13;3~:\\"
+      ],
+      [
+        33809,
+        "[ 1130s] \t:FB=\\E[20;2~:FC=\\E[21;2~:FD=\\E[23;2~:FE=\\E[24;2~:\\"
+      ]
+    ],
+    "final-link": [
+      [
+        6330,
+        "[  749s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -shared -Wl,-soname,`basename ../lib/libtinfo.so.6.6 .6.6`.6,-stats,-lc -o ../lib/libtinfo.so.6.6 ../obj_s/access.o ../obj_s/add_tries.o ../obj_s/alloc_ttype.o ../obj_s/codes.o ../obj_s/comp_captab.o ../obj_s/comp_error.o ../obj_s/comp_hash.o ../obj_s/comp_userdefs.o ../obj_s/db_iterator.o ../obj_s/doalloc.o ../obj_s/entries.o ../obj_s/fallback.o ../obj_s/free_ttype.o ../obj_s/getenv_num.o ../obj_s/home_terminfo.o ../obj_s/init_keytry.o ../obj_s/lib_acs.o ../obj_s/lib_baudrate.o ../obj_s/lib_cur_term.o ../obj_s/lib_data.o ../obj_s/lib_has_cap.o ../obj_s/lib_kernel.o ../obj_s/lib_keyname.o ../obj_s/lib_longname.o ../obj_s/lib_napms.o ../obj_s/lib_options.o ../obj_s/lib_raw.o ../obj_s/lib_setup.o ../obj_s/lib_termcap.o ../obj_s/lib_termname.o ../obj_s/lib_tgoto.o ../obj_s/lib_ti.o ../obj_s/lib_tparm.o ../obj_s/lib_tputs.o ../obj_s/lib_trace.o ../obj_s/lib_ttyflags.o ../obj_s/lib_twait.o ../obj_s/name_match.o ../obj_s/names.o ../obj_s/obsolete.o ../obj_s/read_entry.o ../obj_s/read_termcap.o ../obj_s/strings.o ../obj_s/tries.o ../obj_s/trim_sgr0.o ../obj_s/unctrl.o ../obj_s/visbuf.o ../obj_s/define_key.o ../obj_s/hashed_db.o ../obj_s/key_defined.o ../obj_s/keybound.o ../obj_s/keyok.o ../obj_s/version.o -L../lib"
+      ],
+      [
+        6336,
+        "[  749s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -shared -Wl,-soname,`basename ../lib/libtic.so.6.6 .6.6`.6,-stats,-lc -o ../lib/libtic.so.6.6 ../obj_s/alloc_entry.o ../obj_s/captoinfo.o ../obj_s/comp_expand.o ../obj_s/comp_parse.o ../obj_s/comp_scan.o ../obj_s/parse_entry.o ../obj_s/write_entry.o -L../lib  -ltinfo"
+      ],
+      [
+        6337,
+        "[  749s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -shared -Wl,-soname,`basename ../lib/libncurses.so.6.6 .6.6`.6,-stats,-lc -o ../lib/libncurses.so.6.6 ../obj_s/hardscroll.o ../obj_s/hashmap.o ../obj_s/lib_addch.o ../obj_s/lib_addstr.o ../obj_s/lib_beep.o ../obj_s/lib_bkgd.o ../obj_s/lib_box.o ../obj_s/lib_chgat.o ../obj_s/lib_clear.o ../obj_s/lib_clearok.o ../obj_s/lib_clrbot.o ../obj_s/lib_clreol.o ../obj_s/lib_color.o ../obj_s/lib_colorset.o ../obj_s/lib_delch.o ../obj_s/lib_delwin.o ../obj_s/lib_echo.o ../obj_s/lib_endwin.o ../obj_s/lib_erase.o ../obj_s/lib_flash.o ../obj_s/lib_gen.o ../obj_s/lib_getch.o ../obj_s/lib_getstr.o ../obj_s/lib_hline.o ../obj_s/lib_immedok.o ../obj_s/lib_inchstr.o ../obj_s/lib_initscr.o ../obj_s/lib_insch.o ../obj_s/lib_insdel.o ../obj_s/lib_insnstr.o ../obj_s/lib_instr.o ../obj_s/lib_isendwin.o ../obj_s/lib_leaveok.o ../obj_s/lib_mouse.o ../obj_s/lib_move.o ../obj_s/lib_mvcur.o ../obj_s/lib_mvwin.o ../obj_s/lib_newterm.o ../obj_s/lib_newwin.o ../obj_s/lib_nl.o ../obj_s/lib_overlay.o ../obj_s/lib_pad.o ../obj_s/lib_printw.o ../obj_s/lib_redrawln.o ../obj_s/lib_refresh.o ../obj_s/lib_restart.o ../obj_s/lib_scanw.o ../obj_s/lib_screen.o ../obj_s/lib_scroll.o ../obj_s/lib_scrollok.o ../obj_s/lib_scrreg.o ../obj_s/lib_set_term.o ../obj_s/lib_slk.o ../obj_s/lib_slkatr_set.o ../obj_s/lib_slkatrof.o ../obj_s/lib_slkatron.o ../obj_s/lib_slkatrset.o ../obj_s/lib_slkattr.o ../obj_s/lib_slkclear.o ../obj_s/lib_slkcolor.o ../obj_s/lib_slkinit.o ../obj_s/lib_slklab.o ../obj_s/lib_slkrefr.o ../obj_s/lib_slkset.o ../obj_s/lib_slktouch.o ../obj_s/lib_touch.o ../obj_s/lib_tstp.o ../obj_s/lib_ungetch.o ../obj_s/lib_vidattr.o ../obj_s/lib_vline.o ../obj_s/lib_wattroff.o ../obj_s/lib_wattron.o ../obj_s/lib_winch.o ../obj_s/lib_window.o ../obj_s/nc_panel.o ../obj_s/safe_sprintf.o ../obj_s/tty_update.o ../obj_s/varargs.o ../obj_s/vsscanf.o ../obj_s/lib_freeall.o ../obj_s/expanded.o ../obj_s/legacy_coding.o ../obj_s/lib_dft_fgbg.o ../obj_s/lib_print.o ../obj_s/new_pair.o ../obj_s/resizeterm.o ../obj_s/use_screen.o ../obj_s/use_window.o ../obj_s/wresi"
+      ],
+      [
+        6605,
+        "[  750s] aarch64-tizen-linux-gnu-clang ../obj_s/clear.o ../obj_s/clear_cmd.o ../obj_s/tty_settings.o -L../lib -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -DHAVE_CONFIG_H -DACTUAL_TIC=\"\\\"`echo tic|       sed 's/$//'|sed 's,^,,'|sed 's/$//'`\\\"\" -I../progs -I../ncurses -I../ncurses -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC -fPIC  -ltinfo    -o clear"
+      ],
+      [
+        6606,
+        "[  750s] aarch64-tizen-linux-gnu-clang ../obj_s/toe.o -L../lib -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -DHAVE_CONFIG_H -DACTUAL_TIC=\"\\\"`echo tic|       sed 's/$//'|sed 's,^,,'|sed 's/$//'`\\\"\" -I../progs -I../ncurses -I../ncurses -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC -fPIC  -L../lib  -ltic -ltinfo    -o toe"
+      ],
+      [
+        6608,
+        "[  750s] aarch64-tizen-linux-gnu-clang ../obj_s/tabs.o ../obj_s/tty_settings.o -L../lib -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -DHAVE_CONFIG_H -DACTUAL_TIC=\"\\\"`echo tic|       sed 's/$//'|sed 's,^,,'|sed 's/$//'`\\\"\" -I../progs -I../ncurses -I../ncurses -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC -fPIC  -ltinfo    -o tabs"
+      ],
+      [
+        6689,
+        "[  750s] aarch64-tizen-linux-gnu-clang ../obj_s/infocmp.o ../obj_s/dump_entry.o -L../lib -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -DHAVE_CONFIG_H -DACTUAL_TIC=\"\\\"`echo tic|       sed 's/$//'|sed 's,^,,'|sed 's/$//'`\\\"\" -I../progs -I../ncurses -I../ncurses -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC -fPIC  -L../lib  -ltic -ltinfo    -o infocmp"
+      ],
+      [
+        6708,
+        "[  750s] aarch64-tizen-linux-gnu-clang ../obj_s/tput.o ../obj_s/clear_cmd.o ../obj_s/reset_cmd.o ../obj_s/tparm_type.o ../obj_s/transform.o ../obj_s/tty_settings.o -L../lib -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -DHAVE_CONFIG_H -DACTUAL_TIC=\"\\\"`echo tic|       sed 's/$//'|sed 's,^,,'|sed 's/$//'`\\\"\" -I../progs -I../ncurses -I../ncurses -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC -fPIC  -ltinfo    -o tput"
+      ],
+      [
+        6710,
+        "[  750s] aarch64-tizen-linux-gnu-clang ../obj_s/tset.o ../obj_s/reset_cmd.o ../obj_s/transform.o ../obj_s/tty_settings.o -L../lib -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -DHAVE_CONFIG_H -DACTUAL_TIC=\"\\\"`echo tic|       sed 's/$//'|sed 's,^,,'|sed 's/$//'`\\\"\" -I../progs -I../ncurses -I../ncurses -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC -fPIC  -ltinfo    -o tset"
+      ],
+      [
+        6712,
+        "[  750s] aarch64-tizen-linux-gnu-clang ../obj_s/tic.o ../obj_s/dump_entry.o ../obj_s/tparm_type.o ../obj_s/transform.o -L../lib -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -DHAVE_CONFIG_H -DACTUAL_TIC=\"\\\"`echo tic|       sed 's/$//'|sed 's,^,,'|sed 's/$//'`\\\"\" -I../progs -I../ncurses -I../ncurses -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC -fPIC  -L../lib  -ltic -ltinfo    -o tic"
+      ],
+      [
+        7143,
+        "[  751s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie   -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -shared -Wl,-soname,`basename ../lib/libpanel.so.6.6 .6.6`.6,-stats,-lc -o ../lib/libpanel.so.6.6 ../obj_s/panel.o ../obj_s/p_above.o ../obj_s/p_below.o ../obj_s/p_bottom.o ../obj_s/p_delete.o ../obj_s/p_hide.o ../obj_s/p_hidden.o ../obj_s/p_move.o ../obj_s/p_new.o ../obj_s/p_replace.o ../obj_s/p_show.o ../obj_s/p_top.o ../obj_s/p_update.o ../obj_s/p_user.o ../obj_s/p_win.o -L../lib -lncurses  -ltinfo"
+      ],
+      [
+        8112,
+        "[  751s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie   -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -shared -Wl,-soname,`basename ../lib/libmenu.so.6.6 .6.6`.6,-stats,-lc -o ../lib/libmenu.so.6.6 ../obj_s/m_attribs.o ../obj_s/m_cursor.o ../obj_s/m_driver.o ../obj_s/m_format.o ../obj_s/m_global.o ../obj_s/m_hook.o ../obj_s/m_item_cur.o ../obj_s/m_item_nam.o ../obj_s/m_item_new.o ../obj_s/m_item_opt.o ../obj_s/m_item_top.o ../obj_s/m_item_use.o ../obj_s/m_item_val.o ../obj_s/m_item_vis.o ../obj_s/m_items.o ../obj_s/m_new.o ../obj_s/m_opts.o ../obj_s/m_pad.o ../obj_s/m_pattern.o ../obj_s/m_post.o ../obj_s/m_req_name.o ../obj_s/m_scale.o ../obj_s/m_spacing.o ../obj_s/m_sub.o ../obj_s/m_userptr.o ../obj_s/m_win.o -L../lib -lncurses  -ltinfo"
+      ],
+      [
+        9822,
+        "[  752s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie   -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -shared -Wl,-soname,`basename ../lib/libform.so.6.6 .6.6`.6,-stats,-lc -o ../lib/libform.so.6.6 ../obj_s/fld_arg.o ../obj_s/fld_attr.o ../obj_s/fld_current.o ../obj_s/fld_def.o ../obj_s/fld_dup.o ../obj_s/fld_ftchoice.o ../obj_s/fld_ftlink.o ../obj_s/fld_info.o ../obj_s/fld_just.o ../obj_s/fld_link.o ../obj_s/fld_max.o ../obj_s/fld_move.o ../obj_s/fld_newftyp.o ../obj_s/fld_opts.o ../obj_s/fld_pad.o ../obj_s/fld_page.o ../obj_s/fld_stat.o ../obj_s/fld_type.o ../obj_s/fld_user.o ../obj_s/frm_cursor.o ../obj_s/frm_data.o ../obj_s/frm_def.o ../obj_s/frm_driver.o ../obj_s/frm_hook.o ../obj_s/frm_opts.o ../obj_s/frm_page.o ../obj_s/frm_post.o ../obj_s/frm_req_name.o ../obj_s/frm_scale.o ../obj_s/frm_sub.o ../obj_s/frm_user.o ../obj_s/frm_win.o ../obj_s/fty_alnum.o ../obj_s/fty_alpha.o ../obj_s/fty_enum.o ../obj_s/fty_generic.o ../obj_s/fty_int.o ../obj_s/fty_ipv4.o ../obj_s/fty_num.o ../obj_s/fty_regex.o -L../lib -lncurses  -ltinfo"
+      ],
+      [
+        9920,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o back_ground ../obj_s/back_ground.o ../obj_s/dump_window.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ],
+      [
+        9921,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o background ../obj_s/background.o ../obj_s/dump_window.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ],
+      [
+        9922,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o blue ../obj_s/blue.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ],
+      [
+        9923,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o bs ../obj_s/bs.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ],
+      [
+        9924,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o cardfile ../obj_s/cardfile.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  -L../lib -lform -lmenu -lpanel -lncurses -ltinfo   -lutil -lpthread"
+      ],
+      [
+        9925,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o chgat ../obj_s/chgat.o ../obj_s/popup_msg.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ],
+      [
+        9926,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o clip_printw ../obj_s/clip_printw.o ../obj_s/popup_msg.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ],
+      [
+        9927,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o color_content ../obj_s/color_content.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ],
+      [
+        9928,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o color_set ../obj_s/color_set.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ],
+      [
+        9929,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o combine ../obj_s/combine.o ../obj_s/dump_window.o ../obj_s/popup_msg.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ],
+      [
+        9930,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o demo_altkeys ../obj_s/demo_altkeys.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ],
+      [
+        9931,
+        "[  753s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -o demo_defkey ../obj_s/demo_defkey.o -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-O2,-Bsymbolic-functions,--as-needed -pie -I. -I. -I../test -DHAVE_CONFIG_H -DDATA_DIR=\\\"/usr/share\\\" -I. -I../include -D_REENTRANT -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -DNDEBUG -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -pipe -fPIC -Qunused-arguments -Wno-error=implicit-function-declaration  -fPIC  `echo \"-L../lib -lform -lmenu -lpanel -lncurses -ltinfo  \" | sed -e 's/-lform.*-lpanel[^ ]*//'` -lutil -lpthread"
+      ]
+    ],
+    "rpm-write": [
+      [
+        51939,
+        "[ 1165s] Wrote: /home/abuild/rpmbuild/SRPMS/ncurses-6.6-3.4.src.rpm"
+      ],
+      [
+        51940,
+        "[ 1166s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/ncurses-debugsource-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51941,
+        "[ 1166s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/ncurses-utils-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51942,
+        "[ 1166s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/terminfo-base-full-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51943,
+        "[ 1166s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/terminfo-base-mini-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51944,
+        "[ 1166s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libncurses-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51945,
+        "[ 1167s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libncurses5-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51946,
+        "[ 1167s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libncurses6-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51947,
+        "[ 1167s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/terminfo-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51948,
+        "[ 1176s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/ncurses-devel-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51949,
+        "[ 1180s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/ncurses5-devel-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51950,
+        "[ 1180s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/ncurses-utils-debuginfo-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51951,
+        "[ 1181s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libncurses5-debuginfo-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51952,
+        "[ 1183s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libncurses6-debuginfo-6.6-3.4.aarch64.rpm"
+      ],
+      [
+        51953,
+        "[ 1183s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/ncurses-devel-debuginfo-6.6-3.4.aarch64.rpm"
+      ]
+    ]
+  }
+}

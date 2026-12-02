@@ -1,0 +1,282 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "hdf5",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/hdf5.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 16438,
+  "bytes": 2326947,
+  "sha256": "bd2f7482b2b85a288b99f54148c8b6cb360679a76a9e03bd5f7f36012800786c",
+  "matches": {
+    "build-root": 7,
+    "compiler-export": 8,
+    "configured-linker": 2,
+    "final-link": 368,
+    "rpm-write": 21
+  },
+  "evidence": {
+    "build-root": [
+      [
+        75,
+        "[   11s] [47/124] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        83,
+        "[   11s] [55/124] cumulate gcc-fortran-14.2.0-1.12"
+      ],
+      [
+        97,
+        "[   12s] [69/124] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        110,
+        "[   12s] [82/124] keeping binutils-2.43-1.18"
+      ],
+      [
+        119,
+        "[   12s] [91/124] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        142,
+        "[   12s] [114/124] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        144,
+        "[   12s] [116/124] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        231,
+        "[   23s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        232,
+        "[   23s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        233,
+        "[   23s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        236,
+        "[   23s] + export F9X=gfortran"
+      ],
+      [
+        237,
+        "[   23s] + F9X=gfortran"
+      ],
+      [
+        15262,
+        "[  592s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        15263,
+        "[  592s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        15264,
+        "[  592s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        383,
+        "[   59s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        432,
+        "[   65s] checking for ld used by armv7l-tizen-linux-gnueabi-clang++... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        3209,
+        "[  304s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o H5make_libsettings H5make_libsettings.o  -lpthread -lz -ldl -lm"
+      ],
+      [
+        3210,
+        "[  304s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o H5detect H5detect.o  -lpthread -lz -ldl -lm"
+      ],
+      [
+        3216,
+        "[  305s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o H5detect H5detect.o  -lpthread -lz -ldl -lm"
+      ],
+      [
+        3217,
+        "[  305s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o H5make_libsettings H5make_libsettings.o  -lpthread -lz -ldl -lm"
+      ],
+      [
+        3237,
+        "[  323s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -version-info 101:0:0  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libhdf5.la -rpath /usr/lib H5.lo H5checksum.lo H5dbg.lo H5system.lo H5timer.lo H5trace.lo H5A.lo H5Abtree2.lo H5Adense.lo H5Adeprec.lo H5Aint.lo H5Atest.lo H5AC.lo H5ACdbg.lo H5AClog.lo H5ACproxy_entry.lo H5B.lo H5Bcache.lo H5Bdbg.lo H5B2.lo H5B2cache.lo H5B2dbg.lo H5B2hdr.lo H5B2int.lo H5B2internal.lo H5B2leaf.lo H5B2stat.lo H5B2test.lo H5C.lo H5Cdbg.lo H5Cepoch.lo H5Cimage.lo H5Clog.lo H5Cprefetched.lo H5Cquery.lo H5Ctag.lo H5Ctest.lo H5CS.lo H5D.lo H5Dbtree.lo H5Dbtree2.lo H5Dchunk.lo H5Dcompact.lo H5Dcontig.lo H5Ddbg.lo H5Ddeprec.lo H5Dearray.lo H5Defl.lo H5Dfarray.lo H5Dfill.lo H5Dint.lo H5Dio.lo H5Dlayout.lo H5Dnone.lo H5Doh.lo H5Dscatgath.lo H5Dselect.lo H5Dsingle.lo H5Dtest.lo H5Dvirtual.lo H5E.lo H5Edeprec.lo H5Eint.lo H5EA.lo H5EAcache.lo H5EAdbg.lo H5EAdblkpage.lo H5EAdblock.lo H5EAhdr.lo H5EAiblock.lo H5EAint.lo H5EAsblock.lo H5EAstat.lo H5EAtest.lo H5F.lo H5Fint.lo H5Faccum.lo H5Fcwfs.lo H5Fdbg.lo H5Fdeprec.lo H5Fefc.lo H5Ffake.lo H5Fio.lo H5Fmount.lo H5Fquery.lo H5Fsfile.lo H5Fspace.lo H5Fsuper.lo H5Fsuper_cache.lo H5Ftest.lo H5FA.lo H5FAcache.lo H5FAdbg.lo H5FAdblock.lo H5FAdblkpage.lo H5FAhdr.lo H5FAint.lo H5FAstat.lo H5FAtest.lo H5FD.lo H5FDcore.lo H5FDfamily.lo H5FDint.lo H5FDlog.lo H5FDmulti.lo H5FDsec2.lo H5FDspace.lo H5FDstdio.lo H5FDtest.lo H5FL.lo H5FO.lo H5FS.lo H5FScache.lo H5FSdbg.lo H5FSint.lo H5FSsection.lo H5FSstat.lo H5FStest.lo H5G.lo H5Gbtree2.lo H5Gcache.lo H5Gcompact.lo H5Gdense.lo H5Gdeprec.lo H5Gent.lo H5Gint.lo H5Glink.lo H5Gloc.lo H5Gname.lo H5Gnode.lo H5Gobj.lo H5Goh.lo H5Groot.lo H5Gstab.lo H5Gtest.lo H5Gtraverse.lo H5HF.lo H5HFbtree2.lo H5HFcache.lo H5HFdbg.lo H5HFdblock.lo H5HFdtable.lo H5HFhdr.lo H5HFhuge.lo H5HFiblock.lo H5HFiter.lo H5HFman.lo H5HFsection.lo H5HFspace.lo H5HFstat.lo H5HFtest.lo H5HFtiny.lo H5HG.lo H5HGcache.lo H5HGdbg.lo H5HGquery.lo H5HL.lo H5HLcache.lo H5HLdbg.lo H5HLint.lo H5HLprfx.lo H5HLdblk.lo H5HP.lo H5I.lo "
+      ],
+      [
+        3238,
+        "[  325s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  .libs/H5.o .libs/H5checksum.o .libs/H5dbg.o .libs/H5system.o .libs/H5timer.o .libs/H5trace.o .libs/H5A.o .libs/H5Abtree2.o .libs/H5Adense.o .libs/H5Adeprec.o .libs/H5Aint.o .libs/H5Atest.o .libs/H5AC.o .libs/H5ACdbg.o .libs/H5AClog.o .libs/H5ACproxy_entry.o .libs/H5B.o .libs/H5Bcache.o .libs/H5Bdbg.o .libs/H5B2.o .libs/H5B2cache.o .libs/H5B2dbg.o .libs/H5B2hdr.o .libs/H5B2int.o .libs/H5B2internal.o .libs/H5B2leaf.o .libs/H5B2stat.o .libs/H5B2test.o .libs/H5C.o .libs/H5Cdbg.o .libs/H5Cepoch.o .libs/H5Cimage.o .libs/H5Clog.o .libs/H5Cprefetched.o .libs/H5Cquery.o .libs/H5Ctag.o .libs/H5Ctest.o .libs/H5CS.o .libs/H5D.o .libs/H5Dbtree.o .libs/H5Dbtree2.o .libs/H5Dchunk.o .libs/H5Dcompact.o .libs/H5Dcontig.o .libs/H5Ddbg.o .libs/H5Ddeprec.o .libs/H5Dearray.o .libs/H5Defl.o .libs/H5Dfarray.o .libs/H5Dfill.o .libs/H5Dint.o .libs/H5Dio.o .libs/H5Dlayout.o .libs/H5Dnone.o .libs/H5Doh.o .libs/H5Dscatgath.o .libs/H5Dselect.o .libs/H5Dsingle.o .libs/H5Dtest.o .libs/H5Dvirtual.o .libs/H5E.o .libs/H5Edeprec.o .libs/H5Eint.o .libs/H5EA.o .libs/H5EAcache.o .libs/H5EAdbg.o .libs/H5EAdblkpage.o .libs/H5EAdblock.o .libs/H5EAhdr.o .libs/H5EAiblock.o .libs/H5EAint.o .libs/H5EAsblock.o .libs/H5EAstat.o .libs/H5EAtest.o .libs/H5F.o .libs/H5Fint.o .libs/H5Faccum.o .libs/H5Fcwfs.o .libs/H5Fdbg.o .libs/H5Fdeprec.o .libs/H5Fefc.o .libs/H5Ffake.o .libs/H5Fio.o .libs/H5Fmount.o .libs/H5Fquery.o .libs/H5Fsfile.o .libs/H5Fspace.o .libs/H5Fsuper.o .libs/H5Fsuper_cache.o .libs/H5Ftest.o .libs/H5FA.o .libs/H5FAcache.o .libs/H5FAdbg.o .libs/H5FAdblock.o .libs/H5FAdblkpage.o .libs/H5FAhdr.o .libs/H5FAint.o .libs/H5FAstat.o .libs/H5FAtest.o .libs/H5FD.o .libs/H5FDcore.o .libs/H5FDfamily.o .libs/H5FDint.o .libs/H5FDlog.o .libs/H5FDmulti.o .libs/H5FDsec2.o .libs/H5FDspace.o .libs/H5FDstdio.o .libs/H5FDtest.o .libs/H5FL.o .libs/H5FO.o .libs/H5FS.o .libs/H5FScache.o .libs/H5FSdbg.o .libs/H5FSint.o .libs/H5FSsection.o .libs/H5FSstat.o .libs/H5FStest.o .libs/H5G.o .libs/H5Gbtree2.o .libs/H5Gcache.o .libs/H5Gcompact.o .libs/H5Gdense.o .libs/H5Gdeprec.o .libs/H5Gent.o .libs/H5Gint.o .libs/H5Glink.o .libs/H5Gloc.o .libs/H5Gname.o .libs/H5Gnode.o .libs/H5Gobj.o .libs/H5Goh.o .libs/H5Groot.o .libs/H5Gstab.o .libs/H5Gtest.o .libs/H5Gtraverse.o .libs/H5HF.o .libs/H5HFbtree2.o .libs/H5HFcache.o .libs/H5HFdbg.o .libs/H5HFdblock.o .libs/H5HFdtable.o .libs/H5HFhdr.o .libs/H5HFhuge.o .libs/H5HFiblock.o .libs/H5HFiter.o .libs/H5HFman.o .libs/H5HFsection.o .libs/H5HFspace.o .libs/H5HFstat.o .libs/H5HFtest.o .libs/H5HFtiny.o .libs/H5"
+      ],
+      [
+        12282,
+        "[  341s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -avoid-version -module -shared -export-dynamic -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libdynlib1.la -rpath /usr/lib dynlib1.lo"
+      ],
+      [
+        12303,
+        "[  341s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -avoid-version -module -shared -export-dynamic -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libdynlib2.la -rpath /usr/lib dynlib2.lo"
+      ],
+      [
+        12305,
+        "[  341s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -avoid-version -module -shared -export-dynamic -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libdynlib3.la -rpath /usr/lib dynlib3.lo"
+      ],
+      [
+        12307,
+        "[  342s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -avoid-version -module -shared -export-dynamic -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libdynlib4.la -rpath /usr/lib dynlib4.lo"
+      ],
+      [
+        12309,
+        "[  342s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libh5test.la  h5test.lo testframe.lo cache_common.lo swmr_common.lo  -lpthread -lz -ldl -lm"
+      ],
+      [
+        12310,
+        "[  342s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  .libs/dynlib1.o    -Os -fstack-protector -g2 -gdwarf-4 -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -g -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections   -Wl,-soname -Wl,libdynlib1.so -o .libs/libdynlib1.so"
+      ],
+      [
+        12311,
+        "[  343s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  .libs/dynlib3.o    -Os -fstack-protector -g2 -gdwarf-4 -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -g -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections   -Wl,-soname -Wl,libdynlib3.so -o .libs/libdynlib3.so"
+      ],
+      [
+        12312,
+        "[  343s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  .libs/dynlib2.o    -Os -fstack-protector -g2 -gdwarf-4 -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -g -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections   -Wl,-soname -Wl,libdynlib2.so -o .libs/libdynlib2.so"
+      ],
+      [
+        12313,
+        "[  343s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  .libs/dynlib4.o    -Os -fstack-protector -g2 -gdwarf-4 -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -g -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections   -Wl,-soname -Wl,libdynlib4.so -o .libs/libdynlib4.so"
+      ],
+      [
+        12321,
+        "[  343s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o testhdf5 testhdf5.o tarray.o tattr.o tchecksum.o tconfig.o tfile.o tgenprop.o th5o.o th5s.o tcoords.o theap.o tid.o titerate.o tmeta.o tmisc.o trefer.o trefstr.o tselect.o tskiplist.o tsohm.o ttime.o ttst.o tunicode.o tvlstr.o tvltypes.o libh5test.la ../src/libhdf5.la -lpthread -lz -ldl -lm"
+      ],
+      [
+        12322,
+        "[  343s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o cache_api cache_api.o libh5test.la ../src/libhdf5.la -lpthread -lz -ldl -lm"
+      ],
+      [
+        12323,
+        "[  343s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o cache cache.o libh5test.la ../src/libhdf5.la -lpthread -lz -ldl -lm"
+      ],
+      [
+        12324,
+        "[  343s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o cache_image cache_image.o genall5.o libh5test.la ../src/libhdf5.la -lpthread -lz -ldl -lm"
+      ],
+      [
+        12325,
+        "[  343s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o cache_tagging cache_tagging.o libh5test.la ../src/libhdf5.la -lpthread -lz -ldl -lm"
+      ],
+      [
+        12326,
+        "[  344s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o lheap lheap.o libh5test.la ../src/libhdf5.la -lpthread -lz -ldl -lm"
+      ],
+      [
+        12327,
+        "[  345s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o .libs/cache cache.o  ./.libs/libh5test.a ../src/.libs/libhdf5.so -lpthread -lz -ldl -lm"
+      ],
+      [
+        12328,
+        "[  345s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o .libs/cache_api cache_api.o  ./.libs/libh5test.a ../src/.libs/libhdf5.so -lpthread -lz -ldl -lm"
+      ],
+      [
+        12329,
+        "[  345s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o .libs/cache_tagging cache_tagging.o  ./.libs/libh5test.a ../src/.libs/libhdf5.so -lpthread -lz -ldl -lm"
+      ],
+      [
+        12330,
+        "[  345s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-incompatible-pointer-types -Wno-implicit-function-declaration -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o .libs/testhdf5 testhdf5.o tarray.o tattr.o tchecksum.o tconfig.o tfile.o tgenprop.o th5o.o th5s.o tcoords.o theap.o tid.o titerate.o tmeta.o tmisc.o trefer.o trefstr.o tselect.o tskiplist.o tsohm.o ttime.o ttst.o tunicode.o tvlstr.o tvltypes.o  ./.libs/libh5test.a ../src/.libs/libhdf5.so -lpthread -lz -ldl -lm"
+      ]
+    ],
+    "rpm-write": [
+      [
+        16406,
+        "[  641s] Wrote: /home/abuild/rpmbuild/SRPMS/hdf5-1.10.1-0.src.rpm"
+      ],
+      [
+        16407,
+        "[  641s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hdf5-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16408,
+        "[  649s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hdf5-debugsource-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16409,
+        "[  652s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5-101-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16410,
+        "[  652s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5_hl100-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16411,
+        "[  652s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5_cpp101-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16412,
+        "[  652s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5_hl_cpp100-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16413,
+        "[  652s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5_fortran100-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16414,
+        "[  652s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5hl_fortran100-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16415,
+        "[  653s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hdf5-devel-data-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16416,
+        "[  654s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hdf5-devel-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16417,
+        "[  666s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hdf5-devel-static-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16418,
+        "[  666s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hdf5-examples-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16419,
+        "[  668s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hdf5-debuginfo-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16420,
+        "[  672s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5-101-debuginfo-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16421,
+        "[  673s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5_hl100-debuginfo-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16422,
+        "[  674s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5_cpp101-debuginfo-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16423,
+        "[  674s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5_hl_cpp100-debuginfo-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16424,
+        "[  674s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5_fortran100-debuginfo-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16425,
+        "[  675s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libhdf5hl_fortran100-debuginfo-1.10.1-0.armv7l.rpm"
+      ],
+      [
+        16426,
+        "[  675s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hdf5-devel-debuginfo-1.10.1-0.armv7l.rpm"
+      ]
+    ]
+  }
+}

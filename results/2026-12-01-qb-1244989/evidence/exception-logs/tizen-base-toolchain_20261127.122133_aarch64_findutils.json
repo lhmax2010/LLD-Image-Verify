@@ -1,0 +1,146 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "findutils",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/findutils.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1969,
+  "bytes": 173507,
+  "sha256": "2dd89d31eba43daf719e760dbb964933a284f41944d2c7c0378b6d6f0e825727",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 9,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  248s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        162,
+        "[  248s] [83/116] cumulate binutils-2.43-1.14"
+      ],
+      [
+        165,
+        "[  248s] [86/116] cumulate libllvm-22.1.8-1.9"
+      ],
+      [
+        172,
+        "[  248s] [93/116] cumulate gcc-14.2.0-1.10"
+      ],
+      [
+        189,
+        "[  248s] [110/116] cumulate llvm-22.1.8-1.9"
+      ],
+      [
+        192,
+        "[  248s] [113/116] cumulate clang-22.1.8-1.9"
+      ]
+    ],
+    "compiler-export": [
+      [
+        396,
+        "[  641s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        397,
+        "[  641s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        398,
+        "[  641s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1515,
+        "[  784s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1516,
+        "[  784s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1517,
+        "[  784s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        826,
+        "[  756s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        1302,
+        "[  782s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o test-dirname test-dirname.o ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1343,
+        "[  782s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o regexprops regexprops.o regextype.o ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1421,
+        "[  783s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o find ftsfind.o ./libfindtools.a ../lib/libfind.a ../gnulib/lib/libgnulib.a   -lm -lm"
+      ],
+      [
+        1422,
+        "[  783s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o oldfind find.o ./libfindtools.a ../lib/libfind.a ../gnulib/lib/libgnulib.a   -lm -lm"
+      ],
+      [
+        1434,
+        "[  783s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o xargs xargs.o ../find/version.o ../lib/libfind.a ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1480,
+        "[  784s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o bigram bigram.o ../find/version.o ../lib/libfind.a ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1481,
+        "[  784s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o frcode frcode.o ../find/version.o ../lib/libfind.a ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1482,
+        "[  784s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o code code.o word_io.o ../find/version.o ../lib/libfind.a ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1486,
+        "[  784s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o locate locate.o word_io.o ../find/version.o ../lib/libfind.a ../gnulib/lib/libgnulib.a"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1936,
+        "[  802s] Wrote: /home/abuild/rpmbuild/SRPMS/findutils-4.3.8-12.1.src.rpm"
+      ],
+      [
+        1937,
+        "[  802s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/findutils-4.3.8-12.1.aarch64.rpm"
+      ],
+      [
+        1938,
+        "[  802s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/findutils-debugsource-4.3.8-12.1.aarch64.rpm"
+      ],
+      [
+        1939,
+        "[  802s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/findutils-locate-4.3.8-12.1.aarch64.rpm"
+      ],
+      [
+        1940,
+        "[  803s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/findutils-locale-4.3.8-12.1.noarch.rpm"
+      ],
+      [
+        1941,
+        "[  803s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/findutils-debuginfo-4.3.8-12.1.aarch64.rpm"
+      ],
+      [
+        1942,
+        "[  803s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/findutils-locate-debuginfo-4.3.8-12.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

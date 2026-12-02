@@ -1,0 +1,146 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "findutils",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/findutils.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1898,
+  "bytes": 175021,
+  "sha256": "3ded399b95802db935b279508e53d5c9e765f759a82c5a37b8e5839b3246dc39",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 9,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  265s] [44/115] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        142,
+        "[  265s] [66/115] cumulate libllvm-22.1.8-1.10"
+      ],
+      [
+        155,
+        "[  265s] [79/115] cumulate binutils-2.43-1.13"
+      ],
+      [
+        162,
+        "[  265s] [86/115] cumulate gcc-14.2.0-1.9"
+      ],
+      [
+        185,
+        "[  265s] [109/115] cumulate llvm-22.1.8-1.10"
+      ],
+      [
+        187,
+        "[  265s] [111/115] cumulate clang-22.1.8-1.10"
+      ]
+    ],
+    "compiler-export": [
+      [
+        390,
+        "[  583s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        391,
+        "[  583s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        392,
+        "[  583s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1444,
+        "[  734s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1445,
+        "[  734s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1446,
+        "[  734s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        820,
+        "[  705s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        1239,
+        "[  732s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o test-dirname test-dirname.o ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1282,
+        "[  732s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o regexprops regexprops.o regextype.o ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1350,
+        "[  733s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o oldfind find.o ./libfindtools.a ../lib/libfind.a ../gnulib/lib/libgnulib.a   -lm -lm"
+      ],
+      [
+        1351,
+        "[  733s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o find ftsfind.o ./libfindtools.a ../lib/libfind.a ../gnulib/lib/libgnulib.a   -lm -lm"
+      ],
+      [
+        1363,
+        "[  733s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o xargs xargs.o ../find/version.o ../lib/libfind.a ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1409,
+        "[  733s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o bigram bigram.o ../find/version.o ../lib/libfind.a ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1410,
+        "[  733s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o code code.o word_io.o ../find/version.o ../lib/libfind.a ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1411,
+        "[  733s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o frcode frcode.o ../find/version.o ../lib/libfind.a ../gnulib/lib/libgnulib.a"
+      ],
+      [
+        1415,
+        "[  734s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -fcommon  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o locate locate.o word_io.o ../find/version.o ../lib/libfind.a ../gnulib/lib/libgnulib.a"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1865,
+        "[  752s] Wrote: /home/abuild/rpmbuild/SRPMS/findutils-4.3.8-12.1.src.rpm"
+      ],
+      [
+        1866,
+        "[  752s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/findutils-4.3.8-12.1.armv7l.rpm"
+      ],
+      [
+        1867,
+        "[  753s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/findutils-debugsource-4.3.8-12.1.armv7l.rpm"
+      ],
+      [
+        1868,
+        "[  753s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/findutils-locate-4.3.8-12.1.armv7l.rpm"
+      ],
+      [
+        1869,
+        "[  753s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/findutils-locale-4.3.8-12.1.noarch.rpm"
+      ],
+      [
+        1870,
+        "[  753s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/findutils-debuginfo-4.3.8-12.1.armv7l.rpm"
+      ],
+      [
+        1871,
+        "[  753s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/findutils-locate-debuginfo-4.3.8-12.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

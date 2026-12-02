@@ -44,3 +44,7 @@
 ## 2026-11-30 Unified 镜像验证
 
 [LLD 验证工具 v1.1.1](tool/lld-verify/README.md) · [QB 1243921 报告](results/2026-11-30-unified-074219/REPORT.md) · [复跑说明](results/2026-11-30-unified-074219/REPLAY.md)
+
+## 2026-12-01 Unified 镜像验证
+
+[QB 1244989 报告](results/2026-12-01-qb-1244989/REPORT.md)记录六种 `20261201.085118` 镜像。扫描范围内 6,489/11,273 个 ELF 实例带有 Tizen LLD 22.1.8 标记（57.56%）。Unified 来源的 LLD 家族占 97.49%，两种 ARM 架构的 D-Bus CRC 校验均通过。

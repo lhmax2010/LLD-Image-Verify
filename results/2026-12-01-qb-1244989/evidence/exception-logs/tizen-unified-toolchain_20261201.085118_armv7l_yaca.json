@@ -1,0 +1,211 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "yaca",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/yaca.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1440,
+  "bytes": 243693,
+  "sha256": "15a16c3c9d95e920b7df05960a7dcfbf68e2819b7a1a9839a54054bc1b8aa9e8",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "final-link": 22,
+    "rpm-write": 10
+  },
+  "evidence": {
+    "build-root": [
+      [
+        118,
+        "[   33s] [51/158] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        160,
+        "[   34s] [93/158] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        174,
+        "[   34s] [107/158] keeping binutils-2.43-1.18"
+      ],
+      [
+        189,
+        "[   34s] [122/158] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        217,
+        "[   35s] [150/158] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        219,
+        "[   35s] [152/158] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        314,
+        "[   74s] + export CC=armv7l-tizen-linux-gnueabi-gcc CXX=armv7l-tizen-linux-gnueabi-g++"
+      ],
+      [
+        315,
+        "[   74s] + CC=armv7l-tizen-linux-gnueabi-gcc"
+      ],
+      [
+        316,
+        "[   74s] + CXX=armv7l-tizen-linux-gnueabi-g++"
+      ],
+      [
+        335,
+        "[   75s] -- The C compiler identification is GNU 14.2.0"
+      ],
+      [
+        336,
+        "[   75s] -- The CXX compiler identification is GNU 14.2.0"
+      ],
+      [
+        876,
+        "[  152s] + export CC=armv7l-tizen-linux-gnueabi-gcc CXX=armv7l-tizen-linux-gnueabi-g++"
+      ],
+      [
+        877,
+        "[  152s] + CC=armv7l-tizen-linux-gnueabi-gcc"
+      ],
+      [
+        878,
+        "[  152s] + CXX=armv7l-tizen-linux-gnueabi-g++"
+      ]
+    ],
+    "final-link": [
+      [
+        492,
+        "[   91s] /bin/armv7l-tizen-linux-gnueabi-gcc -fPIC -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,--dependency-file=CMakeFiles/yaca.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -shared -Wl,-soname,libyaca.so.0 -o libyaca.so.0.0.6 CMakeFiles/yaca.dir/crypto.c.o CMakeFiles/yaca.dir/debug.c.o CMakeFiles/yaca.dir/digest.c.o CMakeFiles/yaca.dir/encrypt.c.o CMakeFiles/yaca.dir/key.c.o CMakeFiles/yaca.dir/rsa.c.o CMakeFiles/yaca.dir/seal.c.o CMakeFiles/yaca.dir/sign.c.o CMakeFiles/yaca.dir/simple.c.o CMakeFiles/yaca.dir/x509_attr.c.o CMakeFiles/yaca.dir/x509_cert.c.o CMakeFiles/yaca.dir/x509_ext.c.o CMakeFiles/yaca.dir/x509_req.c.o  -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        514,
+        "[   92s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-digest.dir/link.d \"CMakeFiles/yaca-example-digest.dir/digest.c.o\" \"CMakeFiles/yaca-example-digest.dir/misc.c.o\" -o yaca-example-digest  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        556,
+        "[   92s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-digest-simple.dir/link.d \"CMakeFiles/yaca-example-digest-simple.dir/digest_simple.c.o\" \"CMakeFiles/yaca-example-digest-simple.dir/misc.c.o\" -o yaca-example-digest-simple  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        567,
+        "[   92s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-encrypt.dir/link.d \"CMakeFiles/yaca-example-encrypt.dir/encrypt.c.o\" \"CMakeFiles/yaca-example-encrypt.dir/misc.c.o\" -o yaca-example-encrypt  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        594,
+        "[   93s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-encrypt-gcm.dir/link.d \"CMakeFiles/yaca-example-encrypt-gcm.dir/encrypt_gcm.c.o\" \"CMakeFiles/yaca-example-encrypt-gcm.dir/misc.c.o\" -o yaca-example-encrypt-gcm  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        596,
+        "[   93s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-encrypt-ccm.dir/link.d \"CMakeFiles/yaca-example-encrypt-ccm.dir/encrypt_ccm.c.o\" \"CMakeFiles/yaca-example-encrypt-ccm.dir/misc.c.o\" -o yaca-example-encrypt-ccm  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        611,
+        "[   93s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-encrypt-simple.dir/link.d \"CMakeFiles/yaca-example-encrypt-simple.dir/encrypt_simple.c.o\" \"CMakeFiles/yaca-example-encrypt-simple.dir/misc.c.o\" -o yaca-example-encrypt-simple  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        637,
+        "[   93s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-wrap.dir/link.d \"CMakeFiles/yaca-example-key-wrap.dir/key_wrap.c.o\" \"CMakeFiles/yaca-example-key-wrap.dir/misc.c.o\" -o yaca-example-key-wrap  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        644,
+        "[   93s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-gen.dir/link.d \"CMakeFiles/yaca-example-key-gen.dir/key_gen.c.o\" \"CMakeFiles/yaca-example-key-gen.dir/misc.c.o\" -o yaca-example-key-gen  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        657,
+        "[   94s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-password.dir/link.d \"CMakeFiles/yaca-example-key-password.dir/key_password.c.o\" \"CMakeFiles/yaca-example-key-password.dir/misc.c.o\" -o yaca-example-key-password  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        672,
+        "[   94s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-exchange.dir/link.d \"CMakeFiles/yaca-example-key-exchange.dir/key_exchange.c.o\" \"CMakeFiles/yaca-example-key-exchange.dir/misc.c.o\" -o yaca-example-key-exchange  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        687,
+        "[   94s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-impexp-sym.dir/link.d \"CMakeFiles/yaca-example-key-impexp-sym.dir/key_import_export_sym.c.o\" \"CMakeFiles/yaca-example-key-impexp-sym.dir/misc.c.o\" -o yaca-example-key-impexp-sym  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        702,
+        "[   95s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-impexp-asym.dir/link.d \"CMakeFiles/yaca-example-key-impexp-asym.dir/key_import_export_asym.c.o\" \"CMakeFiles/yaca-example-key-impexp-asym.dir/misc.c.o\" -o yaca-example-key-impexp-asym  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        709,
+        "[   95s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-rsa-private.dir/link.d \"CMakeFiles/yaca-example-rsa-private.dir/rsa_private.c.o\" \"CMakeFiles/yaca-example-rsa-private.dir/misc.c.o\" -o yaca-example-rsa-private  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        724,
+        "[   95s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-rsa-public.dir/link.d \"CMakeFiles/yaca-example-rsa-public.dir/rsa_public.c.o\" \"CMakeFiles/yaca-example-rsa-public.dir/misc.c.o\" -o yaca-example-rsa-public  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        739,
+        "[   96s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-seal.dir/link.d \"CMakeFiles/yaca-example-seal.dir/seal.c.o\" \"CMakeFiles/yaca-example-seal.dir/misc.c.o\" -o yaca-example-seal  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        754,
+        "[   97s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-sign.dir/link.d \"CMakeFiles/yaca-example-sign.dir/sign.c.o\" \"CMakeFiles/yaca-example-sign.dir/misc.c.o\" -o yaca-example-sign  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        769,
+        "[   97s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-sign-hmac.dir/link.d \"CMakeFiles/yaca-example-sign-hmac.dir/sign_hmac.c.o\" \"CMakeFiles/yaca-example-sign-hmac.dir/misc.c.o\" -o yaca-example-sign-hmac  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        784,
+        "[   98s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-sign-simple.dir/link.d \"CMakeFiles/yaca-example-sign-simple.dir/sign_simple.c.o\" \"CMakeFiles/yaca-example-sign-simple.dir/misc.c.o\" -o yaca-example-sign-simple  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        803,
+        "[   99s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-sign-simple-cmac.dir/link.d \"CMakeFiles/yaca-example-sign-simple-cmac.dir/sign_simple_cmac.c.o\" \"CMakeFiles/yaca-example-sign-simple-cmac.dir/misc.c.o\" -o yaca-example-sign-simple-cmac  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        818,
+        "[  100s] /bin/armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-cert.dir/link.d \"CMakeFiles/yaca-example-cert.dir/cert.c.o\" \"CMakeFiles/yaca-example-cert.dir/misc.c.o\" -o yaca-example-cert  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        861,
+        "[  152s] /bin/armv7l-tizen-linux-gnueabi-g++ -O2 -fno-inline-functions -fstack-protector-strong --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-unit-tests.dir/link.d \"CMakeFiles/yaca-unit-tests.dir/__/src/crypto.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/debug.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/digest.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/encrypt.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/key.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/rsa.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/seal.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/sign.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/simple.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/x509_attr.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/x509_cert.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/x509_ext.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/x509_req.c.o\" \"CMakeFiles/yaca-unit-tests.dir/common.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/colour_log_formatter.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_debug.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_crypto.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_key.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_simple.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_rsa.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_digest.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_encrypt.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_seal.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_sign.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/openssl_mock_impl.c.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_crypto.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_key.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_simple.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_rsa.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_digest.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_encrypt.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_seal.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_sign.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_x509_attr.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_x509_ext.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_x509_req.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_x509_attr.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_x509_ext.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_x509_req.cpp.o\" \"CMakeFiles/yaca-uni"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1419,
+        "[  170s] Wrote: /home/abuild/rpmbuild/SRPMS/yaca-0.0.6-0.src.rpm"
+      ],
+      [
+        1420,
+        "[  170s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/yaca-0.0.6-0.armv7l.rpm"
+      ],
+      [
+        1421,
+        "[  171s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/yaca-debugsource-0.0.6-0.armv7l.rpm"
+      ],
+      [
+        1422,
+        "[  172s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/yaca-devel-0.0.6-0.armv7l.rpm"
+      ],
+      [
+        1423,
+        "[  172s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/yaca-examples-0.0.6-0.armv7l.rpm"
+      ],
+      [
+        1424,
+        "[  174s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/yaca-tests-0.0.6-0.armv7l.rpm"
+      ],
+      [
+        1425,
+        "[  174s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/python3-yaca-0.0.6-0.armv7l.rpm"
+      ],
+      [
+        1426,
+        "[  175s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/yaca-debuginfo-0.0.6-0.armv7l.rpm"
+      ],
+      [
+        1427,
+        "[  175s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/yaca-examples-debuginfo-0.0.6-0.armv7l.rpm"
+      ],
+      [
+        1428,
+        "[  203s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/yaca-tests-debuginfo-0.0.6-0.armv7l.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libwebp",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libwebp.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1712,
+  "bytes": 304780,
+  "sha256": "480227a3bab775471540719e4b2c895a95474e0e27bff37a627f63b8de642694",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 15,
+    "rpm-write": 8
+  },
+  "evidence": {
+    "build-root": [
+      [
+        125,
+        "[   26s] [46/120] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        164,
+        "[   26s] [85/120] cumulate binutils-2.43-1.8"
+      ],
+      [
+        167,
+        "[   26s] [88/120] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        174,
+        "[   26s] [95/120] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        193,
+        "[   26s] [114/120] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        196,
+        "[   26s] [117/120] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        387,
+        "[   99s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        388,
+        "[   99s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        389,
+        "[   99s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        408,
+        "[   99s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        1202,
+        "[  106s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1203,
+        "[  106s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1204,
+        "[  106s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        734,
+        "[  103s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/sharpyuv.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libsharpyuv.so.0 -o libsharpyuv.so.0.1.0 CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_sse2.c.o CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_neon.c.o CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_cpu.c.o CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_csp.c.o CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_dsp.c.o CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv_gamma.c.o CMakeFiles/sharpyuv.dir/sharpyuv/sharpyuv.c.o  -lm"
+      ],
+      [
+        918,
+        "[  105s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/webpdecoder.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libwebpdecoder.so.3 -o libwebpdecoder.so.3.1.9 CMakeFiles/webpdecode.dir/src/dec/alpha_dec.c.o CMakeFiles/webpdecode.dir/src/dec/buffer_dec.c.o CMakeFiles/webpdecode.dir/src/dec/frame_dec.c.o CMakeFiles/webpdecode.dir/src/dec/idec_dec.c.o CMakeFiles/webpdecode.dir/src/dec/io_dec.c.o CMakeFiles/webpdecode.dir/src/dec/quant_dec.c.o CMakeFiles/webpdecode.dir/src/dec/tree_dec.c.o CMakeFiles/webpdecode.dir/src/dec/vp8_dec.c.o CMakeFiles/webpdecode.dir/src/dec/vp8l_dec.c.o CMakeFiles/webpdecode.dir/src/dec/webp_dec.c.o CMakeFiles/webpdspdecode.dir/src/dsp/alpha_processing.c.o CMakeFiles/webpdspdecode.dir/src/dsp/cpu.c.o CMakeFiles/webpdspdecode.dir/src/dsp/dec.c.o CMakeFiles/webpdspdecode.dir/src/dsp/dec_clip_tables.c.o CMakeFiles/webpdspdecode.dir/src/dsp/filters.c.o CMakeFiles/webpdspdecode.dir/src/dsp/lossless.c.o CMakeFiles/webpdspdecode.dir/src/dsp/rescaler.c.o CMakeFiles/webpdspdecode.dir/src/dsp/upsampling.c.o CMakeFiles/webpdspdecode.dir/src/dsp/yuv.c.o CMakeFiles/webpdspdecode.dir/src/dsp/alpha_processing_sse41.c.o CMakeFiles/webpdspdecode.dir/src/dsp/dec_sse41.c.o CMakeFiles/webpdspdecode.dir/src/dsp/lossless_sse41.c.o CMakeFiles/webpdspdecode.dir/src/dsp/upsampling_sse41.c.o CMakeFiles/webpdspdecode.dir/src/dsp/yuv_sse41.c.o CMakeFiles/webpdspdecode.dir/src/dsp/alpha_processing_sse2.c.o CMakeFiles/webpdspdecode.dir/src/dsp/dec_sse2.c.o CMakeFiles/webpdspdecode.dir/src/dsp/filters_sse2.c.o CMakeFiles/webpdspdecode.dir/src/dsp/lossless_sse2.c.o CMakeFiles/webpdspdecode.dir/src/dsp/rescaler_sse2.c.o CMakeFiles/webpdspdecode.dir/src/dsp/upsampling_sse2.c.o CMakeFiles/webpdspdecode.dir/src/dsp/yuv_sse2.c.o CMakeFiles/webpdspdecode.dir/src/dsp/alpha_processing_neon.c.o CMakeFiles/webpdspdecode.dir/src/dsp/dec_neon.c.o CMakeFiles/webpdspdecode.dir/src/dsp/filters_neon.c.o CMakeFiles/webpdspdecode.dir/src/dsp/lossless_neon.c.o CMakeFiles/webpdspdecode.dir/src/dsp/rescaler_neon.c.o CMakeFiles/webpdspdecode.dir/src/dsp/upsampling_neon.c.o CMakeFiles/webpdspdecode.dir/src/dsp/yuv_neon.c.o CMakeFiles/webpdspde"
+      ],
+      [
+        936,
+        "[  105s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/webp.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libwebp.so.7 -o libwebp.so.7.1.9 CMakeFiles/webpdecode.dir/src/dec/alpha_dec.c.o CMakeFiles/webpdecode.dir/src/dec/buffer_dec.c.o CMakeFiles/webpdecode.dir/src/dec/frame_dec.c.o CMakeFiles/webpdecode.dir/src/dec/idec_dec.c.o CMakeFiles/webpdecode.dir/src/dec/io_dec.c.o CMakeFiles/webpdecode.dir/src/dec/quant_dec.c.o CMakeFiles/webpdecode.dir/src/dec/tree_dec.c.o CMakeFiles/webpdecode.dir/src/dec/vp8_dec.c.o CMakeFiles/webpdecode.dir/src/dec/vp8l_dec.c.o CMakeFiles/webpdecode.dir/src/dec/webp_dec.c.o CMakeFiles/webpdsp.dir/src/dsp/alpha_processing.c.o CMakeFiles/webpdsp.dir/src/dsp/cpu.c.o CMakeFiles/webpdsp.dir/src/dsp/dec.c.o CMakeFiles/webpdsp.dir/src/dsp/dec_clip_tables.c.o CMakeFiles/webpdsp.dir/src/dsp/filters.c.o CMakeFiles/webpdsp.dir/src/dsp/lossless.c.o CMakeFiles/webpdsp.dir/src/dsp/rescaler.c.o CMakeFiles/webpdsp.dir/src/dsp/upsampling.c.o CMakeFiles/webpdsp.dir/src/dsp/yuv.c.o CMakeFiles/webpdsp.dir/src/dsp/alpha_processing_sse41.c.o CMakeFiles/webpdsp.dir/src/dsp/dec_sse41.c.o CMakeFiles/webpdsp.dir/src/dsp/lossless_sse41.c.o CMakeFiles/webpdsp.dir/src/dsp/upsampling_sse41.c.o CMakeFiles/webpdsp.dir/src/dsp/yuv_sse41.c.o CMakeFiles/webpdsp.dir/src/dsp/alpha_processing_sse2.c.o CMakeFiles/webpdsp.dir/src/dsp/dec_sse2.c.o CMakeFiles/webpdsp.dir/src/dsp/filters_sse2.c.o CMakeFiles/webpdsp.dir/src/dsp/lossless_sse2.c.o CMakeFiles/webpdsp.dir/src/dsp/rescaler_sse2.c.o CMakeFiles/webpdsp.dir/src/dsp/upsampling_sse2.c.o CMakeFiles/webpdsp.dir/src/dsp/yuv_sse2.c.o CMakeFiles/webpdsp.dir/src/dsp/alpha_processing_neon.c.o CMakeFiles/webpdsp.dir/src/dsp/dec_neon.c.o CMakeFiles/webpdsp.dir/src/dsp/filters_neon.c.o CMakeFiles/webpdsp.dir/src/dsp/lossless_neon.c.o CMakeFiles/webpdsp.dir/src/dsp/rescaler_neon.c.o CMakeFiles/webpdsp.dir/src/dsp/upsampling_neon.c.o CMakeFiles/webpdsp.dir/src/dsp/yuv_neon.c.o CMakeFiles/webpdsp.dir/src/dsp/dec_msa.c.o CMakeFiles/webpdsp.dir/src/dsp/filters_msa.c.o CMakeFiles/webpdsp.dir/src/dsp/lossless_msa.c.o CMakeFiles/webpdsp.dir/src/dsp/rescaler_msa.c.o CMakeFiles/webpdsp.dir/"
+      ],
+      [
+        1000,
+        "[  105s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/webpdemux.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libwebpdemux.so.2 -o libwebpdemux.so.2.0.15 CMakeFiles/webpdemux.dir/src/demux/anim_decode.c.o CMakeFiles/webpdemux.dir/src/demux/demux.c.o  libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1053,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/libwebpmux.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libwebpmux.so.3 -o libwebpmux.so.3.1.0 CMakeFiles/libwebpmux.dir/src/mux/anim_encode.c.o CMakeFiles/libwebpmux.dir/src/mux/muxedit.c.o CMakeFiles/libwebpmux.dir/src/mux/muxinternal.c.o CMakeFiles/libwebpmux.dir/src/mux/muxread.c.o  libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1130,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/webp_quality.dir/link.d CMakeFiles/webp_quality.dir/extras/webp_quality.c.o -o webp_quality  libexampleutil.a libimagedec.a libextras.a libimageioutil.a libwebpdemux.so.2.0.15 libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1139,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/webpinfo.dir/link.d CMakeFiles/webpinfo.dir/examples/webpinfo.c.o -o webpinfo  libexampleutil.a libimageioutil.a libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1152,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/dwebp.dir/link.d CMakeFiles/dwebp.dir/examples/dwebp.c.o -o dwebp  libexampleutil.a libimagedec.a libimageenc.a libwebpdemux.so.2.0.15 libimageioutil.a libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1159,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/gif2webp.dir/link.d CMakeFiles/gif2webp.dir/examples/gif2webp.c.o CMakeFiles/gif2webp.dir/examples/gifdec.c.o -o gif2webp  libexampleutil.a libimageioutil.a libwebpmux.so.3.1.0 /usr/lib64/libgif.so libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1164,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/img2webp.dir/link.d CMakeFiles/img2webp.dir/examples/img2webp.c.o -o img2webp  libexampleutil.a libimagedec.a libimageioutil.a libwebpmux.so.3.1.0 libwebpdemux.so.2.0.15 libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1169,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/anim_diff.dir/link.d CMakeFiles/anim_diff.dir/examples/anim_diff.c.o CMakeFiles/anim_diff.dir/examples/anim_util.c.o CMakeFiles/anim_diff.dir/examples/gifdec.c.o -o anim_diff  libexampleutil.a libimagedec.a libimageenc.a libimageioutil.a libwebpdemux.so.2.0.15 /usr/lib64/libgif.so libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1171,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/anim_dump.dir/link.d CMakeFiles/anim_dump.dir/examples/anim_dump.c.o CMakeFiles/anim_dump.dir/examples/anim_util.c.o CMakeFiles/anim_dump.dir/examples/gifdec.c.o -o anim_dump  libexampleutil.a libimagedec.a libimageenc.a libimageioutil.a libwebpdemux.so.2.0.15 /usr/lib64/libgif.so libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1177,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/cwebp.dir/link.d CMakeFiles/cwebp.dir/examples/cwebp.c.o -o cwebp  libexampleutil.a libimagedec.a libimageioutil.a libwebpdemux.so.2.0.15 libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1184,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/webpmux.dir/link.d CMakeFiles/webpmux.dir/examples/webpmux.c.o -o webpmux  libexampleutil.a libimageioutil.a libwebpmux.so.3.1.0 libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ],
+      [
+        1187,
+        "[  106s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D__TIZEN__ -pthread -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/get_disto.dir/link.d CMakeFiles/get_disto.dir/extras/get_disto.c.o -o get_disto  libimagedec.a libimageioutil.a libwebpdemux.so.2.0.15 libwebp.so.7.1.9 libsharpyuv.so.0.1.0 -lm"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1689,
+        "[  115s] Wrote: /home/abuild/rpmbuild/SRPMS/libwebp-1.4.0-1.1.src.rpm"
+      ],
+      [
+        1690,
+        "[  115s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwebp-1.4.0-1.1.aarch64.rpm"
+      ],
+      [
+        1691,
+        "[  116s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwebp-debugsource-1.4.0-1.1.aarch64.rpm"
+      ],
+      [
+        1692,
+        "[  116s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwebp-devel-1.4.0-1.1.aarch64.rpm"
+      ],
+      [
+        1693,
+        "[  116s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwebp-doc-1.4.0-1.1.aarch64.rpm"
+      ],
+      [
+        1694,
+        "[  116s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwebp-tools-1.4.0-1.1.aarch64.rpm"
+      ],
+      [
+        1695,
+        "[  118s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwebp-debuginfo-1.4.0-1.1.aarch64.rpm"
+      ],
+      [
+        1696,
+        "[  118s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwebp-tools-debuginfo-1.4.0-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

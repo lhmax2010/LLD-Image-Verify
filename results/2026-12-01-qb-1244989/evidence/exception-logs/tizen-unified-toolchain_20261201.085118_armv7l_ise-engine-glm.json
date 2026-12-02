@@ -1,0 +1,96 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "ise-engine-glm",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/ise-engine-glm.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 391,
+  "bytes": 27453,
+  "sha256": "68e6340e105b60a66a48e545e89bc1d15a3709723472079f526456643342f097",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        81,
+        "[   16s] [45/117] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        101,
+        "[   16s] [65/117] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        114,
+        "[   16s] [78/117] keeping binutils-2.43-1.18"
+      ],
+      [
+        123,
+        "[   16s] [87/117] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        147,
+        "[   16s] [111/117] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        149,
+        "[   16s] [113/117] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        200,
+        "[   26s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        201,
+        "[   26s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        202,
+        "[   26s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        227,
+        "[   26s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        228,
+        "[   26s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        272,
+        "[   27s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        273,
+        "[   27s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        274,
+        "[   27s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        376,
+        "[   33s] Wrote: /home/abuild/rpmbuild/SRPMS/ise-engine-glm-1.0.18-1.src.rpm"
+      ],
+      [
+        377,
+        "[   40s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/ise-engine-glm-1.0.18-1.armv7l.rpm"
+      ],
+      [
+        378,
+        "[   40s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/ise-engine-glm-debugsource-1.0.18-1.armv7l.rpm"
+      ],
+      [
+        379,
+        "[   44s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/ise-engine-glm-debuginfo-1.0.18-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

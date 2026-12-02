@@ -1,0 +1,214 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "libunwind",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/libunwind.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1680,
+  "bytes": 425018,
+  "sha256": "594ef8ee457a446f8b2e9cec9b27584a6ecc7d3c7e5ee176112087fe2996b3f5",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 38,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[   64s] [44/108] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        142,
+        "[   64s] [66/108] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        153,
+        "[   64s] [77/108] cumulate binutils-2.43-1.7"
+      ],
+      [
+        158,
+        "[   64s] [82/108] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        178,
+        "[   64s] [102/108] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        180,
+        "[   64s] [104/108] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        360,
+        "[  173s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        361,
+        "[  173s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        362,
+        "[  173s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1431,
+        "[  303s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1432,
+        "[  303s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1433,
+        "[  303s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        424,
+        "[  204s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        478,
+        "[  209s] checking for ld used by armv7l-tizen-linux-gnueabi-clang++... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        881,
+        "[  294s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libunwind-elf32.la  elf32.lo"
+      ],
+      [
+        1267,
+        "[  298s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libunwind-dwarf-common.la  dwarf/global.lo"
+      ],
+      [
+        1268,
+        "[  298s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libunwind-ptrace.la -rpath /usr/lib ptrace/_UPT_elf.lo ptrace/_UPT_accessors.lo ptrace/_UPT_access_fpreg.lo ptrace/_UPT_access_mem.lo ptrace/_UPT_access_reg.lo ptrace/_UPT_create.lo ptrace/_UPT_destroy.lo ptrace/_UPT_find_proc_info.lo ptrace/_UPT_get_dyn_info_list_addr.lo ptrace/_UPT_put_unwind_info.lo ptrace/_UPT_get_proc_name.lo ptrace/_UPT_reg_offset.lo ptrace/_UPT_resume.lo"
+      ],
+      [
+        1278,
+        "[  298s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__ -XCClinker -nostartfiles -version-info 0:0:0 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libunwind-coredump.la -rpath /usr/lib coredump/_UCD_accessors.lo coredump/_UCD_create.lo coredump/_UCD_destroy.lo coredump/_UCD_access_mem.lo coredump/_UCD_elf_map_image.lo coredump/_UCD_find_proc_info.lo coredump/_UCD_get_proc_name.lo coredump/_UCD_corefile_elf.lo coredump/_UPT_elf.lo coredump/_UPT_access_fpreg.lo coredump/_UPT_get_dyn_info_list_addr.lo coredump/_UPT_put_unwind_info.lo coredump/_UPT_resume.lo coredump/_UCD_access_reg_linux.lo coredump/_UCD_get_threadinfo_prstatus.lo coredump/_UCD_get_mapinfo_linux.lo"
+      ],
+      [
+        1291,
+        "[  298s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wno-error=incompatible-pointer-types -Wall -Wsign-compare -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections    ptrace/.libs/_UPT_elf.o ptrace/.libs/_UPT_accessors.o ptrace/.libs/_UPT_access_fpreg.o ptrace/.libs/_UPT_access_mem.o ptrace/.libs/_UPT_access_reg.o ptrace/.libs/_UPT_create.o ptrace/.libs/_UPT_destroy.o ptrace/.libs/_UPT_find_proc_info.o ptrace/.libs/_UPT_get_dyn_info_list_addr.o ptrace/.libs/_UPT_put_unwind_info.o ptrace/.libs/_UPT_get_proc_name.o ptrace/.libs/_UPT_reg_offset.o ptrace/.libs/_UPT_resume.o   -Wl,-soname -Wl,libunwind-ptrace.so.0 -o .libs/libunwind-ptrace.so.0.0.0"
+      ],
+      [
+        1293,
+        "[  298s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wno-error=incompatible-pointer-types -Wall -Wsign-compare -nostartfiles -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections    coredump/.libs/_UCD_accessors.o coredump/.libs/_UCD_create.o coredump/.libs/_UCD_destroy.o coredump/.libs/_UCD_access_mem.o coredump/.libs/_UCD_elf_map_image.o coredump/.libs/_UCD_find_proc_info.o coredump/.libs/_UCD_get_proc_name.o coredump/.libs/_UCD_corefile_elf.o coredump/.libs/_UPT_elf.o coredump/.libs/_UPT_access_fpreg.o coredump/.libs/_UPT_get_dyn_info_list_addr.o coredump/.libs/_UPT_put_unwind_info.o coredump/.libs/_UPT_resume.o coredump/.libs/_UCD_access_reg_linux.o coredump/.libs/_UCD_get_threadinfo_prstatus.o coredump/.libs/_UCD_get_mapinfo_linux.o   -Wl,-soname -Wl,libunwind-coredump.so.0 -o .libs/libunwind-coredump.so.0.0.0"
+      ],
+      [
+        1299,
+        "[  298s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libunwind-dwarf-local.la  dwarf/Lexpr.lo dwarf/Lfde.lo dwarf/Lparser.lo dwarf/Lpe.lo dwarf/Lfind_proc_info-lsb.lo dwarf/Lfind_unwind_table.lo libunwind-dwarf-common.la"
+      ],
+      [
+        1307,
+        "[  298s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libunwind-dwarf-generic.la  dwarf/Gexpr.lo dwarf/Gfde.lo dwarf/Gparser.lo dwarf/Gpe.lo dwarf/Gfind_proc_info-lsb.lo dwarf/Gfind_unwind_table.lo libunwind-dwarf-common.la"
+      ],
+      [
+        1317,
+        "[  299s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__ -XCClinker -nostartfiles -XCClinker -nostdlib  -version-info 8:1:0\t\t -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libunwind.la -rpath /usr/lib os-linux.lo dl-iterate-phdr.lo mi/init.lo mi/flush_cache.lo mi/mempool.lo mi/strerror.lo arm/is_fpreg.lo arm/regname.lo arm/Los-linux.lo  mi/backtrace.lo mi/dyn-cancel.lo mi/dyn-info-list.lo mi/dyn-register.lo mi/Ldyn-extract.lo mi/Lfind_dynamic_proc_info.lo mi/Lget_accessors.lo mi/Lget_proc_info_by_ip.lo mi/Lget_proc_name.lo mi/Lput_dynamic_unwind_info.lo mi/Ldestroy_addr_space.lo mi/Lget_reg.lo mi/Lset_reg.lo mi/Lget_fpreg.lo mi/Lset_fpreg.lo mi/Lset_caching_policy.lo mi/Lset_cache_size.lo  arm/getcontext.lo arm/Lapply_reg_state.lo arm/Lreg_states_iterate.lo arm/Lcreate_addr_space.lo arm/Lget_proc_info.lo arm/Lget_save_loc.lo arm/Lglobal.lo arm/Linit.lo arm/Linit_local.lo arm/Linit_remote.lo arm/Lregs.lo arm/Lresume.lo arm/Lstep.lo arm/Lex_tables.lo arm/Lstash_frame.lo arm/Ltrace.lo libunwind-dwarf-local.la libunwind-elf32.la -lc -lgcc_s"
+      ],
+      [
+        1320,
+        "[  299s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wno-error=incompatible-pointer-types -Wall -Wsign-compare -nostartfiles -nostdlib -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections    .libs/os-linux.o .libs/dl-iterate-phdr.o mi/.libs/init.o mi/.libs/flush_cache.o mi/.libs/mempool.o mi/.libs/strerror.o arm/.libs/is_fpreg.o arm/.libs/regname.o arm/.libs/Los-linux.o mi/.libs/backtrace.o mi/.libs/dyn-cancel.o mi/.libs/dyn-info-list.o mi/.libs/dyn-register.o mi/.libs/Ldyn-extract.o mi/.libs/Lfind_dynamic_proc_info.o mi/.libs/Lget_accessors.o mi/.libs/Lget_proc_info_by_ip.o mi/.libs/Lget_proc_name.o mi/.libs/Lput_dynamic_unwind_info.o mi/.libs/Ldestroy_addr_space.o mi/.libs/Lget_reg.o mi/.libs/Lset_reg.o mi/.libs/Lget_fpreg.o mi/.libs/Lset_fpreg.o mi/.libs/Lset_caching_policy.o mi/.libs/Lset_cache_size.o arm/.libs/getcontext.o arm/.libs/Lapply_reg_state.o arm/.libs/Lreg_states_iterate.o arm/.libs/Lcreate_addr_space.o arm/.libs/Lget_proc_info.o arm/.libs/Lget_save_loc.o arm/.libs/Lglobal.o arm/.libs/Linit.o arm/.libs/Linit_local.o arm/.libs/Linit_remote.o arm/.libs/Lregs.o arm/.libs/Lresume.o arm/.libs/Lstep.o arm/.libs/Lex_tables.o arm/.libs/Lstash_frame.o arm/.libs/Ltrace.o  -Wl,--whole-archive ./.libs/libunwind-dwarf-local.a ./.libs/libunwind-elf32.a -Wl,--no-whole-archive  -lc -lgcc_s -Wl,-soname -Wl,libunwind.so.8 -o .libs/libunwind.so.8.0.1"
+      ],
+      [
+        1329,
+        "[  300s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__ -XCClinker -nostartfiles -version-info 8:1:0\t\t -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libunwind-arm.la -rpath /usr/lib os-linux.lo dl-iterate-phdr.lo mi/init.lo mi/flush_cache.lo mi/mempool.lo mi/strerror.lo arm/is_fpreg.lo arm/regname.lo arm/Gos-linux.lo mi/Gdyn-extract.lo mi/Gdyn-remote.lo mi/Gfind_dynamic_proc_info.lo mi/Gget_accessors.lo mi/Gget_proc_info_by_ip.lo mi/Gget_proc_name.lo mi/Gput_dynamic_unwind_info.lo mi/Gdestroy_addr_space.lo mi/Gget_reg.lo mi/Gset_reg.lo mi/Gget_fpreg.lo mi/Gset_fpreg.lo mi/Gset_caching_policy.lo mi/Gset_cache_size.lo arm/Gapply_reg_state.lo arm/Greg_states_iterate.lo arm/Gcreate_addr_space.lo arm/Gget_proc_info.lo arm/Gget_save_loc.lo arm/Gglobal.lo arm/Ginit.lo arm/Ginit_local.lo arm/Ginit_remote.lo arm/Gregs.lo arm/Gresume.lo arm/Gstep.lo arm/Gex_tables.lo arm/Gstash_frame.lo arm/Gtrace.lo libunwind-dwarf-generic.la libunwind-elf32.la libunwind.la -lc"
+      ],
+      [
+        1330,
+        "[  300s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wno-error=incompatible-pointer-types -Wall -Wsign-compare -nostartfiles -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections    .libs/os-linux.o .libs/dl-iterate-phdr.o mi/.libs/init.o mi/.libs/flush_cache.o mi/.libs/mempool.o mi/.libs/strerror.o arm/.libs/is_fpreg.o arm/.libs/regname.o arm/.libs/Gos-linux.o mi/.libs/Gdyn-extract.o mi/.libs/Gdyn-remote.o mi/.libs/Gfind_dynamic_proc_info.o mi/.libs/Gget_accessors.o mi/.libs/Gget_proc_info_by_ip.o mi/.libs/Gget_proc_name.o mi/.libs/Gput_dynamic_unwind_info.o mi/.libs/Gdestroy_addr_space.o mi/.libs/Gget_reg.o mi/.libs/Gset_reg.o mi/.libs/Gget_fpreg.o mi/.libs/Gset_fpreg.o mi/.libs/Gset_caching_policy.o mi/.libs/Gset_cache_size.o arm/.libs/Gapply_reg_state.o arm/.libs/Greg_states_iterate.o arm/.libs/Gcreate_addr_space.o arm/.libs/Gget_proc_info.o arm/.libs/Gget_save_loc.o arm/.libs/Gglobal.o arm/.libs/Ginit.o arm/.libs/Ginit_local.o arm/.libs/Ginit_remote.o arm/.libs/Gregs.o arm/.libs/Gresume.o arm/.libs/Gstep.o arm/.libs/Gex_tables.o arm/.libs/Gstash_frame.o arm/.libs/Gtrace.o  -Wl,--whole-archive ./.libs/libunwind-dwarf-generic.a ./.libs/libunwind-elf32.a -Wl,--no-whole-archive  -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libunwind-1.6.2/src/.libs ./.libs/libunwind.so -lgcc_s -lc -Wl,-soname -Wl,libunwind-arm.so.8 -o .libs/libunwind-arm.so.8.0.1"
+      ],
+      [
+        1339,
+        "[  301s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__ -XCClinker -nostartfiles -version-info 0:0:0 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libunwind-setjmp.la -rpath /usr/lib setjmp/longjmp.lo setjmp/siglongjmp.lo  arm/siglongjmp.lo           libunwind-elf32.la libunwind-arm.la libunwind.la -lc"
+      ],
+      [
+        1340,
+        "[  301s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wno-error=incompatible-pointer-types -Wall -Wsign-compare -nostartfiles -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections    setjmp/.libs/longjmp.o setjmp/.libs/siglongjmp.o arm/.libs/siglongjmp.o  -Wl,--whole-archive ./.libs/libunwind-elf32.a -Wl,--no-whole-archive  -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libunwind-1.6.2/src/.libs -L/home/abuild/rpmbuild/BUILD/libunwind-1.6.2/src/.libs ./.libs/libunwind-arm.so /home/abuild/rpmbuild/BUILD/libunwind-1.6.2/src/.libs/libunwind.so ./.libs/libunwind.so -lgcc_s -lc -Wl,-soname -Wl,libunwind-setjmp.so.0 -o .libs/libunwind-setjmp.so.0.0.0"
+      ],
+      [
+        1391,
+        "[  302s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o crasher crasher.o"
+      ],
+      [
+        1392,
+        "[  302s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__ -pie -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o test-ptrace-misc test-ptrace-misc.o ident.o"
+      ],
+      [
+        1393,
+        "[  302s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o test-coredump-unwind test-coredump-unwind.o ../src/libunwind-coredump.la ../src/libunwind-arm.la"
+      ],
+      [
+        1394,
+        "[  302s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o Lperf-trace Lperf-trace.o ../src/libunwind.la"
+      ],
+      [
+        1395,
+        "[  302s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o Gperf-simple Gperf-simple.o ../src/libunwind-arm.la ../src/libunwind.la"
+      ],
+      [
+        1396,
+        "[  302s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__ -static -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o forker forker.o"
+      ],
+      [
+        1397,
+        "[  302s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o Lperf-simple Lperf-simple.o ../src/libunwind.la"
+      ],
+      [
+        1398,
+        "[  302s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o Gperf-trace Gperf-trace.o ../src/libunwind-arm.la ../src/libunwind.la"
+      ],
+      [
+        1399,
+        "[  302s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o mapper mapper.o"
+      ],
+      [
+        1400,
+        "[  302s] libtool: link: armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__ -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o crasher crasher.o"
+      ],
+      [
+        1401,
+        "[  302s] libtool: link: armv7l-tizen-linux-gnueabi-clang -fno-optimize-sibling-calls -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=incompatible-pointer-types -fexceptions -Wall -Wsign-compare -D__EXTENSIONS__ -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o test-ptrace-misc test-ptrace-misc.o ident.o"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1657,
+        "[  312s] Wrote: /home/abuild/rpmbuild/SRPMS/libunwind-1.6.2-1.1.src.rpm"
+      ],
+      [
+        1658,
+        "[  313s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libunwind-1.6.2-1.1.armv7l.rpm"
+      ],
+      [
+        1659,
+        "[  313s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libunwind-debugsource-1.6.2-1.1.armv7l.rpm"
+      ],
+      [
+        1660,
+        "[  313s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libunwind-devel-1.6.2-1.1.armv7l.rpm"
+      ],
+      [
+        1661,
+        "[  313s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libunwind-tests-1.6.2-1.1.armv7l.rpm"
+      ],
+      [
+        1662,
+        "[  313s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libunwind-debuginfo-1.6.2-1.1.armv7l.rpm"
+      ],
+      [
+        1663,
+        "[  313s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libunwind-tests-debuginfo-1.6.2-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

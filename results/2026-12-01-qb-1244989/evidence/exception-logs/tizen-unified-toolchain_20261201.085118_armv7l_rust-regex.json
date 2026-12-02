@@ -1,0 +1,91 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "rust-regex",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/rust-regex.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 311,
+  "bytes": 19275,
+  "sha256": "5d663f06589e1aa0eece3fb045905e97d8f29e2519cc046c7383e0d01600f559",
+  "matches": {
+    "build-root": 7,
+    "compiler-export": 6,
+    "rust-driver": 1,
+    "rpm-write": 2
+  },
+  "evidence": {
+    "build-root": [
+      [
+        75,
+        "[   10s] [47/122] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        95,
+        "[   10s] [67/122] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        98,
+        "[   10s] [70/122] cumulate rust-1.90.0-1"
+      ],
+      [
+        109,
+        "[   10s] [81/122] keeping binutils-2.43-1.18"
+      ],
+      [
+        120,
+        "[   10s] [92/122] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        144,
+        "[   10s] [116/122] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        146,
+        "[   10s] [118/122] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        206,
+        "[   32s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        207,
+        "[   32s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        208,
+        "[   32s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        246,
+        "[  185s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        247,
+        "[  185s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        248,
+        "[  185s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rust-driver": [
+      [
+        215,
+        "[   32s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib/libstd-82981c869470ee41.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib/rustlib -L/usr/lib/rustlib/dylib --crate-type=dylib --crate-name=regex --edition=2018 '--cfg=feature=\"std\"' '--cfg=feature=\"perf\"' '--cfg=feature=\"unicode\"' '--cfg=feature=\"unicode-age\"' '--cfg=feature=\"unicode-bool\"' '--cfg=feature=\"unicode-case\"' '--cfg=feature=\"unicode-gencat\"' '--cfg=feature=\"unicode-perl\"' '--cfg=feature=\"unicode-script\"' '--cfg=feature=\"unicode-segment\"' '--cfg=feature=\"regex-syntax/unicode\"' '--cfg=feature=\"regex-syntax/default\"' ./src/lib.rs"
+      ]
+    ],
+    "rpm-write": [
+      [
+        299,
+        "[  187s] Wrote: /home/abuild/rpmbuild/SRPMS/rust-regex-1.7.1-1.src.rpm"
+      ],
+      [
+        300,
+        "[  188s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/rust-regex-1.7.1-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

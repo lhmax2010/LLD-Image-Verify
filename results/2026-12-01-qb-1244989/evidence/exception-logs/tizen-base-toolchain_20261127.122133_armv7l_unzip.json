@@ -1,0 +1,88 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "unzip",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/unzip.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2274,
+  "bytes": 210751,
+  "sha256": "8eb359d573b1e4c4f0744e8c6c5d88cdf2b127097988a3418459a93ef3dff392",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "rpm-write": 3
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  239s] [44/114] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        139,
+        "[  239s] [63/114] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        152,
+        "[  239s] [76/114] cumulate binutils-2.43-1.18"
+      ],
+      [
+        161,
+        "[  239s] [85/114] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        184,
+        "[  239s] [108/114] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        186,
+        "[  239s] [110/114] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        381,
+        "[  603s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        382,
+        "[  603s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        383,
+        "[  603s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        385,
+        "[  603s] + make -j12 generic CC=armv7l-tizen-linux-gnueabi-clang LOCAL_UNZIP=-DIZ_HAVE_UXUIDGID"
+      ],
+      [
+        2174,
+        "[  615s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        2175,
+        "[  615s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        2176,
+        "[  615s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2260,
+        "[  617s] Wrote: /home/abuild/rpmbuild/SRPMS/unzip-610c25-1.15.src.rpm"
+      ],
+      [
+        2261,
+        "[  617s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/unzip-610c25-1.15.armv7l.rpm"
+      ],
+      [
+        2262,
+        "[  617s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/unzip-debugsource-610c25-1.15.armv7l.rpm"
+      ]
+    ]
+  }
+}

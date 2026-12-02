@@ -1,0 +1,186 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "llvm",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/llvm.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 16599,
+  "bytes": 1815829,
+  "sha256": "cb1d10b3d2e4f36211e2bd1a21c8e8fb3f208b409eca37249bc935a966c287ff",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "configured-linker": 1,
+    "explicit-link-mode": 1,
+    "rpm-write": 23
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  239s] [45/131] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        165,
+        "[  239s] [88/131] cumulate binutils-2.43-1.17"
+      ],
+      [
+        169,
+        "[  239s] [92/131] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        177,
+        "[  239s] [100/131] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        200,
+        "[  239s] [123/131] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        203,
+        "[  239s] [126/131] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        459,
+        "[  787s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        460,
+        "[  787s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        461,
+        "[  787s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        473,
+        "[  795s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        474,
+        "[  795s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        10343,
+        "[ 4728s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        10344,
+        "[ 4728s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        10345,
+        "[ 4728s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        472,
+        "[  787s] + cmake -G Ninja -DTIZEN=1 -DCMAKE_C_COMPILER=aarch64-tizen-linux-gnu-clang -DCMAKE_CXX_COMPILER=aarch64-tizen-linux-gnu-clang++ -DLLVM_HOST_TRIPLE=aarch64-tizen-linux-gnu -DLLVM_DEFAULT_TARGET_TRIPLE=aarch64-tizen-linux-gnu -DLLVM_TARGET_TRIPLE_ENV=aarch64-tizen-linux-gnu '-DCMAKE_ASM_FLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' '-DCMAKE_C_FLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' '-DCMAKE_CXX_FLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' '-DCMAKE_SHARED_LINKER_FLAGS=-fuse-ld=lld -flto=thin -ffunction-sections -fdata-sections -Wl,--gc-sections -Wl,--build-id=sha1' '-DCMAKE_EXE_LINKER_FLAGS=-fuse-ld=lld -flto=thin -ffunction-sections -fdata-sections -Wl,--gc-sections -Wl,--build-id=sha1' -DLLVM_USE_LINKER=lld -DLLVM_ENABLE_LTO=Thin -DCMAKE_RANLIB=/usr/bin/llvm-ranlib -DCMAKE_AR=/usr/bin/llvm-ar -DLLVM_ENABLE_ASSERTIONS=No -DLLVM_ENABLE_RTTI=ON -DCMAKE_BUILD_TYPE=Release '-DLLVM_TARGETS_TO_BUILD=AArch64;BPF' -DLLVM_TARGET_ARCH=AArch64 -DCLANG_ENABLE_ARCMT=OFF -DLLVM_BUILD_LLVM_DYLIB=ON -DCLANG_BUILD_CLANG_DYLIB=ON -DLLVM_LINK_LLVM_DYLIB=ON -DCLANG_LINK_CLANG_DYLIB=ON '-DLLVM_ENABLE_PROJECTS=clang;lldb;clang-tools-extra;lld;compiler-rt;openmp' -DCLANG_DEFAULT_LINKER=lld -DLLVM_ENABLE_PER_TARGET_RUNTIME_DIR=OFF -DLLVM_BUILD_EXAMPLES=OFF -DLLVM_INCLUDE_EXAMPLES=OFF -DLLVM_BUILD_TESTS=OFF -DLLVM_INCLUDE_TESTS=OFF -DLLVM_ENABLE_DOXYGEN=OFF -DLLVM_BUILD_DOCS=OFF -DLLVM_INCLUDE_DOCS=OFF -DLLVM_OPTIMIZED_TABLEGEN=ON -DCMAKE_INSTALL_PREFIX=/usr -DLLVM_LIBDIR_SUFFIX=64 -DCLANG_RESOURCE_DIR=../lib64/clang/22 -DLLVM_BINUTILS_INCDIR=/usr/include -DLLVM_PARALLEL_COMPILE_JOBS=6 -DLLVM_PARALLEL_LINK_JOBS=2 -DTENSORFLOW_AOT_PATH=/h"
+      ]
+    ],
+    "explicit-link-mode": [
+      [
+        472,
+        "[  787s] + cmake -G Ninja -DTIZEN=1 -DCMAKE_C_COMPILER=aarch64-tizen-linux-gnu-clang -DCMAKE_CXX_COMPILER=aarch64-tizen-linux-gnu-clang++ -DLLVM_HOST_TRIPLE=aarch64-tizen-linux-gnu -DLLVM_DEFAULT_TARGET_TRIPLE=aarch64-tizen-linux-gnu -DLLVM_TARGET_TRIPLE_ENV=aarch64-tizen-linux-gnu '-DCMAKE_ASM_FLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' '-DCMAKE_C_FLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' '-DCMAKE_CXX_FLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' '-DCMAKE_SHARED_LINKER_FLAGS=-fuse-ld=lld -flto=thin -ffunction-sections -fdata-sections -Wl,--gc-sections -Wl,--build-id=sha1' '-DCMAKE_EXE_LINKER_FLAGS=-fuse-ld=lld -flto=thin -ffunction-sections -fdata-sections -Wl,--gc-sections -Wl,--build-id=sha1' -DLLVM_USE_LINKER=lld -DLLVM_ENABLE_LTO=Thin -DCMAKE_RANLIB=/usr/bin/llvm-ranlib -DCMAKE_AR=/usr/bin/llvm-ar -DLLVM_ENABLE_ASSERTIONS=No -DLLVM_ENABLE_RTTI=ON -DCMAKE_BUILD_TYPE=Release '-DLLVM_TARGETS_TO_BUILD=AArch64;BPF' -DLLVM_TARGET_ARCH=AArch64 -DCLANG_ENABLE_ARCMT=OFF -DLLVM_BUILD_LLVM_DYLIB=ON -DCLANG_BUILD_CLANG_DYLIB=ON -DLLVM_LINK_LLVM_DYLIB=ON -DCLANG_LINK_CLANG_DYLIB=ON '-DLLVM_ENABLE_PROJECTS=clang;lldb;clang-tools-extra;lld;compiler-rt;openmp' -DCLANG_DEFAULT_LINKER=lld -DLLVM_ENABLE_PER_TARGET_RUNTIME_DIR=OFF -DLLVM_BUILD_EXAMPLES=OFF -DLLVM_INCLUDE_EXAMPLES=OFF -DLLVM_BUILD_TESTS=OFF -DLLVM_INCLUDE_TESTS=OFF -DLLVM_ENABLE_DOXYGEN=OFF -DLLVM_BUILD_DOCS=OFF -DLLVM_INCLUDE_DOCS=OFF -DLLVM_OPTIMIZED_TABLEGEN=ON -DCMAKE_INSTALL_PREFIX=/usr -DLLVM_LIBDIR_SUFFIX=64 -DCLANG_RESOURCE_DIR=../lib64/clang/22 -DLLVM_BINUTILS_INCDIR=/usr/include -DLLVM_PARALLEL_COMPILE_JOBS=6 -DLLVM_PARALLEL_LINK_JOBS=2 -DTENSORFLOW_AOT_PATH=/h"
+      ]
+    ],
+    "rpm-write": [
+      [
+        16565,
+        "[ 5909s] Wrote: /home/abuild/rpmbuild/SRPMS/llvm-22.1.8-2.3.src.rpm"
+      ],
+      [
+        16566,
+        "[ 5919s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/llvm-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16567,
+        "[ 5928s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/llvm-debugsource-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16568,
+        "[ 5934s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/llvm-devel-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16569,
+        "[ 6065s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/llvm-static-devel-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16570,
+        "[ 6075s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libllvm-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16571,
+        "[ 6084s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/clang-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16572,
+        "[ 6088s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/clang-devel-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16573,
+        "[ 6096s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/lldb-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16574,
+        "[ 6102s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/lldb-devel-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16575,
+        "[ 6108s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/compiler-rt-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16576,
+        "[ 6109s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libomp-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16577,
+        "[ 6109s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libomp-devel-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16578,
+        "[ 6109s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/python-clang-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16579,
+        "[ 6131s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/llvm-debuginfo-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16580,
+        "[ 6131s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/llvm-devel-debuginfo-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16581,
+        "[ 6160s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libllvm-debuginfo-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16582,
+        "[ 6231s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/clang-debuginfo-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16583,
+        "[ 6237s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/clang-devel-debuginfo-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16584,
+        "[ 6257s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/lldb-debuginfo-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16585,
+        "[ 6272s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/lldb-devel-debuginfo-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16586,
+        "[ 6274s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/compiler-rt-debuginfo-22.1.8-2.3.aarch64.rpm"
+      ],
+      [
+        16587,
+        "[ 6275s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libomp-debuginfo-22.1.8-2.3.aarch64.rpm"
+      ]
+    ]
+  }
+}

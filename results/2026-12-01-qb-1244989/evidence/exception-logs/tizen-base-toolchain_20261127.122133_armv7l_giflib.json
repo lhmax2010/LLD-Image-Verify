@@ -1,0 +1,135 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "giflib",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/giflib.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 578,
+  "bytes": 39530,
+  "sha256": "bf888520c2ccd8a8f52c6cda8040b5944ba48977163872851e336335015fec54",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "final-link": 8,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[   23s] [45/108] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        144,
+        "[   23s] [68/108] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        153,
+        "[   23s] [77/108] cumulate binutils-2.43-1.7"
+      ],
+      [
+        158,
+        "[   23s] [82/108] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        178,
+        "[   23s] [102/108] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        180,
+        "[   23s] [104/108] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        359,
+        "[   64s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        360,
+        "[   64s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        361,
+        "[   64s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        385,
+        "[   65s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        386,
+        "[   65s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        387,
+        "[   65s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        370,
+        "[   65s] armv7l-tizen-linux-gnueabi-clang -std=gnu99 -fPIC -Wall -Wno-format-truncation -O2 -Wp,-D_FORTIFY_SOURCE=2 -fstack-protector-strong -shared -Wl,-z,relro -Wl,-soname -Wl,libgif.so.7 -o libgif.so dgif_lib.o egif_lib.o gifalloc.o gif_err.o gif_font.o gif_hash.o openbsd-reallocarray.o"
+      ],
+      [
+        374,
+        "[   65s] armv7l-tizen-linux-gnueabi-clang -std=gnu99 -fPIC -Wall -Wno-format-truncation -O2 -Wp,-D_FORTIFY_SOURCE=2 -fstack-protector-strong -shared -Wl,-z,relro -Wl,-soname -Wl,libutil.so.7 -o libutil.so qprintf.o quantize.o getarg.o"
+      ],
+      [
+        397,
+        "[   65s] armv7l-tizen-linux-gnueabi-clang -std=gnu99 -fPIC -Wall -Wno-format-truncation -O2    gif2rgb.c libgif.a libutil.a  libgif.a -lm -o gif2rgb"
+      ],
+      [
+        398,
+        "[   66s] armv7l-tizen-linux-gnueabi-clang -std=gnu99 -fPIC -Wall -Wno-format-truncation -O2    gifbuild.c libgif.a libutil.a  libgif.a -lm -o gifbuild"
+      ],
+      [
+        399,
+        "[   66s] armv7l-tizen-linux-gnueabi-clang -std=gnu99 -fPIC -Wall -Wno-format-truncation -O2    giffix.c libgif.a libutil.a  libgif.a -lm -o giffix"
+      ],
+      [
+        400,
+        "[   66s] armv7l-tizen-linux-gnueabi-clang -std=gnu99 -fPIC -Wall -Wno-format-truncation -O2    giftext.c libgif.a libutil.a  libgif.a -lm -o giftext"
+      ],
+      [
+        401,
+        "[   66s] armv7l-tizen-linux-gnueabi-clang -std=gnu99 -fPIC -Wall -Wno-format-truncation -O2    giftool.c libgif.a libutil.a  libgif.a -lm -o giftool"
+      ],
+      [
+        402,
+        "[   66s] armv7l-tizen-linux-gnueabi-clang -std=gnu99 -fPIC -Wall -Wno-format-truncation -O2    gifclrmp.c libgif.a libutil.a  libgif.a -lm -o gifclrmp"
+      ]
+    ],
+    "rpm-write": [
+      [
+        550,
+        "[   70s] Wrote: /home/abuild/rpmbuild/SRPMS/giflib-5.2.2-1.1.src.rpm"
+      ],
+      [
+        551,
+        "[   70s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/giflib-5.2.2-1.1.armv7l.rpm"
+      ],
+      [
+        552,
+        "[   70s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/giflib-debugsource-5.2.2-1.1.armv7l.rpm"
+      ],
+      [
+        553,
+        "[   71s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/giflib-devel-5.2.2-1.1.armv7l.rpm"
+      ],
+      [
+        554,
+        "[   71s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/giflib-utils-5.2.2-1.1.armv7l.rpm"
+      ],
+      [
+        555,
+        "[   71s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/giflib-debuginfo-5.2.2-1.1.armv7l.rpm"
+      ],
+      [
+        556,
+        "[   71s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/giflib-utils-debuginfo-5.2.2-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "iproute2",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/iproute2.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1014,
+  "bytes": 58801,
+  "sha256": "f600a342a2ddcb2727d8b2d45e7d42b24fd046196ac77c41b5f905857abb4214",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 4,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[   30s] [46/117] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        149,
+        "[   30s] [73/117] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        161,
+        "[   30s] [85/117] cumulate binutils-2.43-1.7"
+      ],
+      [
+        166,
+        "[   30s] [90/117] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        186,
+        "[   30s] [110/117] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        188,
+        "[   30s] [112/117] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        386,
+        "[  126s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        387,
+        "[  126s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        388,
+        "[  126s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        403,
+        "[  127s] + make -j12 CC=armv7l-tizen-linux-gnueabi-clang AR=llvm-ar LIBDIR=/usr/lib"
+      ],
+      [
+        692,
+        "[  132s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        693,
+        "[  132s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        694,
+        "[  132s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        648,
+        "[  131s] armv7l-tizen-linux-gnueabi-clang  -I../include -o maketable maketable.c -lm"
+      ],
+      [
+        649,
+        "[  131s] armv7l-tizen-linux-gnueabi-clang  -I../include -o normal normal.c -lm"
+      ],
+      [
+        650,
+        "[  131s] armv7l-tizen-linux-gnueabi-clang  -I../include -o pareto pareto.c -lm"
+      ],
+      [
+        651,
+        "[  131s] armv7l-tizen-linux-gnueabi-clang  -I../include -o paretonormal paretonormal.c -lm"
+      ]
+    ],
+    "rpm-write": [
+      [
+        992,
+        "[  143s] Wrote: /home/abuild/rpmbuild/SRPMS/iproute2-5.5.0-1.1.src.rpm"
+      ],
+      [
+        993,
+        "[  143s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iproute2-5.5.0-1.1.armv7l.rpm"
+      ],
+      [
+        994,
+        "[  144s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iproute2-debugsource-5.5.0-1.1.armv7l.rpm"
+      ],
+      [
+        995,
+        "[  144s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iproute2-devel-5.5.0-1.1.armv7l.rpm"
+      ],
+      [
+        996,
+        "[  144s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iproute2-ext-5.5.0-1.1.armv7l.rpm"
+      ],
+      [
+        997,
+        "[  144s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iproute2-debuginfo-5.5.0-1.1.armv7l.rpm"
+      ],
+      [
+        998,
+        "[  145s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iproute2-ext-debuginfo-5.5.0-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

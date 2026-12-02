@@ -1,0 +1,222 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "icu",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/icu.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 7909,
+  "bytes": 1217885,
+  "sha256": "d3c14f3c392d503967d395390536ec6fefb515dc58f1b9969f16246b778b1a76",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "rust-driver": 1,
+    "final-link": 27,
+    "rpm-write": 10
+  },
+  "evidence": {
+    "build-root": [
+      [
+        125,
+        "[   32s] [46/113] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        160,
+        "[   32s] [81/113] cumulate binutils-2.43-1.8"
+      ],
+      [
+        163,
+        "[   32s] [84/113] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        170,
+        "[   32s] [91/113] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        186,
+        "[   32s] [107/113] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        189,
+        "[   32s] [110/113] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        392,
+        "[  181s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        393,
+        "[  181s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        394,
+        "[  181s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        7060,
+        "[  325s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        7061,
+        "[  325s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        7062,
+        "[  325s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        630,
+        "[  214s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -std=c11 -Wall -pedantic -Wshadow -Wpointer-arith -Wmissing-prototypes -Wwrite-strings   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -shared -Wl,-Bsymbolic -Wl,-soname -Wl,libicudata.so.78 -o libicudata.so.78.1 stubdata.o"
+      ],
+      [
+        1048,
+        "[  225s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17    -Wl,-z,relro,--as-needed -Wl,--gc-sections   -shared -Wl,-Bsymbolic -Wl,-soname -Wl,libicuuc.so.78 -o ../lib/libicuuc.so.78.1 appendable.o bmpset.o brkeng.o brkiter.o bytesinkutil.o bytestream.o bytestrie.o bytestriebuilder.o bytestrieiterator.o caniter.o characterproperties.o chariter.o charstr.o cmemory.o cstr.o cstring.o cwchar.o dictbe.o dictionarydata.o dtintrv.o edits.o emojiprops.o errorcode.o filteredbrk.o filterednormalizer2.o fixedstring.o icudataver.o icuplug.o loadednormalizer2impl.o localebuilder.o localematcher.o localeprioritylist.o locavailable.o locbased.o locdispnames.o locdistance.o locdspnm.o locid.o loclikely.o loclikelysubtags.o locmap.o locresdata.o locutil.o lsr.o lstmbe.o messagepattern.o mlbe.o normalizer2.o normalizer2impl.o normlzr.o parsepos.o patternprops.o pluralmap.o propname.o propsvec.o punycode.o putil.o rbbi.o rbbi_cache.o rbbidata.o rbbinode.o rbbirb.o rbbiscan.o rbbisetb.o rbbistbl.o rbbitblb.o resbund.o resbund_cnv.o resource.o restrace.o ruleiter.o schriter.o serv.o servlk.o servlkf.o servls.o servnotf.o servrbf.o servslkf.o sharedobject.o simpleformatter.o static_unicode_sets.o stringpiece.o stringtriebuilder.o uarrsort.o ubidi.o ubidi_props.o ubidiln.o ubiditransform.o ubidiwrt.o ubrk.o ucase.o ucasemap.o ucasemap_titlecase_brkiter.o ucat.o uchar.o ucharstrie.o ucharstriebuilder.o ucharstrieiterator.o uchriter.o ucln_cmn.o ucmndata.o ucnv.o ucnv2022.o ucnv_bld.o ucnv_cb.o ucnv_cnv.o ucnv_ct.o ucnv_err.o ucnv_ext.o ucnv_io.o ucnv_lmb.o ucnv_set.o ucnv_u16.o ucnv_u32.o ucnv_u7.o ucnv_u8.o ucnvbocu.o ucnvdisp.o ucnvhz.o ucnvisci.o ucnvlat1.o ucnvmbcs.o ucnvscsu.o ucnvsel.o ucol_swp.o ucptrie.o ucurr.o udata.o udatamem.o udataswp.o uenum.o uhash.o uhash_us.o uidna.o uinit.o uinvchar.o uiter.o ulist.o uloc.o uloc_keytype.o uloc_tag.o ulocale.o ulocbuilder.o umapfile.o umath.o umutablecptrie.o umutex.o unames.o unifiedcache.o unifilt.o unifunct.o uniset.o uniset_closure.o uniset_props.o unisetspan.o unistr.o unistr_case.o unistr_case_locale.o unistr_cnv.o unistr_props.o unistr_titlecase_brkiter.o unorm.o unormcmp.o uobject.o upro"
+      ],
+      [
+        1562,
+        "[  243s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17    -Wl,-z,relro,--as-needed -Wl,--gc-sections   -shared -Wl,-Bsymbolic -Wl,-soname -Wl,libicui18n.so.78 -o ../lib/libicui18n.so.78.1 alphaindex.o anytrans.o astro.o basictz.o bocsu.o brktrans.o buddhcal.o calendar.o casetrn.o cecal.o chnsecal.o choicfmt.o coleitr.o coll.o collation.o collationbuilder.o collationcompare.o collationdata.o collationdatabuilder.o collationdatareader.o collationdatawriter.o collationfastlatin.o collationfastlatinbuilder.o collationfcd.o collationiterator.o collationkeys.o collationroot.o collationrootelements.o collationruleparser.o collationsets.o collationsettings.o collationtailoring.o collationweights.o compactdecimalformat.o coptccal.o cpdtrans.o csdetect.o csmatch.o csr2022.o csrecog.o csrmbcs.o csrsbcs.o csrucode.o csrutf8.o curramt.o currfmt.o currpinf.o currunit.o dangical.o datefmt.o dayperiodrules.o dcfmtsym.o decContext.o decNumber.o decimfmt.o displayoptions.o double-conversion-bignum-dtoa.o double-conversion-bignum.o double-conversion-cached-powers.o double-conversion-double-to-string.o double-conversion-fast-dtoa.o double-conversion-string-to-double.o double-conversion-strtod.o dtfmtsym.o dtitvfmt.o dtitvinf.o dtptngen.o dtrule.o erarules.o esctrn.o ethpccal.o fmtable.o fmtable_cnv.o format.o formatted_string_builder.o formattedval_iterimpl.o formattedval_sbimpl.o formattedvalue.o fphdlimp.o fpositer.o funcrepl.o gender.o gregocal.o gregoimp.o hebrwcal.o indiancal.o inputext.o islamcal.o iso8601cal.o japancal.o listformatter.o measfmt.o measunit.o measunit_extra.o measure.o msgfmt.o messageformat2.o messageformat2_arguments.o messageformat2_checker.o messageformat2_data_model.o messageformat2_errors.o messageformat2_evaluation.o messageformat2_formatter.o messageformat2_formattable.o messageformat2_function_registry.o messageformat2_parser.o messageformat2_serializer.o name2uni.o nfrs.o nfrule.o nfsubs.o nortrans.o nultrans.o number_affixutils.o number_asformat.o number_capi.o number_compact.o number_currencysymbols.o number_decimalquantity.o number_decimfmtprops.o number_fluent.o number_formatimpl.o number_grouping.o number"
+      ],
+      [
+        1592,
+        "[  244s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17    -Wl,-z,relro,--as-needed -Wl,--gc-sections   -shared -Wl,-Bsymbolic -Wl,-soname -Wl,libicuio.so.78 -o ../lib/libicuio.so.78.1 locbund.o sprintf.o sscanf.o ucln_io.o ufile.o ufmt_cmn.o uprintf.o uprntf_p.o uscanf.o uscanf_p.o ustdio.o ustream.o -L../lib -licuuc -L../stubdata -licudata -L../lib -licui18n -lpthread -lm"
+      ],
+      [
+        1648,
+        "[  246s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17    -Wl,-z,relro,--as-needed -Wl,--gc-sections   -shared -Wl,-Bsymbolic -Wl,-soname -Wl,libicutu.so.78 -o ../../lib/libicutu.so.78.1 collationinfo.o dbgutil.o denseranges.o filestrm.o filetools.o flagparser.o package.o pkg_genc.o pkg_gencmn.o pkg_icu.o pkgitems.o ppucd.o swapimpl.o toolutil.o ucbuf.o ucln_tu.o ucm.o ucmstate.o udbgutil.o unewdata.o uoptions.o uparse.o writesrc.o xmlparser.o -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1666,
+        "[  247s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17    -Wl,-z,relro,--as-needed -Wl,--gc-sections   -shared -Wl,-Bsymbolic -Wl,-soname -Wl,libicutest.so.78 -o libicutest.so.78.1 ctest.o datamap.o testdata.o tstdtmod.o ucln_ct.o uperf.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1682,
+        "[  248s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/makeconv gencnvex.o genmbcs.o makeconv.o ucnvstat.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1714,
+        "[  249s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/derb derb.o -L../../lib -licuio -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1718,
+        "[  250s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/genrb errmsg.o filterrb.o genrb.o parse.o prscmnts.o rbutil.o read.o reslist.o rle.o ustr.o wrtjava.o wrtxml.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1727,
+        "[  251s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/genbrk genbrk.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1736,
+        "[  252s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/gencnval gencnval.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1747,
+        "[  253s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/gensprep gensprep.o store.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1754,
+        "[  255s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o icuinfo icuinfo.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1762,
+        "[  255s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/genccode genccode.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1771,
+        "[  256s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/gencmn gencmn.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1780,
+        "[  257s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/icupkg icupkg.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1791,
+        "[  259s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/pkgdata pkgdata.o pkgtypes.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1800,
+        "[  259s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o gentest genres32.o gentest.o -L../../tools/ctestfw -licutest -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1812,
+        "[  260s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/gennorm2 extradata.o gennorm2.o n2builder.o norms.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1820,
+        "[  261s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/gencfu gencfu.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1829,
+        "[  262s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/gendict gendict.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1839,
+        "[  264s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/icuexportdata icuexportdata.o -L../../lib -licutu -L../../lib -licui18n -L../../lib -licuuc -L../../stubdata -licudata -lpthread -lm"
+      ],
+      [
+        1845,
+        "[  265s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17   -Wl,-z,relro,--as-needed -Wl,--gc-sections   -pie -o ../../bin/escapesrc escapesrc.o -lpthread -lm"
+      ],
+      [
+        1865,
+        "[  265s] aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -W -Wall -pedantic -Wpointer-arith -Wwrite-strings -Wno-long-long -std=c++17    -pie -I. -I../../common ./tz2icu.cpp -o ../../bin/tz2icu"
+      ],
+      [
+        1948,
+        "[  266s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -D_TIZEN_FEATURE_ -fPIC -std=c11 -Wall -pedantic -Wshadow -Wpointer-arith -Wmissing-prototypes -Wwrite-strings   -D_POSIX_C_SOURCE=200112L    -pie -I. zic.o localtime.o asctime.o scheck.o ialloc.o  -o ../../bin/zic"
+      ]
+    ],
+    "rust-driver": [
+      [
+        416,
+        "[  184s] checking for aarch64-tizen-linux-gnu-cc... aarch64-tizen-linux-gnu-clang"
+      ]
+    ],
+    "rpm-write": [
+      [
+        7884,
+        "[  368s] Wrote: /home/abuild/rpmbuild/SRPMS/icu-78.1-1.1.src.rpm"
+      ],
+      [
+        7885,
+        "[  368s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/icu-78.1-1.1.aarch64.rpm"
+      ],
+      [
+        7886,
+        "[  375s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/icu-debugsource-78.1-1.1.aarch64.rpm"
+      ],
+      [
+        7887,
+        "[  377s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libicu-78.1-1.1.aarch64.rpm"
+      ],
+      [
+        7888,
+        "[  379s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libicu-devel-78.1-1.1.aarch64.rpm"
+      ],
+      [
+        7889,
+        "[  386s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libicu-data-78.1-1.1.aarch64.rpm"
+      ],
+      [
+        7890,
+        "[  386s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libicu-tzdata-78.1-1.1.aarch64.rpm"
+      ],
+      [
+        7891,
+        "[  387s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/icu-debuginfo-78.1-1.1.aarch64.rpm"
+      ],
+      [
+        7892,
+        "[  395s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libicu-debuginfo-78.1-1.1.aarch64.rpm"
+      ],
+      [
+        7893,
+        "[  395s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libicu-tzdata-debuginfo-78.1-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

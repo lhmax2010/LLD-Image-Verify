@@ -1,0 +1,126 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libvorbis",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libvorbis.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1084,
+  "bytes": 77821,
+  "sha256": "70ea03f33cb28c976b92d7f9b922641600b55c4dd79d16f258d2458f0b71387e",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 2,
+    "rpm-write": 9
+  },
+  "evidence": {
+    "build-root": [
+      [
+        125,
+        "[   26s] [46/119] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        163,
+        "[   26s] [84/119] cumulate binutils-2.43-1.8"
+      ],
+      [
+        166,
+        "[   26s] [87/119] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        174,
+        "[   26s] [95/119] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        191,
+        "[   26s] [112/119] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        194,
+        "[   26s] [115/119] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        409,
+        "[  114s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        410,
+        "[  114s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        411,
+        "[  114s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        717,
+        "[  161s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        718,
+        "[  161s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        719,
+        "[  161s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        503,
+        "[  142s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        800,
+        "[  161s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/libvorbis-1.3.7/lib; /bin/sh \"/home/abuild/rpmbuild/BUILD/libvorbis-1.3.7/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -O3 -Wall -Wextra -ffast-math -D_REENTRANT -fsigned-char -Wdeclaration-after-statement -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DUSE_MEMORY_H -no-undefined -version-info 6:8:3 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libvorbisfile.la -rpath /usr/lib64 vorbisfile.lo libvorbis.la -logg -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/libvorbis-1.3.7-1.1.aarch64)"
+      ],
+      [
+        806,
+        "[  162s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/libvorbis-1.3.7/lib; /bin/sh \"/home/abuild/rpmbuild/BUILD/libvorbis-1.3.7/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -O3 -Wall -Wextra -ffast-math -D_REENTRANT -fsigned-char -Wdeclaration-after-statement -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DUSE_MEMORY_H -no-undefined -version-info 2:12:0 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libvorbisenc.la -rpath /usr/lib64 vorbisenc.lo libvorbis.la -logg -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/libvorbis-1.3.7-1.1.aarch64)"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1060,
+        "[  169s] Wrote: /home/abuild/rpmbuild/SRPMS/libvorbis-1.3.7-1.1.src.rpm"
+      ],
+      [
+        1061,
+        "[  169s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libvorbis-1.3.7-1.1.aarch64.rpm"
+      ],
+      [
+        1062,
+        "[  169s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libvorbis-debugsource-1.3.7-1.1.aarch64.rpm"
+      ],
+      [
+        1063,
+        "[  169s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libvorbisenc-1.3.7-1.1.aarch64.rpm"
+      ],
+      [
+        1064,
+        "[  169s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libvorbisfile-1.3.7-1.1.aarch64.rpm"
+      ],
+      [
+        1065,
+        "[  169s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libvorbis-devel-1.3.7-1.1.aarch64.rpm"
+      ],
+      [
+        1066,
+        "[  170s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libvorbis-debuginfo-1.3.7-1.1.aarch64.rpm"
+      ],
+      [
+        1067,
+        "[  170s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libvorbisenc-debuginfo-1.3.7-1.1.aarch64.rpm"
+      ],
+      [
+        1068,
+        "[  170s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libvorbisfile-debuginfo-1.3.7-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

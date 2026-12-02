@@ -1,0 +1,123 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "iproute2",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/iproute2.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1033,
+  "bytes": 60473,
+  "sha256": "83df10b45bf135e9ef6367aee4f17b11a78ad66e67bc12e510b10c6dd6a6f978",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 4,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        125,
+        "[   24s] [46/125] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        169,
+        "[   24s] [90/125] cumulate binutils-2.43-1.8"
+      ],
+      [
+        172,
+        "[   24s] [93/125] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        179,
+        "[   24s] [100/125] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        197,
+        "[   24s] [118/125] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        200,
+        "[   24s] [121/125] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        405,
+        "[   93s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        406,
+        "[   93s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        407,
+        "[   93s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        422,
+        "[   94s] + make -j12 CC=aarch64-tizen-linux-gnu-clang AR=llvm-ar LIBDIR=/usr/lib64"
+      ],
+      [
+        711,
+        "[   99s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        712,
+        "[   99s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        713,
+        "[   99s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        667,
+        "[   99s] aarch64-tizen-linux-gnu-clang  -I../include -o maketable maketable.c -lm"
+      ],
+      [
+        668,
+        "[   99s] aarch64-tizen-linux-gnu-clang  -I../include -o normal normal.c -lm"
+      ],
+      [
+        669,
+        "[   99s] aarch64-tizen-linux-gnu-clang  -I../include -o pareto pareto.c -lm"
+      ],
+      [
+        670,
+        "[   99s] aarch64-tizen-linux-gnu-clang  -I../include -o paretonormal paretonormal.c -lm"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1011,
+        "[  111s] Wrote: /home/abuild/rpmbuild/SRPMS/iproute2-5.5.0-1.1.src.rpm"
+      ],
+      [
+        1012,
+        "[  111s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/iproute2-5.5.0-1.1.aarch64.rpm"
+      ],
+      [
+        1013,
+        "[  112s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/iproute2-debugsource-5.5.0-1.1.aarch64.rpm"
+      ],
+      [
+        1014,
+        "[  112s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/iproute2-devel-5.5.0-1.1.aarch64.rpm"
+      ],
+      [
+        1015,
+        "[  112s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/iproute2-ext-5.5.0-1.1.aarch64.rpm"
+      ],
+      [
+        1016,
+        "[  113s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/iproute2-debuginfo-5.5.0-1.1.aarch64.rpm"
+      ],
+      [
+        1017,
+        "[  114s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/iproute2-ext-debuginfo-5.5.0-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

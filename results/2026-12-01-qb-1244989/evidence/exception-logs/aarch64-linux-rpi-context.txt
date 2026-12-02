@@ -1,0 +1,16 @@
+1689:[   52s] + export LLVM=1
+8072:[ 2894s]   LD [M]  fs/binfmt_misc.ko
+8193:[ 2928s] + make O=build/arm64-rpi4 dtbs -j8
+8196:[ 2931s] + make O=build/arm64-rpi4 modules -j8
+13943:[ 4217s]   LD [M]  fs/binfmt_misc.ko
+14064:[ 4228s] + make O=build/arm64-rpi4-rt dtbs -j8
+14067:[ 4229s] + make O=build/arm64-rpi4-rt modules -j8
+14090:[ 4232s] + export LLVM=1
+14221:[ 4335s] + make O=build/arm64-rpi4 INSTALL_MOD_STRIP=1 INSTALL_MOD_PATH=/home/abuild/rpmbuild/BUILDROOT/rpi4-linux-kernel-6.12.80-0.aarch64 modules_install
+14405:[ 4404s] + make O=build/arm64-rpi4-rt INSTALL_MOD_STRIP=1 INSTALL_MOD_PATH=/home/abuild/rpmbuild/BUILDROOT/rpi4-linux-kernel-6.12.80-0.aarch64 modules_install
+15066:[ 4575s] + cp /usr/lib/rpm/debug.manifest /home/abuild/rpmbuild/BUILD/rpi4-linux-kernel-6.12.80/rpi4-linux-kernel-debuginfo.manifest
+15067:[ 4575s] + cp /usr/lib/rpm/debug.manifest /home/abuild/rpmbuild/BUILD/rpi4-linux-kernel-6.12.80/rpi4-linux-kernel-debugsource.manifest
+15106:[ 4937s] + cp -pr COPYING /home/abuild/rpmbuild/BUILDROOT/rpi4-linux-kernel-6.12.80-0.aarch64/usr/share/licenses/arm64-rpi4-linux-kernel
+15121:[ 4938s] + cp -pr COPYING /home/abuild/rpmbuild/BUILDROOT/rpi4-linux-kernel-6.12.80-0.aarch64/usr/share/licenses/arm64-rpi4-rt-linux-kernel
+15253:[ 5349s] + cp -pr COPYING /home/abuild/rpmbuild/BUILDROOT/rpi4-linux-kernel-6.12.80-0.aarch64/usr/share/licenses/linux-kernel-perf
+15276:[ 5353s] + cp -pr COPYING /home/abuild/rpmbuild/BUILDROOT/rpi4-linux-kernel-6.12.80-0.aarch64/usr/share/licenses/linux-kernel-bpftool

@@ -1,0 +1,130 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "angle",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/angle.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1853,
+  "bytes": 1185736,
+  "sha256": "83d0ca9c0ea2e0fc8af5a68a29e78a29c776504cf994f78df44c50b1b756ccb9",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "explicit-link-mode": 5,
+    "final-link": 4,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        106,
+        "[    7s] [68/218] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        146,
+        "[    7s] [108/218] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        169,
+        "[    7s] [131/218] keeping binutils-2.43-1.18"
+      ],
+      [
+        180,
+        "[    7s] [142/218] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        230,
+        "[    7s] [192/218] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        235,
+        "[    7s] [197/218] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        334,
+        "[   16s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        335,
+        "[   16s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        336,
+        "[   16s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1758,
+        "[  452s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1759,
+        "[  452s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1760,
+        "[  452s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "explicit-link-mode": [
+      [
+        339,
+        "[   16s] + ./gn gen out/Debug '--args=target_os=\"linux\" target_cpu=\"arm\" arm_version=\"7\" arm_float_abi=\"softfp\" arm_arch=\"armv7-a\" is_debug=false angle_use_wayland=true angle_use_tbm=true angle_use_gbm=false angle_enable_vulkan=true angle_enable_swiftshader=false use_libpci=false angle_use_x11=false target_sysroot = \"/\" angle_enable_wgpu=false ozone_platform_x11=false use_goma=false is_component_build=false angle_enable_trace=false angle_enable_trace_events=false  angle_assert_always_on=false angle_enable_vulkan_gpu_trace_events=false angle_use_custom_libvulkan=false angle_build_vulkan_system_info=false angle_debug_layers_enabled=false angle_enable_vulkan_validation_layers=false enable_dsyms=true symbol_level=2 strip_debug_info=false use_dwarf5=false use_ozone=false angle_enable_commit_id=false use_custom_libcxx=false is_clang=false treat_warnings_as_errors=false angle_enable_perf_counter_output=false build_angle_deqp_tests=false angle_has_histograms=false angle_has_astc_encoder=false'"
+      ],
+      [
+        1532,
+        "[  386s] [499/674] \"python3\" \"../../build/toolchain/gcc_solink_wrapper.py\" --readelf=\"readelf\" --nm=\"armv7l-tizen-linux-gnueabi-gcc-nm\"  --sofile=\"./libGLESv2_angle.so\" --tocfile=\"./libGLESv2_angle.so.TOC\" --output=\"./libGLESv2_angle.so\" -- armv7l-tizen-linux-gnueabi-g++ -shared -Wl,-soname=\"libGLESv2_angle.so\" -Wl,--fatal-warnings -Wl,--build-id -fPIC -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -fuse-ld=gold -Wl,--threads -Wl,--thread-count=4 -Wl,--icf=all -Wl,--gdb-index -Wl,-z,defs -Wl,--as-needed --sysroot=../../../../../../../ -Wl,-O2 -Wl,--gc-sections -o \"./libGLESv2_angle.so\" @\"./libGLESv2_angle.so.rsp\""
+      ],
+      [
+        1542,
+        "[  393s] [509/674] \"python3\" \"../../build/toolchain/gcc_solink_wrapper.py\" --readelf=\"readelf\" --nm=\"armv7l-tizen-linux-gnueabi-gcc-nm\"  --sofile=\"./libEGL_angle.so\" --tocfile=\"./libEGL_angle.so.TOC\" --output=\"./libEGL_angle.so\" -- armv7l-tizen-linux-gnueabi-g++ -shared -Wl,-soname=\"libEGL_angle.so\" -Wl,--fatal-warnings -Wl,--build-id -fPIC -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -fuse-ld=gold -Wl,--threads -Wl,--thread-count=4 -Wl,--icf=all -Wl,--gdb-index -Wl,-z,defs -Wl,--as-needed --sysroot=../../../../../../../ -Wl,-O2 -Wl,--gc-sections -o \"./libEGL_angle.so\" @\"./libEGL_angle.so.rsp\""
+      ],
+      [
+        1546,
+        "[  393s] [513/674] \"python3\" \"../../build/toolchain/gcc_solink_wrapper.py\" --readelf=\"readelf\" --nm=\"armv7l-tizen-linux-gnueabi-gcc-nm\"  --sofile=\"./libGLESv1_CM_angle.so\" --tocfile=\"./libGLESv1_CM_angle.so.TOC\" --output=\"./libGLESv1_CM_angle.so\" -- armv7l-tizen-linux-gnueabi-g++ -shared -Wl,-soname=\"libGLESv1_CM_angle.so\" -Wl,-rpath,\\$ORIGIN -Wl,--fatal-warnings -Wl,--build-id -fPIC -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -fuse-ld=gold -Wl,--threads -Wl,--thread-count=4 -Wl,--icf=all -Wl,--gdb-index -Wl,-z,defs -Wl,--as-needed --sysroot=../../../../../../../ -Wl,-O2 -Wl,--gc-sections -o \"./libGLESv1_CM_angle.so\" @\"./libGLESv1_CM_angle.so.rsp\""
+      ],
+      [
+        1747,
+        "[  452s] [674/674] \"python3\" \"../../build/toolchain/gcc_solink_wrapper.py\" --readelf=\"readelf\" --nm=\"armv7l-tizen-linux-gnueabi-gcc-nm\"  --sofile=\"./libfeature_support_angle.so\" --tocfile=\"./libfeature_support_angle.so.TOC\" --output=\"./libfeature_support_angle.so\" -- armv7l-tizen-linux-gnueabi-g++ -shared -Wl,-soname=\"libfeature_support_angle.so\" -Wl,--fatal-warnings -Wl,--build-id -fPIC -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -fuse-ld=gold -Wl,--threads -Wl,--thread-count=4 -Wl,--icf=all -Wl,--gdb-index -Wl,-z,defs -Wl,--as-needed --sysroot=../../../../../../../ -Wl,-O2 -Wl,--gc-sections -o \"./libfeature_support_angle.so\" @\"./libfeature_support_angle.so.rsp\""
+      ]
+    ],
+    "final-link": [
+      [
+        1532,
+        "[  386s] [499/674] \"python3\" \"../../build/toolchain/gcc_solink_wrapper.py\" --readelf=\"readelf\" --nm=\"armv7l-tizen-linux-gnueabi-gcc-nm\"  --sofile=\"./libGLESv2_angle.so\" --tocfile=\"./libGLESv2_angle.so.TOC\" --output=\"./libGLESv2_angle.so\" -- armv7l-tizen-linux-gnueabi-g++ -shared -Wl,-soname=\"libGLESv2_angle.so\" -Wl,--fatal-warnings -Wl,--build-id -fPIC -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -fuse-ld=gold -Wl,--threads -Wl,--thread-count=4 -Wl,--icf=all -Wl,--gdb-index -Wl,-z,defs -Wl,--as-needed --sysroot=../../../../../../../ -Wl,-O2 -Wl,--gc-sections -o \"./libGLESv2_angle.so\" @\"./libGLESv2_angle.so.rsp\""
+      ],
+      [
+        1542,
+        "[  393s] [509/674] \"python3\" \"../../build/toolchain/gcc_solink_wrapper.py\" --readelf=\"readelf\" --nm=\"armv7l-tizen-linux-gnueabi-gcc-nm\"  --sofile=\"./libEGL_angle.so\" --tocfile=\"./libEGL_angle.so.TOC\" --output=\"./libEGL_angle.so\" -- armv7l-tizen-linux-gnueabi-g++ -shared -Wl,-soname=\"libEGL_angle.so\" -Wl,--fatal-warnings -Wl,--build-id -fPIC -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -fuse-ld=gold -Wl,--threads -Wl,--thread-count=4 -Wl,--icf=all -Wl,--gdb-index -Wl,-z,defs -Wl,--as-needed --sysroot=../../../../../../../ -Wl,-O2 -Wl,--gc-sections -o \"./libEGL_angle.so\" @\"./libEGL_angle.so.rsp\""
+      ],
+      [
+        1546,
+        "[  393s] [513/674] \"python3\" \"../../build/toolchain/gcc_solink_wrapper.py\" --readelf=\"readelf\" --nm=\"armv7l-tizen-linux-gnueabi-gcc-nm\"  --sofile=\"./libGLESv1_CM_angle.so\" --tocfile=\"./libGLESv1_CM_angle.so.TOC\" --output=\"./libGLESv1_CM_angle.so\" -- armv7l-tizen-linux-gnueabi-g++ -shared -Wl,-soname=\"libGLESv1_CM_angle.so\" -Wl,-rpath,\\$ORIGIN -Wl,--fatal-warnings -Wl,--build-id -fPIC -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -fuse-ld=gold -Wl,--threads -Wl,--thread-count=4 -Wl,--icf=all -Wl,--gdb-index -Wl,-z,defs -Wl,--as-needed --sysroot=../../../../../../../ -Wl,-O2 -Wl,--gc-sections -o \"./libGLESv1_CM_angle.so\" @\"./libGLESv1_CM_angle.so.rsp\""
+      ],
+      [
+        1747,
+        "[  452s] [674/674] \"python3\" \"../../build/toolchain/gcc_solink_wrapper.py\" --readelf=\"readelf\" --nm=\"armv7l-tizen-linux-gnueabi-gcc-nm\"  --sofile=\"./libfeature_support_angle.so\" --tocfile=\"./libfeature_support_angle.so.TOC\" --output=\"./libfeature_support_angle.so\" -- armv7l-tizen-linux-gnueabi-g++ -shared -Wl,-soname=\"libfeature_support_angle.so\" -Wl,--fatal-warnings -Wl,--build-id -fPIC -Wl,-z,noexecstack -Wl,-z,relro -Wl,-z,now -fuse-ld=gold -Wl,--threads -Wl,--thread-count=4 -Wl,--icf=all -Wl,--gdb-index -Wl,-z,defs -Wl,--as-needed --sysroot=../../../../../../../ -Wl,-O2 -Wl,--gc-sections -o \"./libfeature_support_angle.so\" @\"./libfeature_support_angle.so.rsp\""
+      ]
+    ],
+    "rpm-write": [
+      [
+        1838,
+        "[  479s] Wrote: /home/abuild/rpmbuild/SRPMS/angle-2.1-1.src.rpm"
+      ],
+      [
+        1839,
+        "[  481s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/angle-2.1-1.armv7l.rpm"
+      ],
+      [
+        1840,
+        "[  488s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/angle-debugsource-2.1-1.armv7l.rpm"
+      ],
+      [
+        1841,
+        "[  504s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/angle-debuginfo-2.1-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

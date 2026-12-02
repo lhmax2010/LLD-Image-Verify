@@ -1,0 +1,214 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "coreutils",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/coreutils.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 5502,
+  "bytes": 559565,
+  "sha256": "1b46d154c447f3189f25b153f25794f0454d7d1b55f87b0049b4c46a259add9c",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "configured-linker": 2,
+    "final-link": 97,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  305s] [44/117] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        143,
+        "[  305s] [67/117] cumulate libllvm-22.1.8-1.10"
+      ],
+      [
+        156,
+        "[  305s] [80/117] cumulate binutils-2.43-1.13"
+      ],
+      [
+        164,
+        "[  305s] [88/117] cumulate gcc-14.2.0-1.9"
+      ],
+      [
+        187,
+        "[  305s] [111/117] cumulate llvm-22.1.8-1.10"
+      ],
+      [
+        189,
+        "[  305s] [113/117] cumulate clang-22.1.8-1.10"
+      ]
+    ],
+    "compiler-export": [
+      [
+        561,
+        "[  625s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        562,
+        "[  625s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        563,
+        "[  625s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1334,
+        "[  942s] running CONFIG_SHELL=/bin/sh /bin/sh ./configure --build=armv7l-tizen-linux-gnueabi --host=armv7l-tizen-linux-gnueabi --program-prefix= --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib --libexecdir=/usr/libexec --localstatedir=/var --sharedstatedir=/usr/com --mandir=/usr/share/man --infodir=/usr/share/info --program-prefix=gnu_ build_alias=armv7l-tizen-linux-gnueabi host_alias=armv7l-tizen-linux-gnueabi CC=armv7l-tizen-linux-gnueabi-clang CFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto LDFLAGS=-Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto --no-create --no-recursion"
+      ],
+      [
+        3485,
+        "[ 1319s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        3486,
+        "[ 1319s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        3487,
+        "[ 1319s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        850,
+        "[  716s] checking for ld used by GCC... /usr/bin/ld"
+      ],
+      [
+        1609,
+        "[ 1030s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        2632,
+        "[ 1275s] armv7l-tizen-linux-gnueabi-clang   -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o t-fpending t-fpending.o libcoreutils.a"
+      ],
+      [
+        2650,
+        "[ 1276s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o [ lbracket.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2655,
+        "[ 1276s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o chgrp chgrp.o chown-core.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2658,
+        "[ 1277s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o chown chown.o chown-core.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2661,
+        "[ 1277s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o chmod chmod.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2668,
+        "[ 1278s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o cp cp.o copy.o cp-hash.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2807,
+        "[ 1279s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o dd dd.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2810,
+        "[ 1279s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o dircolors dircolors.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2820,
+        "[ 1280s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o du du.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2823,
+        "[ 1280s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o ginstall install.o copy.o cp-hash.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2826,
+        "[ 1281s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o link link.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2829,
+        "[ 1281s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o ln ln.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2878,
+        "[ 1282s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o dir ls.o ls-dir.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2881,
+        "[ 1283s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o vdir ls.o ls-vdir.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2884,
+        "[ 1283s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o ls ls.o ls-ls.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2887,
+        "[ 1284s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o mkdir mkdir.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2890,
+        "[ 1284s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o mkfifo mkfifo.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2893,
+        "[ 1285s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o mknod mknod.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2898,
+        "[ 1285s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o mv mv.o copy.o cp-hash.o remove.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2901,
+        "[ 1286s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o nohup nohup.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2904,
+        "[ 1286s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o readlink readlink.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2907,
+        "[ 1286s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o rm rm.o remove.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2910,
+        "[ 1286s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o rmdir rmdir.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2920,
+        "[ 1287s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o shred shred.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ],
+      [
+        2923,
+        "[ 1287s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -pie -fvisibility=hidden -flto -Wl,--as-needed -o stat stat.o ../lib/libcoreutils.a  ../lib/libcoreutils.a"
+      ]
+    ],
+    "rpm-write": [
+      [
+        5454,
+        "[ 1402s] Wrote: /home/abuild/rpmbuild/SRPMS/coreutils-6.9-17.1.src.rpm"
+      ],
+      [
+        5455,
+        "[ 1402s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/coreutils-6.9-17.1.armv7l.rpm"
+      ],
+      [
+        5456,
+        "[ 1403s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/coreutils-debugsource-6.9-17.1.armv7l.rpm"
+      ],
+      [
+        5457,
+        "[ 1404s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/coreutils-gnu-6.9-17.1.armv7l.rpm"
+      ],
+      [
+        5458,
+        "[ 1404s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/coreutils-debuginfo-6.9-17.1.armv7l.rpm"
+      ],
+      [
+        5459,
+        "[ 1406s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/coreutils-gnu-debuginfo-6.9-17.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

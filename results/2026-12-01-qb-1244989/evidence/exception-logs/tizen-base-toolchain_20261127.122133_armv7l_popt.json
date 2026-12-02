@@ -1,0 +1,142 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "popt",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/popt.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 802,
+  "bytes": 65530,
+  "sha256": "309b101b0f2a01b3b04ba7eb5ce29c785a3466b54abffc68105d39627719c3af",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 8,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  204s] [44/115] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  204s] [64/115] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  204s] [77/115] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  204s] [86/115] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[  204s] [109/115] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        187,
+        "[  204s] [111/115] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        374,
+        "[  410s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        375,
+        "[  410s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        376,
+        "[  410s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        609,
+        "[  433s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        610,
+        "[  433s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        611,
+        "[  433s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        416,
+        "[  413s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        501,
+        "[  421s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        582,
+        "[  433s] /bin/sh ./libtool --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT -no-undefined -Wl,--version-script=./libpopt.vers -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libpopt.la -rpath /usr/lib popt.lo poptparse.lo poptconfig.lo popthelp.lo poptint.lo"
+      ],
+      [
+        583,
+        "[  433s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  .libs/popt.o .libs/poptparse.o .libs/poptconfig.o .libs/popthelp.o .libs/poptint.o    -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wl,--version-script=./libpopt.vers -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections   -Wl,-soname -Wl,libpopt.so.0 -o .libs/libpopt.so.0.0.0"
+      ],
+      [
+        587,
+        "[  433s] /bin/sh ./libtool --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o test1 test1.o libpopt.la"
+      ],
+      [
+        588,
+        "[  433s] /bin/sh ./libtool --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o test2 test2.o libpopt.la"
+      ],
+      [
+        589,
+        "[  433s] /bin/sh ./libtool --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o tdict tdict.o libpopt.la"
+      ],
+      [
+        590,
+        "[  433s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o .libs/test1 test1.o  ./.libs/libpopt.so"
+      ],
+      [
+        591,
+        "[  433s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o .libs/tdict tdict.o  ./.libs/libpopt.so"
+      ],
+      [
+        592,
+        "[  433s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o .libs/test2 test2.o  ./.libs/libpopt.so"
+      ]
+    ],
+    "rpm-write": [
+      [
+        784,
+        "[  438s] Wrote: /home/abuild/rpmbuild/SRPMS/popt-1.16-1.14.src.rpm"
+      ],
+      [
+        785,
+        "[  438s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/popt-debugsource-1.16-1.14.armv7l.rpm"
+      ],
+      [
+        786,
+        "[  438s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpopt-1.16-1.14.armv7l.rpm"
+      ],
+      [
+        787,
+        "[  438s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/popt-devel-1.16-1.14.armv7l.rpm"
+      ],
+      [
+        788,
+        "[  438s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/popt-locale-1.16-1.14.noarch.rpm"
+      ],
+      [
+        789,
+        "[  438s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpopt-debuginfo-1.16-1.14.armv7l.rpm"
+      ]
+    ]
+  }
+}

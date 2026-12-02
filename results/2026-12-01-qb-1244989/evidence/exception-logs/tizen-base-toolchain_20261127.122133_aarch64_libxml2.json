@@ -1,0 +1,119 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libxml2",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libxml2.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 823,
+  "bytes": 99519,
+  "sha256": "dcb62ac7af8850ffb4ebdf8c9670041ca0cda849d3271bda9bb36210e1f0dd52",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 3,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[  248s] [44/123] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        163,
+        "[  248s] [84/123] cumulate binutils-2.43-1.17"
+      ],
+      [
+        167,
+        "[  248s] [88/123] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        175,
+        "[  248s] [96/123] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        195,
+        "[  248s] [116/123] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        198,
+        "[  248s] [119/123] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        381,
+        "[  674s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        382,
+        "[  674s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        383,
+        "[  674s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        395,
+        "[  682s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        566,
+        "[  692s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        567,
+        "[  692s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        568,
+        "[  692s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        520,
+        "[  691s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pedantic -Wall -Wextra -Wshadow -Wpointer-arith -Wcast-align -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wno-long-long -Wno-format-extra-args -Wno-array-bounds -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/LibXml2.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libxml2.so.16 -o libxml2.so.16.1.1 CMakeFiles/LibXml2.dir/buf.c.o CMakeFiles/LibXml2.dir/chvalid.c.o CMakeFiles/LibXml2.dir/dict.c.o CMakeFiles/LibXml2.dir/encoding.c.o CMakeFiles/LibXml2.dir/entities.c.o CMakeFiles/LibXml2.dir/error.c.o CMakeFiles/LibXml2.dir/globals.c.o CMakeFiles/LibXml2.dir/hash.c.o CMakeFiles/LibXml2.dir/list.c.o CMakeFiles/LibXml2.dir/parser.c.o CMakeFiles/LibXml2.dir/parserInternals.c.o CMakeFiles/LibXml2.dir/SAX2.c.o CMakeFiles/LibXml2.dir/threads.c.o CMakeFiles/LibXml2.dir/tree.c.o CMakeFiles/LibXml2.dir/uri.c.o CMakeFiles/LibXml2.dir/valid.c.o CMakeFiles/LibXml2.dir/xmlIO.c.o CMakeFiles/LibXml2.dir/xmlmemory.c.o CMakeFiles/LibXml2.dir/xmlstring.c.o CMakeFiles/LibXml2.dir/c14n.c.o CMakeFiles/LibXml2.dir/catalog.c.o CMakeFiles/LibXml2.dir/debugXML.c.o CMakeFiles/LibXml2.dir/HTMLparser.c.o CMakeFiles/LibXml2.dir/HTMLtree.c.o CMakeFiles/LibXml2.dir/xmlmodule.c.o CMakeFiles/LibXml2.dir/xmlsave.c.o CMakeFiles/LibXml2.dir/pattern.c.o CMakeFiles/LibXml2.dir/xmlreader.c.o CMakeFiles/LibXml2.dir/xmlregexp.c.o CMakeFiles/LibXml2.dir/relaxng.c.o CMakeFiles/LibXml2.dir/xmlschemas.c.o CMakeFiles/LibXml2.dir/xmlschemastypes.c.o CMakeFiles/LibXml2.dir/xmlwriter.c.o CMakeFiles/LibXml2.dir/xinclude.c.o CMakeFiles/LibXml2.dir/xpath.c.o CMakeFiles/LibXml2.dir/xlink.c.o CMakeFiles/LibXml2.dir/xpointer.c.o  -ldl -lm"
+      ],
+      [
+        546,
+        "[  691s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pedantic -Wall -Wextra -Wshadow -Wpointer-arith -Wcast-align -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wno-long-long -Wno-format-extra-args -Wno-array-bounds -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Xlinker --dependency-file=CMakeFiles/xmlcatalog.dir/link.d CMakeFiles/xmlcatalog.dir/xmlcatalog.c.o -o xmlcatalog  libxml2.so.16.1.1"
+      ],
+      [
+        551,
+        "[  692s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pedantic -Wall -Wextra -Wshadow -Wpointer-arith -Wcast-align -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wno-long-long -Wno-format-extra-args -Wno-array-bounds -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Xlinker --dependency-file=CMakeFiles/xmllint.dir/link.d CMakeFiles/xmllint.dir/xmllint.c.o CMakeFiles/xmllint.dir/shell.c.o CMakeFiles/xmllint.dir/lintmain.c.o -o xmllint  libxml2.so.16.1.1"
+      ]
+    ],
+    "rpm-write": [
+      [
+        804,
+        "[  696s] Wrote: /home/abuild/rpmbuild/SRPMS/libxml2-2.15.1-1.13.src.rpm"
+      ],
+      [
+        805,
+        "[  696s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxml2-2.15.1-1.13.aarch64.rpm"
+      ],
+      [
+        806,
+        "[  698s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxml2-debugsource-2.15.1-1.13.aarch64.rpm"
+      ],
+      [
+        807,
+        "[  698s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxml2-tools-2.15.1-1.13.aarch64.rpm"
+      ],
+      [
+        808,
+        "[  698s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxml2-devel-2.15.1-1.13.aarch64.rpm"
+      ],
+      [
+        809,
+        "[  699s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxml2-debuginfo-2.15.1-1.13.aarch64.rpm"
+      ],
+      [
+        810,
+        "[  699s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxml2-tools-debuginfo-2.15.1-1.13.aarch64.rpm"
+      ]
+    ]
+  }
+}

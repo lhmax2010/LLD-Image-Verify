@@ -1,0 +1,26 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/dbus.buildlog.txt
+L1: [    0s] on X86_64, no limit mem size
+L2: [    0s] Using BUILD_ROOT=/data/workspace/gbsbuild-ROOT/GBS-ROOT/local/BUILD-ROOTS/scratch.aarch64.8
+L3: [    0s] Using BUILD_ARCH=aarch64:noarch
+L4: [    0s] 
+L5: [    0s] 
+L6: [    0s] ip-192-168-56-97 started "build dbus.spec" at Tue Dec  1 10:15:15 UTC 2026.
+L7: [    0s] 
+L8: [    0s] 
+L9: [    0s] processing recipe /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/sources/tizen_unified_toolchain_standard/dbus-1.12.20-3/dbus.spec ...
+L10: [    0s] init_buildsystem --configdir /usr/lib/build/configs --cachedir /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/cache --define jobs 8 --define _smp_mflags -j8 --define _costomized_smp_mflags -j20 --repository /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/repos/tizen_unified_toolchain_standard/aarch64/RPMS --repository http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/ --repository http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/debug/ /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/sources/tizen_unified_toolchain_standard/dbus-1.12.20-3/dbus.spec build ...
+L101: [   22s] [57/171] keeping clang-accel-x86_64-aarch64-0.4-2.2
+L159: [   23s] [115/171] keeping libllvm-22.1.8-2.3
+L205: [   24s] [161/171] keeping llvm-22.1.8-2.3
+L209: [   24s] [165/171] keeping clang-22.1.8-2.3
+L5412: [  886s] Wrote: /home/abuild/rpmbuild/SRPMS/dbus-1.12.20-3.src.rpm
+L5413: [  887s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/dbus-1.12.20-3.aarch64.rpm
+L5414: [  888s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/dbus-debugsource-1.12.20-3.aarch64.rpm
+L5415: [  888s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/dbus-devel-1.12.20-3.aarch64.rpm
+L5416: [  888s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/dbus-libs-1.12.20-3.aarch64.rpm
+L5417: [  889s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/dbus-tests-1.12.20-3.aarch64.rpm
+L5418: [  889s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/dbus-libs-extension-kdbus-1.12.20-3.aarch64.rpm
+L5419: [  889s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/dbus-debuginfo-1.12.20-3.aarch64.rpm
+L5420: [  890s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/dbus-libs-debuginfo-1.12.20-3.aarch64.rpm
+L5421: [  891s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/dbus-tests-debuginfo-1.12.20-3.aarch64.rpm
+L5422: [  891s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/dbus-libs-extension-kdbus-debuginfo-1.12.20-3.aarch64.rpm

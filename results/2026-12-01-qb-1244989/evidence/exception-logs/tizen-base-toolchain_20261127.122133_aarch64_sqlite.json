@@ -1,0 +1,107 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "sqlite",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/sqlite.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 665,
+  "bytes": 51064,
+  "sha256": "179477f90bb3967dad0fb3694e0d184c3002b59ffbf912497c65144a5ac4da8d",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "final-link": 1,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  196s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  196s] [82/116] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  196s] [86/116] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        172,
+        "[  196s] [93/116] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        189,
+        "[  196s] [110/116] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  196s] [113/116] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        378,
+        "[  575s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        379,
+        "[  575s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        380,
+        "[  575s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        518,
+        "[  626s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        519,
+        "[  626s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        520,
+        "[  626s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        489,
+        "[  619s] aarch64-tizen-linux-gnu-clang -o libsqlite3.so  sqlite3.o -shared \\"
+      ]
+    ],
+    "rpm-write": [
+      [
+        646,
+        "[  632s] Wrote: /home/abuild/rpmbuild/SRPMS/sqlite-3.51.0-1.13.src.rpm"
+      ],
+      [
+        647,
+        "[  633s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/sqlite-3.51.0-1.13.aarch64.rpm"
+      ],
+      [
+        648,
+        "[  637s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/sqlite-debugsource-3.51.0-1.13.aarch64.rpm"
+      ],
+      [
+        649,
+        "[  637s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libsqlite-3.51.0-1.13.aarch64.rpm"
+      ],
+      [
+        650,
+        "[  638s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/sqlite-devel-3.51.0-1.13.aarch64.rpm"
+      ],
+      [
+        651,
+        "[  640s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/sqlite-debuginfo-3.51.0-1.13.aarch64.rpm"
+      ],
+      [
+        652,
+        "[  641s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libsqlite-debuginfo-3.51.0-1.13.aarch64.rpm"
+      ]
+    ]
+  }
+}

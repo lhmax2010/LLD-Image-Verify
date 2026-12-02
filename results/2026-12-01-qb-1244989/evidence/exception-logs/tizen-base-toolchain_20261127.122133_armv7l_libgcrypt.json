@@ -1,0 +1,206 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "libgcrypt",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/libgcrypt.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1594,
+  "bytes": 377799,
+  "sha256": "a83744153fde3ec1ba13777d80ddc8d3f15c66858fb2a4661fd3bff7c5419bc8",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 98,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[   22s] [46/110] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        145,
+        "[   22s] [69/110] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        154,
+        "[   22s] [78/110] cumulate binutils-2.43-1.7"
+      ],
+      [
+        159,
+        "[   22s] [83/110] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        179,
+        "[   22s] [103/110] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        181,
+        "[   22s] [105/110] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        364,
+        "[   62s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        365,
+        "[   62s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        366,
+        "[   62s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1379,
+        "[  214s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1380,
+        "[  214s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1381,
+        "[  214s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        450,
+        "[  128s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        733,
+        "[  203s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libcompat.la  compat.lo"
+      ],
+      [
+        827,
+        "[  205s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libmpi.la  mpi-add.lo mpi-bit.lo mpi-cmp.lo mpi-div.lo mpi-gcd.lo mpi-inline.lo mpi-inv.lo mpi-mul.lo mpi-mod.lo mpi-pow.lo mpi-mpow.lo mpi-scan.lo mpicoder.lo mpih-div.lo mpih-mul.lo mpih-pow.lo mpih-const-time.lo mpiutil.lo ec.lo ec-ed25519.lo ec-nist.lo ec-hw-s390x.lo mpih-add1-asm.lo mpih-sub1-asm.lo mpih-mul1-asm.lo mpih-mul2-asm.lo mpih-mul3-asm.lo mpih-lshift.lo mpih-rshift.lo"
+      ],
+      [
+        1092,
+        "[  209s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libcipher.la  cipher.lo cipher-cbc.lo cipher-cfb.lo cipher-ofb.lo cipher-ctr.lo cipher-aeswrap.lo cipher-ccm.lo cipher-cmac.lo cipher-gcm.lo cipher-poly1305.lo cipher-ocb.lo cipher-xts.lo cipher-eax.lo cipher-siv.lo cipher-gcm-siv.lo pubkey.lo pubkey-util.lo md.lo mac.lo mac-hmac.lo mac-cmac.lo mac-gmac.lo mac-poly1305.lo poly1305.lo kem.lo sntrup761.lo kem-ecc.lo mceliece6688128f.lo kdf.lo primegen.lo hash-common.lo dsa-common.lo rsa-common.lo arcfour.lo blowfish.lo cast5.lo des.lo rijndael.lo twofish.lo serpent.lo rfc2268.lo seed.lo camellia.lo camellia-glue.lo chacha20.lo  blowfish-arm.lo cast5-arm.lo rijndael-arm.lo rijndael-armv8-ce.lo rijndael-armv8-aarch32-ce.lo twofish-arm.lo serpent-armv7-neon.lo camellia-arm.lo chacha20-armv7-neon.lo  dsa.lo rsa.lo elgamal.lo                           ecc.lo ecc-curves.lo ecc-misc.lo                           ecc-ecdh.lo ecc-ecdsa.lo ecc-eddsa.lo ecc-gost.lo                           ecc-sm2.lo crc.lo md4.lo md5.lo rmd160.lo sha256.lo sha512.lo keccak.lo tiger.lo whirlpool.lo blake2.lo sha1.lo  sha256-armv8-aarch32-ce.lo sha512-arm.lo sha512-armv7-neon.lo keccak-armv7-neon.lo sha1-armv7-neon.lo sha1-armv8-aarch32-ce.lo cipher-gcm-armv7-neon.lo cipher-gcm-armv8-aarch32-ce.lo  scrypt.lo"
+      ],
+      [
+        1126,
+        "[  210s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o librandom.la  random.lo random-csprng.lo random-drbg.lo random-system.lo rndjent.lo rndhw.lo rndgetentropy.lo"
+      ],
+      [
+        1169,
+        "[  211s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o dumpsexp dumpsexp-dumpsexp.o"
+      ],
+      [
+        1170,
+        "[  211s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -DSTANDALONE  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o hmac256 hmac256-hmac256.o"
+      ],
+      [
+        1173,
+        "[  211s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o dumpsexp dumpsexp-dumpsexp.o"
+      ],
+      [
+        1175,
+        "[  211s] libtool: link: armv7l-tizen-linux-gnueabi-clang -DSTANDALONE -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o hmac256 hmac256-hmac256.o"
+      ],
+      [
+        1179,
+        "[  211s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang   -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall    -Wl,--version-script=./libgcrypt.vers -version-info 28:9:8 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libgcrypt.la -rpath /usr/lib libgcrypt_la-visibility.lo libgcrypt_la-misc.lo libgcrypt_la-global.lo libgcrypt_la-sexp.lo libgcrypt_la-hwfeatures.lo libgcrypt_la-stdmem.lo libgcrypt_la-secmem.lo libgcrypt_la-missing-string.lo libgcrypt_la-fips.lo libgcrypt_la-context.lo libgcrypt_la-const-time.lo  libgcrypt_la-hwf-arm.lo ../cipher/libcipher.la ../random/librandom.la ../mpi/libmpi.la ../compat/libcompat.la  -lgpg-error"
+      ],
+      [
+        1180,
+        "[  211s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -g -Wall -Wl,--version-script=./libgcrypt.vers -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections    .libs/libgcrypt_la-visibility.o .libs/libgcrypt_la-misc.o .libs/libgcrypt_la-global.o .libs/libgcrypt_la-sexp.o .libs/libgcrypt_la-hwfeatures.o .libs/libgcrypt_la-stdmem.o .libs/libgcrypt_la-secmem.o .libs/libgcrypt_la-missing-string.o .libs/libgcrypt_la-fips.o .libs/libgcrypt_la-context.o .libs/libgcrypt_la-const-time.o .libs/libgcrypt_la-hwf-arm.o  -Wl,--whole-archive ../cipher/.libs/libcipher.a ../random/.libs/librandom.a ../mpi/.libs/libmpi.a ../compat/.libs/libcompat.a -Wl,--no-whole-archive  -lgpg-error -Wl,-soname -Wl,libgcrypt.so.20 -o .libs/libgcrypt.so.20.8.9"
+      ],
+      [
+        1184,
+        "[  212s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o mpicalc mpicalc-mpicalc.o libgcrypt.la -lgpg-error"
+      ],
+      [
+        1185,
+        "[  212s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o .libs/mpicalc mpicalc-mpicalc.o  ./.libs/libgcrypt.so -lgpg-error"
+      ],
+      [
+        1273,
+        "[  213s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o testdrv testdrv.o"
+      ],
+      [
+        1274,
+        "[  213s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o version version.o ../src/libgcrypt.la ../compat/libcompat.la -lgpg-error"
+      ],
+      [
+        1275,
+        "[  213s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-secmem t-secmem.o ../src/libgcrypt.la ../compat/libcompat.la"
+      ],
+      [
+        1277,
+        "[  213s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-sexp t-sexp.o ../src/libgcrypt.la ../compat/libcompat.la -lgpg-error"
+      ],
+      [
+        1278,
+        "[  213s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-convert t-convert.o ../src/libgcrypt.la ../compat/libcompat.la -lgpg-error"
+      ],
+      [
+        1279,
+        "[  213s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o mpitests mpitests.o ../src/libgcrypt.la ../compat/libcompat.la -lgpg-error"
+      ],
+      [
+        1282,
+        "[  213s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-mpi-bit t-mpi-bit.o ../src/libgcrypt.la ../compat/libcompat.la"
+      ],
+      [
+        1283,
+        "[  213s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-mpi-point t-mpi-point.o ../src/libgcrypt.la ../compat/libcompat.la -lgpg-error"
+      ],
+      [
+        1284,
+        "[  213s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o testdrv testdrv.o"
+      ],
+      [
+        1285,
+        "[  213s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -no-install -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o t-lock t_lock-t-lock.o ../src/libgcrypt.la ../compat/libcompat.la -lgpg-error"
+      ],
+      [
+        1286,
+        "[  213s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o t-secmem t-secmem.o  ../src/.libs/libgcrypt.so -lgpg-error ../compat/.libs/libcompat.a -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgcrypt-1.12.4/src/.libs"
+      ],
+      [
+        1287,
+        "[  213s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o version version.o  ../src/.libs/libgcrypt.so ../compat/.libs/libcompat.a -lgpg-error -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgcrypt-1.12.4/src/.libs"
+      ],
+      [
+        1289,
+        "[  213s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -marm -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fvisibility=hidden -fno-delete-null-pointer-checks -Wall -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o t-convert t-convert.o  ../src/.libs/libgcrypt.so ../compat/.libs/libcompat.a -lgpg-error -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgcrypt-1.12.4/src/.libs"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1572,
+        "[  225s] Wrote: /home/abuild/rpmbuild/SRPMS/libgcrypt-1.12.4-1.1.src.rpm"
+      ],
+      [
+        1573,
+        "[  225s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgcrypt-1.12.4-1.1.armv7l.rpm"
+      ],
+      [
+        1574,
+        "[  226s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgcrypt-debugsource-1.12.4-1.1.armv7l.rpm"
+      ],
+      [
+        1575,
+        "[  227s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgcrypt-devel-1.12.4-1.1.armv7l.rpm"
+      ],
+      [
+        1576,
+        "[  228s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgcrypt-debuginfo-1.12.4-1.1.armv7l.rpm"
+      ],
+      [
+        1577,
+        "[  228s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgcrypt-devel-debuginfo-1.12.4-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "tzdata",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/tzdata.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 646,
+  "bytes": 45450,
+  "sha256": "b15bb1568099b04a0ac0651278e4503d65a87831d9d929720404fb7314108912",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 9,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  202s] [44/114] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        142,
+        "[  202s] [66/114] cumulate libllvm-22.1.8-1.10"
+      ],
+      [
+        155,
+        "[  202s] [79/114] cumulate binutils-2.43-1.13"
+      ],
+      [
+        162,
+        "[  202s] [86/114] cumulate gcc-14.2.0-1.9"
+      ],
+      [
+        184,
+        "[  202s] [108/114] cumulate llvm-22.1.8-1.10"
+      ],
+      [
+        186,
+        "[  202s] [110/114] cumulate clang-22.1.8-1.10"
+      ]
+    ],
+    "compiler-export": [
+      [
+        429,
+        "[  515s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        430,
+        "[  515s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        431,
+        "[  515s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        437,
+        "[  515s] + /bin/make -j12 CC=armv7l-tizen-linux-gnueabi-clang TZDIR=/usr/share/zoneinfo 'CFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DHAVE_GETTEXT=1 -DTZDEFAULT='\\''\"/etc/localtime\"'\\'' -fPIE' 'LDFLAGS= -pie ' AWK=awk KSHELL=/bin/sh"
+      ],
+      [
+        504,
+        "[  515s] + /bin/make -j12 CC=armv7l-tizen-linux-gnueabi-clang TZDIR=zoneinfo 'CFLAGS= -fPIE ' 'LDFLAGS= -pie ' AWK=awk KSHELL=/bin/sh zones"
+      ],
+      [
+        506,
+        "[  516s] + /bin/make -j12 CC=armv7l-tizen-linux-gnueabi-clang TZDIR=zoneinfo-leaps 'CFLAGS= -fPIE ' 'LDFLAGS= -pie ' AWK=awk KSHELL=/bin/sh right_only"
+      ],
+      [
+        521,
+        "[  516s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        522,
+        "[  516s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        523,
+        "[  516s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        616,
+        "[  533s] Wrote: /home/abuild/rpmbuild/SRPMS/tzdata-2026d-2.1.src.rpm"
+      ],
+      [
+        617,
+        "[  533s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tzdata-2026d-2.1.armv7l.rpm"
+      ],
+      [
+        618,
+        "[  534s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tzdata-debugsource-2026d-2.1.armv7l.rpm"
+      ],
+      [
+        619,
+        "[  534s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tzdata-debuginfo-2026d-2.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

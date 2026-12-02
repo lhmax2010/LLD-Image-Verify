@@ -1,0 +1,118 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "nghttp2",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/nghttp2.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 3656,
+  "bytes": 282719,
+  "sha256": "2f36f5dde1f9d83f0717fed008a7728afadd2b8a58fece7652069398064490f9",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 1,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        129,
+        "[   16s] [50/158] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        174,
+        "[   16s] [95/158] cumulate binutils-2.43-1.8"
+      ],
+      [
+        193,
+        "[   16s] [114/158] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        205,
+        "[   16s] [126/158] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        227,
+        "[   16s] [148/158] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        230,
+        "[   16s] [151/158] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        487,
+        "[   50s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        488,
+        "[   50s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        489,
+        "[   50s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        3368,
+        "[  188s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        3369,
+        "[  188s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        3370,
+        "[  188s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        538,
+        "[   99s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        601,
+        "[  104s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        3421,
+        "[  189s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/nghttp2-1.51.0/src; /bin/sh \"/home/abuild/rpmbuild/BUILD/nghttp2-1.51.0/libtool\"  --silent --tag CXX --mode=relink aarch64-tizen-linux-gnu-clang++ -std=c++14 -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -no-undefined -version-info 1:0:0 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libnghttp2_asio.la -rpath /usr/lib64 libnghttp2_asio_la-util.lo libnghttp2_asio_la-http2.lo libnghttp2_asio_la-tls.lo libnghttp2_asio_la-timegm.lo libnghttp2_asio_la-asio_common.lo libnghttp2_asio_la-asio_io_service_pool.lo libnghttp2_asio_la-asio_server_http2.lo libnghttp2_asio_la-asio_server_http2_impl.lo libnghttp2_asio_la-asio_server.lo libnghttp2_asio_la-asio_server_http2_handler.lo libnghttp2_asio_la-asio_server_request.lo libnghttp2_asio_la-asio_server_request_impl.lo libnghttp2_asio_la-asio_server_response.lo libnghttp2_asio_la-asio_server_response_impl.lo libnghttp2_asio_la-asio_server_stream.lo libnghttp2_asio_la-asio_server_serve_mux.lo libnghttp2_asio_la-asio_server_request_handler.lo libnghttp2_asio_la-asio_server_tls_context.lo libnghttp2_asio_la-asio_client_session.lo libnghttp2_asio_la-asio_client_session_impl.lo libnghttp2_asio_la-asio_client_session_tcp_impl.lo libnghttp2_asio_la-asio_client_session_tls_impl.lo libnghttp2_asio_la-asio_client_response.lo libnghttp2_asio_la-asio_client_response_impl.lo libnghttp2_asio_la-asio_client_request.lo libnghttp2_asio_la-asio_client_request_impl.lo libnghttp2_asio_la-asio_client_stream.lo libnghttp2_asio_la-asio_client_tls_context.lo ../lib/libnghttp2.la ../third-party/liburl-parser.la ../third-party/libllhttp.la -lssl -lcrypto -L/usr/lib64 -lboost_system-mt -lboost_thread -lboost_system -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/nghttp2-1.51.0-1.1.aarch64)"
+      ]
+    ],
+    "rpm-write": [
+      [
+        3634,
+        "[  201s] Wrote: /home/abuild/rpmbuild/SRPMS/nghttp2-1.51.0-1.1.src.rpm"
+      ],
+      [
+        3635,
+        "[  202s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/nghttp2-1.51.0-1.1.aarch64.rpm"
+      ],
+      [
+        3636,
+        "[  202s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/nghttp2-debugsource-1.51.0-1.1.aarch64.rpm"
+      ],
+      [
+        3637,
+        "[  203s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/nghttp2-devel-1.51.0-1.1.aarch64.rpm"
+      ],
+      [
+        3638,
+        "[  203s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/nghttp2-tools-1.51.0-1.1.aarch64.rpm"
+      ],
+      [
+        3639,
+        "[  206s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/nghttp2-debuginfo-1.51.0-1.1.aarch64.rpm"
+      ],
+      [
+        3640,
+        "[  209s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/nghttp2-tools-debuginfo-1.51.0-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

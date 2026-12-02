@@ -1,0 +1,139 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "bzip2",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/bzip2.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 668,
+  "bytes": 49588,
+  "sha256": "ff0f4d5bc7ce8f4153a3c55faebe9518af4dc2256dfbfa136bedde114b6a7d86",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 9,
+    "final-link": 6,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  196s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  196s] [82/116] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  196s] [86/116] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        172,
+        "[  196s] [93/116] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        189,
+        "[  196s] [110/116] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  196s] [113/116] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        382,
+        "[  501s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        383,
+        "[  501s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        384,
+        "[  501s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        387,
+        "[  501s] + make -f Makefile-libbz2_so -j12 CC=aarch64-tizen-linux-gnu-clang AR=llvm-ar RANLIB=llvm-ranlib"
+      ],
+      [
+        401,
+        "[  511s] + make -j12 CC=aarch64-tizen-linux-gnu-clang AR=llvm-ar RANLIB=llvm-ranlib 'LDFLAGS=-Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro,-z,now'"
+      ],
+      [
+        465,
+        "[  512s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        466,
+        "[  512s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        467,
+        "[  512s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        510,
+        "[  512s] + make -f Makefile-libbz2_so install CC=aarch64-tizen-linux-gnu-clang AR=llvm-ar RANLIB=llvm-ranlib PREFIX=/home/abuild/rpmbuild/BUILDROOT/bzip2-1.0.8-1.12.aarch64/usr LIBDIR=lib64"
+      ]
+    ],
+    "final-link": [
+      [
+        395,
+        "[  510s] aarch64-tizen-linux-gnu-clang -shared -Wl,-z,relro,-z,now -Wl,-soname -Wl,libbz2.so.1 -o libbz2.so.1.0.8 blocksort.o huffman.o crctable.o randtable.o compress.o decompress.o bzlib.o"
+      ],
+      [
+        396,
+        "[  510s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fpic -fPIC -Wall -Winline -O2 -g -D_FILE_OFFSET_BITS=64 -o bzip2-shared bzip2.c libbz2.so.1.0.8"
+      ],
+      [
+        407,
+        "[  511s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fPIC -Wall -Winline -O2 -g -D_FILE_OFFSET_BITS=64 -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro,-z,now -o bzip2recover bzip2recover.o"
+      ],
+      [
+        408,
+        "[  511s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fPIC -Wall -Winline -O2 -g -D_FILE_OFFSET_BITS=64 -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro,-z,now -o bzip2 bzip2.o -L. -lbz2"
+      ],
+      [
+        511,
+        "[  512s] aarch64-tizen-linux-gnu-clang -shared -Wl,-z,relro,-z,now -Wl,-soname -Wl,libbz2.so.1 -o libbz2.so.1.0.8 blocksort.o huffman.o crctable.o randtable.o compress.o decompress.o bzlib.o"
+      ],
+      [
+        512,
+        "[  512s] aarch64-tizen-linux-gnu-clang -fpic -fPIC -Wall -Winline -O2 -g -D_FILE_OFFSET_BITS=64 -o bzip2-shared bzip2.c libbz2.so.1.0.8"
+      ]
+    ],
+    "rpm-write": [
+      [
+        649,
+        "[  515s] Wrote: /home/abuild/rpmbuild/SRPMS/bzip2-1.0.8-1.12.src.rpm"
+      ],
+      [
+        650,
+        "[  515s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bzip2-1.0.8-1.12.aarch64.rpm"
+      ],
+      [
+        651,
+        "[  515s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bzip2-debugsource-1.0.8-1.12.aarch64.rpm"
+      ],
+      [
+        652,
+        "[  515s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libbz2-1.0.8-1.12.aarch64.rpm"
+      ],
+      [
+        653,
+        "[  515s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bzip2-devel-1.0.8-1.12.aarch64.rpm"
+      ],
+      [
+        654,
+        "[  515s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bzip2-debuginfo-1.0.8-1.12.aarch64.rpm"
+      ],
+      [
+        655,
+        "[  515s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libbz2-debuginfo-1.0.8-1.12.aarch64.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "elfutils",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/elfutils.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2330,
+  "bytes": 122258,
+  "sha256": "a3bb67776d9b40eb6599167ab47fe16b101e385a8291cf5f2925d3f32ef055da",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "explicit-link-mode": 2,
+    "configured-linker": 1,
+    "rpm-write": 14
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  131s] [44/121] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        144,
+        "[  131s] [68/121] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        157,
+        "[  131s] [81/121] cumulate binutils-2.43-1.15"
+      ],
+      [
+        167,
+        "[  131s] [91/121] cumulate gcc-14.2.0-1.11"
+      ],
+      [
+        189,
+        "[  131s] [113/121] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        191,
+        "[  131s] [115/121] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        409,
+        "[  321s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        410,
+        "[  321s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        411,
+        "[  321s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1932,
+        "[  442s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1933,
+        "[  442s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1934,
+        "[  442s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        568,
+        "[  381s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "explicit-link-mode": [
+      [
+        412,
+        "[  321s] + export TIZEN_USE_LLD=1"
+      ],
+      [
+        413,
+        "[  321s] + TIZEN_USE_LLD=1"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2304,
+        "[  456s] Wrote: /home/abuild/rpmbuild/SRPMS/elfutils-0.189-2.3.src.rpm"
+      ],
+      [
+        2305,
+        "[  457s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/elfutils-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2306,
+        "[  459s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/elfutils-debugsource-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2307,
+        "[  459s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libasm-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2308,
+        "[  459s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libasm-devel-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2309,
+        "[  459s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libelf-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2310,
+        "[  460s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libelf-devel-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2311,
+        "[  461s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdw-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2312,
+        "[  464s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdw-devel-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2313,
+        "[  465s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/elfutils-locale-0.189-2.3.noarch.rpm"
+      ],
+      [
+        2314,
+        "[  468s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/elfutils-debuginfo-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2315,
+        "[  468s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libasm-debuginfo-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2316,
+        "[  469s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libelf-debuginfo-0.189-2.3.armv7l.rpm"
+      ],
+      [
+        2317,
+        "[  470s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdw-debuginfo-0.189-2.3.armv7l.rpm"
+      ]
+    ]
+  }
+}

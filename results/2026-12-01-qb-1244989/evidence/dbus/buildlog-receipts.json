@@ -1,0 +1,26 @@
+[
+  {
+    "arch": "armv7l",
+    "package": "dbus",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/dbus.buildlog.txt",
+    "sha256": "bade2cc38558b75e0b413082fac028cd6f17c6bc15f583f53d3991b20472e828"
+  },
+  {
+    "arch": "aarch64",
+    "package": "dbus",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/dbus.buildlog.txt",
+    "sha256": "cebe8d81d465f89ea209568596b19e5e5b4f5f559fa31d9a61d983e1a8ede76f"
+  },
+  {
+    "arch": "armv7l",
+    "package": "wayland",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/wayland.buildlog.txt",
+    "sha256": "d1e7d3883aecbe09af046387c95bc3f7c1b08318e709969d6ef76768c0050b7c"
+  },
+  {
+    "arch": "aarch64",
+    "package": "pulseaudio",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/pulseaudio.buildlog.txt",
+    "sha256": "73823d402c9ac625bdf5c711f22d0c33894137e0e74c7f2ca7142d7d54418642"
+  }
+]

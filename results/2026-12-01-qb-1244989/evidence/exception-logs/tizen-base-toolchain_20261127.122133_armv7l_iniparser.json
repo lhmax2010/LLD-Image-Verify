@@ -1,0 +1,103 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "iniparser",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/iniparser.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 553,
+  "bytes": 40953,
+  "sha256": "d3e4ac5247594867d078d57e25dde01b038aa79665040025e30447b879498d64",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 1,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[   89s] [45/110] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        143,
+        "[   89s] [67/110] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        154,
+        "[   89s] [78/110] cumulate binutils-2.43-1.7"
+      ],
+      [
+        159,
+        "[   89s] [83/110] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        180,
+        "[   89s] [104/110] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        182,
+        "[   89s] [106/110] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        356,
+        "[  212s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        357,
+        "[  212s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        358,
+        "[  212s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        366,
+        "[  213s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        417,
+        "[  214s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        418,
+        "[  214s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        419,
+        "[  214s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        401,
+        "[  214s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/iniparser-shared.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libiniparser.so.4 -o libiniparser.so.4.2.6 \"CMakeFiles/iniparser-shared.dir/src/iniparser.c.o\" \"CMakeFiles/iniparser-shared.dir/src/dictionary.c.o\""
+      ]
+    ],
+    "rpm-write": [
+      [
+        533,
+        "[  218s] Wrote: /home/abuild/rpmbuild/SRPMS/iniparser-4.2.6-1.1.src.rpm"
+      ],
+      [
+        534,
+        "[  218s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iniparser-4.2.6-1.1.armv7l.rpm"
+      ],
+      [
+        535,
+        "[  218s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iniparser-debugsource-4.2.6-1.1.armv7l.rpm"
+      ],
+      [
+        536,
+        "[  218s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iniparser-devel-4.2.6-1.1.armv7l.rpm"
+      ],
+      [
+        537,
+        "[  218s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iniparser-debuginfo-4.2.6-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libffi",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libffi.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 852,
+  "bytes": 73506,
+  "sha256": "d80e5d6ef0c387c08971c0a5b6228fcb915d4af569452ac6f857f06fe0c25ae6",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 3,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  250s] [43/118] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        162,
+        "[  250s] [83/118] cumulate binutils-2.43-1.17"
+      ],
+      [
+        166,
+        "[  250s] [87/118] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        174,
+        "[  250s] [95/118] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        191,
+        "[  250s] [112/118] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        194,
+        "[  250s] [115/118] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        387,
+        "[  668s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        388,
+        "[  668s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        389,
+        "[  668s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        704,
+        "[  741s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        705,
+        "[  741s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        706,
+        "[  741s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        477,
+        "[  713s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        531,
+        "[  717s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        680,
+        "[  740s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fexceptions  -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-z,noexecstack -o libffi_convenience.la  src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo   src/aarch64/ffi.lo src/aarch64/sysv.lo"
+      ],
+      [
+        681,
+        "[  740s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fexceptions -no-undefined -version-info `grep -v '^#' ../libtool-version` -Wl,--version-script,libffi.map  '-Wl,-z,relro,--as-needed' '-Wl,--gc-sections' '-Wl,-z,noexecstack'  -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-z,noexecstack -o libffi.la -rpath /usr/lib64 src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo  src/aarch64/ffi.lo src/aarch64/sysv.lo"
+      ],
+      [
+        685,
+        "[  741s] libtool: link: aarch64-tizen-linux-gnu-clang -shared  -fPIC -DPIC  -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wl,--version-script -Wl,libffi.map -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -Wl,-z -Wl,noexecstack -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -Wl,-z -Wl,noexecstack    src/.libs/prep_cif.o src/.libs/types.o src/.libs/raw_api.o src/.libs/java_raw_api.o src/.libs/closures.o src/.libs/tramp.o src/aarch64/.libs/ffi.o src/aarch64/.libs/sysv.o   -Wl,-soname -Wl,libffi.so.8 -o .libs/libffi.so.8.1.4"
+      ]
+    ],
+    "rpm-write": [
+      [
+        834,
+        "[  744s] Wrote: /home/abuild/rpmbuild/SRPMS/libffi-3.4.7-1.14.src.rpm"
+      ],
+      [
+        835,
+        "[  744s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libffi-3.4.7-1.14.aarch64.rpm"
+      ],
+      [
+        836,
+        "[  744s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libffi-debugsource-3.4.7-1.14.aarch64.rpm"
+      ],
+      [
+        837,
+        "[  744s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libffi-devel-3.4.7-1.14.aarch64.rpm"
+      ],
+      [
+        838,
+        "[  745s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libffi-devel-static-3.4.7-1.14.aarch64.rpm"
+      ],
+      [
+        839,
+        "[  745s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libffi-debuginfo-3.4.7-1.14.aarch64.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "expat",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/expat.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1130,
+  "bytes": 102164,
+  "sha256": "ceaed49fcdf99d35196ba884fcfb14108be43cde91a81993cdaa03ac5a5633ca",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 4,
+    "final-link": 13,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  314s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  314s] [82/116] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  314s] [86/116] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        172,
+        "[  314s] [93/116] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        189,
+        "[  314s] [110/116] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  314s] [113/116] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        380,
+        "[  731s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        381,
+        "[  731s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        382,
+        "[  731s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        896,
+        "[  861s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        897,
+        "[  861s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        898,
+        "[  861s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        454,
+        "[  771s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        531,
+        "[  778s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ],
+      [
+        661,
+        "[  832s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        738,
+        "[  837s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        827,
+        "[  857s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -lm -no-undefined -version-info 12:1:11 -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o libexpat.la -rpath /usr/lib64 xmlparse.lo xmltok.lo xmlrole.lo"
+      ],
+      [
+        828,
+        "[  857s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o libtestpat.la  libtestpat_la-xmlparse.lo libtestpat_la-xmltok.lo libtestpat_la-xmlrole.lo"
+      ],
+      [
+        829,
+        "[  858s] libtool: link: aarch64-tizen-linux-gnu-clang -shared  -fPIC -DPIC  -Wall -Wextra -Wmissing-prototypes -Wstrict-prototypes -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections    .libs/xmlparse.o .libs/xmltok.o .libs/xmlrole.o   -lm -Wl,-soname -Wl,libexpat.so.1 -o .libs/libexpat.so.1.11.1"
+      ],
+      [
+        845,
+        "[  858s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o elements elements.o ../lib/libexpat.la"
+      ],
+      [
+        846,
+        "[  858s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o element_declarations element_declarations.o ../lib/libexpat.la"
+      ],
+      [
+        847,
+        "[  858s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o outline outline.o ../lib/libexpat.la"
+      ],
+      [
+        848,
+        "[  859s] libtool: link: aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -o .libs/elements elements.o  ../lib/.libs/libexpat.so -lm -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        849,
+        "[  859s] libtool: link: aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -o .libs/element_declarations element_declarations.o  ../lib/.libs/libexpat.so -lm -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        850,
+        "[  859s] libtool: link: aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -o .libs/outline outline.o  ../lib/.libs/libexpat.so -lm -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        862,
+        "[  859s] /bin/sh ../../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o benchmark benchmark.o ../../lib/libexpat.la"
+      ],
+      [
+        863,
+        "[  860s] libtool: link: aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -o .libs/benchmark benchmark.o  ../../lib/.libs/libexpat.so -lm -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        876,
+        "[  860s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -lm  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o xmlwf xmlwf-xmlwf.o xmlwf-xmlfile.o xmlwf-codepage.o xmlwf-unixfilemap.o ../lib/libexpat.la"
+      ],
+      [
+        877,
+        "[  861s] libtool: link: aarch64-tizen-linux-gnu-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fno-strict-aliasing -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -o .libs/xmlwf xmlwf-xmlwf.o xmlwf-xmlfile.o xmlwf-codepage.o xmlwf-unixfilemap.o  ../lib/.libs/libexpat.so -lm -Wl,-rpath -Wl,/usr/lib64"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1111,
+        "[  866s] Wrote: /home/abuild/rpmbuild/SRPMS/expat-2.7.3-1.17.src.rpm"
+      ],
+      [
+        1112,
+        "[  866s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/expat-2.7.3-1.17.aarch64.rpm"
+      ],
+      [
+        1113,
+        "[  866s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/expat-debugsource-2.7.3-1.17.aarch64.rpm"
+      ],
+      [
+        1114,
+        "[  866s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libexpat-2.7.3-1.17.aarch64.rpm"
+      ],
+      [
+        1115,
+        "[  866s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libexpat-devel-2.7.3-1.17.aarch64.rpm"
+      ],
+      [
+        1116,
+        "[  866s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/expat-debuginfo-2.7.3-1.17.aarch64.rpm"
+      ],
+      [
+        1117,
+        "[  866s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libexpat-debuginfo-2.7.3-1.17.aarch64.rpm"
+      ]
+    ]
+  }
+}

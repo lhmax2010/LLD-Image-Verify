@@ -1,0 +1,115 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libtool",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libtool.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2836,
+  "bytes": 197739,
+  "sha256": "6085dde9905b47a14436140bd0cf02dc56954a95c8838db53bfe7aecc7b25944",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "configured-linker": 4,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  258s] [43/120] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        164,
+        "[  258s] [85/120] cumulate binutils-2.43-1.16"
+      ],
+      [
+        168,
+        "[  258s] [89/120] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        176,
+        "[  258s] [97/120] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        192,
+        "[  258s] [113/120] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        195,
+        "[  258s] [116/120] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        401,
+        "[  673s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        402,
+        "[  673s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        403,
+        "[  673s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        700,
+        "[  731s] running CONFIG_SHELL=/bin/sh /bin/sh ./configure --build=aarch64-tizen-linux-gnu --host=aarch64-tizen-linux-gnu --program-prefix= --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libexecdir=/usr/libexec --localstatedir=/var --sharedstatedir=/usr/com --mandir=/usr/share/man CFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g --prefix=/usr --infodir=/usr/share/info --libdir=/usr/lib64 build_alias=aarch64-tizen-linux-gnu host_alias=aarch64-tizen-linux-gnu CC=aarch64-tizen-linux-gnu-clang LDFLAGS=-Wl,-z,relro,--as-needed -Wl,--gc-sections CXX=aarch64-tizen-linux-gnu-clang++ CXXFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g --no-create --no-recursion"
+      ],
+      [
+        2621,
+        "[  810s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        2622,
+        "[  810s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        2623,
+        "[  810s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        460,
+        "[  685s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        555,
+        "[  694s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ],
+      [
+        745,
+        "[  733s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        840,
+        "[  742s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2819,
+        "[  819s] Wrote: /home/abuild/rpmbuild/SRPMS/libtool-2.5.4-1.14.src.rpm"
+      ],
+      [
+        2820,
+        "[  820s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libtool-2.5.4-1.14.aarch64.rpm"
+      ],
+      [
+        2821,
+        "[  820s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libtool-debugsource-2.5.4-1.14.aarch64.rpm"
+      ],
+      [
+        2822,
+        "[  820s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libltdl-2.5.4-1.14.aarch64.rpm"
+      ],
+      [
+        2823,
+        "[  820s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libltdl-debuginfo-2.5.4-1.14.aarch64.rpm"
+      ]
+    ]
+  }
+}

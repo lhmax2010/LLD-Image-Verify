@@ -1,0 +1,174 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "expat",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/expat.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1125,
+  "bytes": 106019,
+  "sha256": "c0c0043d85a674d2aed49a04f77f3dd7bccfa355cde11870b054802f97149e0a",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 4,
+    "final-link": 13,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  255s] [44/115] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  255s] [64/115] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  255s] [77/115] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  255s] [86/115] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[  255s] [109/115] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        187,
+        "[  255s] [111/115] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        375,
+        "[  693s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        376,
+        "[  693s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        377,
+        "[  693s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        891,
+        "[  805s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        892,
+        "[  805s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        893,
+        "[  805s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        449,
+        "[  722s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        526,
+        "[  729s] checking for ld used by armv7l-tizen-linux-gnueabi-clang++... /usr/bin/ld"
+      ],
+      [
+        656,
+        "[  778s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        733,
+        "[  783s] checking for ld used by armv7l-tizen-linux-gnueabi-clang++... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        822,
+        "[  801s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -lm -no-undefined -version-info 12:1:11 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o libexpat.la -rpath /usr/lib xmlparse.lo xmltok.lo xmlrole.lo"
+      ],
+      [
+        823,
+        "[  802s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o libtestpat.la  libtestpat_la-xmlparse.lo libtestpat_la-xmltok.lo libtestpat_la-xmlrole.lo"
+      ],
+      [
+        825,
+        "[  802s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Wall -Wextra -Wmissing-prototypes -Wstrict-prototypes -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections    .libs/xmlparse.o .libs/xmltok.o .libs/xmlrole.o   -lm -Wl,-soname -Wl,libexpat.so.1 -o .libs/libexpat.so.1.11.1"
+      ],
+      [
+        839,
+        "[  802s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o elements elements.o ../lib/libexpat.la"
+      ],
+      [
+        840,
+        "[  802s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o outline outline.o ../lib/libexpat.la"
+      ],
+      [
+        842,
+        "[  802s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o element_declarations element_declarations.o ../lib/libexpat.la"
+      ],
+      [
+        843,
+        "[  803s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -pie -o .libs/outline outline.o  ../lib/.libs/libexpat.so -lm"
+      ],
+      [
+        844,
+        "[  803s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -pie -o .libs/elements elements.o  ../lib/.libs/libexpat.so -lm"
+      ],
+      [
+        845,
+        "[  803s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -pie -o .libs/element_declarations element_declarations.o  ../lib/.libs/libexpat.so -lm"
+      ],
+      [
+        857,
+        "[  803s] /bin/sh ../../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o benchmark benchmark.o ../../lib/libexpat.la"
+      ],
+      [
+        858,
+        "[  804s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -pie -o .libs/benchmark benchmark.o  ../../lib/.libs/libexpat.so -lm"
+      ],
+      [
+        871,
+        "[  804s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -lm  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o xmlwf xmlwf-xmlwf.o xmlwf-xmlfile.o xmlwf-codepage.o xmlwf-unixfilemap.o ../lib/libexpat.la"
+      ],
+      [
+        872,
+        "[  805s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fno-strict-aliasing -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -pie -o .libs/xmlwf xmlwf-xmlwf.o xmlwf-xmlfile.o xmlwf-codepage.o xmlwf-unixfilemap.o  ../lib/.libs/libexpat.so -lm"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1106,
+        "[  807s] Wrote: /home/abuild/rpmbuild/SRPMS/expat-2.7.3-1.19.src.rpm"
+      ],
+      [
+        1107,
+        "[  807s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/expat-2.7.3-1.19.armv7l.rpm"
+      ],
+      [
+        1108,
+        "[  807s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/expat-debugsource-2.7.3-1.19.armv7l.rpm"
+      ],
+      [
+        1109,
+        "[  807s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libexpat-2.7.3-1.19.armv7l.rpm"
+      ],
+      [
+        1110,
+        "[  808s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libexpat-devel-2.7.3-1.19.armv7l.rpm"
+      ],
+      [
+        1111,
+        "[  808s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/expat-debuginfo-2.7.3-1.19.armv7l.rpm"
+      ],
+      [
+        1112,
+        "[  808s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libexpat-debuginfo-2.7.3-1.19.armv7l.rpm"
+      ]
+    ]
+  }
+}

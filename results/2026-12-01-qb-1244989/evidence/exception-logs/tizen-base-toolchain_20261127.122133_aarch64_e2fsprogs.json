@@ -1,0 +1,226 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "e2fsprogs",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/e2fsprogs.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2432,
+  "bytes": 339657,
+  "sha256": "4544f33cc5b0edd7aa3850f13fdbf45dc436e992367082b56d4bc66835221f31",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 24,
+    "rpm-write": 12
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  261s] [43/118] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        163,
+        "[  261s] [84/118] cumulate binutils-2.43-1.17"
+      ],
+      [
+        167,
+        "[  261s] [88/118] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        174,
+        "[  261s] [95/118] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        191,
+        "[  261s] [112/118] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        194,
+        "[  261s] [115/118] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        396,
+        "[  695s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        397,
+        "[  695s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        398,
+        "[  695s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1681,
+        "[  758s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1682,
+        "[  758s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1683,
+        "[  758s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        497,
+        "[  707s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        803,
+        "[  742s] aarch64-tizen-linux-gnu-clang  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -o subst subst.o"
+      ],
+      [
+        1064,
+        "[  747s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -flto  -D_FORTIFY_SOURCE=2 -fstack-protector-strong -fPIE  -I. -I../../lib -I../../lib -DHAVE_CONFIG_H  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -o gen_crc32ctable \\"
+      ],
+      [
+        1480,
+        "[  752s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -rdynamic -o e2fsck unix.o e2fsck.o super.o pass1.o pass1b.o pass2.o pass3.o pass4.o pass5.o journal.o badblocks.o util.o dirinfo.o dx_dirinfo.o ehandler.o problem.o message.o quota.o recovery.o region.o revoke.o ea_refcount.o rehash.o logfile.o sigcatcher.o  readahead.o extents.o encrypted_files.o  ../lib/libsupport.a ../lib/libext2fs.so ../lib/libcom_err.so  -lblkid  -luuid   ../lib/libe2p.so -ldl"
+      ],
+      [
+        1518,
+        "[  755s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o debugfs debug_cmds.o debugfs.o util.o ncheck.o icheck.o ls.o lsdel.o dump.o set_fields.o logdump.o htree.o unused.o e2freefrag.o filefrag.o extent_cmds.o extent_inode.o zap.o create_inode.o quota.o xattrs.o journal.o revoke.o recovery.o do_journal.o  ../lib/libsupport.a ../lib/libext2fs.so ../lib/libe2p.so ../lib/libss.so  ../lib/libcom_err.so  -lblkid  -luuid  -ldl"
+      ],
+      [
+        1575,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o badblocks badblocks.o ../lib/libext2fs.so ../lib/libcom_err.so   ../lib/libsupport.a \\"
+      ],
+      [
+        1577,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o dumpe2fs dumpe2fs.o ../lib/libext2fs.so ../lib/libcom_err.so   ../lib/libsupport.a \\"
+      ],
+      [
+        1580,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o logsave logsave.o"
+      ],
+      [
+        1581,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o e2image e2image.o ../lib/libext2fs.so ../lib/libcom_err.so   ../lib/libsupport.a \\"
+      ],
+      [
+        1583,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o e2undo e2undo.o ../lib/libext2fs.so ../lib/libcom_err.so   ../lib/libsupport.a \\"
+      ],
+      [
+        1585,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o chattr chattr.o ../lib/libe2p.so ../lib/libcom_err.so  \\"
+      ],
+      [
+        1587,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o lsattr lsattr.o ../lib/libe2p.so ../lib/libcom_err.so  \\"
+      ],
+      [
+        1589,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o mklost+found mklost+found.o \\"
+      ],
+      [
+        1591,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o filefrag filefrag.o"
+      ],
+      [
+        1592,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o e2freefrag e2freefrag.o \\"
+      ],
+      [
+        1594,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o e4defrag e4defrag.o ../lib/libext2fs.so ../lib/libcom_err.so   ../lib/libsupport.a \\"
+      ],
+      [
+        1596,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o e4crypt e4crypt.o \\"
+      ],
+      [
+        1598,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o e2fuzz e2fuzz.o ../lib/libext2fs.so ../lib/libcom_err.so   ../lib/libsupport.a \\"
+      ],
+      [
+        1601,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o e2initrd_helper e2initrd_helper.o ../lib/libext2fs.so ../lib/libcom_err.so   ../lib/libsupport.a \\"
+      ],
+      [
+        1603,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o mke2fs mke2fs.o util.o default_profile.o mk_hugefiles.o create_inode.o ../lib/libext2fs.so ../lib/libcom_err.so   ../lib/libsupport.a -lblkid  \\"
+      ],
+      [
+        1606,
+        "[  756s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o tune2fs tune2fs.o util.o journal.o recovery.o revoke.o ../lib/libext2fs.so ../lib/libcom_err.so   ../lib/libsupport.a \\"
+      ],
+      [
+        1636,
+        "[  757s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o test_extent extent.o test_extent.o ../lib/libe2p.so ../lib/libext2fs.so ../lib/libcom_err.so"
+      ],
+      [
+        1638,
+        "[  757s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../lib -o resize2fs extent.o resize2fs.o main.o online.o resource_track.o sim_progress.o ../lib/libe2p.so ../lib/libext2fs.so ../lib/libcom_err.so"
+      ],
+      [
+        1645,
+        "[  758s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../../lib -o crcsum crcsum.o ../../lib/libext2fs.so ../../lib/libss.so  ../../lib/libcom_err.so"
+      ],
+      [
+        1647,
+        "[  758s] aarch64-tizen-linux-gnu-clang  -pthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -Wl,-z,relro -Wl,-z,now -fPIE -pie -Wl,-rpath-link,../../lib -o test_icount test_icount.o test_icount_cmds.o ../../lib/libext2fs.so ../../lib/libss.so  ../../lib/libcom_err.so"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2408,
+        "[  774s] Wrote: /home/abuild/rpmbuild/SRPMS/e2fsprogs-1.46.0-1.13.src.rpm"
+      ],
+      [
+        2409,
+        "[  774s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/e2fsprogs-1.46.0-1.13.aarch64.rpm"
+      ],
+      [
+        2410,
+        "[  776s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/e2fsprogs-debugsource-1.46.0-1.13.aarch64.rpm"
+      ],
+      [
+        2411,
+        "[  776s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/e2fsprogs-devel-1.46.0-1.13.aarch64.rpm"
+      ],
+      [
+        2412,
+        "[  776s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libext2fs-1.46.0-1.13.aarch64.rpm"
+      ],
+      [
+        2413,
+        "[  776s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libext2fs-devel-1.46.0-1.13.aarch64.rpm"
+      ],
+      [
+        2414,
+        "[  776s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libcom_err-1.46.0-1.13.aarch64.rpm"
+      ],
+      [
+        2415,
+        "[  776s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libcom_err-devel-1.46.0-1.13.aarch64.rpm"
+      ],
+      [
+        2416,
+        "[  776s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/e2fsprogs-docs-1.46.0-1.13.aarch64.rpm"
+      ],
+      [
+        2417,
+        "[  777s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/e2fsprogs-debuginfo-1.46.0-1.13.aarch64.rpm"
+      ],
+      [
+        2418,
+        "[  777s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libext2fs-debuginfo-1.46.0-1.13.aarch64.rpm"
+      ],
+      [
+        2419,
+        "[  778s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libcom_err-debuginfo-1.46.0-1.13.aarch64.rpm"
+      ]
+    ]
+  }
+}

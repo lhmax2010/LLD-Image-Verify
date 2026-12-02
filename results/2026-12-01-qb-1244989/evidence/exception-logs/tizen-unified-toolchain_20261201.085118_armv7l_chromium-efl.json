@@ -1,0 +1,131 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "chromium-efl",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/chromium-efl.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 65355,
+  "bytes": 6584200,
+  "sha256": "aa2a6068c7c4c3e223d211a2252c4712957edbca25f8a0e983c5b73530c2d6b0",
+  "matches": {
+    "build-root": 7,
+    "compiler-export": 6,
+    "explicit-link-mode": 3,
+    "rpm-write": 10
+  },
+  "evidence": {
+    "build-root": [
+      [
+        384,
+        "[   21s] [97/623] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        477,
+        "[   22s] [190/623] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        483,
+        "[   22s] [196/623] cumulate rust-1.90.0-1"
+      ],
+      [
+        509,
+        "[   22s] [222/623] keeping binutils-2.43-1.18"
+      ],
+      [
+        534,
+        "[   22s] [247/623] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        646,
+        "[   22s] [359/623] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        653,
+        "[   22s] [366/623] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        1519,
+        "[  535s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1520,
+        "[  535s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1521,
+        "[  535s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        64191,
+        "[ 8086s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        64192,
+        "[ 8086s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        64193,
+        "[ 8086s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "explicit-link-mode": [
+      [
+        1564,
+        "[  535s] + ./tizen_src/build/gn_chromiumefl.sh is_tizen=true 'lib_ro_root_dir=\"/usr/share/chromium-efl\"' 'app_ro_root_dir=\"/usr/apps/org.tizen.chromium-efl\"' 'app_rw_root_dir=\"/opt/usr/globalapps/org.tizen.chromium-efl\"' 'app_upgrade_shared_dir=\"/opt/usr/globalapps/org.tizen.chromium-efl-upgrade/shared\"' 'package_id=\"org.tizen.chromium-efl\"' tizen_version=110 tizen_version_major=11 tizen_version_minor=0 tizen_version_patch=0 exclude_unwind_tables=false enable_mlgo=false tizen_passkey_support=true use_wayland=true is_clang=true use_system_icu=true use_system_vpx=true tizen_release_build=false build_chrome=true tizen_video_assistant=true enable_rust=true build_wv=true use_ecore=true use_tcore_by_default=false enable_ewk_interface=true ozone_auto_platforms=false enable_wrt_js=true enable_process_group=false tizen_atmos_decoder_enable=false 'xwalk_extension_path=\"/usr/lib/tizen-extensions-crosswalk\"' 'xwalk_extension_service_path=\"/usr/lib/tizen-extensions-crosswalk-service\"' enable_platform_api_wrapper=false disable_node_v8_component=false"
+      ],
+      [
+        1647,
+        "[  536s]     * use_lld=true"
+      ],
+      [
+        1675,
+        "[  536s]     * is_clang=true"
+      ]
+    ],
+    "rpm-write": [
+      [
+        65334,
+        "[ 8657s] Wrote: /home/abuild/rpmbuild/SRPMS/chromium-efl-1.1.144-1.src.rpm"
+      ],
+      [
+        65335,
+        "[ 8667s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/chromium-efl-1.1.144-1.armv7l.rpm"
+      ],
+      [
+        65336,
+        "[ 8680s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/chromium-efl-debugsource-1.1.144-1.armv7l.rpm"
+      ],
+      [
+        65337,
+        "[ 8689s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/chromium-efl-squashfs-1.1.144-1.armv7l.rpm"
+      ],
+      [
+        65338,
+        "[ 8699s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/chromium-efl-tpk-1.1.144-1.armv7l.rpm"
+      ],
+      [
+        65339,
+        "[ 8699s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/chromium-efl-devel-1.1.144-1.armv7l.rpm"
+      ],
+      [
+        65340,
+        "[ 8702s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/chromium-efl-browser-1.1.144-1.armv7l.rpm"
+      ],
+      [
+        65341,
+        "[ 8712s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/chromium-efl-upgrade-tpk-1.1.144-1.armv7l.rpm"
+      ],
+      [
+        65342,
+        "[ 8729s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/chromium-efl-debuginfo-1.1.144-1.armv7l.rpm"
+      ],
+      [
+        65343,
+        "[ 8729s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/chromium-efl-browser-debuginfo-1.1.144-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

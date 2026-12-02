@@ -1,0 +1,130 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "xmlsec1",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/xmlsec1.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1216,
+  "bytes": 86415,
+  "sha256": "3f4256b1901f263d8375953597797e862b747cb635be8d1098ba6daa6b94fed1",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 2,
+    "rpm-write": 10
+  },
+  "evidence": {
+    "build-root": [
+      [
+        125,
+        "[   24s] [46/132] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        168,
+        "[   24s] [89/132] cumulate binutils-2.43-1.8"
+      ],
+      [
+        171,
+        "[   24s] [92/132] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        178,
+        "[   24s] [99/132] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        199,
+        "[   24s] [120/132] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        202,
+        "[   24s] [123/132] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        423,
+        "[  109s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        424,
+        "[  109s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        425,
+        "[  109s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        799,
+        "[  192s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        800,
+        "[  192s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        801,
+        "[  192s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        490,
+        "[  158s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        871,
+        "[  193s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/xmlsec1-1.3.9/src/openssl; /bin/sh \"/home/abuild/rpmbuild/BUILD/xmlsec1-1.3.9/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -version-info 4:9:3 -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o libxmlsec1-openssl.la -rpath /usr/lib64 libxmlsec1_openssl_la-app.lo libxmlsec1_openssl_la-ciphers.lo libxmlsec1_openssl_la-crypto.lo libxmlsec1_openssl_la-digests.lo libxmlsec1_openssl_la-evp.lo libxmlsec1_openssl_la-kdf.lo libxmlsec1_openssl_la-key_agrmnt.lo libxmlsec1_openssl_la-keysstore.lo libxmlsec1_openssl_la-hmac.lo libxmlsec1_openssl_la-kw_aes.lo libxmlsec1_openssl_la-kw_des.lo libxmlsec1_openssl_la-kt_rsa.lo libxmlsec1_openssl_la-signatures.lo libxmlsec1_openssl_la-signatures_legacy.lo libxmlsec1_openssl_la-symkeys.lo libxmlsec1_openssl_la-x509.lo libxmlsec1_openssl_la-x509vfy.lo -Wl,-rpath-link -Wl,/usr/lib64 -L/usr/lib64 -lcrypto -L/usr//usr/lib64 -lxslt -lxml2 -L/usr//usr/lib64 -lxml2 ../libxmlsec1.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/xmlsec1-1.3.9-1.1.aarch64)"
+      ],
+      [
+        889,
+        "[  194s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/xmlsec1-1.3.9/src/gcrypt; /bin/sh \"/home/abuild/rpmbuild/BUILD/xmlsec1-1.3.9/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE -version-info 4:9:3 -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o libxmlsec1-gcrypt.la -rpath /usr/lib64 libxmlsec1_gcrypt_la-app.lo libxmlsec1_gcrypt_la-asn1.lo libxmlsec1_gcrypt_la-ciphers.lo libxmlsec1_gcrypt_la-crypto.lo libxmlsec1_gcrypt_la-digests.lo libxmlsec1_gcrypt_la-hmac.lo libxmlsec1_gcrypt_la-kt_rsa.lo libxmlsec1_gcrypt_la-kw_aes.lo libxmlsec1_gcrypt_la-kw_des.lo libxmlsec1_gcrypt_la-symkeys.lo libxmlsec1_gcrypt_la-asymkeys.lo libxmlsec1_gcrypt_la-signatures.lo -lgcrypt -L/usr//usr/lib64 -lxslt -lxml2 -L/usr//usr/lib64 -lxml2 ../libxmlsec1.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/xmlsec1-1.3.9-1.1.aarch64)"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1191,
+        "[  204s] Wrote: /home/abuild/rpmbuild/SRPMS/xmlsec1-1.3.9-1.1.src.rpm"
+      ],
+      [
+        1192,
+        "[  204s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xmlsec1-1.3.9-1.1.aarch64.rpm"
+      ],
+      [
+        1193,
+        "[  205s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xmlsec1-debugsource-1.3.9-1.1.aarch64.rpm"
+      ],
+      [
+        1194,
+        "[  205s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xmlsec1-gcrypt-1.3.9-1.1.aarch64.rpm"
+      ],
+      [
+        1195,
+        "[  205s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xmlsec1-openssl-1.3.9-1.1.aarch64.rpm"
+      ],
+      [
+        1196,
+        "[  205s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xmlsec1-devel-1.3.9-1.1.aarch64.rpm"
+      ],
+      [
+        1197,
+        "[  208s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xmlsec1-devel-static-1.3.9-1.1.aarch64.rpm"
+      ],
+      [
+        1198,
+        "[  208s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xmlsec1-debuginfo-1.3.9-1.1.aarch64.rpm"
+      ],
+      [
+        1199,
+        "[  208s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xmlsec1-gcrypt-debuginfo-1.3.9-1.1.aarch64.rpm"
+      ],
+      [
+        1200,
+        "[  209s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xmlsec1-openssl-debuginfo-1.3.9-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

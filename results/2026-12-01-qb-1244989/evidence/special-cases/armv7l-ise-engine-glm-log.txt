@@ -1,0 +1,8 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/ise-engine-glm.buildlog.txt
+L227: [   26s] -- The C compiler identification is Clang 22.1.8
+L228: [   26s] -- The CXX compiler identification is Clang 22.1.8
+L259: [   27s] make[1]: Nothing to be done for 'all'.
+L282: [   27s] make[1]: Nothing to be done for 'all'.
+L287: [   27s] make[1]: Nothing to be done for 'preinstall'.
+L293: [   27s] -- Installing: /home/abuild/rpmbuild/BUILDROOT/ise-engine-glm-1.0.18-1.arm/usr/lib/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so
+L304: [   28s] extracting debug info from /home/abuild/rpmbuild/BUILDROOT/ise-engine-glm-1.0.18-1.arm/usr/lib/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so

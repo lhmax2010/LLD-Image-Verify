@@ -1,0 +1,139 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "libdrm",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/libdrm.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 912,
+  "bytes": 65941,
+  "sha256": "b37281e157bec284d9e34085a902f0cf281fa0de2632d2d8137a993e9423d48d",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 15
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   44s] [47/118] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        147,
+        "[   44s] [71/118] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        159,
+        "[   44s] [83/118] cumulate binutils-2.43-1.7"
+      ],
+      [
+        164,
+        "[   44s] [88/118] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        188,
+        "[   44s] [112/118] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        190,
+        "[   44s] [114/118] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        397,
+        "[  127s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        398,
+        "[  127s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        399,
+        "[  127s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        573,
+        "[  146s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        574,
+        "[  146s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        575,
+        "[  146s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        411,
+        "[  138s] C linker for the host machine: armv7l-tizen-linux-gnueabi-clang ld.bfd 2.43"
+      ]
+    ],
+    "rpm-write": [
+      [
+        881,
+        "[  165s] Wrote: /home/abuild/rpmbuild/SRPMS/libdrm-2.4.131-1.1.src.rpm"
+      ],
+      [
+        882,
+        "[  165s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        883,
+        "[  165s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-debugsource-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        884,
+        "[  165s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-tools-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        885,
+        "[  165s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-exynos-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        886,
+        "[  166s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-exynos-devel-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        887,
+        "[  166s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-tools-exynos-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        888,
+        "[  166s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-devel-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        889,
+        "[  166s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-freedreno-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        890,
+        "[  166s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-freedreno-devel-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        891,
+        "[  166s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-debuginfo-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        892,
+        "[  167s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-tools-debuginfo-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        893,
+        "[  167s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-exynos-debuginfo-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        894,
+        "[  167s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-tools-exynos-debuginfo-2.4.131-1.1.armv7l.rpm"
+      ],
+      [
+        895,
+        "[  167s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libdrm-freedreno-debuginfo-2.4.131-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

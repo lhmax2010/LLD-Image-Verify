@@ -1,0 +1,130 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "libpsl",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/libpsl.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 963,
+  "bytes": 66818,
+  "sha256": "dcbbbabe9d1bba2952935c6fc2dc0deb0174a07f6bc894e39c2bd10557ec7c4e",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 4,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   29s] [47/116] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        148,
+        "[   29s] [72/116] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        158,
+        "[   29s] [82/116] cumulate binutils-2.43-1.7"
+      ],
+      [
+        164,
+        "[   29s] [88/116] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        186,
+        "[   29s] [110/116] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        188,
+        "[   29s] [112/116] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        393,
+        "[   96s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        394,
+        "[   96s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        395,
+        "[   96s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        692,
+        "[  177s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        693,
+        "[  177s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        694,
+        "[  177s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        430,
+        "[  104s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        493,
+        "[  116s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        648,
+        "[  157s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -no-undefined -version-info 8:2:3 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libpsl.la -rpath /usr/lib libpsl_la-psl.lo libpsl_la-lookup_string_in_fixed_set.lo    -licuuc"
+      ],
+      [
+        649,
+        "[  157s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  .libs/libpsl_la-psl.o .libs/libpsl_la-lookup_string_in_fixed_set.o   -licuuc  -Os -fstack-protector -g2 -gdwarf-4 -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -g -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections   -Wl,-soname -Wl,libpsl.so.5 -o .libs/libpsl.so.5.3.2"
+      ],
+      [
+        659,
+        "[  159s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o psl psl.o ../src/libpsl.la -licuuc"
+      ],
+      [
+        660,
+        "[  159s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -o .libs/psl psl.o  ../src/.libs/libpsl.so -licuuc"
+      ]
+    ],
+    "rpm-write": [
+      [
+        941,
+        "[  185s] Wrote: /home/abuild/rpmbuild/SRPMS/libpsl-0.21.0-1.1.src.rpm"
+      ],
+      [
+        942,
+        "[  185s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpsl-0.21.0-1.1.armv7l.rpm"
+      ],
+      [
+        943,
+        "[  185s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpsl-debugsource-0.21.0-1.1.armv7l.rpm"
+      ],
+      [
+        944,
+        "[  185s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpsl-devel-0.21.0-1.1.armv7l.rpm"
+      ],
+      [
+        945,
+        "[  185s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/psl-0.21.0-1.1.armv7l.rpm"
+      ],
+      [
+        946,
+        "[  185s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpsl-debuginfo-0.21.0-1.1.armv7l.rpm"
+      ],
+      [
+        947,
+        "[  185s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/psl-debuginfo-0.21.0-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

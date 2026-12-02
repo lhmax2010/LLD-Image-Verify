@@ -1,0 +1,103 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "jsoncpp",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/jsoncpp.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 647,
+  "bytes": 53828,
+  "sha256": "04989cec5c8a9cfcefd05fc55074f83f6ae0fd265f89d0df2a6279eaadc81750",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 1,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[  180s] [44/118] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        162,
+        "[  180s] [83/118] cumulate binutils-2.43-1.17"
+      ],
+      [
+        166,
+        "[  180s] [87/118] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        173,
+        "[  180s] [94/118] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        191,
+        "[  180s] [112/118] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        194,
+        "[  180s] [115/118] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        373,
+        "[  576s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        374,
+        "[  576s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        375,
+        "[  576s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        394,
+        "[  576s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        477,
+        "[  579s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        478,
+        "[  579s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        479,
+        "[  579s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        461,
+        "[  579s] /bin/aarch64-tizen-linux-gnu-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/jsoncpp_lib.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libjsoncpp.so.26 -o ../../lib/libjsoncpp.so.1.9.6 CMakeFiles/jsoncpp_lib.dir/json_reader.cpp.o CMakeFiles/jsoncpp_lib.dir/json_value.cpp.o CMakeFiles/jsoncpp_lib.dir/json_writer.cpp.o"
+      ]
+    ],
+    "rpm-write": [
+      [
+        631,
+        "[  580s] Wrote: /home/abuild/rpmbuild/SRPMS/jsoncpp-1.9.6-1.14.src.rpm"
+      ],
+      [
+        632,
+        "[  581s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/jsoncpp-1.9.6-1.14.aarch64.rpm"
+      ],
+      [
+        633,
+        "[  581s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/jsoncpp-debugsource-1.9.6-1.14.aarch64.rpm"
+      ],
+      [
+        634,
+        "[  581s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/jsoncpp-devel-1.9.6-1.14.aarch64.rpm"
+      ],
+      [
+        635,
+        "[  581s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/jsoncpp-debuginfo-1.9.6-1.14.aarch64.rpm"
+      ]
+    ]
+  }
+}

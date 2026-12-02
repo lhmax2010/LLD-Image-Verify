@@ -1,0 +1,3 @@
+Validated the exact Unified and Base IDs, six image digest receipts, 11,273 unique instance keys,
+4,784 exception records, 210 package/architecture rows, 126 module links, four CRC canaries,
+26 recovered Unified source owners, all report links, and no credential/session-value matches.

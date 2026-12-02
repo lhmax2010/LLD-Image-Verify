@@ -1,0 +1,176 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "boost",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/boost.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 28314,
+  "bytes": 3532361,
+  "sha256": "2bf476a78c461e50f42c77a8fa37f3180e4d5948bdb2be784b85cdad00df9a90",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "rpm-write": 64
+  },
+  "evidence": {
+    "build-root": [
+      [
+        128,
+        "[   20s] [52/124] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        153,
+        "[   20s] [77/124] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        163,
+        "[   20s] [87/124] cumulate binutils-2.43-1.7"
+      ],
+      [
+        169,
+        "[   20s] [93/124] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        192,
+        "[   20s] [116/124] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        194,
+        "[   20s] [118/124] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        386,
+        "[  113s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        387,
+        "[  113s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        388,
+        "[  113s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        389,
+        "[  113s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        4355,
+        "[  443s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        4356,
+        "[  443s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        4357,
+        "[  443s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        28234,
+        "[ 1649s] Wrote: /home/abuild/rpmbuild/SRPMS/boost-1.83.0-1.1.src.rpm"
+      ],
+      [
+        28235,
+        "[ 1649s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28236,
+        "[ 1649s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-debugsource-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28237,
+        "[ 1656s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-devel-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28238,
+        "[ 1656s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/boost-license-1.83.0-1.1.noarch.rpm"
+      ],
+      [
+        28239,
+        "[ 1656s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/boost-doc-html-1.83.0-1.1.noarch.rpm"
+      ],
+      [
+        28240,
+        "[ 1656s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-atomic-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28241,
+        "[ 1656s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-container-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28242,
+        "[ 1656s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-context-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28243,
+        "[ 1656s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-coroutine-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28244,
+        "[ 1656s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-contract-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28245,
+        "[ 1656s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-fiber-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28246,
+        "[ 1656s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-date-time-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28247,
+        "[ 1657s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-filesystem-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28248,
+        "[ 1657s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-graph-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28249,
+        "[ 1657s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-iostreams-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28250,
+        "[ 1657s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-log-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28251,
+        "[ 1657s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-math-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28252,
+        "[ 1657s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-test-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28253,
+        "[ 1658s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-program-options-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28254,
+        "[ 1658s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-python3-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28255,
+        "[ 1658s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-serialization-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28256,
+        "[ 1658s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost_stacktrace-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28257,
+        "[ 1658s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-system-1.83.0-1.1.armv7l.rpm"
+      ],
+      [
+        28258,
+        "[ 1658s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/boost-thread-1.83.0-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

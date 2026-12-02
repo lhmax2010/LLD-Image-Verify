@@ -1,0 +1,88 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "org.tizen.stt-engine-default",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/org.tizen.stt-engine-default.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 495,
+  "bytes": 39371,
+  "sha256": "d13c9376cf1d7a287177ae1d358ff08a49cec1fa74f32f7162a5969ca56df71e",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "rpm-write": 3
+  },
+  "evidence": {
+    "build-root": [
+      [
+        89,
+        "[    8s] [45/120] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        109,
+        "[    8s] [65/120] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        123,
+        "[    8s] [79/120] keeping binutils-2.43-1.18"
+      ],
+      [
+        132,
+        "[    8s] [88/120] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        158,
+        "[    8s] [114/120] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        160,
+        "[    8s] [116/120] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        219,
+        "[   14s] -- The C compiler identification is GNU 14.2.0"
+      ],
+      [
+        266,
+        "[   15s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        267,
+        "[   15s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        268,
+        "[   15s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        288,
+        "[   15s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        289,
+        "[   15s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        290,
+        "[   15s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        481,
+        "[   18s] Wrote: /home/abuild/rpmbuild/SRPMS/org.tizen.stt-engine-default-1.100.3-1.src.rpm"
+      ],
+      [
+        482,
+        "[   21s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/org.tizen.stt-engine-default-1.100.3-1.armv7l.rpm"
+      ],
+      [
+        483,
+        "[   22s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/org.tizen.stt-engine-default-debugsource-1.100.3-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

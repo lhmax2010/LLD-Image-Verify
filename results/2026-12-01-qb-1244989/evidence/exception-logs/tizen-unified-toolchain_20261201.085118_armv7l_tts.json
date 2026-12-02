@@ -1,0 +1,116 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "tts",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/tts.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1413,
+  "bytes": 102534,
+  "sha256": "fb9576b5a2705905f5270a703442520bb503f5f38f316162d7a317898922a802",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "rpm-write": 9
+  },
+  "evidence": {
+    "build-root": [
+      [
+        304,
+        "[    6s] [76/392] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        353,
+        "[    6s] [125/392] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        379,
+        "[    7s] [151/392] keeping binutils-2.43-1.18"
+      ],
+      [
+        393,
+        "[    7s] [165/392] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        478,
+        "[    7s] [250/392] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        483,
+        "[    7s] [255/392] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        982,
+        "[   62s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        983,
+        "[   62s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        984,
+        "[   62s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1009,
+        "[   62s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        1010,
+        "[   62s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        1149,
+        "[   81s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1150,
+        "[   81s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1151,
+        "[   81s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1393,
+        "[   86s] Wrote: /home/abuild/rpmbuild/SRPMS/tts-1.100.10-1.src.rpm"
+      ],
+      [
+        1394,
+        "[   86s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tts-1.100.10-1.armv7l.rpm"
+      ],
+      [
+        1395,
+        "[   86s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tts-debugsource-1.100.10-1.armv7l.rpm"
+      ],
+      [
+        1396,
+        "[   86s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tts-devel-1.100.10-1.armv7l.rpm"
+      ],
+      [
+        1397,
+        "[   86s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tts-setting-devel-1.100.10-1.armv7l.rpm"
+      ],
+      [
+        1398,
+        "[   86s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tts-engine-devel-1.100.10-1.armv7l.rpm"
+      ],
+      [
+        1399,
+        "[   86s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tts-unittests-1.100.10-1.armv7l.rpm"
+      ],
+      [
+        1400,
+        "[   87s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tts-debuginfo-1.100.10-1.armv7l.rpm"
+      ],
+      [
+        1401,
+        "[   87s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tts-unittests-debuginfo-1.100.10-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

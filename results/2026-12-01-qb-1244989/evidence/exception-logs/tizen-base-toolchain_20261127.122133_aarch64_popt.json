@@ -1,0 +1,142 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "popt",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/popt.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 811,
+  "bytes": 64281,
+  "sha256": "285e874785f5601759997dd866d8d4e83515d0b61fdb161a4049bd16c308d48d",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 8,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  196s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  196s] [82/116] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  196s] [86/116] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        172,
+        "[  196s] [93/116] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        189,
+        "[  196s] [110/116] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  196s] [113/116] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        381,
+        "[  385s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        382,
+        "[  385s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        383,
+        "[  385s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        616,
+        "[  414s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        617,
+        "[  414s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        618,
+        "[  414s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        423,
+        "[  393s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        508,
+        "[  401s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        589,
+        "[  413s] /bin/sh ./libtool --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT -no-undefined -Wl,--version-script=./libpopt.vers -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libpopt.la -rpath /usr/lib64 popt.lo poptparse.lo poptconfig.lo popthelp.lo poptint.lo"
+      ],
+      [
+        590,
+        "[  413s] libtool: link: aarch64-tizen-linux-gnu-clang -shared  .libs/popt.o .libs/poptparse.o .libs/poptconfig.o .libs/popthelp.o .libs/poptint.o    -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -Wl,--version-script=./libpopt.vers -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections   -Wl,-soname -Wl,libpopt.so.0 -o .libs/libpopt.so.0.0.0"
+      ],
+      [
+        594,
+        "[  413s] /bin/sh ./libtool --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test1 test1.o libpopt.la"
+      ],
+      [
+        595,
+        "[  413s] /bin/sh ./libtool --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test2 test2.o libpopt.la"
+      ],
+      [
+        596,
+        "[  413s] /bin/sh ./libtool --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o tdict tdict.o libpopt.la"
+      ],
+      [
+        597,
+        "[  414s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/tdict tdict.o  ./.libs/libpopt.so"
+      ],
+      [
+        598,
+        "[  414s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/test2 test2.o  ./.libs/libpopt.so"
+      ],
+      [
+        599,
+        "[  414s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -W -D_GNU_SOURCE -D_REENTRANT -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/test1 test1.o  ./.libs/libpopt.so"
+      ]
+    ],
+    "rpm-write": [
+      [
+        793,
+        "[  418s] Wrote: /home/abuild/rpmbuild/SRPMS/popt-1.16-1.12.src.rpm"
+      ],
+      [
+        794,
+        "[  418s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/popt-debugsource-1.16-1.12.aarch64.rpm"
+      ],
+      [
+        795,
+        "[  418s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpopt-1.16-1.12.aarch64.rpm"
+      ],
+      [
+        796,
+        "[  418s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/popt-devel-1.16-1.12.aarch64.rpm"
+      ],
+      [
+        797,
+        "[  418s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/popt-locale-1.16-1.12.noarch.rpm"
+      ],
+      [
+        798,
+        "[  418s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpopt-debuginfo-1.16-1.12.aarch64.rpm"
+      ]
+    ]
+  }
+}

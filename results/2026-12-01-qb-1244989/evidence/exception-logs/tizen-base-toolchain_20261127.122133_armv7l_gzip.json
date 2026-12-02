@@ -1,0 +1,99 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "gzip",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/gzip.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1142,
+  "bytes": 88246,
+  "sha256": "589ea195890eb4aa2a0526979a2ed88041f86b9b8171655973d45ca23c66cc2b",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "final-link": 1,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  208s] [44/115] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  208s] [64/115] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  208s] [77/115] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  208s] [86/115] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[  208s] [109/115] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        187,
+        "[  208s] [111/115] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        382,
+        "[  411s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        383,
+        "[  411s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        384,
+        "[  411s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        941,
+        "[  427s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        942,
+        "[  427s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        943,
+        "[  427s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        929,
+        "[  427s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o gzip bits.o crypt.o deflate.o gzip.o inflate.o lzw.o trees.o unlzh.o unlzw.o unpack.o unzip.o util.o zip.o lib/libgzip.a"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1126,
+        "[  436s] Wrote: /home/abuild/rpmbuild/SRPMS/gzip-1.3.12-3.10.src.rpm"
+      ],
+      [
+        1127,
+        "[  436s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gzip-1.3.12-3.10.armv7l.rpm"
+      ],
+      [
+        1128,
+        "[  436s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gzip-debugsource-1.3.12-3.10.armv7l.rpm"
+      ],
+      [
+        1129,
+        "[  436s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gzip-docs-1.3.12-3.10.armv7l.rpm"
+      ],
+      [
+        1130,
+        "[  436s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gzip-debuginfo-1.3.12-3.10.armv7l.rpm"
+      ]
+    ]
+  }
+}

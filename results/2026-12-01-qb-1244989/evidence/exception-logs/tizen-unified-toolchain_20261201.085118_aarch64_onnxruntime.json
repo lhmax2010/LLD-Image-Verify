@@ -1,0 +1,104 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "onnxruntime",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/onnxruntime.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 12024,
+  "bytes": 1583463,
+  "sha256": "fb974ecfb9f5357ed8e5c4501e8b98b620d1317238f0b61f4cface560c8abf60",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        83,
+        "[   22s] [45/123] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        123,
+        "[   22s] [85/123] keeping binutils-2.43-1.17"
+      ],
+      [
+        127,
+        "[   22s] [89/123] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        134,
+        "[   22s] [96/123] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        155,
+        "[   23s] [117/123] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        158,
+        "[   23s] [120/123] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        9322,
+        "[   72s] + export CC=aarch64-tizen-linux-gnu-gcc CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        9323,
+        "[   72s] + CC=aarch64-tizen-linux-gnu-gcc"
+      ],
+      [
+        9324,
+        "[   72s] + CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        9351,
+        "[   73s] -- The C compiler identification is GNU 14.2.0"
+      ],
+      [
+        9352,
+        "[   73s] -- The CXX compiler identification is GNU 14.2.0"
+      ],
+      [
+        11896,
+        "[ 1082s] + export CC=aarch64-tizen-linux-gnu-gcc CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        11897,
+        "[ 1082s] + CC=aarch64-tizen-linux-gnu-gcc"
+      ],
+      [
+        11898,
+        "[ 1082s] + CXX=aarch64-tizen-linux-gnu-g++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        12007,
+        "[ 1248s] Wrote: /home/abuild/rpmbuild/SRPMS/onnxruntime-1.16.3-1.src.rpm"
+      ],
+      [
+        12008,
+        "[ 1269s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/onnxruntime-1.16.3-1.aarch64.rpm"
+      ],
+      [
+        12009,
+        "[ 1291s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/onnxruntime-debugsource-1.16.3-1.aarch64.rpm"
+      ],
+      [
+        12010,
+        "[ 1292s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/onnxruntime-devel-1.16.3-1.aarch64.rpm"
+      ],
+      [
+        12011,
+        "[ 1342s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/onnxruntime-debuginfo-1.16.3-1.aarch64.rpm"
+      ],
+      [
+        12012,
+        "[ 1343s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/onnxruntime-devel-debuginfo-1.16.3-1.aarch64.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "net-tools",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/net-tools.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 748,
+  "bytes": 122964,
+  "sha256": "50cd2faa9d3eaa5dadd987e993dbbbf919f48284b09dd08f5f0e99718a34708b",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "final-link": 12,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  106s] [44/108] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        143,
+        "[  106s] [67/108] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        152,
+        "[  106s] [76/108] cumulate binutils-2.43-1.7"
+      ],
+      [
+        157,
+        "[  106s] [81/108] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        177,
+        "[  106s] [101/108] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        179,
+        "[  106s] [103/108] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        374,
+        "[  296s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        375,
+        "[  296s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        376,
+        "[  296s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        545,
+        "[  302s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        546,
+        "[  302s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        547,
+        "[  302s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        488,
+        "[  300s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o ifconfig ifconfig.o -lnet-tools"
+      ],
+      [
+        490,
+        "[  300s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o hostname hostname.o"
+      ],
+      [
+        492,
+        "[  300s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o arp arp.o -lnet-tools"
+      ],
+      [
+        514,
+        "[  301s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o netstat netstat.o statistics.o -lnet-tools"
+      ],
+      [
+        516,
+        "[  301s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o route route.o -lnet-tools"
+      ],
+      [
+        522,
+        "[  301s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o rarp rarp.o -lnet-tools"
+      ],
+      [
+        524,
+        "[  301s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o slattach slattach.o -lnet-tools"
+      ],
+      [
+        526,
+        "[  301s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o plipconfig plipconfig.o -lnet-tools"
+      ],
+      [
+        528,
+        "[  301s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o nameif nameif.o"
+      ],
+      [
+        530,
+        "[  302s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o iptunnel iptunnel.o -lnet-tools"
+      ],
+      [
+        532,
+        "[  302s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o ipmaddr ipmaddr.o -lnet-tools"
+      ],
+      [
+        534,
+        "[  302s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o mii-tool mii-tool.o"
+      ]
+    ],
+    "rpm-write": [
+      [
+        728,
+        "[  308s] Wrote: /home/abuild/rpmbuild/SRPMS/net-tools-2.0_20121208git-1.1.src.rpm"
+      ],
+      [
+        729,
+        "[  308s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/net-tools-2.0_20121208git-1.1.armv7l.rpm"
+      ],
+      [
+        730,
+        "[  308s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/net-tools-debugsource-2.0_20121208git-1.1.armv7l.rpm"
+      ],
+      [
+        731,
+        "[  308s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/net-tools-docs-2.0_20121208git-1.1.armv7l.rpm"
+      ],
+      [
+        732,
+        "[  308s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/net-tools-debuginfo-2.0_20121208git-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

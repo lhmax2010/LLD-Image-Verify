@@ -1,0 +1,13 @@
+readelf -x .gnu_debuglink /home/linhao/lss/LLD_Image_Check/results/qb-1244989-unified-lld-review/scratch/dbus-rpms/armv7l/usr/bin/dbus-daemon
+
+Hex dump of section '.gnu_debuglink':
+  0x00000000 64627573 2d646165 6d6f6e2e 64656275 dbus-daemon.debu
+  0x00000010 67000000 3c1bb9ff                   g...<...
+
+readelf -p .comment /home/linhao/lss/LLD_Image_Check/results/qb-1244989-unified-lld-review/scratch/dbus-rpms/armv7l/usr/lib/debug/usr/bin/dbus-daemon.debug
+
+String dump of section '.comment':
+  [     1]  clang version 22.1.8
+  [    16]  Linker: LLD 22.1.8
+  [    29]  GCC: (Tizen GCC 14.2.0 20240801 1.1) 14.2.0
+

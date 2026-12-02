@@ -1,0 +1,114 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libxslt",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libxslt.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1024,
+  "bytes": 74266,
+  "sha256": "04148094fe4edaa4e7df0be033fe07762d63b38aa1145168ce8e5df0c5cd4043",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 1,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        124,
+        "[   25s] [45/127] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        165,
+        "[   25s] [86/127] cumulate binutils-2.43-1.8"
+      ],
+      [
+        168,
+        "[   25s] [89/127] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        176,
+        "[   25s] [97/127] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        196,
+        "[   25s] [117/127] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        199,
+        "[   25s] [120/127] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        394,
+        "[   87s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        395,
+        "[   87s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        396,
+        "[   87s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        695,
+        "[  157s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        696,
+        "[  157s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        697,
+        "[  157s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        485,
+        "[  132s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        727,
+        "[  158s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/libxslt-1.1.43/libexslt; /bin/sh \"/home/abuild/rpmbuild/BUILD/libxslt-1.1.43/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -Wall -Wextra -Wshadow -Wpointer-arith -Wcast-align -Wwrite-strings -Waggregate-return -Wstrict-prototypes -Wmissing-prototypes -Wnested-externs -Winline -Wredundant-decls -I/usr/include/libxml2 -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -no-undefined -version-info 8:24:8 -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o libexslt.la -rpath /usr/lib64 libexslt_la-exslt.lo libexslt_la-common.lo libexslt_la-crypto.lo libexslt_la-math.lo libexslt_la-sets.lo libexslt_la-functions.lo libexslt_la-strings.lo libexslt_la-date.lo libexslt_la-saxon.lo libexslt_la-dynamic.lo ../libxslt/libxslt.la -L/usr//usr/lib64 -lxml2 -lm -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/libxslt-1.1.43-1.1.aarch64)"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1002,
+        "[  167s] Wrote: /home/abuild/rpmbuild/SRPMS/libxslt-1.1.43-1.1.src.rpm"
+      ],
+      [
+        1003,
+        "[  167s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxslt-1.1.43-1.1.aarch64.rpm"
+      ],
+      [
+        1004,
+        "[  168s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxslt-debugsource-1.1.43-1.1.aarch64.rpm"
+      ],
+      [
+        1005,
+        "[  168s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxslt-devel-1.1.43-1.1.aarch64.rpm"
+      ],
+      [
+        1006,
+        "[  168s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxslt-tools-1.1.43-1.1.aarch64.rpm"
+      ],
+      [
+        1007,
+        "[  168s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxslt-debuginfo-1.1.43-1.1.aarch64.rpm"
+      ],
+      [
+        1008,
+        "[  169s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libxslt-tools-debuginfo-1.1.43-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

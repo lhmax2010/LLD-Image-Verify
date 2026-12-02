@@ -1,0 +1,990 @@
+[
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/mnt/initrd-recovery/usr/bin/fota_gui",
+    "sha256": "104c77a39e507ca5c5d7d9a5e471703e244f88ecadc1cd987562449581fc0791",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "firmware-update-system-ui-common",
+        "aarch64",
+        "1.2.15-0",
+        "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "firmware-update-system-ui-common",
+        "arch": "aarch64",
+        "release": "1.2.15-0",
+        "checksum": "40a44f746e445dadbf27cd8dc4f515d487e2fa55dba4cb95b0c6f60edd0fc460",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/firmware-update-system-ui-common-1.2.15-0.aarch64.rpm",
+        "source_rpm": "firmware-update-system-ui-1.2.15-0.src.rpm",
+        "vcs": "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d",
+        "member_path": "/usr/bin/fota_gui_common",
+        "member_sha256": "104c77a39e507ca5c5d7d9a5e471703e244f88ecadc1cd987562449581fc0791"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/mnt/initrd-recovery/usr/bin/system-recovery_gui",
+    "sha256": "1a3a95b9c9ccbc33fd30c7407ba957aa407c45c9c0513c3a248aa617c1207d6a",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "firmware-update-system-ui-common",
+        "aarch64",
+        "1.2.15-0",
+        "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "firmware-update-system-ui-common",
+        "arch": "aarch64",
+        "release": "1.2.15-0",
+        "checksum": "40a44f746e445dadbf27cd8dc4f515d487e2fa55dba4cb95b0c6f60edd0fc460",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/firmware-update-system-ui-common-1.2.15-0.aarch64.rpm",
+        "source_rpm": "firmware-update-system-ui-1.2.15-0.src.rpm",
+        "vcs": "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d",
+        "member_path": "/usr/bin/recovery_gui_common",
+        "member_sha256": "1a3a95b9c9ccbc33fd30c7407ba957aa407c45c9c0513c3a248aa617c1207d6a"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/apps/org.tizen.homescreen/bin/runner",
+    "sha256": "4f16d06d191630a381962aa026a3d22afadb5c6e2f411b9da97c59ea62548746",
+    "verdict": "NOT-LLD",
+    "installed_candidates": [],
+    "matching_rpms": []
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/apps/org.tizen.homescreen/lib/libapp.so",
+    "sha256": "83e4054c2ebc1c7e219d9ed2d28a2a773252ade7551b0ea73508ffcfc60bb5fb",
+    "verdict": "UNKNOWN",
+    "installed_candidates": [],
+    "matching_rpms": []
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/apps/org.tizen.homescreen/lib/libflutter_engine.so",
+    "sha256": "a708d006e87508080bb565cd9c17ae7d041120a3f7eea86ad18520ad6c8dea3c",
+    "verdict": "UNKNOWN",
+    "installed_candidates": [],
+    "matching_rpms": []
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/apps/org.tizen.homescreen/lib/libflutter_plugins.so",
+    "sha256": "e258b3ad7a0e0a32df837f7455d2b60e2e6b13b0105730b95e489ee21ba8d220",
+    "verdict": "NOT-LLD",
+    "installed_candidates": [],
+    "matching_rpms": []
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/apps/org.tizen.homescreen/lib/libflutter_tizen_common.so",
+    "sha256": "a29e09d0387859aafb2b4edef1f97c9d9cbfef563ec6bed027a55787946b01cc",
+    "verdict": "NOT-LLD",
+    "installed_candidates": [],
+    "matching_rpms": []
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/apps/org.tizen.powerkey-syspopup/bin/powerkey-popup",
+    "sha256": "7691d3f1e833311b6d09d9e35b84c1ae97fe185a2061436bc60528acdc3722bd",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "org.tizen.powerkey-syspopup.common",
+        "aarch64",
+        "0.2.2-1",
+        "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "org.tizen.powerkey-syspopup.common",
+        "arch": "aarch64",
+        "release": "0.2.2-1",
+        "checksum": "3645b8b6854dfdd9945797fa5823d03ee3f1cc3b96647eb16f860fe3aeb811ce",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/org.tizen.powerkey-syspopup.common-0.2.2-1.aarch64.rpm",
+        "source_rpm": "system-servant-0.2.2-1.src.rpm",
+        "vcs": "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad",
+        "member_path": "/usr/apps/org.tizen.powerkey-syspopup/bin/powerkey-popup.common",
+        "member_sha256": "7691d3f1e833311b6d09d9e35b84c1ae97fe185a2061436bc60528acdc3722bd"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/apps/org.tizen.system-syspopup/bin/system-syspopup",
+    "sha256": "d9761f98a2339e8c55e419882499d9b19f326b2344de5b85cdb91611ecc66049",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "org.tizen.system-syspopup.common",
+        "aarch64",
+        "0.2.2-1",
+        "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "org.tizen.system-syspopup.common",
+        "arch": "aarch64",
+        "release": "0.2.2-1",
+        "checksum": "157a44c04cd21443025fc994f36b700b60dc4bed9da31289766439351a14d9fd",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/org.tizen.system-syspopup.common-0.2.2-1.aarch64.rpm",
+        "source_rpm": "system-servant-0.2.2-1.src.rpm",
+        "vcs": "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad",
+        "member_path": "/usr/apps/org.tizen.system-syspopup/bin/system-syspopup.common",
+        "member_sha256": "d9761f98a2339e8c55e419882499d9b19f326b2344de5b85cdb91611ecc66049"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/bin/elementary_quicklaunch",
+    "sha256": "822a045c611ee5ac07e56990f2dc8b0eb283b73e3c18a0a35539ce4021705ce2",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "elementary",
+        "aarch64",
+        "1.25.1-0",
+        "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302"
+      ],
+      [
+        "elementary-tools",
+        "aarch64",
+        "1.25.1-0",
+        "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "elementary",
+        "arch": "aarch64",
+        "release": "1.25.1-0",
+        "checksum": "baf823b3db3ca02421d3a1a8f542af1e51d4a87f818a455911703403045f6d89",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/elementary-1.25.1-0.aarch64.rpm",
+        "source_rpm": "efl-1.25.1-0.src.rpm",
+        "vcs": "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302",
+        "member_path": "/usr/bin/elementary_quicklaunch",
+        "member_sha256": "822a045c611ee5ac07e56990f2dc8b0eb283b73e3c18a0a35539ce4021705ce2"
+      },
+      {
+        "name": "elementary-tools",
+        "arch": "aarch64",
+        "release": "1.25.1-0",
+        "checksum": "048eec5209c08d2986845f0ba0cfc2507bf7420438396096b7666eee1dd44a0c",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/elementary-tools-1.25.1-0.aarch64.rpm",
+        "source_rpm": "efl-1.25.1-0.src.rpm",
+        "vcs": "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302",
+        "member_path": "/usr/bin/elementary_quicklaunch",
+        "member_sha256": "822a045c611ee5ac07e56990f2dc8b0eb283b73e3c18a0a35539ce4021705ce2"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/bin/elementary_run",
+    "sha256": "7c0fc12f21d3376baca971dda7684e0ad95fe5b5b1a5de0415f144009e95a56a",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "elementary",
+        "aarch64",
+        "1.25.1-0",
+        "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302"
+      ],
+      [
+        "elementary-tools",
+        "aarch64",
+        "1.25.1-0",
+        "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "elementary",
+        "arch": "aarch64",
+        "release": "1.25.1-0",
+        "checksum": "baf823b3db3ca02421d3a1a8f542af1e51d4a87f818a455911703403045f6d89",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/elementary-1.25.1-0.aarch64.rpm",
+        "source_rpm": "efl-1.25.1-0.src.rpm",
+        "vcs": "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302",
+        "member_path": "/usr/bin/elementary_run",
+        "member_sha256": "7c0fc12f21d3376baca971dda7684e0ad95fe5b5b1a5de0415f144009e95a56a"
+      },
+      {
+        "name": "elementary-tools",
+        "arch": "aarch64",
+        "release": "1.25.1-0",
+        "checksum": "048eec5209c08d2986845f0ba0cfc2507bf7420438396096b7666eee1dd44a0c",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/elementary-tools-1.25.1-0.aarch64.rpm",
+        "source_rpm": "efl-1.25.1-0.src.rpm",
+        "vcs": "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302",
+        "member_path": "/usr/bin/elementary_run",
+        "member_sha256": "7c0fc12f21d3376baca971dda7684e0ad95fe5b5b1a5de0415f144009e95a56a"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/bin/fota_gui",
+    "sha256": "104c77a39e507ca5c5d7d9a5e471703e244f88ecadc1cd987562449581fc0791",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "firmware-update-system-ui-common",
+        "aarch64",
+        "1.2.15-0",
+        "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "firmware-update-system-ui-common",
+        "arch": "aarch64",
+        "release": "1.2.15-0",
+        "checksum": "40a44f746e445dadbf27cd8dc4f515d487e2fa55dba4cb95b0c6f60edd0fc460",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/firmware-update-system-ui-common-1.2.15-0.aarch64.rpm",
+        "source_rpm": "firmware-update-system-ui-1.2.15-0.src.rpm",
+        "vcs": "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d",
+        "member_path": "/usr/bin/fota_gui_common",
+        "member_sha256": "104c77a39e507ca5c5d7d9a5e471703e244f88ecadc1cd987562449581fc0791"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/bin/rw-update-ani",
+    "sha256": "b5877bbfd2fce1b0dbda9becff2955ff5af3ef0e532f7dae8ae8d63ad20039e0",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "firmware-update-system-ui-common",
+        "aarch64",
+        "1.2.15-0",
+        "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "firmware-update-system-ui-common",
+        "arch": "aarch64",
+        "release": "1.2.15-0",
+        "checksum": "40a44f746e445dadbf27cd8dc4f515d487e2fa55dba4cb95b0c6f60edd0fc460",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/firmware-update-system-ui-common-1.2.15-0.aarch64.rpm",
+        "source_rpm": "firmware-update-system-ui-1.2.15-0.src.rpm",
+        "vcs": "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d",
+        "member_path": "/usr/bin/rw-update-ani-common",
+        "member_sha256": "b5877bbfd2fce1b0dbda9becff2955ff5af3ef0e532f7dae8ae8d63ad20039e0"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/bin/sysapp-launcher",
+    "sha256": "8c4ac0b58d1eb4e9f5901c617a83cf047eab9bd1dd32590b103070b27efdb3f2",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "system-servant-profile_common",
+        "aarch64",
+        "0.2.2-1",
+        "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "system-servant-profile_common",
+        "arch": "aarch64",
+        "release": "0.2.2-1",
+        "checksum": "23aa5e06859e5865e2d9de341103e543a1c374aa4fcf2bd677612872e4636a24",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/system-servant-profile_common-0.2.2-1.aarch64.rpm",
+        "source_rpm": "system-servant-0.2.2-1.src.rpm",
+        "vcs": "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad",
+        "member_path": "/usr/bin/sysapp-launcher.common",
+        "member_sha256": "8c4ac0b58d1eb4e9f5901c617a83cf047eab9bd1dd32590b103070b27efdb3f2"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/bin/system-recovery_gui",
+    "sha256": "1a3a95b9c9ccbc33fd30c7407ba957aa407c45c9c0513c3a248aa617c1207d6a",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "firmware-update-system-ui-common",
+        "aarch64",
+        "1.2.15-0",
+        "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "firmware-update-system-ui-common",
+        "arch": "aarch64",
+        "release": "1.2.15-0",
+        "checksum": "40a44f746e445dadbf27cd8dc4f515d487e2fa55dba4cb95b0c6f60edd0fc460",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/firmware-update-system-ui-common-1.2.15-0.aarch64.rpm",
+        "source_rpm": "firmware-update-system-ui-1.2.15-0.src.rpm",
+        "vcs": "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d",
+        "member_path": "/usr/bin/recovery_gui_common",
+        "member_sha256": "1a3a95b9c9ccbc33fd30c7407ba957aa407c45c9c0513c3a248aa617c1207d6a"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/lib64/libcomponent-based-app-control.so.1.6.14",
+    "sha256": "432e64fcc9a0e37e78e83cfd90d80ad8a16aadf73fda0fba7c270065348a48bf",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "component-based",
+        "aarch64",
+        "1.6.14-1",
+        "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6"
+      ],
+      [
+        "component-based-tcore",
+        "aarch64",
+        "1.6.14-1",
+        "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "component-based",
+        "arch": "aarch64",
+        "release": "1.6.14-1",
+        "checksum": "58afc21c49b77c24f22ae6368056f28394f9900b67b24a8ab107560448b1d7f9",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/component-based-1.6.14-1.aarch64.rpm",
+        "source_rpm": "component-based-1.6.14-1.src.rpm",
+        "vcs": "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6",
+        "member_path": "/usr/lib64/libcomponent-based-app-control.so.1.6.14",
+        "member_sha256": "432e64fcc9a0e37e78e83cfd90d80ad8a16aadf73fda0fba7c270065348a48bf"
+      },
+      {
+        "name": "component-based-tcore",
+        "arch": "aarch64",
+        "release": "1.6.14-1",
+        "checksum": "cf9f6f4ec90d451637df110cdf0b10d2e1e7ff58363e1aabcdac524e00f2b753",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/component-based-tcore-1.6.14-1.aarch64.rpm",
+        "source_rpm": "component-based-1.6.14-1.src.rpm",
+        "vcs": "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6",
+        "member_path": "/usr/lib64/libcomponent-based-app-control.so.1.6.14",
+        "member_sha256": "432e64fcc9a0e37e78e83cfd90d80ad8a16aadf73fda0fba7c270065348a48bf"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/lib64/libcomponent-based-uri.so.1.6.14",
+    "sha256": "2d489aa0de788fbd7599d955ed5a6fd96ac849b7d3bd514dda60cbf17dfaf6ae",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "component-based",
+        "aarch64",
+        "1.6.14-1",
+        "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6"
+      ],
+      [
+        "component-based-tcore",
+        "aarch64",
+        "1.6.14-1",
+        "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "component-based",
+        "arch": "aarch64",
+        "release": "1.6.14-1",
+        "checksum": "58afc21c49b77c24f22ae6368056f28394f9900b67b24a8ab107560448b1d7f9",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/component-based-1.6.14-1.aarch64.rpm",
+        "source_rpm": "component-based-1.6.14-1.src.rpm",
+        "vcs": "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6",
+        "member_path": "/usr/lib64/libcomponent-based-uri.so.1.6.14",
+        "member_sha256": "2d489aa0de788fbd7599d955ed5a6fd96ac849b7d3bd514dda60cbf17dfaf6ae"
+      },
+      {
+        "name": "component-based-tcore",
+        "arch": "aarch64",
+        "release": "1.6.14-1",
+        "checksum": "cf9f6f4ec90d451637df110cdf0b10d2e1e7ff58363e1aabcdac524e00f2b753",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/component-based-tcore-1.6.14-1.aarch64.rpm",
+        "source_rpm": "component-based-1.6.14-1.src.rpm",
+        "vcs": "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6",
+        "member_path": "/usr/lib64/libcomponent-based-uri.so.1.6.14",
+        "member_sha256": "2d489aa0de788fbd7599d955ed5a6fd96ac849b7d3bd514dda60cbf17dfaf6ae"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "path": "/usr/lib64/libmv_face_recognition.so",
+    "sha256": "d92fe806ef25a7a8b5b24d7470aab524692dcaee6aedae9525aa29037c510eaf",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "capi-media-vision-face",
+        "aarch64",
+        "1.0.17-0",
+        "platform/core/api/mediavision#39a9638f65e642e3a190cf8b6b606391bbcf7f28"
+      ],
+      [
+        "capi-media-vision-machine_learning",
+        "aarch64",
+        "1.0.17-0",
+        "platform/core/api/mediavision#39a9638f65e642e3a190cf8b6b606391bbcf7f28"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "capi-media-vision-face",
+        "arch": "aarch64",
+        "release": "1.0.17-0",
+        "checksum": "10105bdff9bd8e0b13cefafc4981a5fc05e9fd8e73e840a85ffad74bf5da7f6a",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/capi-media-vision-face-1.0.17-0.aarch64.rpm",
+        "source_rpm": "capi-media-vision-1.0.17-0.src.rpm",
+        "vcs": "platform/core/api/mediavision#39a9638f65e642e3a190cf8b6b606391bbcf7f28",
+        "member_path": "/usr/lib64/libmv_face_recognition.so",
+        "member_sha256": "d92fe806ef25a7a8b5b24d7470aab524692dcaee6aedae9525aa29037c510eaf"
+      },
+      {
+        "name": "capi-media-vision-machine_learning",
+        "arch": "aarch64",
+        "release": "1.0.17-0",
+        "checksum": "6c02e513f8b135813ec7ec66c68f324cb06ab968914ac7874dea1ef1ceba6f9e",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/capi-media-vision-machine_learning-1.0.17-0.aarch64.rpm",
+        "source_rpm": "capi-media-vision-1.0.17-0.src.rpm",
+        "vcs": "platform/core/api/mediavision#39a9638f65e642e3a190cf8b6b606391bbcf7f28",
+        "member_path": "/usr/lib64/libmv_face_recognition.so",
+        "member_sha256": "d92fe806ef25a7a8b5b24d7470aab524692dcaee6aedae9525aa29037c510eaf"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/mnt/initrd-recovery/usr/bin/fota_gui",
+    "sha256": "287dac868b04f2a2fb8c65cbf2ce0acf7453c2adf1cd7ac4ad333660aa62b038",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "firmware-update-system-ui-common",
+        "armv7l",
+        "1.2.15-0",
+        "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "firmware-update-system-ui-common",
+        "arch": "armv7l",
+        "release": "1.2.15-0",
+        "checksum": "37d3de62cd1158e4aee2ff1ecd0787c9a6eff43409ecc45b6ec55ad2a377b052",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/firmware-update-system-ui-common-1.2.15-0.armv7l.rpm",
+        "source_rpm": "firmware-update-system-ui-1.2.15-0.src.rpm",
+        "vcs": "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d",
+        "member_path": "/usr/bin/fota_gui_common",
+        "member_sha256": "287dac868b04f2a2fb8c65cbf2ce0acf7453c2adf1cd7ac4ad333660aa62b038"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/mnt/initrd-recovery/usr/bin/system-recovery_gui",
+    "sha256": "5ed67306dd542b0cbf02caa9a475c3154a3ecfe1f00b726afa59fd109a0b6a95",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "firmware-update-system-ui-common",
+        "armv7l",
+        "1.2.15-0",
+        "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "firmware-update-system-ui-common",
+        "arch": "armv7l",
+        "release": "1.2.15-0",
+        "checksum": "37d3de62cd1158e4aee2ff1ecd0787c9a6eff43409ecc45b6ec55ad2a377b052",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/firmware-update-system-ui-common-1.2.15-0.armv7l.rpm",
+        "source_rpm": "firmware-update-system-ui-1.2.15-0.src.rpm",
+        "vcs": "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d",
+        "member_path": "/usr/bin/recovery_gui_common",
+        "member_sha256": "5ed67306dd542b0cbf02caa9a475c3154a3ecfe1f00b726afa59fd109a0b6a95"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/apps/org.tizen.homescreen/bin/runner",
+    "sha256": "1ac93167ee405a171572b47451221199fe4dc7f51154e2d19d0697012c0bbc91",
+    "verdict": "NOT-LLD",
+    "installed_candidates": [],
+    "matching_rpms": []
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/apps/org.tizen.homescreen/lib/libapp.so",
+    "sha256": "11b05d6f143b265ac2895a8224a826edf044e7469af5c92c58f9efd80c7ec9a8",
+    "verdict": "UNKNOWN",
+    "installed_candidates": [],
+    "matching_rpms": []
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/apps/org.tizen.homescreen/lib/libflutter_engine.so",
+    "sha256": "cde64075c018b313ff694363322fa61a9cb055f42ebc3dda6b61062946540df6",
+    "verdict": "UNKNOWN",
+    "installed_candidates": [],
+    "matching_rpms": []
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/apps/org.tizen.homescreen/lib/libflutter_plugins.so",
+    "sha256": "235610527322609dfb89bea5796ab0c6d0cdae72882ff9fe6f72fe9976367e80",
+    "verdict": "NOT-LLD",
+    "installed_candidates": [],
+    "matching_rpms": []
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/apps/org.tizen.homescreen/lib/libflutter_tizen_common.so",
+    "sha256": "8731a0878e7d1eb54df7df85994631d118b79b82bc1f25be22f94b389a40ad5c",
+    "verdict": "NOT-LLD",
+    "installed_candidates": [],
+    "matching_rpms": []
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/apps/org.tizen.powerkey-syspopup/bin/powerkey-popup",
+    "sha256": "95144bc7a28bf5ce66627f21ba4f5aaa1b74011088debe4de4ba1a165e1fe947",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "org.tizen.powerkey-syspopup.common",
+        "armv7l",
+        "0.2.2-1",
+        "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "org.tizen.powerkey-syspopup.common",
+        "arch": "armv7l",
+        "release": "0.2.2-1",
+        "checksum": "035af49d73d9823aaddc663610e66e8bfd091cbe77d9525bfd56175c507724b7",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/org.tizen.powerkey-syspopup.common-0.2.2-1.armv7l.rpm",
+        "source_rpm": "system-servant-0.2.2-1.src.rpm",
+        "vcs": "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad",
+        "member_path": "/usr/apps/org.tizen.powerkey-syspopup/bin/powerkey-popup.common",
+        "member_sha256": "95144bc7a28bf5ce66627f21ba4f5aaa1b74011088debe4de4ba1a165e1fe947"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/apps/org.tizen.system-syspopup/bin/system-syspopup",
+    "sha256": "4ee566d864d730fa8ae690252b7f315d5565f348445f3d4aebe335989fb3545e",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "org.tizen.system-syspopup.common",
+        "armv7l",
+        "0.2.2-1",
+        "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "org.tizen.system-syspopup.common",
+        "arch": "armv7l",
+        "release": "0.2.2-1",
+        "checksum": "9993082bf3a0612778a5bc07064c201afc1b627d9615a2e2e93c2d923946bcfb",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/org.tizen.system-syspopup.common-0.2.2-1.armv7l.rpm",
+        "source_rpm": "system-servant-0.2.2-1.src.rpm",
+        "vcs": "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad",
+        "member_path": "/usr/apps/org.tizen.system-syspopup/bin/system-syspopup.common",
+        "member_sha256": "4ee566d864d730fa8ae690252b7f315d5565f348445f3d4aebe335989fb3545e"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/bin/elementary_quicklaunch",
+    "sha256": "f227e8b14571bf8676ca01428cd09ff1803270f636916a795726f529371d3c20",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "elementary",
+        "armv7l",
+        "1.25.1-0",
+        "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302"
+      ],
+      [
+        "elementary-tools",
+        "armv7l",
+        "1.25.1-0",
+        "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "elementary",
+        "arch": "armv7l",
+        "release": "1.25.1-0",
+        "checksum": "853f759b19fb3ef6cd2113b3ae624756b2db704cdf7ccbd5a2e16543a097c95d",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/elementary-1.25.1-0.armv7l.rpm",
+        "source_rpm": "efl-1.25.1-0.src.rpm",
+        "vcs": "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302",
+        "member_path": "/usr/bin/elementary_quicklaunch",
+        "member_sha256": "f227e8b14571bf8676ca01428cd09ff1803270f636916a795726f529371d3c20"
+      },
+      {
+        "name": "elementary-tools",
+        "arch": "armv7l",
+        "release": "1.25.1-0",
+        "checksum": "82c0ad6a0c003c10d578b300817542d059c885121b9c28a34989a9f07ae74c8d",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/elementary-tools-1.25.1-0.armv7l.rpm",
+        "source_rpm": "efl-1.25.1-0.src.rpm",
+        "vcs": "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302",
+        "member_path": "/usr/bin/elementary_quicklaunch",
+        "member_sha256": "f227e8b14571bf8676ca01428cd09ff1803270f636916a795726f529371d3c20"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/bin/elementary_run",
+    "sha256": "501a1634c607ddc13d703a8009673202d399b18c399fefbc3a052f0635ee86a7",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "elementary",
+        "armv7l",
+        "1.25.1-0",
+        "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302"
+      ],
+      [
+        "elementary-tools",
+        "armv7l",
+        "1.25.1-0",
+        "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "elementary",
+        "arch": "armv7l",
+        "release": "1.25.1-0",
+        "checksum": "853f759b19fb3ef6cd2113b3ae624756b2db704cdf7ccbd5a2e16543a097c95d",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/elementary-1.25.1-0.armv7l.rpm",
+        "source_rpm": "efl-1.25.1-0.src.rpm",
+        "vcs": "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302",
+        "member_path": "/usr/bin/elementary_run",
+        "member_sha256": "501a1634c607ddc13d703a8009673202d399b18c399fefbc3a052f0635ee86a7"
+      },
+      {
+        "name": "elementary-tools",
+        "arch": "armv7l",
+        "release": "1.25.1-0",
+        "checksum": "82c0ad6a0c003c10d578b300817542d059c885121b9c28a34989a9f07ae74c8d",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/elementary-tools-1.25.1-0.armv7l.rpm",
+        "source_rpm": "efl-1.25.1-0.src.rpm",
+        "vcs": "platform/upstream/efl#515314b5cf255032969b8a0be447084550fd4302",
+        "member_path": "/usr/bin/elementary_run",
+        "member_sha256": "501a1634c607ddc13d703a8009673202d399b18c399fefbc3a052f0635ee86a7"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/bin/fota_gui",
+    "sha256": "287dac868b04f2a2fb8c65cbf2ce0acf7453c2adf1cd7ac4ad333660aa62b038",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "firmware-update-system-ui-common",
+        "armv7l",
+        "1.2.15-0",
+        "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "firmware-update-system-ui-common",
+        "arch": "armv7l",
+        "release": "1.2.15-0",
+        "checksum": "37d3de62cd1158e4aee2ff1ecd0787c9a6eff43409ecc45b6ec55ad2a377b052",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/firmware-update-system-ui-common-1.2.15-0.armv7l.rpm",
+        "source_rpm": "firmware-update-system-ui-1.2.15-0.src.rpm",
+        "vcs": "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d",
+        "member_path": "/usr/bin/fota_gui_common",
+        "member_sha256": "287dac868b04f2a2fb8c65cbf2ce0acf7453c2adf1cd7ac4ad333660aa62b038"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/bin/rw-update-ani",
+    "sha256": "1639298b1fb94239e09941e4dadb3b8b30b08e700b0152e80d50917aebc8cf6c",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "firmware-update-system-ui-common",
+        "armv7l",
+        "1.2.15-0",
+        "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "firmware-update-system-ui-common",
+        "arch": "armv7l",
+        "release": "1.2.15-0",
+        "checksum": "37d3de62cd1158e4aee2ff1ecd0787c9a6eff43409ecc45b6ec55ad2a377b052",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/firmware-update-system-ui-common-1.2.15-0.armv7l.rpm",
+        "source_rpm": "firmware-update-system-ui-1.2.15-0.src.rpm",
+        "vcs": "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d",
+        "member_path": "/usr/bin/rw-update-ani-common",
+        "member_sha256": "1639298b1fb94239e09941e4dadb3b8b30b08e700b0152e80d50917aebc8cf6c"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/bin/sysapp-launcher",
+    "sha256": "e55d4edee41d3bcbca55393f6fc4b537d49455b3395eab733b9ae5b247d056af",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "system-servant-profile_common",
+        "armv7l",
+        "0.2.2-1",
+        "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "system-servant-profile_common",
+        "arch": "armv7l",
+        "release": "0.2.2-1",
+        "checksum": "e94716585cdff7c54593ca60e14f99500054650b4b7c1a80b009f4d32af44f90",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/system-servant-profile_common-0.2.2-1.armv7l.rpm",
+        "source_rpm": "system-servant-0.2.2-1.src.rpm",
+        "vcs": "platform/core/system/system-popup#57da49cc09c15571231db020541a39d4447fa4ad",
+        "member_path": "/usr/bin/sysapp-launcher.common",
+        "member_sha256": "e55d4edee41d3bcbca55393f6fc4b537d49455b3395eab733b9ae5b247d056af"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/bin/system-recovery_gui",
+    "sha256": "5ed67306dd542b0cbf02caa9a475c3154a3ecfe1f00b726afa59fd109a0b6a95",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "firmware-update-system-ui-common",
+        "armv7l",
+        "1.2.15-0",
+        "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "firmware-update-system-ui-common",
+        "arch": "armv7l",
+        "release": "1.2.15-0",
+        "checksum": "37d3de62cd1158e4aee2ff1ecd0787c9a6eff43409ecc45b6ec55ad2a377b052",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/firmware-update-system-ui-common-1.2.15-0.armv7l.rpm",
+        "source_rpm": "firmware-update-system-ui-1.2.15-0.src.rpm",
+        "vcs": "profile/common/apps/native/firmware-update-system-ui#20531cf86dfd0039709c6345d6836ca382033f5d",
+        "member_path": "/usr/bin/recovery_gui_common",
+        "member_sha256": "5ed67306dd542b0cbf02caa9a475c3154a3ecfe1f00b726afa59fd109a0b6a95"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/lib/libcomponent-based-app-control.so.1.6.14",
+    "sha256": "3d441fc7336d4b56ec0744176de7eac6790cc605aa20b99c55967e89f78606c8",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "component-based",
+        "armv7l",
+        "1.6.14-1",
+        "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6"
+      ],
+      [
+        "component-based-tcore",
+        "armv7l",
+        "1.6.14-1",
+        "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "component-based",
+        "arch": "armv7l",
+        "release": "1.6.14-1",
+        "checksum": "a6ec36d6a6e1ba68ae2c79200763418d1e47610f61cddcb06377c3128ae56ade",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/component-based-1.6.14-1.armv7l.rpm",
+        "source_rpm": "component-based-1.6.14-1.src.rpm",
+        "vcs": "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6",
+        "member_path": "/usr/lib/libcomponent-based-app-control.so.1.6.14",
+        "member_sha256": "3d441fc7336d4b56ec0744176de7eac6790cc605aa20b99c55967e89f78606c8"
+      },
+      {
+        "name": "component-based-tcore",
+        "arch": "armv7l",
+        "release": "1.6.14-1",
+        "checksum": "678384e71e2c9cb021a0dae3295843e91047a772c60274bcdafc23bbea5f3ab2",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/component-based-tcore-1.6.14-1.armv7l.rpm",
+        "source_rpm": "component-based-1.6.14-1.src.rpm",
+        "vcs": "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6",
+        "member_path": "/usr/lib/libcomponent-based-app-control.so.1.6.14",
+        "member_sha256": "3d441fc7336d4b56ec0744176de7eac6790cc605aa20b99c55967e89f78606c8"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/lib/libcomponent-based-uri.so.1.6.14",
+    "sha256": "6ce03bcdfd987f733329d7afb508ab6f8148804217e1420cf5d7475a325f67ee",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "component-based",
+        "armv7l",
+        "1.6.14-1",
+        "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6"
+      ],
+      [
+        "component-based-tcore",
+        "armv7l",
+        "1.6.14-1",
+        "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "component-based",
+        "arch": "armv7l",
+        "release": "1.6.14-1",
+        "checksum": "a6ec36d6a6e1ba68ae2c79200763418d1e47610f61cddcb06377c3128ae56ade",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/component-based-1.6.14-1.armv7l.rpm",
+        "source_rpm": "component-based-1.6.14-1.src.rpm",
+        "vcs": "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6",
+        "member_path": "/usr/lib/libcomponent-based-uri.so.1.6.14",
+        "member_sha256": "6ce03bcdfd987f733329d7afb508ab6f8148804217e1420cf5d7475a325f67ee"
+      },
+      {
+        "name": "component-based-tcore",
+        "arch": "armv7l",
+        "release": "1.6.14-1",
+        "checksum": "678384e71e2c9cb021a0dae3295843e91047a772c60274bcdafc23bbea5f3ab2",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/component-based-tcore-1.6.14-1.armv7l.rpm",
+        "source_rpm": "component-based-1.6.14-1.src.rpm",
+        "vcs": "platform/core/appfw/component-based-application#79e0a32ac90677254d46f9879d3cccbcca7af4f6",
+        "member_path": "/usr/lib/libcomponent-based-uri.so.1.6.14",
+        "member_sha256": "6ce03bcdfd987f733329d7afb508ab6f8148804217e1420cf5d7475a325f67ee"
+      }
+    ]
+  },
+  {
+    "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "path": "/usr/lib/libmv_face_recognition.so",
+    "sha256": "2fb2ca9406eccfd7bcbbbacc221d7ddce0208b5d87afc0524a694d7fc2bcd68d",
+    "verdict": "LLD",
+    "installed_candidates": [
+      [
+        "capi-media-vision-face",
+        "armv7l",
+        "1.0.17-0",
+        "platform/core/api/mediavision#39a9638f65e642e3a190cf8b6b606391bbcf7f28"
+      ],
+      [
+        "capi-media-vision-machine_learning",
+        "armv7l",
+        "1.0.17-0",
+        "platform/core/api/mediavision#39a9638f65e642e3a190cf8b6b606391bbcf7f28"
+      ]
+    ],
+    "matching_rpms": [
+      {
+        "name": "capi-media-vision-face",
+        "arch": "armv7l",
+        "release": "1.0.17-0",
+        "checksum": "e80d562693348aa47d8176f236b7e3af096ced3b8a5eff115f07eeb9e7fd86ac",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/capi-media-vision-face-1.0.17-0.armv7l.rpm",
+        "source_rpm": "capi-media-vision-1.0.17-0.src.rpm",
+        "vcs": "platform/core/api/mediavision#39a9638f65e642e3a190cf8b6b606391bbcf7f28",
+        "member_path": "/usr/lib/libmv_face_recognition.so",
+        "member_sha256": "2fb2ca9406eccfd7bcbbbacc221d7ddce0208b5d87afc0524a694d7fc2bcd68d"
+      },
+      {
+        "name": "capi-media-vision-machine_learning",
+        "arch": "armv7l",
+        "release": "1.0.17-0",
+        "checksum": "6278a4bcc26a8aa0eb17cf2fd06160891e5306dbc5155d868bdfff0a1c964c55",
+        "algorithm": "sha256",
+        "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/capi-media-vision-machine_learning-1.0.17-0.armv7l.rpm",
+        "source_rpm": "capi-media-vision-1.0.17-0.src.rpm",
+        "vcs": "platform/core/api/mediavision#39a9638f65e642e3a190cf8b6b606391bbcf7f28",
+        "member_path": "/usr/lib/libmv_face_recognition.so",
+        "member_sha256": "2fb2ca9406eccfd7bcbbbacc221d7ddce0208b5d87afc0524a694d7fc2bcd68d"
+      }
+    ]
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "rust-regex",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/rust-regex.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 308,
+  "bytes": 18737,
+  "sha256": "7cdcb4fd915694b5d1b0bc57a807c42c0179d8f5a6e0532c8494ddad1db8b39f",
+  "matches": {
+    "build-root": 7,
+    "compiler-export": 6,
+    "rust-driver": 1,
+    "rpm-write": 2
+  },
+  "evidence": {
+    "build-root": [
+      [
+        72,
+        "[   12s] [44/123] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        113,
+        "[   13s] [85/123] keeping binutils-2.43-1.17"
+      ],
+      [
+        117,
+        "[   13s] [89/123] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        119,
+        "[   13s] [91/123] keeping rust-1.90.0-1"
+      ],
+      [
+        127,
+        "[   13s] [99/123] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        145,
+        "[   13s] [117/123] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        148,
+        "[   13s] [120/123] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        203,
+        "[   16s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        204,
+        "[   16s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        205,
+        "[   16s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        243,
+        "[  229s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        244,
+        "[  229s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        245,
+        "[  229s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rust-driver": [
+      [
+        212,
+        "[   16s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=dylib --crate-name=regex --edition=2018 '--cfg=feature=\"std\"' '--cfg=feature=\"perf\"' '--cfg=feature=\"unicode\"' '--cfg=feature=\"unicode-age\"' '--cfg=feature=\"unicode-bool\"' '--cfg=feature=\"unicode-case\"' '--cfg=feature=\"unicode-gencat\"' '--cfg=feature=\"unicode-perl\"' '--cfg=feature=\"unicode-script\"' '--cfg=feature=\"unicode-segment\"' '--cfg=feature=\"regex-syntax/unicode\"' '--cfg=feature=\"regex-syntax/default\"' ./src/lib.rs"
+      ]
+    ],
+    "rpm-write": [
+      [
+        296,
+        "[  232s] Wrote: /home/abuild/rpmbuild/SRPMS/rust-regex-1.7.1-1.src.rpm"
+      ],
+      [
+        297,
+        "[  237s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-regex-1.7.1-1.aarch64.rpm"
+      ]
+    ]
+  }
+}

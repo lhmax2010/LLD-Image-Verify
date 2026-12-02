@@ -1,0 +1,32 @@
+{
+  "version": "1.1.1",
+  "images": [
+    "tizen-unified-toolchain_20261201.085118_tizen-boot-aarch64-rpi",
+    "tizen-unified-toolchain_20261201.085118_tizen-boot-armv7l-rpi",
+    "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+    "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+    "tizen-unified-toolchain_20261201.085118_tizen-headless-aarch64",
+    "tizen-unified-toolchain_20261201.085118_tizen-headless-armv7l"
+  ],
+  "expected_lld": "22.1.8",
+  "verdict_instances": {
+    "UNKNOWN": 977,
+    "LLD": 6489,
+    "NOT-LLD": 3644,
+    "LLD-OTHER": 29,
+    "OTHER": 8,
+    "RELOCATABLE": 126
+  },
+  "partitions_not_scanned": [
+    {
+      "partition": "user",
+      "reason": "F2FS contents were not inspected (no recognized signature)",
+      "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l"
+    },
+    {
+      "partition": "user",
+      "reason": "F2FS contents were not inspected (no recognized signature)",
+      "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64"
+    }
+  ]
+}

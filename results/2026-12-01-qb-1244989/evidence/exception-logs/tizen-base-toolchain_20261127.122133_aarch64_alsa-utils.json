@@ -1,0 +1,202 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "alsa-utils",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/alsa-utils.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1555,
+  "bytes": 159794,
+  "sha256": "7733df30a0d096528985c6819dd0f3a41dee63d2a5e108688a7bb85776310ce7",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 34,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        124,
+        "[   24s] [45/118] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        163,
+        "[   24s] [84/118] cumulate binutils-2.43-1.8"
+      ],
+      [
+        166,
+        "[   24s] [87/118] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        173,
+        "[   24s] [94/118] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        191,
+        "[   24s] [112/118] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        194,
+        "[   24s] [115/118] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        389,
+        "[   92s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        390,
+        "[   92s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        391,
+        "[   92s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1016,
+        "[  139s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1017,
+        "[  139s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1018,
+        "[  139s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        428,
+        "[   99s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        451,
+        "[  101s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        692,
+        "[  132s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -D_GNU_SOURCE -D__USE_GNU -DSYS_ASOUNDRC=\\\"/var/lib/alsa/asound.state\\\" -DSYS_LOCKPATH=\\\"/var/lock\\\" -DSYS_LOCKFILE=\\\"asound.state.lock\\\" -DSYS_PIDFILE=\\\"/var/run/alsactl.pid\\\" -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o alsactl alsactl-alsactl.o alsactl-state.o alsactl-lock.o alsactl-utils.o alsactl-init_parse.o alsactl-init_ucm.o alsactl-daemon.o alsactl-monitor.o alsactl-clean.o alsactl-info.o  -lasound -lm -lpthread"
+      ],
+      [
+        693,
+        "[  132s] libtool: link: aarch64-tizen-linux-gnu-clang -D_GNU_SOURCE -D__USE_GNU -DSYS_ASOUNDRC=\\\"/var/lib/alsa/asound.state\\\" -DSYS_LOCKPATH=\\\"/var/lock\\\" -DSYS_LOCKFILE=\\\"asound.state.lock\\\" -DSYS_PIDFILE=\\\"/var/run/alsactl.pid\\\" -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o alsactl alsactl-alsactl.o alsactl-state.o alsactl-lock.o alsactl-utils.o alsactl-init_parse.o alsactl-init_ucm.o alsactl-daemon.o alsactl-monitor.o alsactl-clean.o alsactl-info.o  -lasound -lm -lpthread"
+      ],
+      [
+        720,
+        "[  133s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -D_GNU_SOURCE -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o amixer amixer.o volume_mapping.o -lm -lasound -lm -lpthread"
+      ],
+      [
+        721,
+        "[  133s] libtool: link: aarch64-tizen-linux-gnu-clang -D_GNU_SOURCE -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o amixer amixer.o volume_mapping.o  -lasound -lm -lpthread"
+      ],
+      [
+        732,
+        "[  133s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o amidi amidi.o  -lasound -lm -lpthread"
+      ],
+      [
+        733,
+        "[  133s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o amidi amidi.o  -lasound -lm -lpthread"
+      ],
+      [
+        750,
+        "[  134s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o aplay aplay.o  -lrt -lasound -lm -lpthread"
+      ],
+      [
+        751,
+        "[  134s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o aplay aplay.o  -lrt -lasound -lm -lpthread"
+      ],
+      [
+        761,
+        "[  134s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o iecset iecset.o iecbits.o -lm -lasound -lm -lpthread"
+      ],
+      [
+        762,
+        "[  134s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o iecset iecset.o iecbits.o  -lasound -lm -lpthread"
+      ],
+      [
+        799,
+        "[  135s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o speaker-test speaker-test.o pink.o st2095.o  -lm -lasound -lm -lpthread"
+      ],
+      [
+        800,
+        "[  135s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o speaker-test speaker-test.o pink.o st2095.o  -lasound -lm -lpthread"
+      ],
+      [
+        876,
+        "[  135s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o axfer main.o subcmd-list.o container.o container-riff-wave.o container-au.o container-voc.o container-raw.o mapper.o mapper-single.o mapper-multiple.o xfer.o xfer-options.o xfer-libasound.o frame-cache.o xfer-libasound-irq-rw.o subcmd-transfer.o xfer-libasound-irq-mmap.o waiter.o waiter-poll.o waiter-select.o waiter-epoll.o xfer-libasound-timer-mmap.o   -lrt  -lasound -lm -lpthread"
+      ],
+      [
+        877,
+        "[  135s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o axfer main.o subcmd-list.o container.o container-riff-wave.o container-au.o container-voc.o container-raw.o mapper.o mapper-single.o mapper-multiple.o xfer.o xfer-options.o xfer-libasound.o frame-cache.o xfer-libasound-irq-rw.o subcmd-transfer.o xfer-libasound-irq-mmap.o waiter.o waiter-poll.o waiter-select.o waiter-epoll.o xfer-libasound-timer-mmap.o  -lrt -lasound -lm -lpthread"
+      ],
+      [
+        891,
+        "[  136s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -D_GNU_SOURCE -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o alsaloop alsaloop.o pcmjob.o control.o -lm  -lasound -lm -lpthread"
+      ],
+      [
+        892,
+        "[  136s] libtool: link: aarch64-tizen-linux-gnu-clang -D_GNU_SOURCE -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o alsaloop alsaloop.o pcmjob.o control.o  -lasound -lm -lpthread"
+      ],
+      [
+        925,
+        "[  136s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o alsabat bat.o common.o signal.o latencytest.o convert.o   alsa.o -lpthread -lm -lasound -lm -lpthread -lasound -lm -lpthread"
+      ],
+      [
+        926,
+        "[  137s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o alsabat bat.o common.o signal.o latencytest.o convert.o alsa.o  -lasound -lm -lpthread"
+      ],
+      [
+        936,
+        "[  137s] /bin/sh ../../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o aconnect aconnect.o  -lasound -lm -lpthread"
+      ],
+      [
+        937,
+        "[  137s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o aconnect aconnect.o  -lasound -lm -lpthread"
+      ],
+      [
+        947,
+        "[  137s] /bin/sh ../../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o arecordmidi arecordmidi.o  -lasound -lm -lpthread"
+      ],
+      [
+        948,
+        "[  137s] /bin/sh ../../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o aplaymidi aplaymidi.o  -lasound -lm -lpthread"
+      ],
+      [
+        949,
+        "[  137s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o arecordmidi arecordmidi.o  -lasound -lm -lpthread"
+      ],
+      [
+        950,
+        "[  137s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o aplaymidi aplaymidi.o  -lasound -lm -lpthread"
+      ],
+      [
+        957,
+        "[  138s] /bin/sh ../../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -pie  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o aseqdump aseqdump.o  -lasound -lm -lpthread"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1536,
+        "[  151s] Wrote: /home/abuild/rpmbuild/SRPMS/alsa-utils-1.2.12-3.1.src.rpm"
+      ],
+      [
+        1537,
+        "[  152s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/alsa-utils-1.2.12-3.1.aarch64.rpm"
+      ],
+      [
+        1538,
+        "[  152s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/alsa-utils-debugsource-1.2.12-3.1.aarch64.rpm"
+      ],
+      [
+        1539,
+        "[  153s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/alsa-utils-debuginfo-1.2.12-3.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

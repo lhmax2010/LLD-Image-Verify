@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "lua",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/lua.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 635,
+  "bytes": 58763,
+  "sha256": "05e418dddc35294d27f6b520986810cf34157ba4fd112c428c57455f70971b36",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 1,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  245s] [44/118] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  245s] [64/118] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  245s] [77/118] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  245s] [86/118] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        188,
+        "[  245s] [112/118] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        190,
+        "[  245s] [114/118] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        385,
+        "[  551s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        386,
+        "[  551s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        387,
+        "[  551s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        393,
+        "[  551s] + /bin/make -j12 -C src CC=armv7l-tizen-linux-gnueabi-clang 'MYCFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -DLUA_USE_LINUX' 'MYLIBS=-Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-z,relro -Wl,-E -ldl -lreadline -lhistory -lncurses' V=5.1 all"
+      ],
+      [
+        456,
+        "[  557s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        457,
+        "[  557s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        458,
+        "[  557s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        439,
+        "[  556s] armv7l-tizen-linux-gnueabi-clang -o liblua.so.5.1 -shared -Wl,--as-needed -Wl,-z,relro -Wl,-soname,liblua.so.5.1 lapi.o lcode.o ldebug.o ldo.o ldump.o lfunc.o lgc.o llex.o lmem.o lobject.o lopcodes.o lparser.o lstate.o lstring.o ltable.o ltm.o lundump.o lvm.o lzio.o lauxlib.o lbaselib.o ldblib.o liolib.o lmathlib.o loslib.o ltablib.o lstrlib.o loadlib.o linit.o -lm -ldl"
+      ]
+    ],
+    "rpm-write": [
+      [
+        616,
+        "[  560s] Wrote: /home/abuild/rpmbuild/SRPMS/lua-5.1.5-1.14.src.rpm"
+      ],
+      [
+        617,
+        "[  560s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/lua-5.1.5-1.14.armv7l.rpm"
+      ],
+      [
+        618,
+        "[  560s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/lua-debugsource-5.1.5-1.14.armv7l.rpm"
+      ],
+      [
+        619,
+        "[  561s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/lua-devel-5.1.5-1.14.armv7l.rpm"
+      ],
+      [
+        620,
+        "[  561s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/liblua-5.1.5-1.14.armv7l.rpm"
+      ],
+      [
+        621,
+        "[  561s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/lua-debuginfo-5.1.5-1.14.armv7l.rpm"
+      ],
+      [
+        622,
+        "[  561s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/liblua-debuginfo-5.1.5-1.14.armv7l.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "abseil-cpp",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/abseil-cpp.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 4083,
+  "bytes": 907773,
+  "sha256": "5e14df84b0e028b4d43d6c32a2510223559c2f3dc7e9575738c5e38092946864",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 90,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[   40s] [46/110] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        145,
+        "[   40s] [69/110] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        154,
+        "[   40s] [78/110] cumulate binutils-2.43-1.7"
+      ],
+      [
+        159,
+        "[   40s] [83/110] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        180,
+        "[   40s] [104/110] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        182,
+        "[   40s] [106/110] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        353,
+        "[  130s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        354,
+        "[  130s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        355,
+        "[  130s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        365,
+        "[  130s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        1795,
+        "[  160s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1796,
+        "[  160s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1797,
+        "[  160s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        495,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/leak_check.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_leak_check.so.2508.0.0 -o libabsl_leak_check.so.2508.0.0 CMakeFiles/leak_check.dir/leak_check.cc.o"
+      ],
+      [
+        496,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/random_internal_platform.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_random_internal_platform.so.2508.0.0 -o libabsl_random_internal_platform.so.2508.0.0 CMakeFiles/random_internal_platform.dir/internal/randen_round_keys.cc.o"
+      ],
+      [
+        499,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/utf8_for_code_point.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_utf8_for_code_point.so.2508.0.0 -o libabsl_utf8_for_code_point.so.2508.0.0 CMakeFiles/utf8_for_code_point.dir/internal/utf8_for_code_point.cc.o"
+      ],
+      [
+        513,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/flags_commandlineflag_internal.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_flags_commandlineflag_internal.so.2508.0.0 -o libabsl_flags_commandlineflag_internal.so.2508.0.0 CMakeFiles/flags_commandlineflag_internal.dir/internal/commandlineflag.cc.o"
+      ],
+      [
+        514,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/log_internal_nullguard.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_log_internal_nullguard.so.2508.0.0 -o libabsl_log_internal_nullguard.so.2508.0.0 CMakeFiles/log_internal_nullguard.dir/internal/nullguard.cc.o"
+      ],
+      [
+        533,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/spinlock_wait.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_spinlock_wait.so.2508.0.0 -o libabsl_spinlock_wait.so.2508.0.0 CMakeFiles/spinlock_wait.dir/internal/spinlock_wait.cc.o"
+      ],
+      [
+        549,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/exponential_biased.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_exponential_biased.so.2508.0.0 -o libabsl_exponential_biased.so.2508.0.0 CMakeFiles/exponential_biased.dir/internal/exponential_biased.cc.o"
+      ],
+      [
+        550,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/strerror.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_strerror.so.2508.0.0 -o libabsl_strerror.so.2508.0.0 CMakeFiles/strerror.dir/internal/strerror.cc.o"
+      ],
+      [
+        569,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/log_severity.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_log_severity.so.2508.0.0 -o libabsl_log_severity.so.2508.0.0 CMakeFiles/log_severity.dir/log_severity.cc.o"
+      ],
+      [
+        579,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/periodic_sampler.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_periodic_sampler.so.2508.0.0 -o libabsl_periodic_sampler.so.2508.0.0 CMakeFiles/periodic_sampler.dir/internal/periodic_sampler.cc.o  libabsl_exponential_biased.so.2508.0.0"
+      ],
+      [
+        581,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/civil_time.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_civil_time.so.2508.0.0 -o libabsl_civil_time.so.2508.0.0 CMakeFiles/civil_time.dir/internal/cctz/src/civil_time_detail.cc.o"
+      ],
+      [
+        599,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/random_internal_randen_hwaes_impl.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_random_internal_randen_hwaes_impl.so.2508.0.0 -o libabsl_random_internal_randen_hwaes_impl.so.2508.0.0 CMakeFiles/random_internal_randen_hwaes_impl.dir/internal/randen_hwaes.cc.o  libabsl_random_internal_platform.so.2508.0.0"
+      ],
+      [
+        613,
+        "[  132s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/random_internal_randen_slow.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_random_internal_randen_slow.so.2508.0.0 -o libabsl_random_internal_randen_slow.so.2508.0.0 CMakeFiles/random_internal_randen_slow.dir/internal/randen_slow.cc.o  libabsl_random_internal_platform.so.2508.0.0"
+      ],
+      [
+        619,
+        "[  133s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/raw_logging_internal.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_raw_logging_internal.so.2508.0.0 -o libabsl_raw_logging_internal.so.2508.0.0 CMakeFiles/raw_logging_internal.dir/internal/raw_logging.cc.o  libabsl_log_severity.so.2508.0.0"
+      ],
+      [
+        681,
+        "[  133s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/random_internal_randen_hwaes.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_random_internal_randen_hwaes.so.2508.0.0 -o libabsl_random_internal_randen_hwaes.so.2508.0.0 CMakeFiles/random_internal_randen_hwaes.dir/internal/randen_detect.cc.o  libabsl_random_internal_randen_hwaes_impl.so.2508.0.0 libabsl_random_internal_platform.so.2508.0.0"
+      ],
+      [
+        705,
+        "[  133s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/throw_delegate.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_throw_delegate.so.2508.0.0 -o libabsl_throw_delegate.so.2508.0.0 CMakeFiles/throw_delegate.dir/internal/throw_delegate.cc.o  libabsl_raw_logging_internal.so.2508.0.0 libabsl_log_severity.so.2508.0.0"
+      ],
+      [
+        707,
+        "[  133s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/random_seed_gen_exception.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_random_seed_gen_exception.so.2508.0.0 -o libabsl_random_seed_gen_exception.so.2508.0.0 CMakeFiles/random_seed_gen_exception.dir/seed_gen_exception.cc.o  ../base/libabsl_raw_logging_internal.so.2508.0.0 ../base/libabsl_log_severity.so.2508.0.0"
+      ],
+      [
+        715,
+        "[  133s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/debugging_internal.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_debugging_internal.so.2508.0.0 -o libabsl_debugging_internal.so.2508.0.0 CMakeFiles/debugging_internal.dir/internal/address_is_readable.cc.o CMakeFiles/debugging_internal.dir/internal/elf_mem_image.cc.o CMakeFiles/debugging_internal.dir/internal/vdso_support.cc.o  ../base/libabsl_raw_logging_internal.so.2508.0.0 ../base/libabsl_log_severity.so.2508.0.0"
+      ],
+      [
+        717,
+        "[  133s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/time_zone.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_time_zone.so.2508.0.0 -o libabsl_time_zone.so.2508.0.0 CMakeFiles/time_zone.dir/internal/cctz/src/time_zone_fixed.cc.o CMakeFiles/time_zone.dir/internal/cctz/src/time_zone_format.cc.o CMakeFiles/time_zone.dir/internal/cctz/src/time_zone_if.cc.o CMakeFiles/time_zone.dir/internal/cctz/src/time_zone_impl.cc.o CMakeFiles/time_zone.dir/internal/cctz/src/time_zone_info.cc.o CMakeFiles/time_zone.dir/internal/cctz/src/time_zone_libc.cc.o CMakeFiles/time_zone.dir/internal/cctz/src/time_zone_lookup.cc.o CMakeFiles/time_zone.dir/internal/cctz/src/time_zone_posix.cc.o CMakeFiles/time_zone.dir/internal/cctz/src/zone_info_source.cc.o"
+      ],
+      [
+        722,
+        "[  133s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/scoped_set_env.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_scoped_set_env.so.2508.0.0 -o libabsl_scoped_set_env.so.2508.0.0 CMakeFiles/scoped_set_env.dir/internal/scoped_set_env.cc.o  libabsl_raw_logging_internal.so.2508.0.0 libabsl_log_severity.so.2508.0.0"
+      ],
+      [
+        731,
+        "[  134s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/random_internal_randen.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_random_internal_randen.so.2508.0.0 -o libabsl_random_internal_randen.so.2508.0.0 CMakeFiles/random_internal_randen.dir/internal/randen.cc.o  libabsl_random_internal_randen_hwaes.so.2508.0.0 libabsl_random_internal_randen_slow.so.2508.0.0 libabsl_random_internal_randen_hwaes_impl.so.2508.0.0 libabsl_random_internal_platform.so.2508.0.0"
+      ],
+      [
+        733,
+        "[  134s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/base.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_base.so.2508.0.0 -o libabsl_base.so.2508.0.0 CMakeFiles/base.dir/internal/cycleclock.cc.o CMakeFiles/base.dir/internal/spinlock.cc.o CMakeFiles/base.dir/internal/sysinfo.cc.o CMakeFiles/base.dir/internal/thread_identity.cc.o CMakeFiles/base.dir/internal/unscaledcycleclock.cc.o  libabsl_raw_logging_internal.so.2508.0.0 libabsl_spinlock_wait.so.2508.0.0 -lrt libabsl_log_severity.so.2508.0.0"
+      ],
+      [
+        817,
+        "[  134s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/cordz_functions.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_cordz_functions.so.2508.0.0 -o libabsl_cordz_functions.so.2508.0.0 CMakeFiles/cordz_functions.dir/internal/cordz_functions.cc.o  ../profiling/libabsl_exponential_biased.so.2508.0.0 ../base/libabsl_raw_logging_internal.so.2508.0.0 ../base/libabsl_log_severity.so.2508.0.0"
+      ],
+      [
+        823,
+        "[  134s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/tracing_internal.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_tracing_internal.so.2508.0.0 -o libabsl_tracing_internal.so.2508.0.0 CMakeFiles/tracing_internal.dir/internal/tracing.cc.o  libabsl_base.so.2508.0.0 libabsl_raw_logging_internal.so.2508.0.0 libabsl_log_severity.so.2508.0.0 libabsl_spinlock_wait.so.2508.0.0"
+      ],
+      [
+        829,
+        "[  134s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Xlinker --dependency-file=CMakeFiles/log_internal_conditions.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libabsl_log_internal_conditions.so.2508.0.0 -o libabsl_log_internal_conditions.so.2508.0.0 CMakeFiles/log_internal_conditions.dir/internal/conditions.cc.o  ../base/libabsl_base.so.2508.0.0 ../base/libabsl_raw_logging_internal.so.2508.0.0 ../base/libabsl_log_severity.so.2508.0.0 ../base/libabsl_spinlock_wait.so.2508.0.0"
+      ]
+    ],
+    "rpm-write": [
+      [
+        4061,
+        "[  253s] Wrote: /home/abuild/rpmbuild/SRPMS/abseil-cpp-20250814.1-1.1.src.rpm"
+      ],
+      [
+        4062,
+        "[  253s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/abseil-cpp-20250814.1-1.1.armv7l.rpm"
+      ],
+      [
+        4063,
+        "[  255s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/abseil-cpp-debugsource-20250814.1-1.1.armv7l.rpm"
+      ],
+      [
+        4064,
+        "[  257s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/abseil-cpp-devel-20250814.1-1.1.armv7l.rpm"
+      ],
+      [
+        4065,
+        "[  261s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/abseil-cpp-debuginfo-20250814.1-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

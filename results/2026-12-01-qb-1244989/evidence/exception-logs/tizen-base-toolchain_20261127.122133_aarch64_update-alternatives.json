@@ -1,0 +1,103 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "update-alternatives",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/update-alternatives.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 924,
+  "bytes": 58854,
+  "sha256": "3ce5b7205da80177b5c857bf77e48896d26ea7408c72f110e60d783aa9cf9388",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 3,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        124,
+        "[   27s] [45/122] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        164,
+        "[   27s] [85/122] cumulate binutils-2.43-1.8"
+      ],
+      [
+        167,
+        "[   27s] [88/122] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        175,
+        "[   27s] [96/122] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        195,
+        "[   27s] [116/122] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        198,
+        "[   27s] [119/122] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        391,
+        "[   97s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        392,
+        "[   97s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        393,
+        "[   97s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        821,
+        "[  162s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        822,
+        "[  162s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        823,
+        "[  162s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        452,
+        "[  106s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        472,
+        "[  108s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        538,
+        "[  116s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        905,
+        "[  166s] Wrote: /home/abuild/rpmbuild/SRPMS/update-alternatives-1.22.21-1.1.src.rpm"
+      ],
+      [
+        906,
+        "[  167s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/update-alternatives-1.22.21-1.1.aarch64.rpm"
+      ],
+      [
+        907,
+        "[  167s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/update-alternatives-debugsource-1.22.21-1.1.aarch64.rpm"
+      ],
+      [
+        908,
+        "[  167s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/update-alternatives-debuginfo-1.22.21-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

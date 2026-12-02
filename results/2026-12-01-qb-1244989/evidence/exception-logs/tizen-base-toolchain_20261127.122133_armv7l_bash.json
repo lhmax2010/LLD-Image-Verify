@@ -1,0 +1,122 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "bash",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/bash.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 10679,
+  "bytes": 1023081,
+  "sha256": "c63c2edbdaee09b8e7bdc543b8682b5f6074b034d70b3e72a88a54cdee395a57",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 6,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[  247s] [45/117] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        142,
+        "[  247s] [66/117] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        155,
+        "[  247s] [79/117] cumulate binutils-2.43-1.18"
+      ],
+      [
+        164,
+        "[  247s] [88/117] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        187,
+        "[  247s] [111/117] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        189,
+        "[  247s] [113/117] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        453,
+        "[  563s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        454,
+        "[  563s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        455,
+        "[  563s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        10121,
+        "[  641s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        10122,
+        "[  641s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        10123,
+        "[  641s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        1343,
+        "[  580s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        1685,
+        "[  616s] armv7l-tizen-linux-gnueabi-clang  -DPROGRAM='\"bash\"' -DCONF_HOSTTYPE='\"armv7l\"' -DCONF_OSTYPE='\"linux-gnueabi\"' -DCONF_MACHTYPE='\"armv7l-tizen-linux-gnueabi\"' -DCONF_VENDOR='\"tizen\"' -DLOCALEDIR='\"/usr/share/locale\"' -DPACKAGE='\"bash\"' -DSHELL -DHAVE_CONFIG_H   -I.  -I. -I./include -I./lib   -g -fPIC  -o mksyntax ./mksyntax.c"
+      ],
+      [
+        1720,
+        "[  617s] armv7l-tizen-linux-gnueabi-clang  -DPROGRAM='\"bash\"' -DCONF_HOSTTYPE='\"armv7l\"' -DCONF_OSTYPE='\"linux-gnueabi\"' -DCONF_MACHTYPE='\"armv7l-tizen-linux-gnueabi\"' -DCONF_VENDOR='\"tizen\"' -DLOCALEDIR='\"/usr/share/locale\"' -DPACKAGE='\"bash\"' -DSHELL -DHAVE_CONFIG_H   -I.  -I. -I./include -I./lib   -g -fPIC  -o bashversion ./support/bashversion.c buildversion.o"
+      ],
+      [
+        2195,
+        "[  618s] armv7l-tizen-linux-gnueabi-clang -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -fvisibility=hidden -flto  -L./lib/termcap -rdynamic -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto -Wno-error=implicit-function-declaration -Wno-error=implicit-int  -o mkbuiltins mkbuiltins.o -ldl"
+      ],
+      [
+        4926,
+        "[  621s] armv7l-tizen-linux-gnueabi-clang  -DPROGRAM='\"bash\"' -DCONF_HOSTTYPE='\"armv7l\"' -DCONF_OSTYPE='\"linux-gnueabi\"' -DCONF_MACHTYPE='\"armv7l-tizen-linux-gnueabi\"' -DCONF_VENDOR='\"tizen\"' -DLOCALEDIR='\"/usr/share/locale\"' -DPACKAGE='\"bash\"' -DSHELL -DHAVE_CONFIG_H   -I.  -I. -I./include -I./lib   -g -fPIC  -o mksignames mksignames.o buildsignames.o"
+      ],
+      [
+        7263,
+        "[  626s] armv7l-tizen-linux-gnueabi-clang  -DHAVE_CONFIG_H -DSHELL  -I. -I..  -I.. -I../include -I../lib -I.    -g -fPIC  -o psize.aux ./psize.c"
+      ],
+      [
+        10107,
+        "[  635s] armv7l-tizen-linux-gnueabi-clang -L./builtins -L./lib/readline -L./lib/readline -L./lib/glob -L./lib/tilde  -L./lib/sh -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -fvisibility=hidden -flto  -L./lib/termcap  -rdynamic  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fvisibility=hidden -flto -Wno-error=implicit-function-declaration -Wno-error=implicit-int  -o bash shell.o eval.o y.tab.o general.o make_cmd.o print_cmd.o  dispose_cmd.o execute_cmd.o variables.o copy_cmd.o error.o expr.o flags.o jobs.o subst.o hashcmd.o hashlib.o mailcheck.o trap.o input.o unwind_prot.o pathexp.o sig.o test.o version.o alias.o array.o arrayfunc.o braces.o bracecomp.o bashhist.o bashline.o  list.o stringlib.o locale.o findcmd.o redir.o pcomplete.o pcomplib.o syntax.o xmalloc.o  -lbuiltins -lsh -lreadline -lhistory ./lib/termcap/libtermcap.a -lglob -ltilde    -ldl"
+      ]
+    ],
+    "rpm-write": [
+      [
+        10664,
+        "[  645s] Wrote: /home/abuild/rpmbuild/SRPMS/bash-3.2.57-2.8.src.rpm"
+      ],
+      [
+        10665,
+        "[  646s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/bash-3.2.57-2.8.armv7l.rpm"
+      ],
+      [
+        10666,
+        "[  646s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/bash-debugsource-3.2.57-2.8.armv7l.rpm"
+      ],
+      [
+        10667,
+        "[  647s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/bash-debuginfo-3.2.57-2.8.armv7l.rpm"
+      ]
+    ]
+  }
+}

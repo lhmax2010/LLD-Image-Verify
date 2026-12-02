@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "smack",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/smack.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 789,
+  "bytes": 53680,
+  "sha256": "884ac9d8085405a3dc8fda74454a7f669f1ced5e46e079e074ec0f9dc3787bfb",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 8
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  248s] [44/115] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  248s] [64/115] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  248s] [77/115] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  248s] [86/115] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[  248s] [109/115] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        187,
+        "[  248s] [111/115] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        371,
+        "[  568s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        372,
+        "[  568s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        373,
+        "[  568s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        576,
+        "[  620s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        577,
+        "[  620s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        578,
+        "[  620s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        464,
+        "[  605s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        770,
+        "[  625s] Wrote: /home/abuild/rpmbuild/SRPMS/smack-1.3.1-1.14.src.rpm"
+      ],
+      [
+        771,
+        "[  625s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/smack-1.3.1-1.14.armv7l.rpm"
+      ],
+      [
+        772,
+        "[  625s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/smack-debugsource-1.3.1-1.14.armv7l.rpm"
+      ],
+      [
+        773,
+        "[  626s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/smack-devel-1.3.1-1.14.armv7l.rpm"
+      ],
+      [
+        774,
+        "[  626s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libsmack-1.3.1-1.14.armv7l.rpm"
+      ],
+      [
+        775,
+        "[  626s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/smack-docs-1.3.1-1.14.armv7l.rpm"
+      ],
+      [
+        776,
+        "[  626s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/smack-debuginfo-1.3.1-1.14.armv7l.rpm"
+      ],
+      [
+        777,
+        "[  626s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libsmack-debuginfo-1.3.1-1.14.armv7l.rpm"
+      ]
+    ]
+  }
+}

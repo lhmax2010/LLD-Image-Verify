@@ -1,0 +1,1 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/images/standard/tizen-headed-armv7l/tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l.tar.gz

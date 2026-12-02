@@ -1,0 +1,1 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/images/standard/tizen-boot-aarch64-rpi/tizen-unified-toolchain_20261201.085118_tizen-boot-aarch64-rpi.tar.gz

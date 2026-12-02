@@ -1,0 +1,29 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/wayland.buildlog.txt
+L1: [    0s] on X86_64, no limit mem size
+L2: [    0s] Using BUILD_ROOT=/data/workspace/gbsbuild-ROOT/GBS-ROOT/local/BUILD-ROOTS/scratch.armv7l.23
+L3: [    0s] Using BUILD_ARCH=armv7l:armv7el:armv6l:armv5tejl:armv5tel:armv5l:armv4tl:armv4l:armv3l:noarch
+L4: [    0s] 
+L5: [    0s] 
+L6: [    0s] ip-192-168-56-49 started "build wayland.spec" at Tue Dec  1 09:21:33 UTC 2026.
+L7: [    0s] 
+L8: [    0s] 
+L9: [    0s] processing recipe /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/sources/tizen_unified_toolchain_standard/wayland-1.23.1-0/wayland.spec ...
+L10: [    0s] init_buildsystem --configdir /usr/lib/build/configs --cachedir /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/cache --define jobs 8 --define _smp_mflags -j8 --define _costomized_smp_mflags -j20 --repository /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/repos/tizen_unified_toolchain_standard/armv7l/RPMS --repository http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/ --repository http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/debug/ /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/sources/tizen_unified_toolchain_standard/wayland-1.23.1-0/wayland.spec build ...
+L84: [   16s] [49/139] keeping clang-accel-x86_64-armv7l-0.4-2.2
+L111: [   16s] [76/139] keeping libllvm-22.1.8-2.3
+L166: [   17s] [131/139] keeping llvm-22.1.8-2.3
+L168: [   17s] [133/139] keeping clang-22.1.8-2.3
+L325: [   52s] C linker for the host machine: armv7l-tizen-linux-gnueabi-clang ld.lld 22.1.8
+L366: [   52s] C++ linker for the host machine: armv7l-tizen-linux-gnueabi-clang++ ld.lld 22.1.8
+L743: [   73s] Wrote: /home/abuild/rpmbuild/SRPMS/wayland-1.23.1-0.src.rpm
+L744: [   74s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/wayland-debugsource-1.23.1-0.armv7l.rpm
+L745: [   74s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-client-1.23.1-0.armv7l.rpm
+L746: [   75s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-cursor-1.23.1-0.armv7l.rpm
+L747: [   75s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-server-1.23.1-0.armv7l.rpm
+L748: [   75s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-egl-1.23.1-0.armv7l.rpm
+L749: [   76s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/wayland-devel-1.23.1-0.armv7l.rpm
+L750: [   76s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-client-debuginfo-1.23.1-0.armv7l.rpm
+L751: [   77s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-cursor-debuginfo-1.23.1-0.armv7l.rpm
+L752: [   77s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-server-debuginfo-1.23.1-0.armv7l.rpm
+L753: [   77s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-egl-debuginfo-1.23.1-0.armv7l.rpm
+L754: [   78s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/wayland-devel-debuginfo-1.23.1-0.armv7l.rpm

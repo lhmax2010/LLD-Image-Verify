@@ -1,0 +1,107 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "shadow-utils",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/shadow-utils.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 3532,
+  "bytes": 225040,
+  "sha256": "8be86471844ab262d1b6f438f0e0ed47c58bb5f6c20b4911d6448c4e7c6a14a8",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[   52s] [44/108] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        142,
+        "[   52s] [66/108] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        153,
+        "[   52s] [77/108] cumulate binutils-2.43-1.7"
+      ],
+      [
+        158,
+        "[   52s] [82/108] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        178,
+        "[   52s] [102/108] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        180,
+        "[   52s] [104/108] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        359,
+        "[  146s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        360,
+        "[  146s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        361,
+        "[  146s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        3069,
+        "[  292s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        3070,
+        "[  292s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        3071,
+        "[  292s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        425,
+        "[  160s] checking for ld used by armv7l-tizen-linux-gnueabi-clang -std=gnu23... /usr/bin/ld"
+      ],
+      [
+        532,
+        "[  178s] checking for ld used by armv7l-tizen-linux-gnueabi-clang -std=gnu23... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        3511,
+        "[  306s] Wrote: /home/abuild/rpmbuild/SRPMS/shadow-utils-4.20.2-1.1.src.rpm"
+      ],
+      [
+        3512,
+        "[  306s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/shadow-utils-4.20.2-1.1.armv7l.rpm"
+      ],
+      [
+        3513,
+        "[  306s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/shadow-utils-debugsource-4.20.2-1.1.armv7l.rpm"
+      ],
+      [
+        3514,
+        "[  306s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/shadow-utils-adm-4.20.2-1.1.armv7l.rpm"
+      ],
+      [
+        3515,
+        "[  307s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/shadow-utils-debuginfo-4.20.2-1.1.armv7l.rpm"
+      ],
+      [
+        3516,
+        "[  307s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/shadow-utils-adm-debuginfo-4.20.2-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

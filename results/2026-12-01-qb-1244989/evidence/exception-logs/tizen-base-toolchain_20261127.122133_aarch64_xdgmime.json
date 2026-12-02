@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "xdgmime",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/xdgmime.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 695,
+  "bytes": 61032,
+  "sha256": "3e4848108cf3338d4b90192d3ae069017b7131150617e5ecb79fe80d43e99f1b",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 3,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   34s] [44/111] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        159,
+        "[   34s] [80/111] cumulate binutils-2.43-1.8"
+      ],
+      [
+        162,
+        "[   34s] [83/111] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        169,
+        "[   34s] [90/111] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        184,
+        "[   34s] [105/111] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        187,
+        "[   34s] [108/111] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        357,
+        "[  112s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        358,
+        "[  112s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        359,
+        "[  112s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        378,
+        "[  112s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        503,
+        "[  113s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        504,
+        "[  113s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        505,
+        "[  113s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        454,
+        "[  113s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -Wl,-zdefs -fvisibility=hidden -Wall -Wmissing-prototypes -Wno-sign-compare -g -DHAVE_MMAP -O2 -Xlinker --dependency-file=CMakeFiles/xdgmime.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libxdgmime.so.1 -o libxdgmime.so.1.1.0 CMakeFiles/xdgmime.dir/xdgmime/src/xdgmime.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimeglob.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimeint.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimemagic.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimealias.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimeparent.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimecache.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimeicon.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimeglobs2.c.o"
+      ],
+      [
+        485,
+        "[  113s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -Wl,-zdefs -fvisibility=hidden -Wall -Wmissing-prototypes -Wno-sign-compare -g -DHAVE_MMAP -O2 -Wl,--as-needed -rdynamic -Xlinker --dependency-file=CMakeFiles/xdgmime_unittest.dir/link.d CMakeFiles/xdgmime_unittest.dir/xdgmime_unittest.c.o -o xdgmime_unittest  ../libxdgmime.so.1.1.0"
+      ],
+      [
+        487,
+        "[  113s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -Wl,-zdefs -fvisibility=hidden -Wall -Wmissing-prototypes -Wno-sign-compare -g -DHAVE_MMAP -O2 -Wl,--as-needed -rdynamic -Xlinker --dependency-file=CMakeFiles/xdgmime_test.dir/link.d CMakeFiles/xdgmime_test.dir/xdgmime_test.c.o -o xdgmime_test  ../libxdgmime.so.1.1.0"
+      ]
+    ],
+    "rpm-write": [
+      [
+        675,
+        "[  117s] Wrote: /home/abuild/rpmbuild/SRPMS/xdgmime-0.0.20-1.1.src.rpm"
+      ],
+      [
+        676,
+        "[  117s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xdgmime-0.0.20-1.1.aarch64.rpm"
+      ],
+      [
+        677,
+        "[  117s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xdgmime-debugsource-0.0.20-1.1.aarch64.rpm"
+      ],
+      [
+        678,
+        "[  117s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xdgmime-devel-0.0.20-1.1.aarch64.rpm"
+      ],
+      [
+        679,
+        "[  117s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/xdgmime-debuginfo-0.0.20-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "org.tizen.vc-engine-default",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/org.tizen.vc-engine-default.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 387,
+  "bytes": 28340,
+  "sha256": "50991cc0bfba87c015e771efedd82eb7d635668ca44c40efdff19b4461c3906f",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "rpm-write": 3
+  },
+  "evidence": {
+    "build-root": [
+      [
+        72,
+        "[   15s] [44/121] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        112,
+        "[   15s] [84/121] keeping binutils-2.43-1.17"
+      ],
+      [
+        116,
+        "[   15s] [88/121] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        124,
+        "[   15s] [96/121] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        143,
+        "[   15s] [115/121] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        146,
+        "[   15s] [118/121] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        191,
+        "[   30s] -- The C compiler identification is GNU 14.2.0"
+      ],
+      [
+        238,
+        "[   31s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        239,
+        "[   31s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        240,
+        "[   31s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        260,
+        "[   31s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        261,
+        "[   31s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        262,
+        "[   31s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        373,
+        "[   48s] Wrote: /home/abuild/rpmbuild/SRPMS/org.tizen.vc-engine-default-1.90.1-1.src.rpm"
+      ],
+      [
+        374,
+        "[   79s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/org.tizen.vc-engine-default-1.90.1-1.aarch64.rpm"
+      ],
+      [
+        375,
+        "[   79s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/org.tizen.vc-engine-default-debugsource-1.90.1-1.aarch64.rpm"
+      ]
+    ]
+  }
+}

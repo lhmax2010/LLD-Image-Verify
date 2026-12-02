@@ -1,0 +1,211 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "yaca",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/yaca.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1436,
+  "bytes": 233039,
+  "sha256": "19cacdfe00854f2dff68323169c43c7f1bd6bee5ad0bb2e1699f42f8908ae37b",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "final-link": 22,
+    "rpm-write": 10
+  },
+  "evidence": {
+    "build-root": [
+      [
+        117,
+        "[   32s] [49/155] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        161,
+        "[   33s] [93/155] keeping binutils-2.43-1.17"
+      ],
+      [
+        181,
+        "[   33s] [113/155] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        193,
+        "[   34s] [125/155] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        215,
+        "[   34s] [147/155] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        218,
+        "[   34s] [150/155] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        309,
+        "[   69s] + export CC=aarch64-tizen-linux-gnu-gcc CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        310,
+        "[   69s] + CC=aarch64-tizen-linux-gnu-gcc"
+      ],
+      [
+        311,
+        "[   69s] + CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        330,
+        "[   69s] -- The C compiler identification is GNU 14.2.0"
+      ],
+      [
+        331,
+        "[   70s] -- The CXX compiler identification is GNU 14.2.0"
+      ],
+      [
+        872,
+        "[  147s] + export CC=aarch64-tizen-linux-gnu-gcc CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        873,
+        "[  147s] + CC=aarch64-tizen-linux-gnu-gcc"
+      ],
+      [
+        874,
+        "[  147s] + CXX=aarch64-tizen-linux-gnu-g++"
+      ]
+    ],
+    "final-link": [
+      [
+        484,
+        "[   93s] /bin/aarch64-tizen-linux-gnu-gcc -fPIC -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,--dependency-file=CMakeFiles/yaca.dir/link.d -Wl,-z,relro,--as-needed -shared -Wl,-soname,libyaca.so.0 -o libyaca.so.0.0.6 CMakeFiles/yaca.dir/crypto.c.o CMakeFiles/yaca.dir/debug.c.o CMakeFiles/yaca.dir/digest.c.o CMakeFiles/yaca.dir/encrypt.c.o CMakeFiles/yaca.dir/key.c.o CMakeFiles/yaca.dir/rsa.c.o CMakeFiles/yaca.dir/seal.c.o CMakeFiles/yaca.dir/sign.c.o CMakeFiles/yaca.dir/simple.c.o CMakeFiles/yaca.dir/x509_attr.c.o CMakeFiles/yaca.dir/x509_cert.c.o CMakeFiles/yaca.dir/x509_ext.c.o CMakeFiles/yaca.dir/x509_req.c.o  -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        525,
+        "[   95s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-digest.dir/link.d \"CMakeFiles/yaca-example-digest.dir/digest.c.o\" \"CMakeFiles/yaca-example-digest.dir/misc.c.o\" -o yaca-example-digest  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        556,
+        "[   96s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-digest-simple.dir/link.d \"CMakeFiles/yaca-example-digest-simple.dir/digest_simple.c.o\" \"CMakeFiles/yaca-example-digest-simple.dir/misc.c.o\" -o yaca-example-digest-simple  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        569,
+        "[   96s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-encrypt.dir/link.d \"CMakeFiles/yaca-example-encrypt.dir/encrypt.c.o\" \"CMakeFiles/yaca-example-encrypt.dir/misc.c.o\" -o yaca-example-encrypt  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        582,
+        "[   96s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-encrypt-gcm.dir/link.d \"CMakeFiles/yaca-example-encrypt-gcm.dir/encrypt_gcm.c.o\" \"CMakeFiles/yaca-example-encrypt-gcm.dir/misc.c.o\" -o yaca-example-encrypt-gcm  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        603,
+        "[   97s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-encrypt-ccm.dir/link.d \"CMakeFiles/yaca-example-encrypt-ccm.dir/encrypt_ccm.c.o\" \"CMakeFiles/yaca-example-encrypt-ccm.dir/misc.c.o\" -o yaca-example-encrypt-ccm  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        618,
+        "[   97s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-encrypt-simple.dir/link.d \"CMakeFiles/yaca-example-encrypt-simple.dir/encrypt_simple.c.o\" \"CMakeFiles/yaca-example-encrypt-simple.dir/misc.c.o\" -o yaca-example-encrypt-simple  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        629,
+        "[   97s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-wrap.dir/link.d \"CMakeFiles/yaca-example-key-wrap.dir/key_wrap.c.o\" \"CMakeFiles/yaca-example-key-wrap.dir/misc.c.o\" -o yaca-example-key-wrap  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        646,
+        "[   98s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-gen.dir/link.d \"CMakeFiles/yaca-example-key-gen.dir/key_gen.c.o\" \"CMakeFiles/yaca-example-key-gen.dir/misc.c.o\" -o yaca-example-key-gen  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        663,
+        "[   98s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-password.dir/link.d \"CMakeFiles/yaca-example-key-password.dir/key_password.c.o\" \"CMakeFiles/yaca-example-key-password.dir/misc.c.o\" -o yaca-example-key-password  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        674,
+        "[   98s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-exchange.dir/link.d \"CMakeFiles/yaca-example-key-exchange.dir/key_exchange.c.o\" \"CMakeFiles/yaca-example-key-exchange.dir/misc.c.o\" -o yaca-example-key-exchange  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        691,
+        "[   99s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-impexp-sym.dir/link.d \"CMakeFiles/yaca-example-key-impexp-sym.dir/key_import_export_sym.c.o\" \"CMakeFiles/yaca-example-key-impexp-sym.dir/misc.c.o\" -o yaca-example-key-impexp-sym  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        706,
+        "[   99s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-key-impexp-asym.dir/link.d \"CMakeFiles/yaca-example-key-impexp-asym.dir/key_import_export_asym.c.o\" \"CMakeFiles/yaca-example-key-impexp-asym.dir/misc.c.o\" -o yaca-example-key-impexp-asym  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        719,
+        "[   99s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-rsa-private.dir/link.d \"CMakeFiles/yaca-example-rsa-private.dir/rsa_private.c.o\" \"CMakeFiles/yaca-example-rsa-private.dir/misc.c.o\" -o yaca-example-rsa-private  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        738,
+        "[  100s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-rsa-public.dir/link.d \"CMakeFiles/yaca-example-rsa-public.dir/rsa_public.c.o\" \"CMakeFiles/yaca-example-rsa-public.dir/misc.c.o\" -o yaca-example-rsa-public  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        751,
+        "[  100s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-seal.dir/link.d \"CMakeFiles/yaca-example-seal.dir/seal.c.o\" \"CMakeFiles/yaca-example-seal.dir/misc.c.o\" -o yaca-example-seal  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        764,
+        "[  100s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-sign.dir/link.d \"CMakeFiles/yaca-example-sign.dir/sign.c.o\" \"CMakeFiles/yaca-example-sign.dir/misc.c.o\" -o yaca-example-sign  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        783,
+        "[  101s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-sign-hmac.dir/link.d \"CMakeFiles/yaca-example-sign-hmac.dir/sign_hmac.c.o\" \"CMakeFiles/yaca-example-sign-hmac.dir/misc.c.o\" -o yaca-example-sign-hmac  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        790,
+        "[  101s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-sign-simple.dir/link.d \"CMakeFiles/yaca-example-sign-simple.dir/sign_simple.c.o\" \"CMakeFiles/yaca-example-sign-simple.dir/misc.c.o\" -o yaca-example-sign-simple  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        801,
+        "[  101s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-sign-simple-cmac.dir/link.d \"CMakeFiles/yaca-example-sign-simple-cmac.dir/sign_simple_cmac.c.o\" \"CMakeFiles/yaca-example-sign-simple-cmac.dir/misc.c.o\" -o yaca-example-sign-simple-cmac  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        810,
+        "[  102s] /bin/aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -std=c11 -O2 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-example-cert.dir/link.d \"CMakeFiles/yaca-example-cert.dir/cert.c.o\" \"CMakeFiles/yaca-example-cert.dir/misc.c.o\" -o yaca-example-cert  ../src/libyaca.so.0.0.6 -lssl -lcrypto -lcapi-base-common"
+      ],
+      [
+        857,
+        "[  147s] /bin/aarch64-tizen-linux-gnu-g++ -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -rdynamic -Wl,--dependency-file=CMakeFiles/yaca-unit-tests.dir/link.d \"CMakeFiles/yaca-unit-tests.dir/__/src/crypto.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/debug.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/digest.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/encrypt.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/key.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/rsa.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/seal.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/sign.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/simple.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/x509_attr.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/x509_cert.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/x509_ext.c.o\" \"CMakeFiles/yaca-unit-tests.dir/__/src/x509_req.c.o\" \"CMakeFiles/yaca-unit-tests.dir/common.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/colour_log_formatter.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_debug.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_crypto.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_key.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_simple.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_rsa.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_digest.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_encrypt.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_seal.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_sign.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/openssl_mock_impl.c.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_crypto.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_key.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_simple.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_rsa.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_digest.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_encrypt.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_seal.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_sign.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_x509_attr.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_x509_ext.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_x509_req.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_x509_attr.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_x509_ext.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_x509_req.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/test_x509_cert.cpp.o\" \"CMakeFiles/yaca-unit-tests.dir/mock_test_x509_cert.cpp.o\" -o yaca-unit-tests  -l"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1415,
+        "[  169s] Wrote: /home/abuild/rpmbuild/SRPMS/yaca-0.0.6-0.src.rpm"
+      ],
+      [
+        1416,
+        "[  169s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/yaca-0.0.6-0.aarch64.rpm"
+      ],
+      [
+        1417,
+        "[  170s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/yaca-debugsource-0.0.6-0.aarch64.rpm"
+      ],
+      [
+        1418,
+        "[  170s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/yaca-devel-0.0.6-0.aarch64.rpm"
+      ],
+      [
+        1419,
+        "[  171s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/yaca-examples-0.0.6-0.aarch64.rpm"
+      ],
+      [
+        1420,
+        "[  172s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/yaca-tests-0.0.6-0.aarch64.rpm"
+      ],
+      [
+        1421,
+        "[  173s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/python3-yaca-0.0.6-0.aarch64.rpm"
+      ],
+      [
+        1422,
+        "[  173s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/yaca-debuginfo-0.0.6-0.aarch64.rpm"
+      ],
+      [
+        1423,
+        "[  174s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/yaca-examples-debuginfo-0.0.6-0.aarch64.rpm"
+      ],
+      [
+        1424,
+        "[  193s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/yaca-tests-debuginfo-0.0.6-0.aarch64.rpm"
+      ]
+    ]
+  }
+}

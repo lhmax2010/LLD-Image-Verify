@@ -1,0 +1,242 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "bundle",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/bundle.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2018,
+  "bytes": 199577,
+  "sha256": "d763b0d8d0fd9ae96aaa45d5c6e2187be4c72b56f5523ac13015cff7b4633f7c",
+  "matches": {
+    "build-root": 7,
+    "compiler-export": 8,
+    "final-link": 9,
+    "rust-driver": 4,
+    "rpm-write": 28
+  },
+  "evidence": {
+    "build-root": [
+      [
+        150,
+        "[   22s] [56/192] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        202,
+        "[   23s] [108/192] keeping binutils-2.43-1.17"
+      ],
+      [
+        207,
+        "[   23s] [113/192] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        209,
+        "[   23s] [115/192] keeping rust-1.90.0-1"
+      ],
+      [
+        233,
+        "[   23s] [139/192] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        273,
+        "[   24s] [179/192] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        278,
+        "[   24s] [184/192] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        378,
+        "[   38s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        379,
+        "[   38s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        380,
+        "[   38s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        406,
+        "[   38s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        407,
+        "[   38s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        711,
+        "[  119s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        712,
+        "[  119s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        713,
+        "[  119s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        514,
+        "[   47s] /bin/aarch64-tizen-linux-gnu-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-delete-null-pointer-checks  -std=c++23 -Xlinker --dependency-file=CMakeFiles/tizen-dlog.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libtizen-dlog.so.0 -o libtizen-dlog.so.0.18.16 \"CMakeFiles/tizen-dlog.dir/tizen-dlog.cc.o\"  -lcapi-base-common -ldlog"
+      ],
+      [
+        546,
+        "[   49s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-delete-null-pointer-checks  -std=c++23 -Wl,-z,relro,--as-needed -Wl,--gc-sections -rdynamic -Xlinker --dependency-file=CMakeFiles/tizen-shared-queue_unittests.dir/link.d \"CMakeFiles/tizen-shared-queue_unittests.dir/test_main.cc.o\" \"CMakeFiles/tizen-shared-queue_unittests.dir/test_shared_queue.cc.o\" -o tizen-shared-queue_unittests  -lgmock -lgtest"
+      ],
+      [
+        568,
+        "[   51s] /bin/aarch64-tizen-linux-gnu-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-delete-null-pointer-checks  -std=c++23 -Xlinker --dependency-file=CMakeFiles/bundle.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libbundle.so.0 -o libbundle.so.0.18.16 \"CMakeFiles/bundle.dir/bundle-internal.cc.o\" CMakeFiles/bundle.dir/bundle_cpp.cc.o \"CMakeFiles/bundle.dir/json-internal.cc.o\" \"CMakeFiles/bundle.dir/key-info-internal.cc.o\" CMakeFiles/bundle.dir/stub.cc.o  -lcapi-base-common -ldlog -lglib-2.0 -ljson-glib-1.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0 -ljson-glib-1.0 -lgio-2.0 -lgobject-2.0"
+      ],
+      [
+        594,
+        "[   52s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-delete-null-pointer-checks  -std=c++23 -Wl,-z,relro,--as-needed -Wl,--gc-sections -rdynamic -Xlinker --dependency-file=CMakeFiles/tizen-libopener_unittests.dir/link.d \"CMakeFiles/tizen-libopener_unittests.dir/src/test_libopener.cc.o\" \"CMakeFiles/tizen-libopener_unittests.dir/src/test_main.cc.o\" -o tizen-libopener_unittests  -lgmock -lgtest -ldl"
+      ],
+      [
+        607,
+        "[   53s] /bin/aarch64-tizen-linux-gnu-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-delete-null-pointer-checks  -std=c++23 -Xlinker --dependency-file=CMakeFiles/parcel.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libparcel.so.0 -o libparcel.so.0.18.16 CMakeFiles/parcel.dir/parcel.cc.o CMakeFiles/parcel.dir/stub.cc.o  -lcapi-base-common -ldlog -lglib-2.0 ../bundle/libbundle.so.0.18.16 -lcapi-base-common -ldlog -ljson-glib-1.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0"
+      ],
+      [
+        624,
+        "[   54s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-delete-null-pointer-checks  -std=c++23 -Wl,-z,relro,--as-needed -Wl,--gc-sections -rdynamic -Xlinker --dependency-file=CMakeFiles/tizen-database_unittests.dir/link.d \"CMakeFiles/tizen-database_unittests.dir/src/test_database.cc.o\" \"CMakeFiles/tizen-database_unittests.dir/src/test_main.cc.o\" -o tizen-database_unittests  -lgmock -lgtest -lsqlite3"
+      ],
+      [
+        632,
+        "[   57s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-delete-null-pointer-checks  -std=c++23 -Wl,-z,relro,--as-needed -Wl,--gc-sections -rdynamic -Xlinker --dependency-file=CMakeFiles/tizen-dlog_unittests.dir/link.d \"CMakeFiles/tizen-dlog_unittests.dir/src/test_dlog.cc.o\" \"CMakeFiles/tizen-dlog_unittests.dir/src/test_main.cc.o\" \"CMakeFiles/tizen-dlog_unittests.dir/mock/dlog_mock.cc.o\" \"CMakeFiles/tizen-dlog_unittests.dir/mock/test_fixture.cc.o\" -o tizen-dlog_unittests  -lgmock -lgtest -ldlog ../../src/tizen-dlog/libtizen-dlog.so.0.18.16 -lcapi-base-common -ldlog"
+      ],
+      [
+        637,
+        "[   58s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-delete-null-pointer-checks  -std=c++23 -Wl,-z,relro,--as-needed -Wl,--gc-sections -rdynamic -Xlinker --dependency-file=CMakeFiles/bundle_unittests.dir/link.d CMakeFiles/bundle_unittests.dir/src/test_bundle.cc.o CMakeFiles/bundle_unittests.dir/src/test_bundle_cpp.cc.o CMakeFiles/bundle_unittests.dir/src/test_main.cc.o CMakeFiles/bundle_unittests.dir/src/test_memory_benchmark.cc.o -o bundle_unittests  -lgmock -lgtest -ldlog -lglib-2.0 ../../src/bundle/libbundle.so.0.18.16 -lcapi-base-common -ldlog -ljson-glib-1.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0"
+      ],
+      [
+        642,
+        "[   59s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-delete-null-pointer-checks  -std=c++23 -Wl,-z,relro,--as-needed -Wl,--gc-sections -rdynamic -Xlinker --dependency-file=CMakeFiles/parcel_unittests.dir/link.d CMakeFiles/parcel_unittests.dir/test_main.cc.o CMakeFiles/parcel_unittests.dir/test_parcel.cc.o CMakeFiles/parcel_unittests.dir/test_parcel_cpp.cc.o -o parcel_unittests  -lgmock -lgtest ../../src/parcel/libparcel.so.0.18.16 ../../src/bundle/libbundle.so.0.18.16 -lcapi-base-common -ldlog -ljson-glib-1.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0"
+      ]
+    ],
+    "rust-driver": [
+      [
+        651,
+        "[   59s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=dylib --crate-name=tizen_bundle -L native=./src/bundle --extern libc=/usr/lib64/rustlib/dylib/liblibc.so src/rust-tizen-bundle/src/lib.rs"
+      ],
+      [
+        673,
+        "[   73s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --test --crate-type=bin --crate-name=tizen_bundle_unittests -L native=./src/bundle --extern libc=/usr/lib64/rustlib/dylib/liblibc.so --extern mockall=/usr/lib64/rustlib/dylib/libmockall.so --extern mockall_double=/usr/lib64/rustlib/dylib/libmockall_double.so src/rust-tizen-bundle/src/lib.rs"
+      ],
+      [
+        695,
+        "[   94s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=dylib --crate-name=tizen_parcel -L native=./src/parcel --extern libc=/usr/lib64/rustlib/dylib/liblibc.so src/rust-tizen-parcel/src/lib.rs"
+      ],
+      [
+        700,
+        "[  105s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --test --crate-type=bin --crate-name=tizen_parcel_unittests -L native=./src/parcel --extern libc=/usr/lib64/rustlib/dylib/liblibc.so --extern mockall=/usr/lib64/rustlib/dylib/libmockall.so --extern mockall_double=/usr/lib64/rustlib/dylib/libmockall_double.so src/rust-tizen-parcel/src/lib.rs"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1979,
+        "[  127s] Wrote: /home/abuild/rpmbuild/SRPMS/bundle-0.18.16-0.src.rpm"
+      ],
+      [
+        1980,
+        "[  127s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bundle-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1981,
+        "[  127s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bundle-debugsource-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1982,
+        "[  127s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bundle-devel-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1983,
+        "[  127s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bundle-unittests-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1984,
+        "[  127s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/parcel-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1985,
+        "[  127s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/parcel-devel-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1986,
+        "[  128s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/parcel-unittests-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1987,
+        "[  128s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-libopener-devel-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1988,
+        "[  128s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-libopener-unittests-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1989,
+        "[  128s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-database-devel-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1990,
+        "[  128s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-database-unittests-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1991,
+        "[  128s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-dlog-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1992,
+        "[  128s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-dlog-devel-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1993,
+        "[  128s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-dlog-unittests-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1994,
+        "[  129s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-shared-queue-devel-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1995,
+        "[  129s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-shared-queue-unittests-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1996,
+        "[  129s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-tizen-bundle-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1997,
+        "[  129s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-tizen-parcel-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1998,
+        "[  129s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bundle-debuginfo-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        1999,
+        "[  130s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bundle-unittests-debuginfo-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        2000,
+        "[  130s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/parcel-debuginfo-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        2001,
+        "[  131s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/parcel-unittests-debuginfo-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        2002,
+        "[  131s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-libopener-unittests-debuginfo-0.18.16-0.aarch64.rpm"
+      ],
+      [
+        2003,
+        "[  131s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-database-unittests-debuginfo-0.18.16-0.aarch64.rpm"
+      ]
+    ]
+  }
+}

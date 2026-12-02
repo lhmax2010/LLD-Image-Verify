@@ -1,0 +1,96 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libbpf",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libbpf.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 533,
+  "bytes": 34702,
+  "sha256": "fd45ab870ecf8ff094b8740f6bb282e92f937c0b1e1476d37d023672f48dfd9c",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        124,
+        "[   32s] [45/113] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        159,
+        "[   32s] [80/113] cumulate binutils-2.43-1.8"
+      ],
+      [
+        162,
+        "[   32s] [83/113] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        169,
+        "[   32s] [90/113] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        184,
+        "[   32s] [105/113] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        187,
+        "[   32s] [108/113] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        362,
+        "[  176s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        363,
+        "[  176s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        364,
+        "[  176s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        427,
+        "[  192s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        428,
+        "[  192s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        429,
+        "[  192s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        510,
+        "[  197s] Wrote: /home/abuild/rpmbuild/SRPMS/libbpf-1.6.2-1.1.src.rpm"
+      ],
+      [
+        511,
+        "[  197s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libbpf-1.6.2-1.1.aarch64.rpm"
+      ],
+      [
+        512,
+        "[  198s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libbpf-debugsource-1.6.2-1.1.aarch64.rpm"
+      ],
+      [
+        513,
+        "[  198s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libbpf-devel-1.6.2-1.1.aarch64.rpm"
+      ],
+      [
+        514,
+        "[  199s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libbpf-static-1.6.2-1.1.aarch64.rpm"
+      ],
+      [
+        515,
+        "[  200s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libbpf-debuginfo-1.6.2-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

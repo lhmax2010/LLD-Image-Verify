@@ -1,0 +1,122 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "bash",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/bash.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 10685,
+  "bytes": 1010140,
+  "sha256": "8259f8948c14c44005d8e5832f64ba00f4d96b08d9ffd28a2c9ea23b7952ea70",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 6,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[  136s] [44/118] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        163,
+        "[  136s] [84/118] cumulate binutils-2.43-1.16"
+      ],
+      [
+        167,
+        "[  136s] [88/118] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        174,
+        "[  136s] [95/118] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        191,
+        "[  136s] [112/118] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        194,
+        "[  136s] [115/118] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        459,
+        "[  437s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        460,
+        "[  437s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        461,
+        "[  437s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        10127,
+        "[  508s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        10128,
+        "[  508s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        10129,
+        "[  508s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        1349,
+        "[  447s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        1691,
+        "[  482s] aarch64-tizen-linux-gnu-clang  -DPROGRAM='\"bash\"' -DCONF_HOSTTYPE='\"aarch64\"' -DCONF_OSTYPE='\"linux-gnu\"' -DCONF_MACHTYPE='\"aarch64-tizen-linux-gnu\"' -DCONF_VENDOR='\"tizen\"' -DLOCALEDIR='\"/usr/share/locale\"' -DPACKAGE='\"bash\"' -DSHELL -DHAVE_CONFIG_H   -I.  -I. -I./include -I./lib   -g -fPIC  -o mksyntax ./mksyntax.c"
+      ],
+      [
+        1726,
+        "[  482s] aarch64-tizen-linux-gnu-clang  -DPROGRAM='\"bash\"' -DCONF_HOSTTYPE='\"aarch64\"' -DCONF_OSTYPE='\"linux-gnu\"' -DCONF_MACHTYPE='\"aarch64-tizen-linux-gnu\"' -DCONF_VENDOR='\"tizen\"' -DLOCALEDIR='\"/usr/share/locale\"' -DPACKAGE='\"bash\"' -DSHELL -DHAVE_CONFIG_H   -I.  -I. -I./include -I./lib   -g -fPIC  -o bashversion ./support/bashversion.c buildversion.o"
+      ],
+      [
+        2201,
+        "[  483s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -fvisibility=hidden -flto  -L./lib/termcap -rdynamic -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fvisibility=hidden -flto -Wno-error=implicit-function-declaration -Wno-error=implicit-int  -o mkbuiltins mkbuiltins.o -ldl"
+      ],
+      [
+        4932,
+        "[  486s] aarch64-tizen-linux-gnu-clang  -DPROGRAM='\"bash\"' -DCONF_HOSTTYPE='\"aarch64\"' -DCONF_OSTYPE='\"linux-gnu\"' -DCONF_MACHTYPE='\"aarch64-tizen-linux-gnu\"' -DCONF_VENDOR='\"tizen\"' -DLOCALEDIR='\"/usr/share/locale\"' -DPACKAGE='\"bash\"' -DSHELL -DHAVE_CONFIG_H   -I.  -I. -I./include -I./lib   -g -fPIC  -o mksignames mksignames.o buildsignames.o"
+      ],
+      [
+        7269,
+        "[  492s] aarch64-tizen-linux-gnu-clang  -DHAVE_CONFIG_H -DSHELL  -I. -I..  -I.. -I../include -I../lib -I.    -g -fPIC  -o psize.aux ./psize.c"
+      ],
+      [
+        10113,
+        "[  501s] aarch64-tizen-linux-gnu-clang -L./builtins -L./lib/readline -L./lib/readline -L./lib/glob -L./lib/tilde  -L./lib/sh -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -fvisibility=hidden -flto  -L./lib/termcap  -rdynamic  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fvisibility=hidden -flto -Wno-error=implicit-function-declaration -Wno-error=implicit-int  -o bash shell.o eval.o y.tab.o general.o make_cmd.o print_cmd.o  dispose_cmd.o execute_cmd.o variables.o copy_cmd.o error.o expr.o flags.o jobs.o subst.o hashcmd.o hashlib.o mailcheck.o trap.o input.o unwind_prot.o pathexp.o sig.o test.o version.o alias.o array.o arrayfunc.o braces.o bracecomp.o bashhist.o bashline.o  list.o stringlib.o locale.o findcmd.o redir.o pcomplete.o pcomplib.o syntax.o xmalloc.o  -lbuiltins -lsh -lreadline -lhistory ./lib/termcap/libtermcap.a -lglob -ltilde    -ldl"
+      ]
+    ],
+    "rpm-write": [
+      [
+        10670,
+        "[  512s] Wrote: /home/abuild/rpmbuild/SRPMS/bash-3.2.57-2.5.src.rpm"
+      ],
+      [
+        10671,
+        "[  512s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bash-3.2.57-2.5.aarch64.rpm"
+      ],
+      [
+        10672,
+        "[  513s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bash-debugsource-3.2.57-2.5.aarch64.rpm"
+      ],
+      [
+        10673,
+        "[  514s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/bash-debuginfo-3.2.57-2.5.aarch64.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/dbus.buildlog.txt
+L1: [    0s] on X86_64, no limit mem size
+L2: [    0s] Using BUILD_ROOT=/data/workspace/gbsbuild-ROOT/GBS-ROOT/local/BUILD-ROOTS/scratch.armv7l.19
+L3: [    0s] Using BUILD_ARCH=armv7l:armv7el:armv6l:armv5tejl:armv5tel:armv5l:armv4tl:armv4l:armv3l:noarch
+L4: [    0s] 
+L5: [    0s] 
+L6: [    0s] ip-192-168-56-49 started "build dbus.spec" at Tue Dec  1 09:50:37 UTC 2026.
+L7: [    0s] 
+L8: [    0s] 
+L9: [    0s] processing recipe /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/sources/tizen_unified_toolchain_standard/dbus-1.12.20-3/dbus.spec ...
+L10: [    0s] init_buildsystem --configdir /usr/lib/build/configs --cachedir /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/cache --define jobs 8 --define _smp_mflags -j8 --define _costomized_smp_mflags -j20 --repository /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/repos/tizen_unified_toolchain_standard/armv7l/RPMS --repository http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/ --repository http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/debug/ /data/workspace/gbsbuild-ROOT/GBS-ROOT/local/sources/tizen_unified_toolchain_standard/dbus-1.12.20-3/dbus.spec build ...
+L91: [   17s] [59/171] keeping clang-accel-x86_64-armv7l-0.4-2.2
+L120: [   17s] [88/171] keeping libllvm-22.1.8-2.3
+L193: [   19s] [161/171] keeping llvm-22.1.8-2.3
+L196: [   19s] [164/171] keeping clang-22.1.8-2.3
+L5414: [  801s] Wrote: /home/abuild/rpmbuild/SRPMS/dbus-1.12.20-3.src.rpm
+L5415: [  801s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/dbus-1.12.20-3.armv7l.rpm
+L5416: [  803s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/dbus-debugsource-1.12.20-3.armv7l.rpm
+L5417: [  803s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/dbus-devel-1.12.20-3.armv7l.rpm
+L5418: [  803s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/dbus-libs-1.12.20-3.armv7l.rpm
+L5419: [  803s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/dbus-tests-1.12.20-3.armv7l.rpm
+L5420: [  804s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/dbus-libs-extension-kdbus-1.12.20-3.armv7l.rpm
+L5421: [  804s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/dbus-debuginfo-1.12.20-3.armv7l.rpm
+L5422: [  804s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/dbus-libs-debuginfo-1.12.20-3.armv7l.rpm
+L5423: [  805s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/dbus-tests-debuginfo-1.12.20-3.armv7l.rpm
+L5424: [  805s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/dbus-libs-extension-kdbus-debuginfo-1.12.20-3.armv7l.rpm

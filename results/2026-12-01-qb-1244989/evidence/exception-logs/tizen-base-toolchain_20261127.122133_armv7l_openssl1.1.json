@@ -1,0 +1,187 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "openssl1.1",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/openssl1.1.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2717,
+  "bytes": 1603443,
+  "sha256": "3a1054a2cbb5d3e6b91b695ff8bff80fb0a060f9ac6c49559159bc593792374f",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 21,
+    "final-link": 6,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  261s] [44/115] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  261s] [64/115] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  261s] [77/115] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  261s] [86/115] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[  261s] [109/115] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        187,
+        "[  261s] [111/115] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        381,
+        "[  697s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        382,
+        "[  697s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        383,
+        "[  697s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        434,
+        "[  712s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/aes/asm/aes-armv4.pl linux32 crypto/aes/aes-armv4.S"
+      ],
+      [
+        442,
+        "[  712s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/aes/asm/aesv8-armx.pl linux32 crypto/aes/aesv8-armx.S"
+      ],
+      [
+        443,
+        "[  712s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/aes/asm/bsaes-armv7.pl linux32 crypto/aes/bsaes-armv7.S"
+      ],
+      [
+        446,
+        "[  712s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/armv4cpuid.pl linux32 crypto/armv4cpuid.S"
+      ],
+      [
+        549,
+        "[  714s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/bn/asm/armv4-gf2m.pl linux32 crypto/bn/armv4-gf2m.S"
+      ],
+      [
+        550,
+        "[  714s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/bn/asm/armv4-mont.pl linux32 crypto/bn/armv4-mont.S"
+      ],
+      [
+        589,
+        "[  714s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/chacha/asm/chacha-armv4.pl linux32 crypto/chacha/chacha-armv4.S"
+      ],
+      [
+        720,
+        "[  715s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/ec/asm/ecp_nistz256-armv4.pl linux32 crypto/ec/ecp_nistz256-armv4.S"
+      ],
+      [
+        840,
+        "[  717s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/modes/asm/ghash-armv4.pl linux32 crypto/modes/ghash-armv4.S"
+      ],
+      [
+        841,
+        "[  717s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/modes/asm/ghashv8-armx.pl linux32 crypto/modes/ghashv8-armx.S"
+      ],
+      [
+        902,
+        "[  718s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/poly1305/asm/poly1305-armv4.pl linux32 crypto/poly1305/poly1305-armv4.S"
+      ],
+      [
+        951,
+        "[  718s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/sha/asm/keccak1600-armv4.pl linux32 crypto/sha/keccak1600-armv4.S"
+      ],
+      [
+        952,
+        "[  718s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/sha/asm/sha1-armv4-large.pl linux32 crypto/sha/sha1-armv4-large.S"
+      ],
+      [
+        955,
+        "[  718s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/sha/asm/sha256-armv4.pl linux32 crypto/sha/sha256-armv4.S"
+      ],
+      [
+        957,
+        "[  718s] CC=\"armv7l-tizen-linux-gnueabi-clang\" /usr/bin/perl crypto/sha/asm/sha512-armv4.pl linux32 crypto/sha/sha512-armv4.S"
+      ],
+      [
+        2298,
+        "[  755s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        2299,
+        "[  755s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        2300,
+        "[  755s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        1553,
+        "[  753s] armv7l-tizen-linux-gnueabi-clang -fPIC -pthread -Wa,--noexecstack -Qunused-arguments -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -std=gnu99 -fPIC -pie -L. -Wl,-znodelete -shared -Wl,-Bsymbolic  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-soname=libcrypto.so.1.1 \\"
+      ],
+      [
+        1560,
+        "[  754s] armv7l-tizen-linux-gnueabi-clang -fPIC -pthread -Wa,--noexecstack -Qunused-arguments -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -std=gnu99 -fPIC -pie -L. -Wl,-znodelete -shared -Wl,-Bsymbolic  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Wl,-soname=libssl.so.1.1 \\"
+      ],
+      [
+        1563,
+        "[  754s] armv7l-tizen-linux-gnueabi-clang -fPIC -pthread -Wa,--noexecstack -Qunused-arguments -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -std=gnu99 -fPIC -pie -L. -Wl,-znodelete -shared -Wl,-Bsymbolic  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections \\"
+      ],
+      [
+        1566,
+        "[  754s] armv7l-tizen-linux-gnueabi-clang -fPIC -pthread -Wa,--noexecstack -Qunused-arguments -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -std=gnu99 -fPIC -pie -L. -Wl,-znodelete -shared -Wl,-Bsymbolic  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections \\"
+      ],
+      [
+        1569,
+        "[  754s] armv7l-tizen-linux-gnueabi-clang -fPIC -pthread -Wa,--noexecstack -Qunused-arguments -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -std=gnu99 -fPIC -pie -L. -Wl,-znodelete -shared -Wl,-Bsymbolic  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections \\"
+      ],
+      [
+        1572,
+        "[  754s] armv7l-tizen-linux-gnueabi-clang -fPIC -pthread -Wa,--noexecstack -Qunused-arguments -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -std=gnu99 -fPIC -pie -L. -Wl,-znodelete -shared -Wl,-Bsymbolic  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections \\"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2698,
+        "[  768s] Wrote: /home/abuild/rpmbuild/SRPMS/openssl1.1-1.1.1w-1.18.src.rpm"
+      ],
+      [
+        2699,
+        "[  768s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/openssl1.1-1.1.1w-1.18.armv7l.rpm"
+      ],
+      [
+        2700,
+        "[  772s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/openssl1.1-debugsource-1.1.1w-1.18.armv7l.rpm"
+      ],
+      [
+        2701,
+        "[  772s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libopenssl11-1.1.1w-1.18.armv7l.rpm"
+      ],
+      [
+        2702,
+        "[  772s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libopenssl1.1-devel-1.1.1w-1.18.armv7l.rpm"
+      ],
+      [
+        2703,
+        "[  772s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/openssl1.1-debuginfo-1.1.1w-1.18.armv7l.rpm"
+      ],
+      [
+        2704,
+        "[  775s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libopenssl11-debuginfo-1.1.1w-1.18.armv7l.rpm"
+      ]
+    ]
+  }
+}

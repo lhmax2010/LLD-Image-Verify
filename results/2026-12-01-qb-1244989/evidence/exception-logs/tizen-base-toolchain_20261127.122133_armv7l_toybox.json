@@ -1,0 +1,88 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "toybox",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/toybox.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2609,
+  "bytes": 148123,
+  "sha256": "86acf66e1e235295503314b27ba381346d96dedca72561db881540e2f42d77ca",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  253s] [44/118] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        141,
+        "[  253s] [65/118] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        154,
+        "[  253s] [78/118] cumulate binutils-2.43-1.18"
+      ],
+      [
+        163,
+        "[  253s] [87/118] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        186,
+        "[  253s] [110/118] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        188,
+        "[  253s] [112/118] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        406,
+        "[  616s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        407,
+        "[  616s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        408,
+        "[  616s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        478,
+        "[  664s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        479,
+        "[  664s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        480,
+        "[  664s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2594,
+        "[  689s] Wrote: /home/abuild/rpmbuild/SRPMS/toybox-0.8.14-9.3.src.rpm"
+      ],
+      [
+        2595,
+        "[  689s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/toybox-0.8.14-9.3.armv7l.rpm"
+      ],
+      [
+        2596,
+        "[  689s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/toybox-debugsource-0.8.14-9.3.armv7l.rpm"
+      ],
+      [
+        2597,
+        "[  689s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/toybox-symlinks-compat-0.8.14-9.3.armv7l.rpm"
+      ]
+    ]
+  }
+}

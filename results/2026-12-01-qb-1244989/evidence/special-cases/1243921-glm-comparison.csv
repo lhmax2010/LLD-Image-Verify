@@ -1,0 +1,3 @@
+current_image,previous_image,partition,path,sha256,rpm_arch,verdict,sourcerpm
+tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64,tizen-unified-toolchain_20261130.074219_tizen-headed-aarch64,rootfs,/usr/lib64/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so,4d5bfc3996c0fb075af5dd33fd64384a048beb2fc8a8723a8ba0ce6afa06ef72,aarch64,NOT-LLD,ise-engine-glm-1.0.18-1.src.rpm
+tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l,tizen-unified-toolchain_20261130.074219_tizen-headed-armv7l,rootfs,/usr/lib/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so,a37fb9271f467122b673a4b6c78c4c36b85b09cdacae6f59301a5708e4da7bf3,armv7l,NOT-LLD,ise-engine-glm-1.0.18-1.src.rpm

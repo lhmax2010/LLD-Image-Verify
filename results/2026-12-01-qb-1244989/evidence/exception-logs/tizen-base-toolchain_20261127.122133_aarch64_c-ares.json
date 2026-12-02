@@ -1,0 +1,103 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "c-ares",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/c-ares.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1022,
+  "bytes": 68785,
+  "sha256": "48b6ffd4fe3260841a521eb5ed1a5411febc3b72964cb41a3de1f3a41d94d10f",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   34s] [44/109] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        158,
+        "[   34s] [79/109] cumulate binutils-2.43-1.8"
+      ],
+      [
+        161,
+        "[   34s] [82/109] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        168,
+        "[   34s] [89/109] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        182,
+        "[   34s] [103/109] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        185,
+        "[   34s] [106/109] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        377,
+        "[  180s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        378,
+        "[  180s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        379,
+        "[  180s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        852,
+        "[  300s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        853,
+        "[  300s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        854,
+        "[  300s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        469,
+        "[  239s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        514,
+        "[  244s] checking for ld used by aarch64-tizen-linux-gnu-clang++ -std=c++14... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        999,
+        "[  308s] Wrote: /home/abuild/rpmbuild/SRPMS/c-ares-1.34.3-1.1.src.rpm"
+      ],
+      [
+        1000,
+        "[  309s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/c-ares-debugsource-1.34.3-1.1.aarch64.rpm"
+      ],
+      [
+        1001,
+        "[  309s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libcares-1.34.3-1.1.aarch64.rpm"
+      ],
+      [
+        1002,
+        "[  309s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libcares-devel-1.34.3-1.1.aarch64.rpm"
+      ],
+      [
+        1003,
+        "[  310s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libcares-debuginfo-1.34.3-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

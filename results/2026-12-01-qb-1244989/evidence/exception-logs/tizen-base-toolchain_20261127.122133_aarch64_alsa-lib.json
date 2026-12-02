@@ -1,0 +1,106 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "alsa-lib",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/alsa-lib.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1346,
+  "bytes": 92527,
+  "sha256": "02dd64ca4058d6e48f22d456cf7441ae6b48634110c69cf29c7d0d2986159f5e",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 1,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   36s] [44/109] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        158,
+        "[   36s] [79/109] cumulate binutils-2.43-1.8"
+      ],
+      [
+        161,
+        "[   36s] [82/109] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        168,
+        "[   36s] [89/109] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        182,
+        "[   36s] [103/109] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        185,
+        "[   36s] [106/109] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        377,
+        "[  182s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        378,
+        "[  182s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        379,
+        "[  182s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1009,
+        "[  281s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1010,
+        "[  281s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1011,
+        "[  281s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        504,
+        "[  236s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        670,
+        "[  269s] aarch64-tizen-linux-gnu-clang -DHAVE_CONFIG_H -I. -I../include  -I../include   -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -E -DHAVE_PCM_SYMS -DHAVE_TIMER_SYMS  -x assembler-with-cpp -o ../src/Versions ../src/Versions.in"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1323,
+        "[  289s] Wrote: /home/abuild/rpmbuild/SRPMS/alsa-lib-1.2.12-2.1.src.rpm"
+      ],
+      [
+        1324,
+        "[  290s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/alsa-lib-debugsource-1.2.12-2.1.aarch64.rpm"
+      ],
+      [
+        1325,
+        "[  290s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libasound-1.2.12-2.1.aarch64.rpm"
+      ],
+      [
+        1326,
+        "[  291s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libasound-devel-1.2.12-2.1.aarch64.rpm"
+      ],
+      [
+        1327,
+        "[  291s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libasound-debuginfo-1.2.12-2.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "bzip2",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/bzip2.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 663,
+  "bytes": 50043,
+  "sha256": "94cb8698105be1e442ce6690b8c79145444de4442d3e783cf7e371d9160d8736",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 9,
+    "final-link": 6,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  216s] [44/115] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  216s] [64/115] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  216s] [77/115] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  216s] [86/115] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[  216s] [109/115] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        187,
+        "[  216s] [111/115] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        377,
+        "[  566s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        378,
+        "[  566s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        379,
+        "[  566s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        382,
+        "[  567s] + make -f Makefile-libbz2_so -j12 CC=armv7l-tizen-linux-gnueabi-clang AR=llvm-ar RANLIB=llvm-ranlib"
+      ],
+      [
+        396,
+        "[  568s] + make -j12 CC=armv7l-tizen-linux-gnueabi-clang AR=llvm-ar RANLIB=llvm-ranlib 'LDFLAGS=-Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro,-z,now'"
+      ],
+      [
+        460,
+        "[  569s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        461,
+        "[  569s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        462,
+        "[  569s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        505,
+        "[  569s] + make -f Makefile-libbz2_so install CC=armv7l-tizen-linux-gnueabi-clang AR=llvm-ar RANLIB=llvm-ranlib PREFIX=/home/abuild/rpmbuild/BUILDROOT/bzip2-1.0.8-1.17.arm/usr LIBDIR=lib"
+      ]
+    ],
+    "final-link": [
+      [
+        390,
+        "[  567s] armv7l-tizen-linux-gnueabi-clang -shared -Wl,-z,relro,-z,now -Wl,-soname -Wl,libbz2.so.1 -o libbz2.so.1.0.8 blocksort.o huffman.o crctable.o randtable.o compress.o decompress.o bzlib.o"
+      ],
+      [
+        391,
+        "[  567s] armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fpic -fPIC -Wall -Winline -O2 -g -D_FILE_OFFSET_BITS=64 -o bzip2-shared bzip2.c libbz2.so.1.0.8"
+      ],
+      [
+        402,
+        "[  568s] armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fPIC -Wall -Winline -O2 -g -D_FILE_OFFSET_BITS=64 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro,-z,now -o bzip2recover bzip2recover.o"
+      ],
+      [
+        403,
+        "[  568s] armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fPIC -Wall -Winline -O2 -g -D_FILE_OFFSET_BITS=64 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro,-z,now -o bzip2 bzip2.o -L. -lbz2"
+      ],
+      [
+        506,
+        "[  569s] armv7l-tizen-linux-gnueabi-clang -shared -Wl,-z,relro,-z,now -Wl,-soname -Wl,libbz2.so.1 -o libbz2.so.1.0.8 blocksort.o huffman.o crctable.o randtable.o compress.o decompress.o bzlib.o"
+      ],
+      [
+        507,
+        "[  569s] armv7l-tizen-linux-gnueabi-clang -fpic -fPIC -Wall -Winline -O2 -g -D_FILE_OFFSET_BITS=64 -o bzip2-shared bzip2.c libbz2.so.1.0.8"
+      ]
+    ],
+    "rpm-write": [
+      [
+        644,
+        "[  571s] Wrote: /home/abuild/rpmbuild/SRPMS/bzip2-1.0.8-1.17.src.rpm"
+      ],
+      [
+        645,
+        "[  571s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/bzip2-1.0.8-1.17.armv7l.rpm"
+      ],
+      [
+        646,
+        "[  571s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/bzip2-debugsource-1.0.8-1.17.armv7l.rpm"
+      ],
+      [
+        647,
+        "[  571s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libbz2-1.0.8-1.17.armv7l.rpm"
+      ],
+      [
+        648,
+        "[  571s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/bzip2-devel-1.0.8-1.17.armv7l.rpm"
+      ],
+      [
+        649,
+        "[  571s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/bzip2-debuginfo-1.0.8-1.17.armv7l.rpm"
+      ],
+      [
+        650,
+        "[  571s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libbz2-debuginfo-1.0.8-1.17.armv7l.rpm"
+      ]
+    ]
+  }
+}

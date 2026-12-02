@@ -1,0 +1,143 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "hal-backend-device-rpi",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/hal-backend-device-rpi.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 764,
+  "bytes": 122235,
+  "sha256": "eb48d4c3c3e0d36396de9c06510230062d8832a9827e5fbe9351bca016284705",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 8,
+    "rpm-write": 8
+  },
+  "evidence": {
+    "build-root": [
+      [
+        99,
+        "[   15s] [46/119] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        120,
+        "[   15s] [67/119] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        133,
+        "[   15s] [80/119] keeping binutils-2.43-1.18"
+      ],
+      [
+        142,
+        "[   15s] [89/119] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        166,
+        "[   15s] [113/119] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        168,
+        "[   15s] [115/119] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        221,
+        "[   22s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        222,
+        "[   22s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        223,
+        "[   22s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        242,
+        "[   22s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        478,
+        "[   36s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        479,
+        "[   36s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        480,
+        "[   36s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        434,
+        "[   36s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Wall -Werror  -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -fvisibility=hidden -Xlinker --dependency-file=CMakeFiles/hal-backend-device-display.rpi3.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared  -o libhal-backend-device-display.rpi3.so \"CMakeFiles/hal-backend-device-display.rpi3.dir/display.c.o\" \"CMakeFiles/hal-backend-device-display.rpi3.dir/__/__/src/util.c.o\"  -L/opt/data/hal-rootstrap/usr/lib/hal -L/opt/data/hal-rootstrap/usr/lib//hal -L/opt/data/hal-rootstrap/usr/lib -L/opt/data/hal-rootstrap -ltbm -lasound -lhal-api-radio -lhal-api-bluetooth -lhal-api-power -lcapi-system-runtime-info -ltzplatform-config-2.0 -lcapi-system-info -Wl,--export-dynamic -pthread -ludev -lhal-api-tbm -lgio-2.0 -lhal-api-audio -ltpl-egl -lhal-api-hdcp -lhal-api-sensor -lcapi-system-peripheral-io -lhal-api-common -ljson-glib-1.0 -ldrm_vigs -lttrace -lhal-api-ml -ldrm -lgmodule-2.0 -lusb-1.0 -lhal-api-nfc -lhal-api-tdm -lhal-api-location -lcapi-base-"
+      ],
+      [
+        441,
+        "[   36s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Wall -Werror  -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -fvisibility=hidden -Xlinker --dependency-file=CMakeFiles/hal-backend-device-display.rpi4.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared  -o libhal-backend-device-display.rpi4.so \"CMakeFiles/hal-backend-device-display.rpi4.dir/display.c.o\" \"CMakeFiles/hal-backend-device-display.rpi4.dir/__/__/src/util.c.o\"  -L/opt/data/hal-rootstrap/usr/lib/hal -L/opt/data/hal-rootstrap/usr/lib//hal -L/opt/data/hal-rootstrap/usr/lib -L/opt/data/hal-rootstrap -ltbm -lasound -lhal-api-radio -lhal-api-bluetooth -lhal-api-power -lcapi-system-runtime-info -ltzplatform-config-2.0 -lcapi-system-info -Wl,--export-dynamic -pthread -ludev -lhal-api-tbm -lgio-2.0 -lhal-api-audio -ltpl-egl -lhal-api-hdcp -lhal-api-sensor -lcapi-system-peripheral-io -lhal-api-common -ljson-glib-1.0 -ldrm_vigs -lttrace -lhal-api-ml -ldrm -lgmodule-2.0 -lusb-1.0 -lhal-api-nfc -lhal-api-tdm -lhal-api-location -lcapi-base-"
+      ],
+      [
+        443,
+        "[   36s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Wall -Werror  -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -fvisibility=hidden -Xlinker --dependency-file=CMakeFiles/hal-backend-device-touchscreen.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared  -o libhal-backend-device-touchscreen.so \"CMakeFiles/hal-backend-device-touchscreen.dir/touchscreen.c.o\" \"CMakeFiles/hal-backend-device-touchscreen.dir/__/__/src/util.c.o\"  -L/opt/data/hal-rootstrap/usr/lib/hal -L/opt/data/hal-rootstrap/usr/lib//hal -L/opt/data/hal-rootstrap/usr/lib -L/opt/data/hal-rootstrap -ltbm -lasound -lhal-api-radio -lhal-api-bluetooth -lhal-api-power -lcapi-system-runtime-info -ltzplatform-config-2.0 -lcapi-system-info -Wl,--export-dynamic -pthread -ludev -lhal-api-tbm -lgio-2.0 -lhal-api-audio -ltpl-egl -lhal-api-hdcp -lhal-api-sensor -lcapi-system-peripheral-io -lhal-api-common -ljson-glib-1.0 -ldrm_vigs -lttrace -lhal-api-ml -ldrm -lgmodule-2.0 -lusb-1.0 -lhal-api-nfc -lhal-api-tdm -lhal-api-location -lcapi-base-"
+      ],
+      [
+        444,
+        "[   36s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Wall -Werror  -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -fvisibility=hidden -Xlinker --dependency-file=CMakeFiles/hal-backend-device-memory.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared  -o libhal-backend-device-memory.so \"CMakeFiles/hal-backend-device-memory.dir/memory.c.o\" \"CMakeFiles/hal-backend-device-memory.dir/__/__/src/util.c.o\"  -L/opt/data/hal-rootstrap/usr/lib/hal -L/opt/data/hal-rootstrap/usr/lib//hal -L/opt/data/hal-rootstrap/usr/lib -L/opt/data/hal-rootstrap -ltbm -lasound -lhal-api-radio -lhal-api-bluetooth -lhal-api-power -lcapi-system-runtime-info -ltzplatform-config-2.0 -lcapi-system-info -Wl,--export-dynamic -pthread -ludev -lhal-api-tbm -lgio-2.0 -lhal-api-audio -ltpl-egl -lhal-api-hdcp -lhal-api-sensor -lcapi-system-peripheral-io -lhal-api-common -ljson-glib-1.0 -ldrm_vigs -lttrace -lhal-api-ml -ldrm -lgmodule-2.0 -lusb-1.0 -lhal-api-nfc -lhal-api-tdm -lhal-api-location -lcapi-base-common -lhal-api-drm -lha"
+      ],
+      [
+        454,
+        "[   36s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Wall -Werror  -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -fvisibility=hidden -Xlinker --dependency-file=CMakeFiles/hal-backend-device-thermal.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared  -o libhal-backend-device-thermal.so \"CMakeFiles/hal-backend-device-thermal.dir/thermal.c.o\" \"CMakeFiles/hal-backend-device-thermal.dir/__/__/src/util.c.o\"  -L/opt/data/hal-rootstrap/usr/lib/hal -L/opt/data/hal-rootstrap/usr/lib//hal -L/opt/data/hal-rootstrap/usr/lib -L/opt/data/hal-rootstrap -ltbm -lasound -lhal-api-radio -lhal-api-bluetooth -lhal-api-power -lcapi-system-runtime-info -ltzplatform-config-2.0 -lcapi-system-info -Wl,--export-dynamic -pthread -ludev -lhal-api-tbm -lgio-2.0 -lhal-api-audio -ltpl-egl -lhal-api-hdcp -lhal-api-sensor -lcapi-system-peripheral-io -lhal-api-common -ljson-glib-1.0 -ldrm_vigs -lttrace -lhal-api-ml -ldrm -lgmodule-2.0 -lusb-1.0 -lhal-api-nfc -lhal-api-tdm -lhal-api-location -lcapi-base-common -lhal-api-drm"
+      ],
+      [
+        457,
+        "[   36s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Wall -Werror  -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -fvisibility=hidden -Xlinker --dependency-file=CMakeFiles/hal-backend-device-board.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared  -o libhal-backend-device-board.so \"CMakeFiles/hal-backend-device-board.dir/board.c.o\" \"CMakeFiles/hal-backend-device-board.dir/__/__/src/util.c.o\"  -L/opt/data/hal-rootstrap/usr/lib/hal -L/opt/data/hal-rootstrap/usr/lib//hal -L/opt/data/hal-rootstrap/usr/lib -L/opt/data/hal-rootstrap -ltbm -lasound -lhal-api-radio -lhal-api-bluetooth -lhal-api-power -lcapi-system-runtime-info -ltzplatform-config-2.0 -lcapi-system-info -Wl,--export-dynamic -pthread -ludev -lhal-api-tbm -lgio-2.0 -lhal-api-audio -ltpl-egl -lhal-api-hdcp -lhal-api-sensor -lcapi-system-peripheral-io -lhal-api-common -ljson-glib-1.0 -ldrm_vigs -lttrace -lhal-api-ml -ldrm -lgmodule-2.0 -lusb-1.0 -lhal-api-nfc -lhal-api-tdm -lhal-api-location -lcapi-base-common -lhal-api-drm -lhal-api"
+      ],
+      [
+        460,
+        "[   36s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Wall -Werror  -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -fvisibility=hidden -Xlinker --dependency-file=CMakeFiles/hal-backend-device-haptic.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared  -o libhal-backend-device-haptic.so \"CMakeFiles/hal-backend-device-haptic.dir/gpio.c.o\" \"CMakeFiles/hal-backend-device-haptic.dir/__/__/src/util.c.o\"  -L/opt/data/hal-rootstrap/usr/lib/hal -L/opt/data/hal-rootstrap/usr/lib//hal -L/opt/data/hal-rootstrap/usr/lib -L/opt/data/hal-rootstrap -ltbm -lasound -lhal-api-radio -lhal-api-bluetooth -lhal-api-power -lcapi-system-runtime-info -ltzplatform-config-2.0 -lcapi-system-info -Wl,--export-dynamic -pthread -ludev -lhal-api-tbm -lgio-2.0 -lhal-api-audio -ltpl-egl -lhal-api-hdcp -lhal-api-sensor -lcapi-system-peripheral-io -lhal-api-common -ljson-glib-1.0 -ldrm_vigs -lttrace -lhal-api-ml -ldrm -lgmodule-2.0 -lusb-1.0 -lhal-api-nfc -lhal-api-tdm -lhal-api-location -lcapi-base-common -lhal-api-drm -lhal-"
+      ],
+      [
+        463,
+        "[   36s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Wall -Werror  -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -pthread -I/opt/data/hal-rootstrap/usr/include/hal -I/opt/data/hal-rootstrap/usr/include/libusb-1.0 -I/opt/data/hal-rootstrap/usr/include/gio-unix-2.0 -I/opt/data/hal-rootstrap/usr/include/json-glib-1.0 -I/opt/data/hal-rootstrap/usr/include/libdrm -I/opt/data/hal-rootstrap -I/opt/data/hal-rootstrap/usr/include/glib-2.0 -I/opt/data/hal-rootstrap/usr/include -I/opt/data/hal-rootstrap/usr/include/dlog -I/opt/data/hal-rootstrap/usr/include/system -I/opt/data/hal-rootstrap/usr/include/alsa -I/opt/data/hal-rootstrap/usr/include/ -I/opt/data/hal-rootstrap/usr/lib/glib-2.0/include -fvisibility=hidden -Xlinker --dependency-file=CMakeFiles/hal-backend-device-led.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared  -o libhal-backend-device-led.so \"CMakeFiles/hal-backend-device-led.dir/led.c.o\" \"CMakeFiles/hal-backend-device-led.dir/__/__/src/util.c.o\"  -L/opt/data/hal-rootstrap/usr/lib/hal -L/opt/data/hal-rootstrap/usr/lib//hal -L/opt/data/hal-rootstrap/usr/lib -L/opt/data/hal-rootstrap -ltbm -lasound -lhal-api-radio -lhal-api-bluetooth -lhal-api-power -lcapi-system-runtime-info -ltzplatform-config-2.0 -lcapi-system-info -Wl,--export-dynamic -pthread -ludev -lhal-api-tbm -lgio-2.0 -lhal-api-audio -ltpl-egl -lhal-api-hdcp -lhal-api-sensor -lcapi-system-peripheral-io -lhal-api-common -ljson-glib-1.0 -ldrm_vigs -lttrace -lhal-api-ml -ldrm -lgmodule-2.0 -lusb-1.0 -lhal-api-nfc -lhal-api-tdm -lhal-api-location -lcapi-base-common -lhal-api-drm -lhal-api-device -l"
+      ]
+    ],
+    "rpm-write": [
+      [
+        745,
+        "[   41s] Wrote: /home/abuild/rpmbuild/SRPMS/hal-backend-device-rpi-0.0.1-0.src.rpm"
+      ],
+      [
+        746,
+        "[   41s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hal-backend-device-rpi-0.0.1-0.armv7l.rpm"
+      ],
+      [
+        747,
+        "[   41s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hal-backend-device-rpi-debugsource-0.0.1-0.armv7l.rpm"
+      ],
+      [
+        748,
+        "[   41s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hal-backend-device-rpi3-0.0.1-0.armv7l.rpm"
+      ],
+      [
+        749,
+        "[   42s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hal-backend-device-rpi4-0.0.1-0.armv7l.rpm"
+      ],
+      [
+        750,
+        "[   42s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hal-backend-device-rpi-debuginfo-0.0.1-0.armv7l.rpm"
+      ],
+      [
+        751,
+        "[   42s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hal-backend-device-rpi3-debuginfo-0.0.1-0.armv7l.rpm"
+      ],
+      [
+        752,
+        "[   42s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/hal-backend-device-rpi4-debuginfo-0.0.1-0.armv7l.rpm"
+      ]
+    ]
+  }
+}

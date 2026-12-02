@@ -1,0 +1,96 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "libbpf",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/libbpf.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 528,
+  "bytes": 34125,
+  "sha256": "088db48851b342cce5be6b58ce7d46fb04d781661551a20c72639fc47f5e9ac3",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[   38s] [46/112] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        145,
+        "[   38s] [69/112] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        154,
+        "[   38s] [78/112] cumulate binutils-2.43-1.7"
+      ],
+      [
+        159,
+        "[   38s] [83/112] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        180,
+        "[   38s] [104/112] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        182,
+        "[   38s] [106/112] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        357,
+        "[  126s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        358,
+        "[  126s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        359,
+        "[  126s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        422,
+        "[  143s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        423,
+        "[  143s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        424,
+        "[  143s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        505,
+        "[  147s] Wrote: /home/abuild/rpmbuild/SRPMS/libbpf-1.6.2-1.1.src.rpm"
+      ],
+      [
+        506,
+        "[  147s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libbpf-1.6.2-1.1.armv7l.rpm"
+      ],
+      [
+        507,
+        "[  148s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libbpf-debugsource-1.6.2-1.1.armv7l.rpm"
+      ],
+      [
+        508,
+        "[  148s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libbpf-devel-1.6.2-1.1.armv7l.rpm"
+      ],
+      [
+        509,
+        "[  149s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libbpf-static-1.6.2-1.1.armv7l.rpm"
+      ],
+      [
+        510,
+        "[  149s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libbpf-debuginfo-1.6.2-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

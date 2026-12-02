@@ -1,0 +1,99 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "gzip",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/gzip.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1179,
+  "bytes": 88805,
+  "sha256": "1f25690962be35cea5e081b2c03b2314d50475307dffa506ad0f5aaf36c1285b",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "final-link": 1,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  284s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  284s] [82/116] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  284s] [86/116] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        172,
+        "[  284s] [93/116] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        189,
+        "[  284s] [110/116] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  284s] [113/116] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        389,
+        "[  584s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        390,
+        "[  584s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        391,
+        "[  584s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        978,
+        "[  609s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        979,
+        "[  609s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        980,
+        "[  609s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        966,
+        "[  609s] aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIE  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -o gzip bits.o crypt.o deflate.o gzip.o inflate.o lzw.o trees.o unlzh.o unlzw.o unpack.o unzip.o util.o zip.o lib/libgzip.a"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1163,
+        "[  618s] Wrote: /home/abuild/rpmbuild/SRPMS/gzip-1.3.12-3.7.src.rpm"
+      ],
+      [
+        1164,
+        "[  618s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/gzip-1.3.12-3.7.aarch64.rpm"
+      ],
+      [
+        1165,
+        "[  618s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/gzip-debugsource-1.3.12-3.7.aarch64.rpm"
+      ],
+      [
+        1166,
+        "[  618s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/gzip-docs-1.3.12-3.7.aarch64.rpm"
+      ],
+      [
+        1167,
+        "[  618s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/gzip-debuginfo-1.3.12-3.7.aarch64.rpm"
+      ]
+    ]
+  }
+}

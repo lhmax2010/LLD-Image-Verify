@@ -1,0 +1,96 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "pen-wave",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/pen-wave.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 363,
+  "bytes": 26455,
+  "sha256": "36d024a3d6ccb8f9be7886dd6fa3cade469cadac7219b7b7b0bd0f45375e4ee9",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        72,
+        "[   13s] [44/118] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        111,
+        "[   13s] [83/118] keeping binutils-2.43-1.17"
+      ],
+      [
+        115,
+        "[   13s] [87/118] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        122,
+        "[   13s] [94/118] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        140,
+        "[   13s] [112/118] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        143,
+        "[   13s] [115/118] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        183,
+        "[   21s] -- The C compiler identification is GNU 14.2.0"
+      ],
+      [
+        184,
+        "[   21s] -- The CXX compiler identification is GNU 14.2.0"
+      ],
+      [
+        242,
+        "[   22s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        243,
+        "[   22s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        244,
+        "[   22s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        264,
+        "[   23s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        265,
+        "[   23s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        266,
+        "[   23s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        348,
+        "[   25s] Wrote: /home/abuild/rpmbuild/SRPMS/pen-wave-1.4.0-2.src.rpm"
+      ],
+      [
+        349,
+        "[   27s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pen-wave-1.4.0-2.aarch64.rpm"
+      ],
+      [
+        350,
+        "[   27s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pen-wave-debugsource-1.4.0-2.aarch64.rpm"
+      ],
+      [
+        351,
+        "[   28s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pen-wave-devel-1.4.0-2.aarch64.rpm"
+      ]
+    ]
+  }
+}

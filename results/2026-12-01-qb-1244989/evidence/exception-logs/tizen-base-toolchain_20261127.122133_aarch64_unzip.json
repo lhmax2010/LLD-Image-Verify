@@ -1,0 +1,88 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "unzip",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/unzip.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2279,
+  "bytes": 210923,
+  "sha256": "42009db8a0f103b3deaa57a2db4f731682bef33bd0adf7480c849092b7412292",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "rpm-write": 3
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  262s] [43/115] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        160,
+        "[  262s] [81/115] cumulate binutils-2.43-1.17"
+      ],
+      [
+        164,
+        "[  262s] [85/115] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        171,
+        "[  262s] [92/115] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        188,
+        "[  262s] [109/115] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        191,
+        "[  262s] [112/115] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        386,
+        "[  687s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        387,
+        "[  687s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        388,
+        "[  687s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        390,
+        "[  687s] + make -j12 generic CC=aarch64-tizen-linux-gnu-clang LOCAL_UNZIP=-DIZ_HAVE_UXUIDGID"
+      ],
+      [
+        2179,
+        "[  702s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        2180,
+        "[  702s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        2181,
+        "[  702s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2265,
+        "[  705s] Wrote: /home/abuild/rpmbuild/SRPMS/unzip-610c25-1.13.src.rpm"
+      ],
+      [
+        2266,
+        "[  705s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/unzip-610c25-1.13.aarch64.rpm"
+      ],
+      [
+        2267,
+        "[  705s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/unzip-debugsource-610c25-1.13.aarch64.rpm"
+      ]
+    ]
+  }
+}

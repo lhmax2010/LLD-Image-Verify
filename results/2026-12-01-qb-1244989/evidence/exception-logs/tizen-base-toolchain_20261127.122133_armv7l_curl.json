@@ -1,0 +1,107 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "curl",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/curl.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2329,
+  "bytes": 169999,
+  "sha256": "0cf39bc6902992affd86463eaf9dbc5cee883e74f3c074640f23528a93017054",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   39s] [47/128] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        148,
+        "[   39s] [72/128] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        162,
+        "[   39s] [86/128] cumulate binutils-2.43-1.7"
+      ],
+      [
+        169,
+        "[   39s] [93/128] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        195,
+        "[   39s] [119/128] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        197,
+        "[   39s] [121/128] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        425,
+        "[   98s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        426,
+        "[   98s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        427,
+        "[   98s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1968,
+        "[  347s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1969,
+        "[  347s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1970,
+        "[  347s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        550,
+        "[  192s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2307,
+        "[  356s] Wrote: /home/abuild/rpmbuild/SRPMS/curl-8.11.0-1.1.src.rpm"
+      ],
+      [
+        2308,
+        "[  356s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/curl-8.11.0-1.1.armv7l.rpm"
+      ],
+      [
+        2309,
+        "[  357s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/curl-debugsource-8.11.0-1.1.armv7l.rpm"
+      ],
+      [
+        2310,
+        "[  358s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libcurl-8.11.0-1.1.armv7l.rpm"
+      ],
+      [
+        2311,
+        "[  358s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libcurl-devel-8.11.0-1.1.armv7l.rpm"
+      ],
+      [
+        2312,
+        "[  358s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/curl-debuginfo-8.11.0-1.1.armv7l.rpm"
+      ],
+      [
+        2313,
+        "[  359s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libcurl-debuginfo-8.11.0-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

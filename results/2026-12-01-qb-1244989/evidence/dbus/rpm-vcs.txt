@@ -1,0 +1,4 @@
+dbus aarch64 1.12.20-3 platform/upstream/dbus#29ef2b8176b2f0721c14fca152525de5eaf827a8
+dbus-debuginfo aarch64 1.12.20-3 platform/upstream/dbus#29ef2b8176b2f0721c14fca152525de5eaf827a8
+dbus armv7l 1.12.20-3 platform/upstream/dbus#29ef2b8176b2f0721c14fca152525de5eaf827a8
+dbus-debuginfo armv7l 1.12.20-3 platform/upstream/dbus#29ef2b8176b2f0721c14fca152525de5eaf827a8

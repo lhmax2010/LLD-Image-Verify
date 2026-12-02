@@ -1,0 +1,116 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "tts",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/tts.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1269,
+  "bytes": 90753,
+  "sha256": "a7276536e7e99724c2ad3b0966338a52787eab2cf1eb1e12d7408cd939150543",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "rpm-write": 9
+  },
+  "evidence": {
+    "build-root": [
+      [
+        303,
+        "[    6s] [74/392] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        379,
+        "[    6s] [150/392] keeping binutils-2.43-1.17"
+      ],
+      [
+        387,
+        "[    6s] [158/392] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        408,
+        "[    6s] [179/392] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        479,
+        "[    7s] [250/392] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        485,
+        "[    7s] [256/392] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        838,
+        "[   47s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        839,
+        "[   47s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        840,
+        "[   47s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        865,
+        "[   48s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        866,
+        "[   48s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        1005,
+        "[   67s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1006,
+        "[   67s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1007,
+        "[   67s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1249,
+        "[   72s] Wrote: /home/abuild/rpmbuild/SRPMS/tts-1.100.10-1.src.rpm"
+      ],
+      [
+        1250,
+        "[   72s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tts-1.100.10-1.aarch64.rpm"
+      ],
+      [
+        1251,
+        "[   72s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tts-debugsource-1.100.10-1.aarch64.rpm"
+      ],
+      [
+        1252,
+        "[   72s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tts-devel-1.100.10-1.aarch64.rpm"
+      ],
+      [
+        1253,
+        "[   72s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tts-setting-devel-1.100.10-1.aarch64.rpm"
+      ],
+      [
+        1254,
+        "[   73s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tts-engine-devel-1.100.10-1.aarch64.rpm"
+      ],
+      [
+        1255,
+        "[   73s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tts-unittests-1.100.10-1.aarch64.rpm"
+      ],
+      [
+        1256,
+        "[   74s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tts-debuginfo-1.100.10-1.aarch64.rpm"
+      ],
+      [
+        1257,
+        "[   74s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tts-unittests-debuginfo-1.100.10-1.aarch64.rpm"
+      ]
+    ]
+  }
+}

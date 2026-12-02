@@ -1,0 +1,159 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libjpeg-turbo",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libjpeg-turbo.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1597,
+  "bytes": 303421,
+  "sha256": "4ecd828d89d0889b5a3763d71968366a5ff2c079d4b3c3f2d3779067dc42f537",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 14,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        125,
+        "[   25s] [46/119] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        163,
+        "[   25s] [84/119] cumulate binutils-2.43-1.8"
+      ],
+      [
+        166,
+        "[   25s] [87/119] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        174,
+        "[   25s] [95/119] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        192,
+        "[   25s] [113/119] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        195,
+        "[   25s] [116/119] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        402,
+        "[   98s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        403,
+        "[   98s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        404,
+        "[   98s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        412,
+        "[   98s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        1190,
+        "[  114s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1191,
+        "[  114s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1192,
+        "[  114s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        600,
+        "[  101s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/strtest.dir/link.d CMakeFiles/strtest.dir/strtest.c.o -o strtest"
+      ],
+      [
+        605,
+        "[  102s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/rdjpgcom.dir/link.d CMakeFiles/rdjpgcom.dir/rdjpgcom.c.o -o rdjpgcom"
+      ],
+      [
+        628,
+        "[  102s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/wrjpgcom.dir/link.d CMakeFiles/wrjpgcom.dir/wrjpgcom.c.o -o wrjpgcom"
+      ],
+      [
+        663,
+        "[  102s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/md5cmp.dir/link.d CMakeFiles/md5cmp.dir/md5cmp.c.o CMakeFiles/md5cmp.dir/md5.c.o CMakeFiles/md5cmp.dir/md5hl.c.o -o md5cmp"
+      ],
+      [
+        1024,
+        "[  110s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,--version-script,/home/abuild/rpmbuild/BUILD/libjpeg-turbo-3.0.4/turbojpeg-mapfile -Xlinker --dependency-file=CMakeFiles/turbojpeg.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libturbojpeg.so.0 -o libturbojpeg.so.0.3.0 CMakeFiles/turbojpeg.dir/jcapistd.c.o CMakeFiles/turbojpeg.dir/jccolor.c.o CMakeFiles/turbojpeg.dir/jcdiffct.c.o CMakeFiles/turbojpeg.dir/jclossls.c.o CMakeFiles/turbojpeg.dir/jcmainct.c.o CMakeFiles/turbojpeg.dir/jcprepct.c.o CMakeFiles/turbojpeg.dir/jcsample.c.o CMakeFiles/turbojpeg.dir/jdapistd.c.o CMakeFiles/turbojpeg.dir/jdcolor.c.o CMakeFiles/turbojpeg.dir/jddiffct.c.o CMakeFiles/turbojpeg.dir/jdlossls.c.o CMakeFiles/turbojpeg.dir/jdmainct.c.o CMakeFiles/turbojpeg.dir/jdpostct.c.o CMakeFiles/turbojpeg.dir/jdsample.c.o CMakeFiles/turbojpeg.dir/jutils.c.o CMakeFiles/turbojpeg.dir/jccoefct.c.o CMakeFiles/turbojpeg.dir/jcdctmgr.c.o CMakeFiles/turbojpeg.dir/jdcoefct.c.o CMakeFiles/turbojpeg.dir/jddctmgr.c.o CMakeFiles/turbojpeg.dir/jdmerge.c.o CMakeFiles/turbojpeg.dir/jfdctfst.c.o CMakeFiles/turbojpeg.dir/jfdctint.c.o CMakeFiles/turbojpeg.dir/jidctflt.c.o CMakeFiles/turbojpeg.dir/jidctfst.c.o CMakeFiles/turbojpeg.dir/jidctint.c.o CMakeFiles/turbojpeg.dir/jidctred.c.o CMakeFiles/turbojpeg.dir/jquant1.c.o CMakeFiles/turbojpeg.dir/jquant2.c.o CMakeFiles/turbojpeg.dir/jcapimin.c.o CMakeFiles/turbojpeg.dir/jchuff.c.o CMakeFiles/turbojpeg.dir/jcicc.c.o CMakeFiles/turbojpeg.dir/jcinit.c.o CMakeFiles/turbojpeg.dir/jclhuff.c.o CMakeFiles/turbojpeg.dir/jcmarker.c.o CMakeFiles/turbojpeg.dir/jcmaster.c.o CMakeFiles/turbojpeg.dir/jcomapi.c.o CMakeFiles/turbojpeg.dir/jcparam.c.o CMakeFiles/turbojpeg.dir/jcphuff.c.o CMakeFiles/turbojpeg.dir/jctrans.c.o CMakeFiles/turbojpeg.dir/jdapimin.c.o CMakeFiles/turbojpeg.dir/jdatadst.c.o CMakeFiles/turbojpeg.dir/jdatasrc.c.o CMakeFiles/turbojpeg.dir/jdhuff.c.o CMakeFiles/turbojpeg.dir/jdicc.c.o CMakeFiles/turbojpeg.dir/jdinput.c.o CMakeFiles/turbojpeg.dir/jdlhuff.c.o CMakeFiles/turbojpeg.dir/jdmarker.c.o CMakeFiles/turbojpeg.dir/jdmaster.c.o CMakeFiles/turbojpeg.dir/jdphuff.c.o CMakeFiles/turbojpeg.dir/jdtrans.c.o CMakeFiles/turbojpeg.dir/jerror.c.o CMakeFiles/turbojpeg.di"
+      ],
+      [
+        1062,
+        "[  111s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/tjexample.dir/link.d CMakeFiles/tjexample.dir/tjexample.c.o -o tjexample  libturbojpeg.so.0.3.0"
+      ],
+      [
+        1067,
+        "[  111s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,--version-script,/home/abuild/rpmbuild/BUILD/libjpeg-turbo-3.0.4/sharedlib/../libjpeg.map -Xlinker --dependency-file=CMakeFiles/jpeg.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libjpeg.so.8 -o ../libjpeg.so.8.3.2 CMakeFiles/jpeg.dir/__/jcapistd.c.o CMakeFiles/jpeg.dir/__/jccolor.c.o CMakeFiles/jpeg.dir/__/jcdiffct.c.o CMakeFiles/jpeg.dir/__/jclossls.c.o CMakeFiles/jpeg.dir/__/jcmainct.c.o CMakeFiles/jpeg.dir/__/jcprepct.c.o CMakeFiles/jpeg.dir/__/jcsample.c.o CMakeFiles/jpeg.dir/__/jdapistd.c.o CMakeFiles/jpeg.dir/__/jdcolor.c.o CMakeFiles/jpeg.dir/__/jddiffct.c.o CMakeFiles/jpeg.dir/__/jdlossls.c.o CMakeFiles/jpeg.dir/__/jdmainct.c.o CMakeFiles/jpeg.dir/__/jdpostct.c.o CMakeFiles/jpeg.dir/__/jdsample.c.o CMakeFiles/jpeg.dir/__/jutils.c.o CMakeFiles/jpeg.dir/__/jccoefct.c.o CMakeFiles/jpeg.dir/__/jcdctmgr.c.o CMakeFiles/jpeg.dir/__/jdcoefct.c.o CMakeFiles/jpeg.dir/__/jddctmgr.c.o CMakeFiles/jpeg.dir/__/jdmerge.c.o CMakeFiles/jpeg.dir/__/jfdctfst.c.o CMakeFiles/jpeg.dir/__/jfdctint.c.o CMakeFiles/jpeg.dir/__/jidctflt.c.o CMakeFiles/jpeg.dir/__/jidctfst.c.o CMakeFiles/jpeg.dir/__/jidctint.c.o CMakeFiles/jpeg.dir/__/jidctred.c.o CMakeFiles/jpeg.dir/__/jquant1.c.o CMakeFiles/jpeg.dir/__/jquant2.c.o CMakeFiles/jpeg.dir/__/jcapimin.c.o CMakeFiles/jpeg.dir/__/jchuff.c.o CMakeFiles/jpeg.dir/__/jcicc.c.o CMakeFiles/jpeg.dir/__/jcinit.c.o CMakeFiles/jpeg.dir/__/jclhuff.c.o CMakeFiles/jpeg.dir/__/jcmarker.c.o CMakeFiles/jpeg.dir/__/jcmaster.c.o CMakeFiles/jpeg.dir/__/jcomapi.c.o CMakeFiles/jpeg.dir/__/jcparam.c.o CMakeFiles/jpeg.dir/__/jcphuff.c.o CMakeFiles/jpeg.dir/__/jctrans.c.o CMakeFiles/jpeg.dir/__/jdapimin.c.o CMakeFiles/jpeg.dir/__/jdatadst.c.o CMakeFiles/jpeg.dir/__/jdatasrc.c.o CMakeFiles/jpeg.dir/__/jdhuff.c.o CMakeFiles/jpeg.dir/__/jdicc.c.o CMakeFiles/jpeg.dir/__/jdinput.c.o CMakeFiles/jpeg.dir/__/jdlhuff.c.o CMakeFiles/jpeg.dir/__/jdmarker.c.o CMakeFiles/jpeg.dir/__/jdmaster.c.o CMakeFiles/jpeg.dir/__/jdphuff.c.o CMakeFiles/jpeg.dir/__/jdtrans.c.o CMakeFiles/jpeg.dir/__/jerror.c.o CMakeFiles/jpeg.dir/__/jfdctflt.c.o CMakeFiles/jpeg.dir/__/jmemmgr.c.o CMakeFiles/jpeg.dir/__/jmemnobs.c.o CMakeFiles/jpeg.dir/__/"
+      ],
+      [
+        1129,
+        "[  111s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/jcstest.dir/link.d CMakeFiles/jcstest.dir/__/jcstest.c.o -o ../jcstest  ../libjpeg.so.8.3.2"
+      ],
+      [
+        1146,
+        "[  111s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/example.dir/link.d CMakeFiles/example.dir/__/example.c.o -o ../example  ../libjpeg.so.8.3.2"
+      ],
+      [
+        1151,
+        "[  111s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/tjbench.dir/link.d CMakeFiles/tjbench.dir/tjbench.c.o CMakeFiles/tjbench.dir/tjutil.c.o -o tjbench  libturbojpeg.so.0.3.0 -lm"
+      ],
+      [
+        1153,
+        "[  111s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/tjunittest.dir/link.d CMakeFiles/tjunittest.dir/tjunittest.c.o CMakeFiles/tjunittest.dir/tjutil.c.o CMakeFiles/tjunittest.dir/md5/md5.c.o CMakeFiles/tjunittest.dir/md5/md5hl.c.o -o tjunittest  libturbojpeg.so.0.3.0"
+      ],
+      [
+        1165,
+        "[  112s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/djpeg.dir/link.d CMakeFiles/djpeg.dir/__/djpeg.c.o CMakeFiles/djpeg.dir/__/cdjpeg.c.o CMakeFiles/djpeg.dir/__/rdcolmap.c.o CMakeFiles/djpeg.dir/__/rdswitch.c.o CMakeFiles/djpeg.dir/__/wrbmp.c.o CMakeFiles/djpeg.dir/__/wrgif.c.o CMakeFiles/djpeg.dir/__/wrppm.c.o CMakeFiles/djpeg.dir/__/wrtarga.c.o CMakeFiles/djpeg12.dir/__/rdcolmap.c.o CMakeFiles/djpeg12.dir/__/wrgif.c.o CMakeFiles/djpeg12.dir/__/wrppm.c.o CMakeFiles/djpeg16.dir/__/wrppm.c.o -o ../djpeg  ../libjpeg.so.8.3.2"
+      ],
+      [
+        1170,
+        "[  112s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/cjpeg.dir/link.d CMakeFiles/cjpeg.dir/__/cjpeg.c.o CMakeFiles/cjpeg.dir/__/cdjpeg.c.o CMakeFiles/cjpeg.dir/__/rdbmp.c.o CMakeFiles/cjpeg.dir/__/rdgif.c.o CMakeFiles/cjpeg.dir/__/rdppm.c.o CMakeFiles/cjpeg.dir/__/rdswitch.c.o CMakeFiles/cjpeg.dir/__/rdtarga.c.o CMakeFiles/cjpeg12.dir/__/rdgif.c.o CMakeFiles/cjpeg12.dir/__/rdppm.c.o CMakeFiles/cjpeg16.dir/__/rdgif.c.o CMakeFiles/cjpeg16.dir/__/rdppm.c.o -o ../cjpeg  ../libjpeg.so.8.3.2"
+      ],
+      [
+        1175,
+        "[  114s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/jpegtran.dir/link.d CMakeFiles/jpegtran.dir/__/jpegtran.c.o CMakeFiles/jpegtran.dir/__/cdjpeg.c.o CMakeFiles/jpegtran.dir/__/rdswitch.c.o CMakeFiles/jpegtran.dir/__/transupp.c.o -o ../jpegtran  ../libjpeg.so.8.3.2"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1575,
+        "[  123s] Wrote: /home/abuild/rpmbuild/SRPMS/libjpeg-turbo-3.0.4-1.1.src.rpm"
+      ],
+      [
+        1576,
+        "[  123s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libjpeg-turbo-3.0.4-1.1.aarch64.rpm"
+      ],
+      [
+        1577,
+        "[  124s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libjpeg-turbo-debugsource-3.0.4-1.1.aarch64.rpm"
+      ],
+      [
+        1578,
+        "[  124s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libjpeg-8.2.2-1.1.aarch64.rpm"
+      ],
+      [
+        1579,
+        "[  124s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libjpeg-devel-8.2.2-1.1.aarch64.rpm"
+      ],
+      [
+        1580,
+        "[  126s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libjpeg-debuginfo-8.2.2-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

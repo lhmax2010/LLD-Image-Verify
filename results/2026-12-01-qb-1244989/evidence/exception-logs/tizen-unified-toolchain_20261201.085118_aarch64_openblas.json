@@ -1,0 +1,92 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "openblas",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/openblas.buildlog.txt",
+  "status": 200,
+  "limit": "bytes",
+  "lines": 32621,
+  "bytes": 20973931,
+  "sha256": "04eb74282a8bad0b330c1825048ba47153427eb9d1436b539bf785b5c13877b7",
+  "matches": {
+    "build-root": 7,
+    "compiler-export": 6,
+    "final-link": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        72,
+        "[    9s] [43/117] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        106,
+        "[    9s] [77/117] cumulate gcc-fortran-14.2.0-1.13"
+      ],
+      [
+        112,
+        "[    9s] [83/117] keeping binutils-2.43-1.17"
+      ],
+      [
+        116,
+        "[    9s] [87/117] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        123,
+        "[   10s] [94/117] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        140,
+        "[   10s] [111/117] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        143,
+        "[   10s] [114/117] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        209,
+        "[   22s] + export CC=aarch64-tizen-linux-gnu-gcc CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        210,
+        "[   22s] + CC=aarch64-tizen-linux-gnu-gcc"
+      ],
+      [
+        211,
+        "[   22s] + CXX=aarch64-tizen-linux-gnu-g++"
+      ],
+      [
+        217,
+        "[   22s] + make -C serial -j8 TARGET=ARMV8 USE_THREAD=0 USE_OPENMP=0 LIBNAMESUFFIX=serial FC=gfortran 'COMMON_OPT=-O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' NUM_THREADS=64 V=1"
+      ],
+      [
+        14982,
+        "[  195s] + make -C openmp -j8 TARGET=ARMV8 USE_THREAD=1 USE_OPENMP=1 LIBNAMESUFFIX=openmp FC=gfortran 'COMMON_OPT=-O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' NUM_THREADS=64 V=1"
+      ],
+      [
+        30265,
+        "[  419s] + make -C pthreads -j8 TARGET=ARMV8 USE_THREAD=1 USE_OPENMP=0 LIBNAMESUFFIX=pthreads FC=gfortran 'COMMON_OPT=-O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' NUM_THREADS=64 V=1"
+      ]
+    ],
+    "final-link": [
+      [
+        14962,
+        "[  190s] aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DMAX_STACK_ALLOC=2048 -Wall -Wno-implicit-function-declaration -Wno-incompatible-pointer-types -DF_INTERFACE_GFORT -fPIC -DNO_WARMUP -DMAX_CPU_NUMBER=64 -DMAX_PARALLEL_NUMBER=1 -DBUILD_SINGLE=1 -DBUILD_DOUBLE=1 -DBUILD_COMPLEX=1 -DBUILD_COMPLEX16=1 -DVERSION=\\\"0.3.21\\\" -march=armv8-a -UASMNAME -UASMFNAME -UNAME -UCNAME -UCHAR_NAME -UCHAR_CNAME -DASMNAME= -DASMFNAME=_ -DNAME=_ -DCNAME= -DCHAR_NAME=\\\"_\\\" -DCHAR_CNAME=\\\"\\\" -DNO_AFFINITY -I. -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DMAX_STACK_ALLOC=2048 -Wall -Wno-implicit-function-declaration -Wno-incompatible-pointer-types -DF_INTERFACE_GFORT -fPIC -DNO_WARMUP -DMAX_CPU_NUMBER=64 -DMAX_PARALLEL_NUMBER=1 -DBUILD_SINGLE=1 -DBUILD_DOUBLE=1 -DBUILD_COMPLEX=1 -DBUILD_COMPLEX16=1 -DVERSION=\\\"0.3.21\\\" -march=armv8-a -UASMNAME -UASMFNAME -UNAME -UCNAME -UCHAR_NAME -UCHAR_CNAME -DASMNAME= -DASMFNAME=_ -DNAME=_ -DCNAME= -DCHAR_NAME=\\\"_\\\" -DCHAR_CNAME=\\\"\\\" -DNO_AFFINITY -I.. -Wl,-z,relro,--as-needed  -Wl,-z,noexecstack -shared -o ../libopenblas_serial_armv8-r0.3.21.so \\"
+      ],
+      [
+        14965,
+        "[  193s] aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DMAX_STACK_ALLOC=2048 -Wall -Wno-implicit-function-declaration -Wno-incompatible-pointer-types -DF_INTERFACE_GFORT -fPIC -DNO_WARMUP -DMAX_CPU_NUMBER=64 -DMAX_PARALLEL_NUMBER=1 -DBUILD_SINGLE=1 -DBUILD_DOUBLE=1 -DBUILD_COMPLEX=1 -DBUILD_COMPLEX16=1 -DVERSION=\\\"0.3.21\\\" -march=armv8-a -UASMNAME -UASMFNAME -UNAME -UCNAME -UCHAR_NAME -UCHAR_CNAME -DASMNAME= -DASMFNAME=_ -DNAME=_ -DCNAME= -DCHAR_NAME=\\\"_\\\" -DCHAR_CNAME=\\\"\\\" -DNO_AFFINITY -I. -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DMAX_STACK_ALLOC=2048 -Wall -Wno-implicit-function-declaration -Wno-incompatible-pointer-types -DF_INTERFACE_GFORT -fPIC -DNO_WARMUP -DMAX_CPU_NUMBER=64 -DMAX_PARALLEL_NUMBER=1 -DBUILD_SINGLE=1 -DBUILD_DOUBLE=1 -DBUILD_COMPLEX=1 -DBUILD_COMPLEX16=1 -DVERSION=\\\"0.3.21\\\" -march=armv8-a -UASMNAME -UASMFNAME -UNAME -UCNAME -UCHAR_NAME -UCHAR_CNAME -DASMNAME= -DASMFNAME=_ -DNAME=_ -DCNAME= -DCHAR_NAME=\\\"_\\\" -DCHAR_CNAME=\\\"\\\" -DNO_AFFINITY -I.. -Wl,-z,relro,--as-needed  -Wl,-z,noexecstack -w -o linktest linktest.c ../libopenblas_serial_armv8-r0.3.21.so -L/usr/lib64/gcc/aarch64-tizen-linux-gnu/14.2.0 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/aarch64-tizen-linux-gnu/14.2.0/../../../../aarch64-tizen-linux-gnu/lib  -lgfortran -lm -lm -lc  && echo OK."
+      ],
+      [
+        30241,
+        "[  409s] aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DMAX_STACK_ALLOC=2048 -fopenmp -Wall -Wno-implicit-function-declaration -Wno-incompatible-pointer-types -DF_INTERFACE_GFORT -fPIC -DSMP_SERVER -DUSE_OPENMP -DNO_WARMUP -DMAX_CPU_NUMBER=64 -DMAX_PARALLEL_NUMBER=1 -DBUILD_SINGLE=1 -DBUILD_DOUBLE=1 -DBUILD_COMPLEX=1 -DBUILD_COMPLEX16=1 -DVERSION=\\\"0.3.21\\\" -march=armv8-a -UASMNAME -UASMFNAME -UNAME -UCNAME -UCHAR_NAME -UCHAR_CNAME -DASMNAME= -DASMFNAME=_ -DNAME=_ -DCNAME= -DCHAR_NAME=\\\"_\\\" -DCHAR_CNAME=\\\"\\\" -DNO_AFFINITY -I. -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DMAX_STACK_ALLOC=2048 -fopenmp -Wall -Wno-implicit-function-declaration -Wno-incompatible-pointer-types -DF_INTERFACE_GFORT -fPIC -DSMP_SERVER -DUSE_OPENMP -DNO_WARMUP -DMAX_CPU_NUMBER=64 -DMAX_PARALLEL_NUMBER=1 -DBUILD_SINGLE=1 -DBUILD_DOUBLE=1 -DBUILD_COMPLEX=1 -DBUILD_COMPLEX16=1 -DVERSION=\\\"0.3.21\\\" -march=armv8-a -UASMNAME -UASMFNAME -UNAME -UCNAME -UCHAR_NAME -UCHAR_CNAME -DASMNAME= -DASMFNAME=_ -DNAME=_ -DCNAME= -DCHAR_NAME=\\\"_\\\" -DCHAR_CNAME=\\\"\\\" -DNO_AFFINITY -I.. -Wl,-z,relro,--as-needed  -Wl,-z,noexecstack -shared -o ../libopenblas_openmp_armv8p-r0.3.21.so \\"
+      ],
+      [
+        30244,
+        "[  415s] aarch64-tizen-linux-gnu-gcc -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DMAX_STACK_ALLOC=2048 -fopenmp -Wall -Wno-implicit-function-declaration -Wno-incompatible-pointer-types -DF_INTERFACE_GFORT -fPIC -DSMP_SERVER -DUSE_OPENMP -DNO_WARMUP -DMAX_CPU_NUMBER=64 -DMAX_PARALLEL_NUMBER=1 -DBUILD_SINGLE=1 -DBUILD_DOUBLE=1 -DBUILD_COMPLEX=1 -DBUILD_COMPLEX16=1 -DVERSION=\\\"0.3.21\\\" -march=armv8-a -UASMNAME -UASMFNAME -UNAME -UCNAME -UCHAR_NAME -UCHAR_CNAME -DASMNAME= -DASMFNAME=_ -DNAME=_ -DCNAME= -DCHAR_NAME=\\\"_\\\" -DCHAR_CNAME=\\\"\\\" -DNO_AFFINITY -I. -O2 -fno-inline-functions -fstack-protector-strong -feliminate-unused-debug-types -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DMAX_STACK_ALLOC=2048 -fopenmp -Wall -Wno-implicit-function-declaration -Wno-incompatible-pointer-types -DF_INTERFACE_GFORT -fPIC -DSMP_SERVER -DUSE_OPENMP -DNO_WARMUP -DMAX_CPU_NUMBER=64 -DMAX_PARALLEL_NUMBER=1 -DBUILD_SINGLE=1 -DBUILD_DOUBLE=1 -DBUILD_COMPLEX=1 -DBUILD_COMPLEX16=1 -DVERSION=\\\"0.3.21\\\" -march=armv8-a -UASMNAME -UASMFNAME -UNAME -UCNAME -UCHAR_NAME -UCHAR_CNAME -DASMNAME= -DASMFNAME=_ -DNAME=_ -DCNAME= -DCHAR_NAME=\\\"_\\\" -DCHAR_CNAME=\\\"\\\" -DNO_AFFINITY -I.. -Wl,-z,relro,--as-needed  -Wl,-z,noexecstack -w -o linktest linktest.c ../libopenblas_openmp_armv8p-r0.3.21.so -L/usr/lib64/gcc/aarch64-tizen-linux-gnu/14.2.0 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib64/gcc/aarch64-tizen-linux-gnu/14.2.0/../../../../aarch64-tizen-linux-gnu/lib  -lgfortran -lm -lgomp -lm -lpthread -lc  && echo OK."
+      ]
+    ]
+  }
+}

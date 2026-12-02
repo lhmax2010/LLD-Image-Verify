@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "attr",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/attr.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 815,
+  "bytes": 56688,
+  "sha256": "d17159854183283d83fb169ef22b3fbac5b0cb4e944c1045e11018bdd5eb4939",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  231s] [44/115] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  231s] [64/115] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  231s] [77/115] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  231s] [86/115] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[  231s] [109/115] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        187,
+        "[  231s] [111/115] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        374,
+        "[  500s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        375,
+        "[  500s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        376,
+        "[  500s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        549,
+        "[  519s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        550,
+        "[  519s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        551,
+        "[  519s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        444,
+        "[  505s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        492,
+        "[  507s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        796,
+        "[  524s] Wrote: /home/abuild/rpmbuild/SRPMS/attr-2.5.1-1.16.src.rpm"
+      ],
+      [
+        797,
+        "[  524s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/attr-2.5.1-1.16.armv7l.rpm"
+      ],
+      [
+        798,
+        "[  524s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/attr-debugsource-2.5.1-1.16.armv7l.rpm"
+      ],
+      [
+        799,
+        "[  524s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libattr-2.5.1-1.16.armv7l.rpm"
+      ],
+      [
+        800,
+        "[  524s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libattr-devel-2.5.1-1.16.armv7l.rpm"
+      ],
+      [
+        801,
+        "[  524s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/attr-debuginfo-2.5.1-1.16.armv7l.rpm"
+      ],
+      [
+        802,
+        "[  524s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libattr-debuginfo-2.5.1-1.16.armv7l.rpm"
+      ]
+    ]
+  }
+}

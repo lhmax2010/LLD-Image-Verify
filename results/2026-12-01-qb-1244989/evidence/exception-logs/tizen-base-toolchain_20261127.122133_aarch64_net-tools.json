@@ -1,0 +1,143 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "net-tools",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/net-tools.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 755,
+  "bytes": 112262,
+  "sha256": "ab63c8054e4ef63caa7f408f3ddcead432fc5f8ebb98a3f2c61f6bdc10c5e2d9",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "final-link": 12,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[   27s] [42/109] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        157,
+        "[   27s] [78/109] cumulate binutils-2.43-1.8"
+      ],
+      [
+        160,
+        "[   27s] [81/109] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        167,
+        "[   27s] [88/109] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        181,
+        "[   27s] [102/109] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        184,
+        "[   27s] [105/109] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        379,
+        "[   85s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        380,
+        "[   85s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        381,
+        "[   85s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        550,
+        "[   94s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        551,
+        "[   94s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        552,
+        "[   94s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        493,
+        "[   91s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o ifconfig ifconfig.o -lnet-tools"
+      ],
+      [
+        495,
+        "[   91s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o hostname hostname.o"
+      ],
+      [
+        497,
+        "[   91s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o arp arp.o -lnet-tools"
+      ],
+      [
+        519,
+        "[   92s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o netstat netstat.o statistics.o -lnet-tools"
+      ],
+      [
+        521,
+        "[   92s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o route route.o -lnet-tools"
+      ],
+      [
+        527,
+        "[   92s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o rarp rarp.o -lnet-tools"
+      ],
+      [
+        529,
+        "[   92s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o slattach slattach.o -lnet-tools"
+      ],
+      [
+        531,
+        "[   93s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o plipconfig plipconfig.o -lnet-tools"
+      ],
+      [
+        533,
+        "[   93s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o nameif nameif.o"
+      ],
+      [
+        535,
+        "[   93s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o iptunnel iptunnel.o -lnet-tools"
+      ],
+      [
+        537,
+        "[   93s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o ipmaddr ipmaddr.o -lnet-tools"
+      ],
+      [
+        539,
+        "[   94s] aarch64-tizen-linux-gnu-clang -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-z,relro -Wl,-z,now -Llib -o mii-tool mii-tool.o"
+      ]
+    ],
+    "rpm-write": [
+      [
+        735,
+        "[  101s] Wrote: /home/abuild/rpmbuild/SRPMS/net-tools-2.0_20121208git-1.1.src.rpm"
+      ],
+      [
+        736,
+        "[  102s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/net-tools-2.0_20121208git-1.1.aarch64.rpm"
+      ],
+      [
+        737,
+        "[  102s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/net-tools-debugsource-2.0_20121208git-1.1.aarch64.rpm"
+      ],
+      [
+        738,
+        "[  102s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/net-tools-docs-2.0_20121208git-1.1.aarch64.rpm"
+      ],
+      [
+        739,
+        "[  102s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/net-tools-debuginfo-2.0_20121208git-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

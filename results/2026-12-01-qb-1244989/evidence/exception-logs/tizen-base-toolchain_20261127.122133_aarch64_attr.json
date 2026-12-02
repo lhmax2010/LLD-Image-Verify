@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "attr",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/attr.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 820,
+  "bytes": 56816,
+  "sha256": "405d96c1328a2f5d226af3eda9398ecbd25e6b8153fe1c781fd333535badc63d",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  202s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  202s] [82/116] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  202s] [86/116] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        172,
+        "[  202s] [93/116] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        189,
+        "[  202s] [110/116] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  202s] [113/116] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        379,
+        "[  618s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        380,
+        "[  618s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        381,
+        "[  618s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        554,
+        "[  645s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        555,
+        "[  645s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        556,
+        "[  645s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        449,
+        "[  630s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        497,
+        "[  632s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        801,
+        "[  650s] Wrote: /home/abuild/rpmbuild/SRPMS/attr-2.5.1-1.14.src.rpm"
+      ],
+      [
+        802,
+        "[  650s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/attr-2.5.1-1.14.aarch64.rpm"
+      ],
+      [
+        803,
+        "[  650s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/attr-debugsource-2.5.1-1.14.aarch64.rpm"
+      ],
+      [
+        804,
+        "[  650s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libattr-2.5.1-1.14.aarch64.rpm"
+      ],
+      [
+        805,
+        "[  650s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libattr-devel-2.5.1-1.14.aarch64.rpm"
+      ],
+      [
+        806,
+        "[  650s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/attr-debuginfo-2.5.1-1.14.aarch64.rpm"
+      ],
+      [
+        807,
+        "[  650s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libattr-debuginfo-2.5.1-1.14.aarch64.rpm"
+      ]
+    ]
+  }
+}

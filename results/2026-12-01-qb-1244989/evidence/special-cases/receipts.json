@@ -1,0 +1,208 @@
+{
+  "logs": [
+    {
+      "arch": "armv7l",
+      "package": "tizen-debug",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/tizen-debug.buildlog.txt",
+      "sha256": "cae76371d3bed2dfc807667cdb48823a1a489a10582733a5716348f930431ad9",
+      "evidence": [
+        [
+          20,
+          "[   11s] [1/1] downloading http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/debug/glibc-debuginfo-2.40-1.14.armv7l.rpm ... "
+        ],
+        [
+          217,
+          "[   21s] + eu-elfcompress /usr/lib/debug//lib/libc.so.6.debug -o /home/abuild/rpmbuild/BUILDROOT/tizen-debug-2.40-1.arm/usr/lib/debug//lib/libc.so.6.debug"
+        ],
+        [
+          219,
+          "[   23s] + eu-elfcompress /usr/lib/debug//lib/ld-linux.so.3.debug -o /home/abuild/rpmbuild/BUILDROOT/tizen-debug-2.40-1.arm/usr/lib/debug//lib/ld-linux.so.3.debug"
+        ],
+        [
+          310,
+          "[   26s] Wrote: /home/abuild/rpmbuild/SRPMS/tizen-debug-2.40-1.src.rpm"
+        ],
+        [
+          311,
+          "[   28s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tizen-debug-2.40-1.armv7l.rpm"
+        ]
+      ],
+      "receipt": "evidence/special-cases/armv7l-tizen-debug-log.txt"
+    },
+    {
+      "arch": "armv7l",
+      "package": "ise-engine-glm",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/ise-engine-glm.buildlog.txt",
+      "sha256": "68e6340e105b60a66a48e545e89bc1d15a3709723472079f526456643342f097",
+      "evidence": [
+        [
+          227,
+          "[   26s] -- The C compiler identification is Clang 22.1.8"
+        ],
+        [
+          228,
+          "[   26s] -- The CXX compiler identification is Clang 22.1.8"
+        ],
+        [
+          259,
+          "[   27s] make[1]: Nothing to be done for 'all'."
+        ],
+        [
+          282,
+          "[   27s] make[1]: Nothing to be done for 'all'."
+        ],
+        [
+          287,
+          "[   27s] make[1]: Nothing to be done for 'preinstall'."
+        ],
+        [
+          293,
+          "[   27s] -- Installing: /home/abuild/rpmbuild/BUILDROOT/ise-engine-glm-1.0.18-1.arm/usr/lib/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so"
+        ],
+        [
+          304,
+          "[   28s] extracting debug info from /home/abuild/rpmbuild/BUILDROOT/ise-engine-glm-1.0.18-1.arm/usr/lib/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so"
+        ]
+      ],
+      "receipt": "evidence/special-cases/armv7l-ise-engine-glm-log.txt"
+    },
+    {
+      "arch": "aarch64",
+      "package": "tizen-debug",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/tizen-debug.buildlog.txt",
+      "sha256": "a4adddabde88df18dcfc77460d4258f84a09c2085d948500babcc5e3ee02c230",
+      "evidence": [
+        [
+          20,
+          "[   12s] [1/1] downloading http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/debug/glibc-debuginfo-2.40-1.15.aarch64.rpm ... "
+        ],
+        [
+          204,
+          "[   22s] + eu-elfcompress /usr/lib/debug//lib64/libc.so.6.debug -o /home/abuild/rpmbuild/BUILDROOT/tizen-debug-2.40-1.aarch64/usr/lib/debug//lib64/libc.so.6.debug"
+        ],
+        [
+          206,
+          "[   29s] + eu-elfcompress /usr/lib/debug//lib64/ld-linux-aarch64.so.1.debug -o /home/abuild/rpmbuild/BUILDROOT/tizen-debug-2.40-1.aarch64/usr/lib/debug//lib64/ld-linux-aarch64.so.1.debug"
+        ],
+        [
+          297,
+          "[   32s] Wrote: /home/abuild/rpmbuild/SRPMS/tizen-debug-2.40-1.src.rpm"
+        ],
+        [
+          298,
+          "[   35s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tizen-debug-2.40-1.aarch64.rpm"
+        ]
+      ],
+      "receipt": "evidence/special-cases/aarch64-tizen-debug-log.txt"
+    },
+    {
+      "arch": "aarch64",
+      "package": "ise-engine-glm",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/ise-engine-glm.buildlog.txt",
+      "sha256": "dbc6873131a31759481de37a2943ac9f8b3d1a145348f3c3c732034bc9ea1df4",
+      "evidence": [
+        [
+          222,
+          "[   34s] -- The C compiler identification is Clang 22.1.8"
+        ],
+        [
+          223,
+          "[   34s] -- The CXX compiler identification is Clang 22.1.8"
+        ],
+        [
+          255,
+          "[   35s] make[1]: Nothing to be done for 'all'."
+        ],
+        [
+          278,
+          "[   35s] make[1]: Nothing to be done for 'all'."
+        ],
+        [
+          283,
+          "[   35s] make[1]: Nothing to be done for 'preinstall'."
+        ],
+        [
+          289,
+          "[   35s] -- Installing: /home/abuild/rpmbuild/BUILDROOT/ise-engine-glm-1.0.18-1.aarch64/usr/lib64/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so"
+        ],
+        [
+          300,
+          "[   36s] extracting debug info from /home/abuild/rpmbuild/BUILDROOT/ise-engine-glm-1.0.18-1.aarch64/usr/lib64/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so"
+        ]
+      ],
+      "receipt": "evidence/special-cases/aarch64-ise-engine-glm-log.txt"
+    }
+  ],
+  "glm": {
+    "srpm": {
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/source/ise-engine-glm-1.0.18-1.src.rpm",
+      "checksum": "703a4b6eecf29d9d19f8777f22d995f3bc2b72ce3501c8dad123feab59ef0053",
+      "algorithm": "sha256",
+      "primary_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/source/repodata/f96ba725406d97a245a2056855860877a6cd53c7a771a73b70e534ed793639d5-primary.xml.gz",
+      "primary_checksum": "f96ba725406d97a245a2056855860877a6cd53c7a771a73b70e534ed793639d5",
+      "vcs": "platform/core/uifw/ise-engine-glm#0fb467b3fe4e9afb3a96239f754b67f427717ba7"
+    },
+    "archive_members": [
+      {
+        "member": "ise-engine-glm-1.0.18/lib/aarch64/ise-engine-glm.so",
+        "tar": "ise-engine-glm-1.0.18.tar.gz"
+      },
+      {
+        "member": "ise-engine-glm-1.0.18/lib/armv7l/ise-engine-glm.so",
+        "tar": "ise-engine-glm-1.0.18.tar.gz"
+      },
+      {
+        "member": "ise-engine-glm-1.0.18/lib/i586/ise-engine-glm.so",
+        "tar": "ise-engine-glm-1.0.18.tar.gz"
+      },
+      {
+        "member": "ise-engine-glm-1.0.18/lib/riscv64/ise-engine-glm.so",
+        "tar": "ise-engine-glm-1.0.18.tar.gz"
+      },
+      {
+        "member": "ise-engine-glm-1.0.18/lib/x86_64/ise-engine-glm.so",
+        "tar": "ise-engine-glm-1.0.18.tar.gz"
+      }
+    ],
+    "image_matches": [
+      {
+        "arch": "aarch64",
+        "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64",
+        "path": "/usr/lib64/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so",
+        "source_member": "ise-engine-glm-1.0.18/lib/aarch64/ise-engine-glm.so",
+        "tar": "ise-engine-glm-1.0.18.tar.gz",
+        "source_member_sha256": "a5b51336405313fcdb27a76526b4c8c4cc53d5fcdcba82e85a8e2c0530b00b74",
+        "image_sha256": "4d5bfc3996c0fb075af5dd33fd64384a048beb2fc8a8723a8ba0ce6afa06ef72",
+        "text_sha256": "03802e6f7496c6b9a3b1d77643c131410ab5d95568645a4efd76af73a2a9db72",
+        "rodata_sha256": "76f1e6b3538a44ca3a5d301dd49aa693b8d36080342d178229032cba1a92f70b",
+        "srpm": {
+          "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/source/ise-engine-glm-1.0.18-1.src.rpm",
+          "checksum": "703a4b6eecf29d9d19f8777f22d995f3bc2b72ce3501c8dad123feab59ef0053",
+          "algorithm": "sha256",
+          "primary_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/source/repodata/f96ba725406d97a245a2056855860877a6cd53c7a771a73b70e534ed793639d5-primary.xml.gz",
+          "primary_checksum": "f96ba725406d97a245a2056855860877a6cd53c7a771a73b70e534ed793639d5",
+          "vcs": "platform/core/uifw/ise-engine-glm#0fb467b3fe4e9afb3a96239f754b67f427717ba7"
+        }
+      },
+      {
+        "arch": "armv7l",
+        "image": "tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l",
+        "path": "/usr/lib/scim-1.0/1.4.0/IMEngine/ise-engine-glm.so",
+        "source_member": "ise-engine-glm-1.0.18/lib/armv7l/ise-engine-glm.so",
+        "tar": "ise-engine-glm-1.0.18.tar.gz",
+        "source_member_sha256": "7900a419b72944083799980eb0d8faa235fcc2e49fb34e137ced6bfcb2c300c3",
+        "image_sha256": "a37fb9271f467122b673a4b6c78c4c36b85b09cdacae6f59301a5708e4da7bf3",
+        "text_sha256": "80bb7cdfb54f804dded85d481daed5e1cdda8f4cd598651575b4cc02a3ad325f",
+        "rodata_sha256": "545985deb2ba7e553bef9605f6c96fd3e74e6a1f1b4d9f4f6ed79055a9e233f0",
+        "srpm": {
+          "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/source/ise-engine-glm-1.0.18-1.src.rpm",
+          "checksum": "703a4b6eecf29d9d19f8777f22d995f3bc2b72ce3501c8dad123feab59ef0053",
+          "algorithm": "sha256",
+          "primary_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/source/repodata/f96ba725406d97a245a2056855860877a6cd53c7a771a73b70e534ed793639d5-primary.xml.gz",
+          "primary_checksum": "f96ba725406d97a245a2056855860877a6cd53c7a771a73b70e534ed793639d5",
+          "vcs": "platform/core/uifw/ise-engine-glm#0fb467b3fe4e9afb3a96239f754b67f427717ba7"
+        }
+      }
+    ]
+  }
+}

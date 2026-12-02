@@ -1,0 +1,107 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "curl",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/curl.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2332,
+  "bytes": 169855,
+  "sha256": "126194d407da15e4a74c9002256dbadec94c062e4aa6b2c1c66bf6bf45c0d546",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        125,
+        "[   25s] [46/129] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        164,
+        "[   25s] [85/129] cumulate binutils-2.43-1.8"
+      ],
+      [
+        168,
+        "[   25s] [89/129] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        179,
+        "[   25s] [100/129] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        199,
+        "[   25s] [120/129] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        202,
+        "[   25s] [123/129] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        430,
+        "[   70s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        431,
+        "[   70s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        432,
+        "[   70s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1971,
+        "[  406s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1972,
+        "[  406s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1973,
+        "[  406s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        554,
+        "[  214s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2310,
+        "[  417s] Wrote: /home/abuild/rpmbuild/SRPMS/curl-8.11.0-1.1.src.rpm"
+      ],
+      [
+        2311,
+        "[  417s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/curl-8.11.0-1.1.aarch64.rpm"
+      ],
+      [
+        2312,
+        "[  420s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/curl-debugsource-8.11.0-1.1.aarch64.rpm"
+      ],
+      [
+        2313,
+        "[  420s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libcurl-8.11.0-1.1.aarch64.rpm"
+      ],
+      [
+        2314,
+        "[  420s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libcurl-devel-8.11.0-1.1.aarch64.rpm"
+      ],
+      [
+        2315,
+        "[  421s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/curl-debuginfo-8.11.0-1.1.aarch64.rpm"
+      ],
+      [
+        2316,
+        "[  422s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libcurl-debuginfo-8.11.0-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

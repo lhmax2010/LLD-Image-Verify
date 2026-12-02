@@ -1,0 +1,88 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "systemd",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/systemd.buildlog.txt",
+  "status": 200,
+  "limit": "bytes",
+  "lines": 251800,
+  "bytes": 20971638,
+  "sha256": "79de0b47e81e503c480b99bdb1b30f53557c8e4cbe282da44828f13863fe5ebc",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "configured-linker": 3
+  },
+  "evidence": {
+    "build-root": [
+      [
+        97,
+        "[   25s] [59/185] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        156,
+        "[   26s] [118/185] keeping binutils-2.43-1.17"
+      ],
+      [
+        161,
+        "[   26s] [123/185] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        174,
+        "[   27s] [136/185] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        208,
+        "[   27s] [170/185] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        212,
+        "[   27s] [174/185] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        1050,
+        "[   76s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1051,
+        "[   76s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1052,
+        "[   76s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1068,
+        "[   77s] + /bin/make -j8 PREFIX=/usr LIBDIR=/usr/lib64 RANLIB=llvm-ranlib AR=llvm-ar CC=aarch64-tizen-linux-gnu-clang mkvars"
+      ],
+      [
+        1074,
+        "[   80s] CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1096,
+        "[   80s] + /bin/make -j8 PREFIX=/usr LIBDIR=/usr/lib64 RANLIB=llvm-ranlib AR=llvm-ar CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1113,
+        "[   84s] + /bin/make V=1 install INSTALLROOT=/home/abuild/rpmbuild/BUILDROOT/systemd-244-0.aarch64/../gnu-efi/ PREFIX=/usr LIBDIR=/usr/lib64 RANLIB=llvm-ranlib AR=llvm-ar CC=aarch64-tizen-linux-gnu-clang"
+      ]
+    ],
+    "configured-linker": [
+      [
+        1084,
+        "[   80s] LD=ld"
+      ],
+      [
+        1175,
+        "[  309s] C linker for the host machine: aarch64-tizen-linux-gnu-clang ld.lld 22.1.8"
+      ],
+      [
+        1185,
+        "[  309s] C++ linker for the host machine: aarch64-tizen-linux-gnu-clang++ ld.lld 22.1.8"
+      ]
+    ]
+  }
+}

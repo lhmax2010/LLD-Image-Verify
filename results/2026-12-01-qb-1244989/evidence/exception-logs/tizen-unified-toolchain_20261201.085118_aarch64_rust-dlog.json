@@ -1,0 +1,163 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "rust-dlog",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/rust-dlog.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 543,
+  "bytes": 51760,
+  "sha256": "48d4d29bebbb0d942e1d8865bdf4b994e76caede5424e35ecc34891a5934162c",
+  "matches": {
+    "build-root": 7,
+    "compiler-export": 6,
+    "rust-driver": 11,
+    "rpm-write": 10
+  },
+  "evidence": {
+    "build-root": [
+      [
+        105,
+        "[   22s] [46/136] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        147,
+        "[   23s] [88/136] keeping binutils-2.43-1.17"
+      ],
+      [
+        152,
+        "[   23s] [93/136] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        154,
+        "[   23s] [95/136] cumulate rust-1.90.0-1"
+      ],
+      [
+        164,
+        "[   23s] [105/136] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        189,
+        "[   23s] [130/136] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        192,
+        "[   23s] [133/136] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        256,
+        "[   61s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        257,
+        "[   61s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        258,
+        "[   61s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        364,
+        "[  482s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        365,
+        "[  482s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        366,
+        "[  482s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rust-driver": [
+      [
+        266,
+        "[   61s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=dylib -Clink-arg=-Wl,-ldlog,-ldlogutil,-ldlog_redirect_stdout --crate-name=dlog_sys --edition=2021 '--cfg=feature=\"std\"' ./dlog-sys/src/lib.rs"
+      ],
+      [
+        274,
+        "[   82s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=dylib -Clink-arg=-Wl,-ldlog,-ldlogutil,-ldlog_redirect_stdout --crate-name=dlog --edition=2021 '--cfg=feature=\"std\"' --extern log=/usr/lib64/rustlib/dylib/liblog.so --extern dlog_sys=libdlog_sys.so ./dlog/src/lib.rs"
+      ],
+      [
+        293,
+        "[  155s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=dylib -Clink-arg=-Wl,-ldlog,-ldlogutil,-ldlog_redirect_stdout --crate-name=dlogutil_sys --edition=2021 '--cfg=feature=\"std\"' --extern libc=/usr/lib64/rustlib/dylib/liblibc.so --extern dlog_sys=libdlog_sys.so ./dlogutil-sys/src/lib.rs"
+      ],
+      [
+        301,
+        "[  183s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=dylib -Clink-arg=-Wl,-ldlog,-ldlogutil,-ldlog_redirect_stdout --crate-name=dlogutil --edition=2021 '--cfg=feature=\"std\"' -L. --extern libc=/usr/lib64/rustlib/dylib/liblibc.so --extern dlog_sys=libdlog_sys.so --extern dlog=libdlog.so --extern dlogutil_sys=libdlogutil_sys.so ./dlogutil/src/lib.rs"
+      ],
+      [
+        309,
+        "[  237s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=dylib -Clink-arg=-Wl,-ldlog,-ldlogutil,-ldlog_redirect_stdout --crate-name=dlog_redirect_stdout_sys --edition=2021 '--cfg=feature=\"std\"' ./dlog-redirect-stdout-sys/src/lib.rs"
+      ],
+      [
+        317,
+        "[  258s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=dylib -Clink-arg=-Wl,-ldlog,-ldlogutil,-ldlog_redirect_stdout --crate-name=dlog_redirect_stdout --edition=2021 '--cfg=feature=\"std\"' -L. --extern dlog=libdlog.so --extern dlog_redirect_stdout_sys=libdlog_redirect_stdout_sys.so ./dlog-redirect-stdout/src/lib.rs"
+      ],
+      [
+        325,
+        "[  297s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=bin --crate-name=dlogsend_rust --edition=2021 --cfg 'feature=\"std\"' -L. --extern libc=/usr/lib64/rustlib/dylib/liblibc.so --extern log=/usr/lib64/rustlib/dylib/liblog.so --extern dlog=libdlog.so --extern dlogutil=libdlogutil.so --extern dlog_redirect_stdout=libdlog_redirect_stdout.so -Clink-arg=/usr/lib64/libdlog.so -Clink-arg=/usr/lib64/libdlogutil.so -Clink-arg=/usr/lib64/libdlog_redirect_stdout.so ./tests/src/dlogsend.rs"
+      ],
+      [
+        331,
+        "[  325s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=bin --edition=2021 --cfg 'feature=\"std\"' -L. --extern libc=/usr/lib64/rustlib/dylib/liblibc.so --extern log=/usr/lib64/rustlib/dylib/liblog.so --extern dlog=libdlog.so --extern dlogutil=libdlogutil.so --extern dlog_redirect_stdout=libdlog_redirect_stdout.so -Clink-arg=/usr/lib64/libdlog.so -Clink-arg=/usr/lib64/libdlogutil.so -Clink-arg=/usr/lib64/libdlog_redirect_stdout.so --crate-name=test_dlog_print ./tests/src/test_dlog_print.rs"
+      ],
+      [
+        338,
+        "[  366s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=bin --edition=2021 --cfg 'feature=\"std\"' -L. --extern libc=/usr/lib64/rustlib/dylib/liblibc.so --extern log=/usr/lib64/rustlib/dylib/liblog.so --extern dlog=libdlog.so --extern dlogutil=libdlogutil.so --extern dlog_redirect_stdout=libdlog_redirect_stdout.so -Clink-arg=/usr/lib64/libdlog.so -Clink-arg=/usr/lib64/libdlogutil.so -Clink-arg=/usr/lib64/libdlog_redirect_stdout.so --crate-name=test_dlog_critical_print ./tests/src/test_dlog_critical_print.rs"
+      ],
+      [
+        345,
+        "[  410s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=bin --edition=2021 --cfg 'feature=\"std\"' -L. --extern libc=/usr/lib64/rustlib/dylib/liblibc.so --extern log=/usr/lib64/rustlib/dylib/liblog.so --extern dlog=libdlog.so --extern dlogutil=libdlogutil.so --extern dlog_redirect_stdout=libdlog_redirect_stdout.so -Clink-arg=/usr/lib64/libdlog.so -Clink-arg=/usr/lib64/libdlogutil.so -Clink-arg=/usr/lib64/libdlog_redirect_stdout.so --crate-name=test_dlog_custom_tag ./tests/src/test_dlog_custom_tag.rs"
+      ],
+      [
+        352,
+        "[  445s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib64/libstd-ff7752a3ef250490.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib64/rustlib -L/usr/lib64/rustlib/dylib --crate-type=bin --edition=2021 --cfg 'feature=\"std\"' -L. --extern libc=/usr/lib64/rustlib/dylib/liblibc.so --extern log=/usr/lib64/rustlib/dylib/liblog.so --extern dlog=libdlog.so --extern dlogutil=libdlogutil.so --extern dlog_redirect_stdout=libdlog_redirect_stdout.so -Clink-arg=/usr/lib64/libdlog.so -Clink-arg=/usr/lib64/libdlogutil.so -Clink-arg=/usr/lib64/libdlog_redirect_stdout.so --crate-name=test_dlog_redirect ./tests/src/test_dlog_redirect.rs"
+      ]
+    ],
+    "rpm-write": [
+      [
+        522,
+        "[  490s] Wrote: /home/abuild/rpmbuild/SRPMS/rust-dlog-0.1-1.src.rpm"
+      ],
+      [
+        523,
+        "[  490s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-dlog-0.1-1.aarch64.rpm"
+      ],
+      [
+        524,
+        "[  491s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-dlog-debugsource-0.1-1.aarch64.rpm"
+      ],
+      [
+        525,
+        "[  491s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-libdlog-0.1-1.aarch64.rpm"
+      ],
+      [
+        526,
+        "[  491s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-libdlogutil-0.1-1.aarch64.rpm"
+      ],
+      [
+        527,
+        "[  491s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-dlog-tests-0.1-1.aarch64.rpm"
+      ],
+      [
+        528,
+        "[  493s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-dlog-doc-0.1-1.aarch64.rpm"
+      ],
+      [
+        529,
+        "[  494s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-libdlog-debuginfo-0.1-1.aarch64.rpm"
+      ],
+      [
+        530,
+        "[  494s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-libdlogutil-debuginfo-0.1-1.aarch64.rpm"
+      ],
+      [
+        531,
+        "[  494s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-dlog-tests-debuginfo-0.1-1.aarch64.rpm"
+      ]
+    ]
+  }
+}

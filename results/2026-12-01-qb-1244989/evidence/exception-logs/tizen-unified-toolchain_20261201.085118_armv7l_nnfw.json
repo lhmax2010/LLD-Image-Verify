@@ -1,0 +1,104 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "nnfw",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/nnfw.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1165,
+  "bytes": 110923,
+  "sha256": "0956b11c9a0e0444ec7c8f87918fb38c88e61cb9cfbcdf5f068dd7e422ef378d",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        76,
+        "[   13s] [45/117] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        96,
+        "[   13s] [65/117] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        109,
+        "[   13s] [78/117] keeping binutils-2.43-1.18"
+      ],
+      [
+        118,
+        "[   13s] [87/117] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        142,
+        "[   13s] [111/117] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        144,
+        "[   13s] [113/117] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        295,
+        "[   33s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        296,
+        "[   33s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        297,
+        "[   33s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        309,
+        "[   33s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        310,
+        "[   33s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        1056,
+        "[  437s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1057,
+        "[  437s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1058,
+        "[  437s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1148,
+        "[  452s] Wrote: /home/abuild/rpmbuild/SRPMS/nnfw-1.28.0-1.src.rpm"
+      ],
+      [
+        1149,
+        "[  455s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nnfw-1.28.0-1.armv7l.rpm"
+      ],
+      [
+        1150,
+        "[  455s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nnfw-debugsource-1.28.0-1.armv7l.rpm"
+      ],
+      [
+        1151,
+        "[  455s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nnfw-devel-1.28.0-1.armv7l.rpm"
+      ],
+      [
+        1152,
+        "[  456s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nnfw-plugin-devel-1.28.0-1.armv7l.rpm"
+      ],
+      [
+        1153,
+        "[  456s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nnfw-minimal-app-1.28.0-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

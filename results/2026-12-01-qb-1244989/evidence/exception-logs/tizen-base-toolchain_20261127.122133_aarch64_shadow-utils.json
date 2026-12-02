@@ -1,0 +1,107 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "shadow-utils",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/shadow-utils.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 3537,
+  "bytes": 225652,
+  "sha256": "049addfe4e783ff88ea050c3c384b650798d96748644fbe3b0cd0cfdc1009c9a",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[   22s] [43/109] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        158,
+        "[   22s] [79/109] cumulate binutils-2.43-1.8"
+      ],
+      [
+        161,
+        "[   22s] [82/109] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        168,
+        "[   22s] [89/109] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        182,
+        "[   22s] [103/109] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        185,
+        "[   22s] [106/109] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        364,
+        "[   91s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        365,
+        "[   91s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        366,
+        "[   91s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        3074,
+        "[  218s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        3075,
+        "[  218s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        3076,
+        "[  218s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        430,
+        "[  101s] checking for ld used by aarch64-tizen-linux-gnu-clang -std=gnu23... /usr/bin/ld"
+      ],
+      [
+        537,
+        "[  121s] checking for ld used by aarch64-tizen-linux-gnu-clang -std=gnu23... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        3516,
+        "[  231s] Wrote: /home/abuild/rpmbuild/SRPMS/shadow-utils-4.20.2-1.1.src.rpm"
+      ],
+      [
+        3517,
+        "[  231s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/shadow-utils-4.20.2-1.1.aarch64.rpm"
+      ],
+      [
+        3518,
+        "[  231s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/shadow-utils-debugsource-4.20.2-1.1.aarch64.rpm"
+      ],
+      [
+        3519,
+        "[  231s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/shadow-utils-adm-4.20.2-1.1.aarch64.rpm"
+      ],
+      [
+        3520,
+        "[  232s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/shadow-utils-debuginfo-4.20.2-1.1.aarch64.rpm"
+      ],
+      [
+        3521,
+        "[  233s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/shadow-utils-adm-debuginfo-4.20.2-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

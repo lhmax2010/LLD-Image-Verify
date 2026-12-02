@@ -1,0 +1,290 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "util-linux",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/util-linux.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 4375,
+  "bytes": 1535978,
+  "sha256": "60f95ac5128e0833d346290bf2f93b0f03f6b2a6946ac5f299130c40c5129cdd",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 3,
+    "final-link": 271,
+    "rpm-write": 27
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  129s] [43/124] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  129s] [82/124] cumulate binutils-2.43-1.16"
+      ],
+      [
+        165,
+        "[  129s] [86/124] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        175,
+        "[  129s] [96/124] cumulate gcc-14.2.0-1.11"
+      ],
+      [
+        194,
+        "[  129s] [115/124] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        197,
+        "[  129s] [118/124] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        434,
+        "[  379s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        435,
+        "[  379s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        436,
+        "[  379s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        2674,
+        "[  521s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        2675,
+        "[  521s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        2676,
+        "[  521s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        583,
+        "[  453s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        628,
+        "[  456s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ],
+      [
+        658,
+        "[  458s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        1693,
+        "[  502s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -I/usr/include/ncursesw  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o libtcolors.la  lib/libtcolors_la-colors.lo lib/libtcolors_la-color-names.lo -ltinfow"
+      ],
+      [
+        2232,
+        "[  506s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o fsfreeze sys-utils/fsfreeze.o"
+      ],
+      [
+        2236,
+        "[  506s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o pivot_root sys-utils/pivot_root.o"
+      ],
+      [
+        2237,
+        "[  506s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o switch_root sys-utils/switch_root.o"
+      ],
+      [
+        2242,
+        "[  506s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o mkfs disk-utils/mkfs.o"
+      ],
+      [
+        2275,
+        "[  507s] libtool: link: aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration -fPIE -flto -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -flto -o fsfreeze sys-utils/fsfreeze.o"
+      ],
+      [
+        2278,
+        "[  507s] libtool: link: aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration -fPIE -flto -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -flto -o switch_root sys-utils/switch_root.o"
+      ],
+      [
+        2279,
+        "[  507s] libtool: link: aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration -fPIE -flto -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -flto -o mkfs disk-utils/mkfs.o"
+      ],
+      [
+        2282,
+        "[  507s] libtool: link: aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration -fPIE -flto -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -flto -o pivot_root sys-utils/pivot_root.o"
+      ],
+      [
+        2354,
+        "[  507s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o colcrt text-utils/colcrt.o"
+      ],
+      [
+        2357,
+        "[  507s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o rev text-utils/rev.o"
+      ],
+      [
+        2358,
+        "[  507s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o line text-utils/line.o"
+      ],
+      [
+        2360,
+        "[  507s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o ul text-utils/ul-ul.o  -ltinfow -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -I/usr/include/ncursesw"
+      ],
+      [
+        2364,
+        "[  507s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o renice sys-utils/renice.o"
+      ],
+      [
+        2366,
+        "[  507s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o setpgid sys-utils/setpgid.o"
+      ],
+      [
+        2368,
+        "[  507s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o setsid sys-utils/setsid.o"
+      ],
+      [
+        2370,
+        "[  507s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o look misc-utils/look.o"
+      ],
+      [
+        2372,
+        "[  507s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o namei misc-utils/namei.o lib/strutils.o lib/idcache.o"
+      ],
+      [
+        2379,
+        "[  508s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto      -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o libcommon.la  lib/libcommon_la-blkdev.lo lib/libcommon_la-buffer.lo lib/libcommon_la-canonicalize.lo lib/libcommon_la-color-names.lo lib/libcommon_la-crc32.lo lib/libcommon_la-crc32c.lo lib/libcommon_la-crc64.lo lib/libcommon_la-c_strtod.lo lib/libcommon_la-encode.lo lib/libcommon_la-env.lo lib/libcommon_la-fileutils.lo lib/libcommon_la-idcache.lo lib/libcommon_la-jsonwrt.lo lib/libcommon_la-mangle.lo lib/libcommon_la-match.lo lib/libcommon_la-mbsalign.lo lib/libcommon_la-mbsedit.lo lib/libcommon_la-md5.lo lib/libcommon_la-pwdutils.lo lib/libcommon_la-randutils.lo lib/libcommon_la-sha1.lo lib/libcommon_la-sha256.lo lib/libcommon_la-xgetpass.lo lib/libcommon_la-signames.lo lib/libcommon_la-strutils.lo lib/libcommon_la-strv.lo lib/libcommon_la-timeutils.lo lib/libcommon_la-ttyutils.lo lib/libcommon_la-xxhash.lo lib/libcommon_la-linux_version.lo lib/libcommon_la-loopdev.lo  lib/libcommon_la-cpuset.lo lib/libcommon_la-path.lo lib/libcommon_la-sysfs.lo lib/libcommon_la-procfs.lo"
+      ],
+      [
+        2381,
+        "[  508s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point  -I./libuuid/src -Ilibuuid/src -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto   -Wl,--version-script,./libuuid/src/libuuid.sym -version-info 4:0:3 -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o libuuid.la -rpath /usr/lib64 libuuid/src/la-clear.lo libuuid/src/la-compare.lo libuuid/src/la-copy.lo libuuid/src/la-gen_uuid.lo libuuid/src/la-isnull.lo libuuid/src/la-pack.lo libuuid/src/la-parse.lo libuuid/src/la-unpack.lo libuuid/src/la-unparse.lo libuuid/src/la-uuid_time.lo libuuid/src/la-predefined.lo lib/libuuid_la-randutils.lo lib/libuuid_la-md5.lo lib/libuuid_la-sha1.lo   -lpthread"
+      ],
+      [
+        2382,
+        "[  508s] libtool: link: aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration -fPIE -flto -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -flto -o colcrt text-utils/colcrt.o"
+      ],
+      [
+        2383,
+        "[  508s] libtool: link: aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration -fPIE -flto -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -flto -o line text-utils/line.o"
+      ],
+      [
+        2384,
+        "[  508s] libtool: link: aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration -fPIE -flto -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -flto -o ul text-utils/ul-ul.o -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600 -I/usr/include/ncursesw  -ltinfow"
+      ],
+      [
+        2385,
+        "[  508s] libtool: link: aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration -fPIE -flto -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -pie -flto -o rev text-utils/rev.o"
+      ],
+      [
+        2386,
+        "[  508s] /bin/sh ./libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wembedded-directive -Wextra-semi -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point  -I./liblastlog2/src -I./liblastlog2/src -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wno-error=implicit-function-declaration  -fPIE -flto   -Wl,--version-script,./liblastlog2/src/liblastlog2.sym -version-info 2:0:0 -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -flto  -o liblastlog2.la -rpath /usr/lib64 liblastlog2/src/la-lastlog2.lo -lsqlite3"
+      ]
+    ],
+    "rpm-write": [
+      [
+        4336,
+        "[  574s] Wrote: /home/abuild/rpmbuild/SRPMS/util-linux-2.41.2-1.12.src.rpm"
+      ],
+      [
+        4337,
+        "[  575s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/util-linux-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4338,
+        "[  577s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/util-linux-debugsource-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4339,
+        "[  577s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libblkid-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4340,
+        "[  577s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libblkid-devel-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4341,
+        "[  577s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/uuidd-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4342,
+        "[  577s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libuuid-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4343,
+        "[  577s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libuuid-devel-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4344,
+        "[  577s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libmount-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4345,
+        "[  577s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libmount-devel-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4346,
+        "[  578s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/liblastlog2-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4347,
+        "[  578s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/liblastlog2-devel-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4348,
+        "[  578s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libsmartcols-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4349,
+        "[  578s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libsmartcols-devel-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4350,
+        "[  578s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libfdisk-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4351,
+        "[  578s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libfdisk-devel-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4352,
+        "[  578s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/util-linux-su-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4353,
+        "[  581s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/util-linux-locale-2.41.2-1.12.noarch.rpm"
+      ],
+      [
+        4354,
+        "[  584s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/util-linux-debuginfo-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4355,
+        "[  585s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libblkid-debuginfo-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4356,
+        "[  585s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/uuidd-debuginfo-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4357,
+        "[  585s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libuuid-debuginfo-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4358,
+        "[  585s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libmount-debuginfo-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4359,
+        "[  585s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/liblastlog2-debuginfo-2.41.2-1.12.aarch64.rpm"
+      ],
+      [
+        4360,
+        "[  585s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libsmartcols-debuginfo-2.41.2-1.12.aarch64.rpm"
+      ]
+    ]
+  }
+}

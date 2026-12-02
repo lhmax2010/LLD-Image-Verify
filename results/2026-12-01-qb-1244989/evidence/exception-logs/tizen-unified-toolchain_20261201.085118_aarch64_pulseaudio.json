@@ -1,0 +1,286 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "pulseaudio",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/pulseaudio.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 3217,
+  "bytes": 644165,
+  "sha256": "73823d402c9ac625bdf5c711f22d0c33894137e0e74c7f2ca7142d7d54418642",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 86,
+    "rpm-write": 27
+  },
+  "evidence": {
+    "build-root": [
+      [
+        100,
+        "[   11s] [62/205] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        166,
+        "[   11s] [128/205] keeping binutils-2.43-1.17"
+      ],
+      [
+        171,
+        "[   11s] [133/205] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        186,
+        "[   12s] [148/205] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        222,
+        "[   12s] [184/205] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        227,
+        "[   12s] [189/205] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        548,
+        "[   69s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        549,
+        "[   69s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        550,
+        "[   69s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1995,
+        "[  168s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1996,
+        "[  168s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1997,
+        "[  168s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        574,
+        "[  146s] C linker for the host machine: aarch64-tizen-linux-gnu-clang ld.lld 22.1.8"
+      ],
+      [
+        576,
+        "[  146s] C++ linker for the host machine: aarch64-tizen-linux-gnu-clang++ ld.lld 22.1.8"
+      ]
+    ],
+    "final-link": [
+      [
+        1121,
+        "[  155s] [169/449] aarch64-tizen-linux-gnu-clang  -o src/libpulsecommon-15.0.so src/libpulsecommon-15.0.so.p/pulse_client-conf.c.o src/libpulsecommon-15.0.so.p/pulse_error.c.o src/libpulsecommon-15.0.so.p/pulse_fork-detect.c.o src/libpulsecommon-15.0.so.p/pulse_format.c.o src/libpulsecommon-15.0.so.p/pulse_mainloop-api.c.o src/libpulsecommon-15.0.so.p/pulse_xmalloc.c.o src/libpulsecommon-15.0.so.p/pulse_proplist.c.o src/libpulsecommon-15.0.so.p/pulse_utf8.c.o src/libpulsecommon-15.0.so.p/pulse_channelmap.c.o src/libpulsecommon-15.0.so.p/pulse_sample.c.o src/libpulsecommon-15.0.so.p/pulse_util.c.o src/libpulsecommon-15.0.so.p/pulse_timeval.c.o src/libpulsecommon-15.0.so.p/pulse_rtclock.c.o src/libpulsecommon-15.0.so.p/pulse_volume.c.o src/libpulsecommon-15.0.so.p/pulsecore_authkey.c.o src/libpulsecommon-15.0.so.p/pulsecore_conf-parser.c.o src/libpulsecommon-15.0.so.p/pulsecore_core-error.c.o src/libpulsecommon-15.0.so.p/pulsecore_core-format.c.o src/libpulsecommon-15.0.so.p/pulsecore_core-rtclock.c.o src/libpulsecommon-15.0.so.p/pulsecore_core-util.c.o src/libpulsecommon-15.0.so.p/pulsecore_dynarray.c.o src/libpulsecommon-15.0.so.p/pulsecore_fdsem.c.o src/libpulsecommon-15.0.so.p/pulsecore_flist.c.o src/libpulsecommon-15.0.so.p/pulsecore_g711.c.o src/libpulsecommon-15.0.so.p/pulsecore_hashmap.c.o src/libpulsecommon-15.0.so.p/pulsecore_i18n.c.o src/libpulsecommon-15.0.so.p/pulsecore_idxset.c.o src/libpulsecommon-15.0.so.p/pulsecore_arpa-inet.c.o src/libpulsecommon-15.0.so.p/pulsecore_iochannel.c.o src/libpulsecommon-15.0.so.p/pulsecore_ioline.c.o src/libpulsecommon-15.0.so.p/pulsecore_ipacl.c.o src/libpulsecommon-15.0.so.p/pulsecore_json.c.o src/libpulsecommon-15.0.so.p/pulsecore_lock-autospawn.c.o src/libpulsecommon-15.0.so.p/pulsecore_log.c.o src/libpulsecommon-15.0.so.p/pulsecore_ratelimit.c.o src/libpulsecommon-15.0.so.p/pulsecore_mcalign.c.o src/libpulsecommon-15.0.so.p/pulsecore_memblock.c.o src/libpulsecommon-15.0.so.p/pulsecore_memblockq.c.o src/libpulsecommon-15.0.so.p/pulsecore_memchunk.c.o src/libpulsecommon-15.0.so.p/pulsecore_native-common.c.o src/libpulsecommon-15.0.so.p/pulsecore_once.c.o src/libpulsecommon-15.0.so.p/pulsecore_packet.c.o src/libpulsecommon-15.0.so.p/pulsecore_parseaddr.c.o src/libpulsecommon-15.0.so.p/pulsecore_pdispatch.c.o src/libpulsecommon-15.0.so.p/pulsecore_pid.c.o src/libpulsecommon-15.0.so.p/pulsecore_pipe.c.o src/libpulsecommon-15.0.so.p/pulsecore_memtrap.c.o src/libpulsecommon-15.0.so.p/pulsecore_aupdate.c.o src/libpulsecommon-15.0.so.p/pulsecore_proplist-util.c.o src/libpulsecommon-15.0.so.p/pulsecore_pstream-util"
+      ],
+      [
+        1873,
+        "[  159s] [340/449] aarch64-tizen-linux-gnu-clang  -o src/pulse/libpulse.so.0.24.0 src/pulse/libpulse.so.0.24.0.p/channelmap.c.o src/pulse/libpulse.so.0.24.0.p/context.c.o src/pulse/libpulse.so.0.24.0.p/direction.c.o src/pulse/libpulse.so.0.24.0.p/error.c.o src/pulse/libpulse.so.0.24.0.p/ext-device-manager.c.o src/pulse/libpulse.so.0.24.0.p/ext-device-restore.c.o src/pulse/libpulse.so.0.24.0.p/ext-stream-restore.c.o src/pulse/libpulse.so.0.24.0.p/format.c.o src/pulse/libpulse.so.0.24.0.p/introspect.c.o src/pulse/libpulse.so.0.24.0.p/mainloop-api.c.o src/pulse/libpulse.so.0.24.0.p/mainloop-signal.c.o src/pulse/libpulse.so.0.24.0.p/mainloop.c.o src/pulse/libpulse.so.0.24.0.p/operation.c.o src/pulse/libpulse.so.0.24.0.p/proplist.c.o src/pulse/libpulse.so.0.24.0.p/rtclock.c.o src/pulse/libpulse.so.0.24.0.p/sample.c.o src/pulse/libpulse.so.0.24.0.p/scache.c.o src/pulse/libpulse.so.0.24.0.p/stream.c.o src/pulse/libpulse.so.0.24.0.p/subscribe.c.o src/pulse/libpulse.so.0.24.0.p/thread-mainloop.c.o src/pulse/libpulse.so.0.24.0.p/timeval.c.o src/pulse/libpulse.so.0.24.0.p/utf8.c.o src/pulse/libpulse.so.0.24.0.p/util.c.o src/pulse/libpulse.so.0.24.0.p/volume.c.o src/pulse/libpulse.so.0.24.0.p/xmalloc.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libpulse.so.0 -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/..:XXXXXXXXXXX' -Wl,--start-group src/libpulsecommon-15.0.so -Wl,-z,nodelete -Wl,-version-script=/home/abuild/rpmbuild/BUILD/pulseaudio-15.0/src/pulse/map-file -lm -pthread /usr/lib64/libdbus-1.so -ldl -Wl,--end-group"
+      ],
+      [
+        1875,
+        "[  159s] [342/449] aarch64-tizen-linux-gnu-clang  -o src/pulsecore/libpulsecore-15.0.so src/pulsecore/libpulsecore-15.0.so.p/asyncmsgq.c.o src/pulsecore/libpulsecore-15.0.so.p/asyncq.c.o src/pulsecore/libpulsecore-15.0.so.p/auth-cookie.c.o src/pulsecore/libpulsecore-15.0.so.p/card.c.o src/pulsecore/libpulsecore-15.0.so.p/cli-command.c.o src/pulsecore/libpulsecore-15.0.so.p/cli-text.c.o src/pulsecore/libpulsecore-15.0.so.p/client.c.o src/pulsecore/libpulsecore-15.0.so.p/core-scache.c.o src/pulsecore/libpulsecore-15.0.so.p/core-subscribe.c.o src/pulsecore/libpulsecore-15.0.so.p/core.c.o src/pulsecore/libpulsecore-15.0.so.p/cpu.c.o src/pulsecore/libpulsecore-15.0.so.p/cpu-arm.c.o src/pulsecore/libpulsecore-15.0.so.p/cpu-orc.c.o src/pulsecore/libpulsecore-15.0.so.p/cpu-x86.c.o src/pulsecore/libpulsecore-15.0.so.p/device-port.c.o src/pulsecore/libpulsecore-15.0.so.p/database.c.o src/pulsecore/libpulsecore-15.0.so.p/ffmpeg_resample2.c.o src/pulsecore/libpulsecore-15.0.so.p/filter_biquad.c.o src/pulsecore/libpulsecore-15.0.so.p/filter_crossover.c.o src/pulsecore/libpulsecore-15.0.so.p/filter_lfe-filter.c.o src/pulsecore/libpulsecore-15.0.so.p/hook-list.c.o src/pulsecore/libpulsecore-15.0.so.p/ltdl-helper.c.o src/pulsecore/libpulsecore-15.0.so.p/message-handler.c.o src/pulsecore/libpulsecore-15.0.so.p/mix.c.o src/pulsecore/libpulsecore-15.0.so.p/modargs.c.o src/pulsecore/libpulsecore-15.0.so.p/modinfo.c.o src/pulsecore/libpulsecore-15.0.so.p/module.c.o src/pulsecore/libpulsecore-15.0.so.p/msgobject.c.o src/pulsecore/libpulsecore-15.0.so.p/namereg.c.o src/pulsecore/libpulsecore-15.0.so.p/object.c.o src/pulsecore/libpulsecore-15.0.so.p/play-memblockq.c.o src/pulsecore/libpulsecore-15.0.so.p/play-memchunk.c.o src/pulsecore/libpulsecore-15.0.so.p/remap.c.o src/pulsecore/libpulsecore-15.0.so.p/resampler.c.o src/pulsecore/libpulsecore-15.0.so.p/resampler_ffmpeg.c.o src/pulsecore/libpulsecore-15.0.so.p/resampler_peaks.c.o src/pulsecore/libpulsecore-15.0.so.p/resampler_trivial.c.o src/pulsecore/libpulsecore-15.0.so.p/rtpoll.c.o src/pulsecore/libpulsecore-15.0.so.p/sconv-s16be.c.o src/pulsecore/libpulsecore-15.0.so.p/sconv-s16le.c.o src/pulsecore/libpulsecore-15.0.so.p/sconv.c.o src/pulsecore/libpulsecore-15.0.so.p/shared.c.o src/pulsecore/libpulsecore-15.0.so.p/sink.c.o src/pulsecore/libpulsecore-15.0.so.p/sink-input.c.o src/pulsecore/libpulsecore-15.0.so.p/sioman.c.o src/pulsecore/libpulsecore-15.0.so.p/sound-file-stream.c.o src/pulsecore/libpulsecore-15.0.so.p/sound-file.c.o src/pulsecore/libpulsecore-15.0.so.p/source.c.o src/pulsecore/libpulsecore-15.0.so.p/source-ou"
+      ],
+      [
+        1891,
+        "[  162s] [358/449] aarch64-tizen-linux-gnu-clang  -o src/pulse/libpulse-mainloop-glib.so.0.0.6 src/pulse/libpulse-mainloop-glib.so.0.0.6.p/glib-mainloop.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libpulse-mainloop-glib.so.0 -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/:$ORIGIN/..:XX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so -Wl,-z,nodelete -Wl,-version-script=/home/abuild/rpmbuild/BUILD/pulseaudio-15.0/src/pulse/map-file /usr/lib64/libglib-2.0.so -Wl,--end-group"
+      ],
+      [
+        1892,
+        "[  162s] [359/449] aarch64-tizen-linux-gnu-clang  -o src/utils/pactl src/utils/pactl.p/pactl.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/..:$ORIGIN/../pulse' -Wl,--start-group src/libpulsecommon-15.0.so src/pulse/libpulse.so.0.24.0 /usr/lib64/libsndfile.so -Wl,--end-group"
+      ],
+      [
+        1893,
+        "[  162s] [360/449] aarch64-tizen-linux-gnu-clang  -o src/utils/pasuspender src/utils/pasuspender.p/pasuspender.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/..:$ORIGIN/../pulse' -Wl,--start-group src/libpulsecommon-15.0.so src/pulse/libpulse.so.0.24.0 -Wl,--end-group"
+      ],
+      [
+        1894,
+        "[  162s] [361/449] aarch64-tizen-linux-gnu-clang  -o src/utils/pacmd src/utils/pacmd.p/pacmd.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/..:$ORIGIN/../pulse' -Wl,--start-group src/libpulsecommon-15.0.so src/pulse/libpulse.so.0.24.0 -Wl,--end-group"
+      ],
+      [
+        1895,
+        "[  162s] [362/449] aarch64-tizen-linux-gnu-clang  -o src/pulsecore/libprotocol-native.so src/pulsecore/libprotocol-native.so.p/protocol-native.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libprotocol-native.so -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,-z,nodelete /usr/lib64/libdbus-1.so -Wl,--end-group"
+      ],
+      [
+        1896,
+        "[  162s] [363/449] aarch64-tizen-linux-gnu-clang  -o src/pulse/libpulse-simple.so.0.1.1 src/pulse/libpulse-simple.so.0.1.1.p/simple.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libpulse-simple.so.0 -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/:$ORIGIN/..:XX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so -Wl,--end-group -Wl,-z,nodelete -Wl,-version-script=/home/abuild/rpmbuild/BUILD/pulseaudio-15.0/src/pulse/map-file"
+      ],
+      [
+        1897,
+        "[  162s] [364/449] aarch64-tizen-linux-gnu-clang  -o src/utils/pacat src/utils/pacat.p/pacat.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/..:$ORIGIN/../pulse' -Wl,--start-group src/libpulsecommon-15.0.so src/pulse/libpulse.so.0.24.0 /usr/lib64/libsndfile.so -Wl,--end-group"
+      ],
+      [
+        1898,
+        "[  162s] [365/449] aarch64-tizen-linux-gnu-clang  -o src/pulsecore/libcli.so src/pulsecore/libcli.so.p/cli.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libcli.so -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete"
+      ],
+      [
+        1899,
+        "[  162s] [366/449] aarch64-tizen-linux-gnu-clang  -o src/pulsecore/libprotocol-http.so src/pulsecore/libprotocol-http.so.p/protocol-http.c.o src/pulsecore/libprotocol-http.so.p/mime-type.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libprotocol-http.so -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete"
+      ],
+      [
+        1900,
+        "[  162s] [367/449] aarch64-tizen-linux-gnu-clang  -o src/modules/module-always-source.so src/modules/module-always-source.so.p/module-always-source.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/../pulsecore:XXX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete -Wl,--no-undefined -pthread"
+      ],
+      [
+        1901,
+        "[  162s] [368/449] aarch64-tizen-linux-gnu-clang  -o src/modules/alsa/libalsa-util.so src/modules/alsa/libalsa-util.so.p/alsa-util.c.o src/modules/alsa/libalsa-util.so.p/alsa-ucm.c.o src/modules/alsa/libalsa-util.so.p/alsa-mixer.c.o src/modules/alsa/libalsa-util.so.p/alsa-sink.c.o src/modules/alsa/libalsa-util.so.p/alsa-source.c.o src/modules/alsa/libalsa-util.so.p/.._reserve-wrap.c.o src/modules/alsa/libalsa-util.so.p/.._reserve.c.o src/modules/alsa/libalsa-util.so.p/.._reserve-monitor.c.o src/modules/alsa/libalsa-util.so.p/.._udev-util.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libalsa-util.so -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../../pulse:$ORIGIN/../..:$ORIGIN/../../pulsecore' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,-z,nodelete /usr/lib64/libasound.so /usr/lib64/libdbus-1.so -lm /usr/lib64/libudev.so -Wl,--end-group"
+      ],
+      [
+        1902,
+        "[  162s] [369/449] aarch64-tizen-linux-gnu-clang  -o src/modules/module-allow-passthrough.so src/modules/module-allow-passthrough.so.p/module-allow-passthrough.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/../pulsecore:XXX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete -Wl,--no-undefined -pthread"
+      ],
+      [
+        1903,
+        "[  162s] [370/449] aarch64-tizen-linux-gnu-clang  -o src/pulsecore/libprotocol-simple.so src/pulsecore/libprotocol-simple.so.p/protocol-simple.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,libprotocol-simple.so -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete"
+      ],
+      [
+        1904,
+        "[  162s] [371/449] aarch64-tizen-linux-gnu-clang  -o src/modules/module-card-restore.so src/modules/module-card-restore.so.p/module-card-restore.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/../pulsecore:XXX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete -Wl,--no-undefined -pthread"
+      ],
+      [
+        1905,
+        "[  162s] [372/449] aarch64-tizen-linux-gnu-clang  -o src/modules/module-combine-sink.so src/modules/module-combine-sink.so.p/module-combine-sink.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/../pulsecore:XXX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete -Wl,--no-undefined -pthread"
+      ],
+      [
+        1906,
+        "[  162s] [373/449] aarch64-tizen-linux-gnu-clang  -o src/modules/module-null-sink.so src/modules/module-null-sink.so.p/module-null-sink.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/../pulsecore:XXX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete -Wl,--no-undefined -pthread"
+      ],
+      [
+        1907,
+        "[  162s] [374/449] aarch64-tizen-linux-gnu-clang  -o src/modules/rtp/librtp.so src/modules/rtp/librtp.so.p/rtp-common.c.o src/modules/rtp/librtp.so.p/sdp.c.o src/modules/rtp/librtp.so.p/sap.c.o src/modules/rtp/librtp.so.p/rtsp_client.c.o src/modules/rtp/librtp.so.p/headerlist.c.o src/modules/rtp/librtp.so.p/rtp-native.c.o -Wl,--as-needed -Wl,--no-undefined -shared -fPIC -Wl,-soname,librtp.so -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../../pulse:$ORIGIN/../..:$ORIGIN/../../pulsecore' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,-z,nodelete /usr/lib64/libgio-2.0.so /usr/lib64/libgobject-2.0.so /usr/lib64/libglib-2.0.so -Wl,--end-group"
+      ],
+      [
+        1908,
+        "[  162s] [375/449] aarch64-tizen-linux-gnu-clang  -o src/daemon/pulseaudio src/daemon/pulseaudio.p/caps.c.o src/daemon/pulseaudio.p/cmdline.c.o src/daemon/pulseaudio.p/cpulimit.c.o src/daemon/pulseaudio.p/daemon-conf.c.o src/daemon/pulseaudio.p/dumpmodules.c.o src/daemon/pulseaudio.p/ltdl-bind-now.c.o src/daemon/pulseaudio.p/main.c.o src/daemon/pulseaudio.p/server-lookup.c.o -Wl,--as-needed -Wl,--no-undefined -pie -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulsecore:$ORIGIN/..:$ORIGIN/../pulse' -Wl,--start-group src/pulsecore/libpulsecore-15.0.so src/libpulsecommon-15.0.so src/pulse/libpulse.so.0.24.0 -ffast-math -lltdl -lcap /usr/lib64/libdbus-1.so /usr/lib64/libsystemd.so -ldl -Wl,--end-group"
+      ],
+      [
+        1909,
+        "[  162s] [376/449] aarch64-tizen-linux-gnu-clang  -o src/modules/module-augment-properties.so src/modules/module-augment-properties.so.p/module-augment-properties.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/../pulsecore:XXX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete -Wl,--no-undefined -pthread"
+      ],
+      [
+        1910,
+        "[  162s] [377/449] aarch64-tizen-linux-gnu-clang  -o src/modules/module-detect.so src/modules/module-detect.so.p/module-detect.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/../pulsecore:XXX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete -Wl,--no-undefined -pthread"
+      ],
+      [
+        1911,
+        "[  162s] [378/449] aarch64-tizen-linux-gnu-clang  -o src/modules/module-null-source.so src/modules/module-null-source.so.p/module-null-source.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/../pulsecore:XXX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete -Wl,--no-undefined -pthread"
+      ],
+      [
+        1912,
+        "[  162s] [379/449] aarch64-tizen-linux-gnu-clang  -o src/modules/module-remap-sink.so src/modules/module-remap-sink.so.p/module-remap-sink.c.o -Wl,--as-needed -Wl,--allow-shlib-undefined -shared -fPIC -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--undefined-version -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -D__TIZEN__ -DTIZEN_BT_A2DP_MULTISTREAM -D__TIZEN_BT__ -D__TIZEN_LOG__ '-Wl,-rpath,$ORIGIN/../pulse:$ORIGIN/..:$ORIGIN/../pulsecore:XXX' -Wl,--start-group src/pulse/libpulse.so.0.24.0 src/libpulsecommon-15.0.so src/pulsecore/libpulsecore-15.0.so -Wl,--end-group -Wl,-z,nodelete -Wl,--no-undefined -pthread"
+      ]
+    ],
+    "rpm-write": [
+      [
+        3179,
+        "[  214s] Wrote: /home/abuild/rpmbuild/SRPMS/pulseaudio-15.0-50.src.rpm"
+      ],
+      [
+        3180,
+        "[  215s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-15.0-50.aarch64.rpm"
+      ],
+      [
+        3181,
+        "[  218s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-debugsource-15.0-50.aarch64.rpm"
+      ],
+      [
+        3182,
+        "[  220s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpulse-15.0-50.aarch64.rpm"
+      ],
+      [
+        3183,
+        "[  220s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpulse-mainloop-glib-15.0-50.aarch64.rpm"
+      ],
+      [
+        3184,
+        "[  221s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpulse-devel-15.0-50.aarch64.rpm"
+      ],
+      [
+        3185,
+        "[  221s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-utils-15.0-50.aarch64.rpm"
+      ],
+      [
+        3186,
+        "[  221s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-bluetooth-15.0-50.aarch64.rpm"
+      ],
+      [
+        3187,
+        "[  221s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-config-15.0-50.aarch64.rpm"
+      ],
+      [
+        3188,
+        "[  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-raop-15.0-50.aarch64.rpm"
+      ],
+      [
+        3189,
+        "[  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-augment-properties-15.0-50.aarch64.rpm"
+      ],
+      [
+        3190,
+        "[  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-dbus-protocol-15.0-50.aarch64.rpm"
+      ],
+      [
+        3191,
+        "[  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-switch-on-connect-15.0-50.aarch64.rpm"
+      ],
+      [
+        3192,
+        "[  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-vala-bindings-15.0-50.aarch64.rpm"
+      ],
+      [
+        3193,
+        "[  222s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-realtime-scheduling-15.0-50.aarch64.rpm"
+      ],
+      [
+        3194,
+        "[  223s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-isu-15.0-50.aarch64.rpm"
+      ],
+      [
+        3195,
+        "[  224s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/pulseaudio-locale-15.0-50.noarch.rpm"
+      ],
+      [
+        3196,
+        "[  224s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-docs-15.0-50.aarch64.rpm"
+      ],
+      [
+        3197,
+        "[  228s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-debuginfo-15.0-50.aarch64.rpm"
+      ],
+      [
+        3198,
+        "[  229s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpulse-debuginfo-15.0-50.aarch64.rpm"
+      ],
+      [
+        3199,
+        "[  229s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpulse-mainloop-glib-debuginfo-15.0-50.aarch64.rpm"
+      ],
+      [
+        3200,
+        "[  230s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-utils-debuginfo-15.0-50.aarch64.rpm"
+      ],
+      [
+        3201,
+        "[  230s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-bluetooth-debuginfo-15.0-50.aarch64.rpm"
+      ],
+      [
+        3202,
+        "[  230s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-raop-debuginfo-15.0-50.aarch64.rpm"
+      ],
+      [
+        3203,
+        "[  230s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pulseaudio-module-augment-properties-debuginfo-15.0-50.aarch64.rpm"
+      ]
+    ]
+  }
+}

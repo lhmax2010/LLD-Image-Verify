@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "lua",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/lua.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 641,
+  "bytes": 56493,
+  "sha256": "679006b1d301e2b9e495352544936800e726330381fc2a289ba9826e2314eac9",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 1,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  270s] [43/119] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  270s] [82/119] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  270s] [86/119] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        173,
+        "[  270s] [94/119] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        192,
+        "[  270s] [113/119] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        195,
+        "[  270s] [116/119] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        390,
+        "[  649s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        391,
+        "[  649s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        392,
+        "[  649s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        399,
+        "[  649s] + /bin/make -j12 -C src CC=aarch64-tizen-linux-gnu-clang 'MYCFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -DLUA_USE_LINUX' 'MYLIBS=-Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-z,relro -Wl,-E -ldl -lreadline -lhistory -lncurses' V=5.1 all"
+      ],
+      [
+        462,
+        "[  655s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        463,
+        "[  655s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        464,
+        "[  655s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        445,
+        "[  654s] aarch64-tizen-linux-gnu-clang -o liblua.so.5.1 -shared -Wl,--as-needed -Wl,-z,relro -Wl,-soname,liblua.so.5.1 lapi.o lcode.o ldebug.o ldo.o ldump.o lfunc.o lgc.o llex.o lmem.o lobject.o lopcodes.o lparser.o lstate.o lstring.o ltable.o ltm.o lundump.o lvm.o lzio.o lauxlib.o lbaselib.o ldblib.o liolib.o lmathlib.o loslib.o ltablib.o lstrlib.o loadlib.o linit.o -lm -ldl"
+      ]
+    ],
+    "rpm-write": [
+      [
+        622,
+        "[  657s] Wrote: /home/abuild/rpmbuild/SRPMS/lua-5.1.5-1.12.src.rpm"
+      ],
+      [
+        623,
+        "[  658s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/lua-5.1.5-1.12.aarch64.rpm"
+      ],
+      [
+        624,
+        "[  658s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/lua-debugsource-5.1.5-1.12.aarch64.rpm"
+      ],
+      [
+        625,
+        "[  658s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/lua-devel-5.1.5-1.12.aarch64.rpm"
+      ],
+      [
+        626,
+        "[  658s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/liblua-5.1.5-1.12.aarch64.rpm"
+      ],
+      [
+        627,
+        "[  658s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/lua-debuginfo-5.1.5-1.12.aarch64.rpm"
+      ],
+      [
+        628,
+        "[  659s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/liblua-debuginfo-5.1.5-1.12.aarch64.rpm"
+      ]
+    ]
+  }
+}

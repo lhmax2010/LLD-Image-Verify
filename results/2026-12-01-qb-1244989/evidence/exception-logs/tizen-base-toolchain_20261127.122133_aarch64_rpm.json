@@ -1,0 +1,297 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "rpm",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/rpm.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 16774,
+  "bytes": 1916543,
+  "sha256": "3abcdac8700557d0724ce204a9346545285dbb0550d0c64b8fbc480e19c5ba11",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 13,
+    "configured-linker": 5,
+    "rust-driver": 1,
+    "final-link": 123,
+    "rpm-write": 16
+  },
+  "evidence": {
+    "build-root": [
+      [
+        128,
+        "[  277s] [49/150] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        173,
+        "[  277s] [94/150] cumulate binutils-2.43-1.16"
+      ],
+      [
+        177,
+        "[  277s] [98/150] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        185,
+        "[  277s] [106/150] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        210,
+        "[  277s] [131/150] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        213,
+        "[  277s] [134/150] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        633,
+        "[  670s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        634,
+        "[  670s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        635,
+        "[  670s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1152,
+        "[  779s] configure: running /bin/sh ./configure --disable-option-checking '--prefix=/usr'  '--build=aarch64-tizen-linux-gnu' '--host=aarch64-tizen-linux-gnu' '--program-prefix=' '--exec-prefix=/usr' '--bindir=/usr/bin' '--sbindir=/usr/sbin' '--sysconfdir=/etc' '--datadir=/usr/share' '--includedir=/usr/include' '--libdir=/usr/lib64' '--libexecdir=/usr/libexec' '--localstatedir=/var' '--sharedstatedir=/usr/com' '--mandir=/usr/share/man' '--infodir=/usr/share/info' '--disable-dependency-tracking' '--with-lua' '--with-acl' '--with-cap' '--enable-shared' '--enable-python' '--with-vendor=tizen' '--with-msm' '--enable-zstd' '--with-crypto=openssl' '--with-rpmconfigdir=/usr/lib/rpm' 'build_alias=aarch64-tizen-linux-gnu' 'host_alias=aarch64-tizen-linux-gnu' 'CC=aarch64-tizen-linux-gnu-clang' 'CFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -ffunction-sections -fstack-protector-strong -Wl,-z,relro -D_FORTIFY_SOURCE=2 -fPIE' 'LDFLAGS=-Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-Bsymbolic-functions -ffunction-sections' 'CPPFLAGS= ' 'PKG_CONFIG_PATH=:/usr/lib64/pkgconfig:/usr/share/pkgconfig' 'CXX=aarch64-tizen-linux-gnu-clang++' 'CXXFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' --cache-file=/dev/null --srcdir=."
+      ],
+      [
+        15223,
+        "[  852s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        15224,
+        "[  852s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        15225,
+        "[  852s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        16203,
+        "[  896s] /home/abuild/rpmbuild/BUILD/rpm-4.14.1.1/config.status:423:ac_cs_config='--build=aarch64-tizen-linux-gnu --host=aarch64-tizen-linux-gnu --program-prefix= --prefix=/usr --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/libexec --localstatedir=/var --sharedstatedir=/usr/com --mandir=/usr/share/man --infodir=/usr/share/info --disable-dependency-tracking --with-lua --with-acl --with-cap --enable-shared --enable-python --with-vendor=tizen --with-msm --enable-zstd --with-crypto=openssl --with-rpmconfigdir=/usr/lib/rpm build_alias=aarch64-tizen-linux-gnu host_alias=aarch64-tizen-linux-gnu CC=aarch64-tizen-linux-gnu-clang '\\''CFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -ffunction-sections -fstack-protector-strong -Wl,-z,relro -D_FORTIFY_SOURCE=2 -fPIE'\\'' '\\''LDFLAGS=-Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-Bsymbolic-functions -ffunction-sections'\\'' '\\''CPPFLAGS= '\\'' PKG_CONFIG_PATH=:/usr/lib64/pkgconfig:/usr/share/pkgconfig CXX=aarch64-tizen-linux-gnu-clang++ '\\''CXXFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g'\\'''"
+      ],
+      [
+        16204,
+        "[  896s] /home/abuild/rpmbuild/BUILD/rpm-4.14.1.1/config.status:515:  set X /bin/sh './configure'  '--build=aarch64-tizen-linux-gnu' '--host=aarch64-tizen-linux-gnu' '--program-prefix=' '--prefix=/usr' '--exec-prefix=/usr' '--bindir=/usr/bin' '--sbindir=/usr/sbin' '--sysconfdir=/etc' '--datadir=/usr/share' '--includedir=/usr/include' '--libdir=/usr/lib64' '--libexecdir=/usr/libexec' '--localstatedir=/var' '--sharedstatedir=/usr/com' '--mandir=/usr/share/man' '--infodir=/usr/share/info' '--disable-dependency-tracking' '--with-lua' '--with-acl' '--with-cap' '--enable-shared' '--enable-python' '--with-vendor=tizen' '--with-msm' '--enable-zstd' '--with-crypto=openssl' '--with-rpmconfigdir=/usr/lib/rpm' 'build_alias=aarch64-tizen-linux-gnu' 'host_alias=aarch64-tizen-linux-gnu' 'CC=aarch64-tizen-linux-gnu-clang' 'CFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -ffunction-sections -fstack-protector-strong -Wl,-z,relro -D_FORTIFY_SOURCE=2 -fPIE' 'LDFLAGS=-Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-Bsymbolic-functions -ffunction-sections' 'CPPFLAGS= ' 'PKG_CONFIG_PATH=:/usr/lib64/pkgconfig:/usr/share/pkgconfig' 'CXX=aarch64-tizen-linux-gnu-clang++' 'CXXFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' $ac_configure_extra_args --no-create --no-recursion"
+      ],
+      [
+        16298,
+        "[  961s] /home/abuild/rpmbuild/BUILD/rpm-4.14.1.1/db3/config.status:441:ac_cs_config=\"'--disable-option-checking' '--prefix=/usr' '--build=aarch64-tizen-linux-gnu' '--host=aarch64-tizen-linux-gnu' '--program-prefix=' '--exec-prefix=/usr' '--bindir=/usr/bin' '--sbindir=/usr/sbin' '--sysconfdir=/etc' '--datadir=/usr/share' '--includedir=/usr/include' '--libdir=/usr/lib64' '--libexecdir=/usr/libexec' '--localstatedir=/var' '--sharedstatedir=/usr/com' '--mandir=/usr/share/man' '--infodir=/usr/share/info' '--disable-dependency-tracking' '--with-lua' '--with-acl' '--with-cap' '--enable-python' '--with-vendor=tizen' '--with-msm' '--enable-zstd' '--with-crypto=openssl' '--with-rpmconfigdir=/usr/lib/rpm' 'build_alias=aarch64-tizen-linux-gnu' 'host_alias=aarch64-tizen-linux-gnu' 'CC=aarch64-tizen-linux-gnu-clang' 'LDFLAGS=-Wl,-z,relro,--as-needed' 'CPPFLAGS=' 'PKG_CONFIG_PATH=:/usr/lib64/pkgconfig:/usr/share/pkgconfig' 'CXX=aarch64-tizen-linux-gnu-clang++' 'CXXFLAGS=-Os' '--enable-shared' '--enable-static' '--with-uniquename=_rpmdb' '--srcdir=./../db/dist' 'CFLAGS=-fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion'\""
+      ],
+      [
+        16299,
+        "[  961s] /home/abuild/rpmbuild/BUILD/rpm-4.14.1.1/db3/config.status:525:  set X '/bin/sh' './../db/dist/configure'  '--disable-option-checking' '--prefix=/usr' '--build=aarch64-tizen-linux-gnu' '--host=aarch64-tizen-linux-gnu' '--program-prefix=' '--exec-prefix=/usr' '--bindir=/usr/bin' '--sbindir=/usr/sbin' '--sysconfdir=/etc' '--datadir=/usr/share' '--includedir=/usr/include' '--libdir=/usr/lib64' '--libexecdir=/usr/libexec' '--localstatedir=/var' '--sharedstatedir=/usr/com' '--mandir=/usr/share/man' '--infodir=/usr/share/info' '--disable-dependency-tracking' '--with-lua' '--with-acl' '--with-cap' '--enable-python' '--with-vendor=tizen' '--with-msm' '--enable-zstd' '--with-crypto=openssl' '--with-rpmconfigdir=/usr/lib/rpm' 'build_alias=aarch64-tizen-linux-gnu' 'host_alias=aarch64-tizen-linux-gnu' 'CC=aarch64-tizen-linux-gnu-clang' 'LDFLAGS=-Wl,-z,relro,--as-needed' 'CPPFLAGS=' 'PKG_CONFIG_PATH=:/usr/lib64/pkgconfig:/usr/share/pkgconfig' 'CXX=aarch64-tizen-linux-gnu-clang++' 'CXXFLAGS=-Os' '--enable-shared' '--enable-static' '--with-uniquename=_rpmdb' '--srcdir=./../db/dist' 'CFLAGS=-fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion' $ac_configure_extra_args --no-create --no-recursion"
+      ],
+      [
+        16300,
+        "[  964s] /home/abuild/rpmbuild/BUILD/rpm-4.14.1.1/db3/config.log:7:  $ ./../db/dist/configure --disable-option-checking --prefix=/usr --build=aarch64-tizen-linux-gnu --host=aarch64-tizen-linux-gnu --program-prefix= --exec-prefix=/usr --bindir=/usr/bin --sbindir=/usr/sbin --sysconfdir=/etc --datadir=/usr/share --includedir=/usr/include --libdir=/usr/lib64 --libexecdir=/usr/libexec --localstatedir=/var --sharedstatedir=/usr/com --mandir=/usr/share/man --infodir=/usr/share/info --disable-dependency-tracking --with-lua --with-acl --with-cap --enable-shared --enable-python --with-vendor=tizen --with-msm --enable-zstd --with-crypto=openssl --with-rpmconfigdir=/usr/lib/rpm build_alias=aarch64-tizen-linux-gnu host_alias=aarch64-tizen-linux-gnu CC=aarch64-tizen-linux-gnu-clang LDFLAGS=-Wl,-z,relro,--as-needed CPPFLAGS= PKG_CONFIG_PATH=:/usr/lib64/pkgconfig:/usr/share/pkgconfig CXX=aarch64-tizen-linux-gnu-clang++ CXXFLAGS=-Os --enable-shared --enable-static --with-uniquename=_rpmdb --srcdir=./../db/dist"
+      ],
+      [
+        16324,
+        "[  967s] /home/abuild/rpmbuild/BUILD/rpm-4.14.1.1/config.log:3215:configure:33267: running /bin/sh ./configure --disable-option-checking '--prefix=/usr'  '--build=aarch64-tizen-linux-gnu' '--host=aarch64-tizen-linux-gnu' '--program-prefix=' '--exec-prefix=/usr' '--bindir=/usr/bin' '--sbindir=/usr/sbin' '--sysconfdir=/etc' '--datadir=/usr/share' '--includedir=/usr/include' '--libdir=/usr/lib64' '--libexecdir=/usr/libexec' '--localstatedir=/var' '--sharedstatedir=/usr/com' '--mandir=/usr/share/man' '--infodir=/usr/share/info' '--disable-dependency-tracking' '--with-lua' '--with-acl' '--with-cap' '--enable-shared' '--enable-python' '--with-vendor=tizen' '--with-msm' '--enable-zstd' '--with-crypto=openssl' '--with-rpmconfigdir=/usr/lib/rpm' 'build_alias=aarch64-tizen-linux-gnu' 'host_alias=aarch64-tizen-linux-gnu' 'CC=aarch64-tizen-linux-gnu-clang' 'CFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -ffunction-sections -fstack-protector-strong -Wl,-z,relro -D_FORTIFY_SOURCE=2 -fPIE' 'LDFLAGS=-Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-Bsymbolic-functions -ffunction-sections' 'CPPFLAGS= ' 'PKG_CONFIG_PATH=:/usr/lib64/pkgconfig:/usr/share/pkgconfig' 'CXX=aarch64-tizen-linux-gnu-clang++' 'CXXFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g' --cache-file=/dev/null --srcdir=."
+      ]
+    ],
+    "configured-linker": [
+      [
+        866,
+        "[  743s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        910,
+        "[  746s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ],
+      [
+        1035,
+        "[  752s] checking for ld used by GCC... /usr/bin/ld"
+      ],
+      [
+        1216,
+        "[  782s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        1263,
+        "[  786s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        1580,
+        "[  823s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -Wl,-z,relro,--as-needed -Wl,--gc-sections -pie -Wl,-Bsymbolic-functions -ffunction-sections -o libmisc.la  fts.lo fnmatch.lo -lcrypto -lcrypto -lpthread"
+      ],
+      [
+        14073,
+        "[  829s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -avoid-version -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -rpath /usr/lib64 -Wl,-z,relro,--as-needed -o libdb-4.8.la mut_pthread.lo  bt_compare.lo bt_compress.lo bt_conv.lo bt_curadj.lo bt_cursor.lo bt_delete.lo bt_method.lo bt_open.lo bt_put.lo bt_rec.lo bt_reclaim.lo bt_recno.lo bt_rsearch.lo bt_search.lo bt_split.lo bt_stat.lo bt_compact.lo bt_upgrade.lo btree_auto.lo hash.lo hash_auto.lo hash_conv.lo hash_dup.lo hash_meta.lo hash_method.lo hash_open.lo hash_page.lo hash_rec.lo hash_reclaim.lo hash_stat.lo hash_upgrade.lo hash_verify.lo qam.lo qam_auto.lo qam_conv.lo qam_files.lo qam_method.lo qam_open.lo qam_rec.lo qam_stat.lo qam_upgrade.lo qam_verify.lo rep_auto.lo rep_backup.lo rep_elect.lo rep_lease.lo rep_log.lo rep_method.lo rep_record.lo rep_region.lo rep_stat.lo rep_util.lo rep_verify.lo os_addrinfo.lo repmgr_auto.lo repmgr_elect.lo repmgr_method.lo repmgr_msg.lo repmgr_net.lo repmgr_posix.lo repmgr_queue.lo repmgr_sel.lo repmgr_stat.lo repmgr_util.lo db_ovfl_vrfy.lo db_vrfy.lo db_vrfyutil.lo bt_verify.lo lock.lo lock_deadlock.lo lock_failchk.lo lock_id.lo lock_list.lo lock_method.lo lock_region.lo lock_stat.lo lock_timer.lo lock_util.lo mut_alloc.lo mut_failchk.lo mut_method.lo mut_region.lo mut_stat.lo  aes_method.lo crypto.lo mt19937db.lo rijndael-alg-fst.lo rijndael-api-fst.lo crdel_auto.lo crdel_rec.lo db.lo db_am.lo db_auto.lo db_byteorder.lo db_cam.lo db_cds.lo db_compint.lo db_conv.lo db_dispatch.lo db_dup.lo db_err.lo db_getlong.lo db_idspace.lo db_iface.lo db_join.lo db_log2.lo db_meta.lo db_method.lo db_open.lo db_overflow.lo db_pr.lo db_rec.lo db_reclaim.lo db_remove.lo db_rename.lo db_ret.lo db_setid.lo db_setlsn.lo db_shash.lo db_sort_multiple.lo db_stati.lo db_truncate.lo db_upg.lo db_upg_opd.lo dbm.lo dbreg.lo dbreg_auto.lo dbreg_rec.lo dbreg_stat.lo dbreg_util.lo dbt.lo env_alloc.lo env_config.lo env_failchk.lo env_file.lo env_globals.lo env_method.lo env_name.lo env_open.lo env_recover.lo env_region.lo env_register.lo env_sig.lo env_stat.lo fileops_auto.lo fop_basic.lo fop_rec.lo fop_util.lo hash_func.lo hmac.lo hsearch.lo log.lo log_archive.lo log_compare.lo log_debug.lo log_get.lo log_method.lo log_put.lo log_stat.lo mkpath.lo mp_alloc.lo mp_bh.lo mp_fget.lo mp_fmethod.lo mp_fopen.lo mp_fput.lo mp_fset.lo mp_method.lo mp_mvcc.lo mp_"
+      ],
+      [
+        14215,
+        "[  830s] libtool: link: aarch64-tizen-linux-gnu-clang -shared  .libs/mut_pthread.o .libs/bt_compare.o .libs/bt_compress.o .libs/bt_conv.o .libs/bt_curadj.o .libs/bt_cursor.o .libs/bt_delete.o .libs/bt_method.o .libs/bt_open.o .libs/bt_put.o .libs/bt_rec.o .libs/bt_reclaim.o .libs/bt_recno.o .libs/bt_rsearch.o .libs/bt_search.o .libs/bt_split.o .libs/bt_stat.o .libs/bt_compact.o .libs/bt_upgrade.o .libs/btree_auto.o .libs/hash.o .libs/hash_auto.o .libs/hash_conv.o .libs/hash_dup.o .libs/hash_meta.o .libs/hash_method.o .libs/hash_open.o .libs/hash_page.o .libs/hash_rec.o .libs/hash_reclaim.o .libs/hash_stat.o .libs/hash_upgrade.o .libs/hash_verify.o .libs/qam.o .libs/qam_auto.o .libs/qam_conv.o .libs/qam_files.o .libs/qam_method.o .libs/qam_open.o .libs/qam_rec.o .libs/qam_stat.o .libs/qam_upgrade.o .libs/qam_verify.o .libs/rep_auto.o .libs/rep_backup.o .libs/rep_elect.o .libs/rep_lease.o .libs/rep_log.o .libs/rep_method.o .libs/rep_record.o .libs/rep_region.o .libs/rep_stat.o .libs/rep_util.o .libs/rep_verify.o .libs/os_addrinfo.o .libs/repmgr_auto.o .libs/repmgr_elect.o .libs/repmgr_method.o .libs/repmgr_msg.o .libs/repmgr_net.o .libs/repmgr_posix.o .libs/repmgr_queue.o .libs/repmgr_sel.o .libs/repmgr_stat.o .libs/repmgr_util.o .libs/db_ovfl_vrfy.o .libs/db_vrfy.o .libs/db_vrfyutil.o .libs/bt_verify.o .libs/lock.o .libs/lock_deadlock.o .libs/lock_failchk.o .libs/lock_id.o .libs/lock_list.o .libs/lock_method.o .libs/lock_region.o .libs/lock_stat.o .libs/lock_timer.o .libs/lock_util.o .libs/mut_alloc.o .libs/mut_failchk.o .libs/mut_method.o .libs/mut_region.o .libs/mut_stat.o .libs/aes_method.o .libs/crypto.o .libs/mt19937db.o .libs/rijndael-alg-fst.o .libs/rijndael-api-fst.o .libs/crdel_auto.o .libs/crdel_rec.o .libs/db.o .libs/db_am.o .libs/db_auto.o .libs/db_byteorder.o .libs/db_cam.o .libs/db_cds.o .libs/db_compint.o .libs/db_conv.o .libs/db_dispatch.o .libs/db_dup.o .libs/db_err.o .libs/db_getlong.o .libs/db_idspace.o .libs/db_iface.o .libs/db_join.o .libs/db_log2.o .libs/db_meta.o .libs/db_method.o .libs/db_open.o .libs/db_overflow.o .libs/db_pr.o .libs/db_rec.o .libs/db_reclaim.o .libs/db_remove.o .libs/db_rename.o .libs/db_ret.o .libs/db_setid.o .libs/db_setlsn.o .libs/db_shash.o .libs/db_sort_multiple.o .libs/db_stati.o .libs/db_truncate.o .libs/db_upg.o .libs/db_upg_opd.o .libs/dbm.o .libs/dbreg.o .libs/dbreg_auto.o .libs/dbreg_rec.o .libs/dbreg_stat.o .libs/dbreg_util.o .libs/dbt.o .libs/env_alloc.o .libs/env_config.o .libs/env_failchk.o .libs/env_file.o .libs/env_globals.o .libs/env_method.o .libs/env_name.o .libs/env_open.o .libs/env_recover.o"
+      ],
+      [
+        14221,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_archive -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14223,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_checkpoint -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14225,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_deadlock -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14227,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_dump -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14229,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_hotbackup -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14231,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_load -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14233,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_printlog -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14235,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_recover -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14237,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_sql -Wl,-z,relro,--as-needed db_sql.lo parse.lo preparser.lo parsefuncs.lo tokenize.lo sqlprintf.lo buildpt.lo utils.lo generate.lo generate_test.lo generation_utils.lo generate_verification.lo hint_comment.lo \\"
+      ],
+      [
+        14239,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_stat -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14241,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_upgrade -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14243,
+        "[  830s] ./libtool --mode=link aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes  -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion  -o db_verify -Wl,-z,relro,--as-needed \\"
+      ],
+      [
+        14245,
+        "[  831s] libtool: link: aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -o .libs/db_deadlock -Wl,-z -Wl,relro -Wl,--as-needed .libs/db_deadlock.o .libs/util_log.o .libs/util_sig.o  ./.libs/libdb-4.8.so -lpthread  -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        14246,
+        "[  831s] libtool: link: aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -o .libs/db_dump -Wl,-z -Wl,relro -Wl,--as-needed .libs/db_dump.o .libs/util_cache.o .libs/util_sig.o  ./.libs/libdb-4.8.so -lpthread  -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        14247,
+        "[  831s] libtool: link: aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -o .libs/db_hotbackup -Wl,-z -Wl,relro -Wl,--as-needed .libs/db_hotbackup.o .libs/util_sig.o  ./.libs/libdb-4.8.so -lpthread  -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        14248,
+        "[  831s] libtool: link: aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -o .libs/db_load -Wl,-z -Wl,relro -Wl,--as-needed .libs/db_load.o .libs/util_cache.o .libs/util_sig.o  ./.libs/libdb-4.8.so -lpthread  -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        14249,
+        "[  831s] libtool: link: aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -o .libs/db_stat -Wl,-z -Wl,relro -Wl,--as-needed .libs/db_stat.o .libs/util_cache.o .libs/util_sig.o  ./.libs/libdb-4.8.so -lpthread  -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        14250,
+        "[  831s] libtool: link: aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -o .libs/db_verify -Wl,-z -Wl,relro -Wl,--as-needed .libs/db_verify.o .libs/util_cache.o .libs/util_sig.o  ./.libs/libdb-4.8.so -lpthread  -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        14251,
+        "[  831s] libtool: link: aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -o .libs/db_upgrade -Wl,-z -Wl,relro -Wl,--as-needed .libs/db_upgrade.o .libs/util_sig.o  ./.libs/libdb-4.8.so -lpthread  -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        14252,
+        "[  831s] libtool: link: aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -o .libs/db_sql -Wl,-z -Wl,relro -Wl,--as-needed .libs/db_sql.o .libs/parse.o .libs/preparser.o .libs/parsefuncs.o .libs/tokenize.o .libs/sqlprintf.o .libs/buildpt.o .libs/utils.o .libs/generate.o .libs/generate_test.o .libs/generation_utils.o .libs/generate_verification.o .libs/hint_comment.o  ./.libs/libdb-4.8.so -lpthread  -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        14253,
+        "[  831s] libtool: link: aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -o .libs/db_checkpoint -Wl,-z -Wl,relro -Wl,--as-needed .libs/db_checkpoint.o .libs/util_log.o .libs/util_sig.o  ./.libs/libdb-4.8.so -lpthread  -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        14256,
+        "[  831s] libtool: link: aarch64-tizen-linux-gnu-clang -fPIC -DPIC -D_REENTRANT -Wall -Wpointer-arith -Wmissing-prototypes -Wstrict-prototypes -fno-strict-aliasing -fstack-protector-strong -Wempty-body -Wno-error=implicit-int -Wno-error=implicit-function-declaration -Wno-error=incompatible-pointer-types -Wno-error=int-conversion -o .libs/db_archive -Wl,-z -Wl,relro -Wl,--as-needed .libs/db_archive.o .libs/util_sig.o  ./.libs/libdb-4.8.so -lpthread  -Wl,-rpath -Wl,/usr/lib64"
+      ]
+    ],
+    "rust-driver": [
+      [
+        1200,
+        "[  781s] checking for aarch64-tizen-linux-gnu-cc... aarch64-tizen-linux-gnu-clang"
+      ]
+    ],
+    "rpm-write": [
+      [
+        16747,
+        "[ 1050s] Wrote: /home/abuild/rpmbuild/SRPMS/rpm-4.14.1.1-1.14.src.rpm"
+      ],
+      [
+        16748,
+        "[ 1050s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpm-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16749,
+        "[ 1050s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpm-debugsource-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16750,
+        "[ 1050s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpm-devel-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16751,
+        "[ 1050s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpm-build-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16752,
+        "[ 1050s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpm-security-plugin-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16753,
+        "[ 1050s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/python-rpm-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16754,
+        "[ 1050s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/python3-rpm-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16755,
+        "[ 1051s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/rpm-locale-4.14.1.1-1.14.noarch.rpm"
+      ],
+      [
+        16756,
+        "[ 1051s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpm-docs-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16757,
+        "[ 1051s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpm-debuginfo-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16758,
+        "[ 1051s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpm-devel-debuginfo-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16759,
+        "[ 1051s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpm-build-debuginfo-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16760,
+        "[ 1051s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rpm-security-plugin-debuginfo-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16761,
+        "[ 1051s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/python-rpm-debuginfo-4.14.1.1-1.14.aarch64.rpm"
+      ],
+      [
+        16762,
+        "[ 1051s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/python3-rpm-debuginfo-4.14.1.1-1.14.aarch64.rpm"
+      ]
+    ]
+  }
+}

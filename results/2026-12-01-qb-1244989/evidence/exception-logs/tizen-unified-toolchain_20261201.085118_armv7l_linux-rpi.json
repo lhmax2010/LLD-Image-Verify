@@ -1,0 +1,585 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "linux-rpi",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/linux-rpi.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 15267,
+  "bytes": 937692,
+  "sha256": "f817de3fec1e74f8fae9bad3b69cf203cb3d8eade0e3205c997f4a5ccdd5bc88",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 4,
+    "kbuild-context": 2,
+    "kbuild-ld-m": 104,
+    "rpm-write": 16
+  },
+  "evidence": {
+    "build-root": [
+      [
+        95,
+        "[   13s] [48/137] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        120,
+        "[   14s] [73/137] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        134,
+        "[   14s] [87/137] keeping binutils-2.43-1.18"
+      ],
+      [
+        144,
+        "[   14s] [97/137] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        173,
+        "[   14s] [126/137] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        175,
+        "[   14s] [128/137] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        1686,
+        "[   45s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1687,
+        "[   45s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1688,
+        "[   45s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        13978,
+        "[ 2792s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        13979,
+        "[ 2792s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        13980,
+        "[ 2792s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        1691,
+        "[   45s] + export LLVM=1"
+      ],
+      [
+        1692,
+        "[   45s] + LLVM=1"
+      ],
+      [
+        13983,
+        "[ 2792s] + export LLVM=1"
+      ],
+      [
+        13984,
+        "[ 2792s] + LLVM=1"
+      ]
+    ],
+    "rpm-write": [
+      [
+        15240,
+        "[ 3818s] Wrote: /home/abuild/rpmbuild/SRPMS/rpi4-linux-kernel-6.12.80-0.src.rpm"
+      ],
+      [
+        15241,
+        "[ 3828s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/rpi4-linux-kernel-debugsource-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15242,
+        "[ 3836s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/arm-rpi4-linux-kernel-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15243,
+        "[ 3846s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/arm-rpi4-rt-linux-kernel-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15244,
+        "[ 3847s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/arm-rpi4-linux-kernel-modules-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15245,
+        "[ 3848s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/arm-rpi4-rt-linux-kernel-modules-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15246,
+        "[ 3867s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/arm-rpi4-linux-kernel-devel-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15247,
+        "[ 3889s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/arm-rpi4-rt-linux-kernel-devel-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15248,
+        "[ 3890s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/arm-rpi4-linux-kernel-btf-devel-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15249,
+        "[ 3898s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/arm-rpi4-linux-kernel-headers-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15250,
+        "[ 3899s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/linux-kernel-perf-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15251,
+        "[ 3900s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/linux-kernel-bpftool-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15252,
+        "[ 3915s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/arm-rpi4-linux-kernel-devel-debuginfo-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15253,
+        "[ 3932s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/arm-rpi4-rt-linux-kernel-devel-debuginfo-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15254,
+        "[ 3933s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/linux-kernel-perf-debuginfo-6.12.80-0.armv7l.rpm"
+      ],
+      [
+        15255,
+        "[ 3933s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/linux-kernel-bpftool-debuginfo-6.12.80-0.armv7l.rpm"
+      ]
+    ],
+    "kbuild-context": [
+      [
+        3360,
+        "[  385s] + make O=build/arm-rpi4 -j8"
+      ],
+      [
+        9182,
+        "[ 1926s] + make O=build/arm-rpi4-rt -j8"
+      ]
+    ],
+    "kbuild-ld-m": [
+      [
+        8027,
+        "[ 1755s]   LD [M]  fs/binfmt_misc.ko"
+      ],
+      [
+        8029,
+        "[ 1755s]   LD [M]  fs/ecryptfs/ecryptfs.ko"
+      ],
+      [
+        8031,
+        "[ 1755s]   LD [M]  crypto/md5.ko"
+      ],
+      [
+        8032,
+        "[ 1755s]   LD [M]  lib/crc7.ko"
+      ],
+      [
+        8034,
+        "[ 1755s]   LD [M]  drivers/leds/trigger/ledtrig-transient.ko"
+      ],
+      [
+        8037,
+        "[ 1755s]   LD [M]  drivers/leds/trigger/ledtrig-camera.ko"
+      ],
+      [
+        8039,
+        "[ 1756s]   LD [M]  drivers/char/broadcom/bcm2835_smi_dev.ko"
+      ],
+      [
+        8041,
+        "[ 1756s]   LD [M]  drivers/block/nbd.ko"
+      ],
+      [
+        8043,
+        "[ 1757s]   LD [M]  drivers/misc/bcm2835_smi.ko"
+      ],
+      [
+        8045,
+        "[ 1757s]   LD [M]  drivers/mfd/wl1273-core.ko"
+      ],
+      [
+        8047,
+        "[ 1757s]   LD [M]  drivers/spi/spi-bcm2835aux.ko"
+      ],
+      [
+        8048,
+        "[ 1757s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmutil/brcmutil.ko"
+      ],
+      [
+        8051,
+        "[ 1757s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/brcmfmac.ko"
+      ],
+      [
+        8052,
+        "[ 1757s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/wcc/brcmfmac-wcc.ko"
+      ],
+      [
+        8055,
+        "[ 1758s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/cyw/brcmfmac-cyw.ko"
+      ],
+      [
+        8057,
+        "[ 1758s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/bca/brcmfmac-bca.ko"
+      ],
+      [
+        8059,
+        "[ 1758s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76.ko"
+      ],
+      [
+        8060,
+        "[ 1758s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76-usb.ko"
+      ],
+      [
+        8063,
+        "[ 1759s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko"
+      ],
+      [
+        8065,
+        "[ 1759s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt792x-lib.ko"
+      ],
+      [
+        8067,
+        "[ 1760s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt792x-usb.ko"
+      ],
+      [
+        8069,
+        "[ 1760s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt7921/mt7921-common.ko"
+      ],
+      [
+        8071,
+        "[ 1760s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt7921/mt7921u.ko"
+      ],
+      [
+        8073,
+        "[ 1761s]   LD [M]  drivers/usb/class/cdc-acm.ko"
+      ],
+      [
+        8074,
+        "[ 1761s]   LD [M]  drivers/usb/serial/cp210x.ko"
+      ],
+      [
+        8077,
+        "[ 1761s]   LD [M]  drivers/usb/serial/cp210x-stlink.ko"
+      ],
+      [
+        8079,
+        "[ 1761s]   LD [M]  drivers/usb/serial/ftdi_sio.ko"
+      ],
+      [
+        8081,
+        "[ 1762s]   LD [M]  drivers/usb/serial/option.ko"
+      ],
+      [
+        8083,
+        "[ 1762s]   LD [M]  drivers/usb/serial/pl2303.ko"
+      ],
+      [
+        8084,
+        "[ 1762s]   LD [M]  drivers/usb/serial/usb_wwan.ko"
+      ],
+      [
+        8086,
+        "[ 1762s]   LD [M]  drivers/usb/gadget/udc/dummy_hcd.ko"
+      ],
+      [
+        8088,
+        "[ 1762s]   LD [M]  drivers/input/joydev.ko"
+      ],
+      [
+        8089,
+        "[ 1762s]   LD [M]  drivers/i2c/busses/i2c-bcm2708.ko"
+      ],
+      [
+        8092,
+        "[ 1762s]   LD [M]  drivers/i2c/i2c-stub.ko"
+      ],
+      [
+        8095,
+        "[ 1763s]   LD [M]  drivers/media/usb/gspca/gspca_main.ko"
+      ],
+      [
+        8097,
+        "[ 1764s]   LD [M]  drivers/media/usb/gspca/gspca_zc3xx.ko"
+      ],
+      [
+        8099,
+        "[ 1764s]   LD [M]  drivers/watchdog/gpio_wdt.ko"
+      ],
+      [
+        8100,
+        "[ 1764s]   LD [M]  drivers/bluetooth/hci_uart.ko"
+      ],
+      [
+        8102,
+        "[ 1764s]   LD [M]  drivers/bluetooth/bcm203x.ko"
+      ],
+      [
+        8105,
+        "[ 1764s]   LD [M]  drivers/bluetooth/btusb.ko"
+      ],
+      [
+        8107,
+        "[ 1764s]   LD [M]  drivers/bluetooth/btintel.ko"
+      ],
+      [
+        8109,
+        "[ 1765s]   LD [M]  drivers/bluetooth/btbcm.ko"
+      ],
+      [
+        8111,
+        "[ 1765s]   LD [M]  drivers/bluetooth/btrtl.ko"
+      ],
+      [
+        8112,
+        "[ 1765s]   LD [M]  drivers/hid/hid-led.ko"
+      ],
+      [
+        8115,
+        "[ 1765s]   LD [M]  sound/soc/codecs/snd-soc-cs42xx8.ko"
+      ],
+      [
+        8117,
+        "[ 1765s]   LD [M]  sound/soc/codecs/snd-soc-cs42xx8-i2c.ko"
+      ],
+      [
+        8118,
+        "[ 1766s]   LD [M]  sound/soc/codecs/snd-soc-pcm512x.ko"
+      ],
+      [
+        8121,
+        "[ 1766s]   LD [M]  sound/soc/codecs/snd-soc-pcm512x-i2c.ko"
+      ],
+      [
+        8123,
+        "[ 1767s]   LD [M]  sound/soc/codecs/snd-soc-sgtl5000.ko"
+      ],
+      [
+        8125,
+        "[ 1767s]   LD [M]  sound/soc/codecs/snd-soc-wm8741.ko"
+      ],
+      [
+        8126,
+        "[ 1767s]   LD [M]  sound/soc/codecs/snd-soc-tpa6130a2.ko"
+      ],
+      [
+        8127,
+        "[ 1767s]   LD [M]  net/netfilter/xt_LED.ko"
+      ],
+      [
+        13848,
+        "[ 2766s]   LD [M]  fs/binfmt_misc.ko"
+      ],
+      [
+        13850,
+        "[ 2766s]   LD [M]  fs/ecryptfs/ecryptfs.ko"
+      ],
+      [
+        13852,
+        "[ 2766s]   LD [M]  crypto/md5.ko"
+      ],
+      [
+        13854,
+        "[ 2766s]   LD [M]  lib/crc7.ko"
+      ],
+      [
+        13856,
+        "[ 2766s]   LD [M]  drivers/leds/trigger/ledtrig-transient.ko"
+      ],
+      [
+        13858,
+        "[ 2766s]   LD [M]  drivers/leds/trigger/ledtrig-camera.ko"
+      ],
+      [
+        13860,
+        "[ 2766s]   LD [M]  drivers/char/broadcom/bcm2835_smi_dev.ko"
+      ],
+      [
+        13862,
+        "[ 2766s]   LD [M]  drivers/block/nbd.ko"
+      ],
+      [
+        13864,
+        "[ 2766s]   LD [M]  drivers/misc/bcm2835_smi.ko"
+      ],
+      [
+        13866,
+        "[ 2766s]   LD [M]  drivers/mfd/wl1273-core.ko"
+      ],
+      [
+        13868,
+        "[ 2766s]   LD [M]  drivers/spi/spi-bcm2835aux.ko"
+      ],
+      [
+        13870,
+        "[ 2766s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmutil/brcmutil.ko"
+      ],
+      [
+        13872,
+        "[ 2766s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/brcmfmac.ko"
+      ],
+      [
+        13873,
+        "[ 2766s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/wcc/brcmfmac-wcc.ko"
+      ],
+      [
+        13876,
+        "[ 2767s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/cyw/brcmfmac-cyw.ko"
+      ],
+      [
+        13878,
+        "[ 2767s]   LD [M]  drivers/net/wireless/broadcom/brcm80211/brcmfmac/bca/brcmfmac-bca.ko"
+      ],
+      [
+        13880,
+        "[ 2767s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76.ko"
+      ],
+      [
+        13882,
+        "[ 2767s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76-usb.ko"
+      ],
+      [
+        13884,
+        "[ 2767s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt76-connac-lib.ko"
+      ],
+      [
+        13886,
+        "[ 2767s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt792x-lib.ko"
+      ],
+      [
+        13888,
+        "[ 2768s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt792x-usb.ko"
+      ],
+      [
+        13890,
+        "[ 2768s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt7921/mt7921-common.ko"
+      ],
+      [
+        13892,
+        "[ 2768s]   LD [M]  drivers/net/wireless/mediatek/mt76/mt7921/mt7921u.ko"
+      ],
+      [
+        13894,
+        "[ 2768s]   LD [M]  drivers/usb/class/cdc-acm.ko"
+      ],
+      [
+        13896,
+        "[ 2768s]   LD [M]  drivers/usb/serial/cp210x.ko"
+      ],
+      [
+        13898,
+        "[ 2768s]   LD [M]  drivers/usb/serial/cp210x-stlink.ko"
+      ],
+      [
+        13900,
+        "[ 2768s]   LD [M]  drivers/usb/serial/ftdi_sio.ko"
+      ],
+      [
+        13901,
+        "[ 2768s]   LD [M]  drivers/usb/serial/option.ko"
+      ],
+      [
+        13904,
+        "[ 2768s]   LD [M]  drivers/usb/serial/pl2303.ko"
+      ],
+      [
+        13906,
+        "[ 2768s]   LD [M]  drivers/usb/serial/usb_wwan.ko"
+      ],
+      [
+        13908,
+        "[ 2769s]   LD [M]  drivers/usb/gadget/udc/dummy_hcd.ko"
+      ],
+      [
+        13909,
+        "[ 2769s]   LD [M]  drivers/input/joydev.ko"
+      ],
+      [
+        13912,
+        "[ 2769s]   LD [M]  drivers/i2c/busses/i2c-bcm2708.ko"
+      ],
+      [
+        13914,
+        "[ 2769s]   LD [M]  drivers/i2c/i2c-stub.ko"
+      ],
+      [
+        13916,
+        "[ 2769s]   LD [M]  drivers/media/usb/gspca/gspca_main.ko"
+      ],
+      [
+        13918,
+        "[ 2769s]   LD [M]  drivers/media/usb/gspca/gspca_zc3xx.ko"
+      ],
+      [
+        13920,
+        "[ 2769s]   LD [M]  drivers/watchdog/gpio_wdt.ko"
+      ],
+      [
+        13922,
+        "[ 2769s]   LD [M]  drivers/bluetooth/hci_uart.ko"
+      ],
+      [
+        13924,
+        "[ 2769s]   LD [M]  drivers/bluetooth/bcm203x.ko"
+      ],
+      [
+        13926,
+        "[ 2769s]   LD [M]  drivers/bluetooth/btusb.ko"
+      ],
+      [
+        13928,
+        "[ 2769s]   LD [M]  drivers/bluetooth/btintel.ko"
+      ],
+      [
+        13930,
+        "[ 2769s]   LD [M]  drivers/bluetooth/btbcm.ko"
+      ],
+      [
+        13932,
+        "[ 2770s]   LD [M]  drivers/bluetooth/btrtl.ko"
+      ],
+      [
+        13934,
+        "[ 2770s]   LD [M]  drivers/hid/hid-led.ko"
+      ],
+      [
+        13936,
+        "[ 2770s]   LD [M]  sound/soc/codecs/snd-soc-cs42xx8.ko"
+      ],
+      [
+        13938,
+        "[ 2770s]   LD [M]  sound/soc/codecs/snd-soc-cs42xx8-i2c.ko"
+      ],
+      [
+        13940,
+        "[ 2770s]   LD [M]  sound/soc/codecs/snd-soc-pcm512x.ko"
+      ],
+      [
+        13942,
+        "[ 2770s]   LD [M]  sound/soc/codecs/snd-soc-pcm512x-i2c.ko"
+      ],
+      [
+        13944,
+        "[ 2770s]   LD [M]  sound/soc/codecs/snd-soc-sgtl5000.ko"
+      ],
+      [
+        13946,
+        "[ 2770s]   LD [M]  sound/soc/codecs/snd-soc-wm8741.ko"
+      ],
+      [
+        13948,
+        "[ 2770s]   LD [M]  sound/soc/codecs/snd-soc-tpa6130a2.ko"
+      ],
+      [
+        13950,
+        "[ 2771s]   LD [M]  net/netfilter/xt_LED.ko"
+      ]
+    ]
+  }
+}

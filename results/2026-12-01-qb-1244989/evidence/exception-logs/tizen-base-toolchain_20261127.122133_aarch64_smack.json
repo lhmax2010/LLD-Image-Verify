@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "smack",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/smack.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 800,
+  "bytes": 54865,
+  "sha256": "34582d869aea21fdaeff7583454c3de8047502476ee5a6c342eab92310e11584",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 8
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  269s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  269s] [82/116] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  269s] [86/116] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        172,
+        "[  269s] [93/116] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        189,
+        "[  269s] [110/116] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  269s] [113/116] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        376,
+        "[  650s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        377,
+        "[  650s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        378,
+        "[  650s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        587,
+        "[  706s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        588,
+        "[  706s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        589,
+        "[  706s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        469,
+        "[  690s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        781,
+        "[  711s] Wrote: /home/abuild/rpmbuild/SRPMS/smack-1.3.1-1.12.src.rpm"
+      ],
+      [
+        782,
+        "[  711s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/smack-1.3.1-1.12.aarch64.rpm"
+      ],
+      [
+        783,
+        "[  711s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/smack-debugsource-1.3.1-1.12.aarch64.rpm"
+      ],
+      [
+        784,
+        "[  711s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/smack-devel-1.3.1-1.12.aarch64.rpm"
+      ],
+      [
+        785,
+        "[  711s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libsmack-1.3.1-1.12.aarch64.rpm"
+      ],
+      [
+        786,
+        "[  711s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/smack-docs-1.3.1-1.12.aarch64.rpm"
+      ],
+      [
+        787,
+        "[  711s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/smack-debuginfo-1.3.1-1.12.aarch64.rpm"
+      ],
+      [
+        788,
+        "[  711s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libsmack-debuginfo-1.3.1-1.12.aarch64.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "mtdev",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/mtdev.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 704,
+  "bytes": 45998,
+  "sha256": "8723aab066a0835c3d06c39a66fda7827ad180b2f997d46305a606a68801dc1b",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[   96s] [44/108] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        143,
+        "[   96s] [67/108] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        153,
+        "[   96s] [77/108] cumulate binutils-2.43-1.7"
+      ],
+      [
+        158,
+        "[   96s] [82/108] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        178,
+        "[   96s] [102/108] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        180,
+        "[   96s] [104/108] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        368,
+        "[  263s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        369,
+        "[  263s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        370,
+        "[  263s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        534,
+        "[  304s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        535,
+        "[  304s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        536,
+        "[  304s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        430,
+        "[  293s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        682,
+        "[  310s] Wrote: /home/abuild/rpmbuild/SRPMS/mtdev-1.1.6-1.1.src.rpm"
+      ],
+      [
+        683,
+        "[  310s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/mtdev-1.1.6-1.1.armv7l.rpm"
+      ],
+      [
+        684,
+        "[  310s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/mtdev-debugsource-1.1.6-1.1.armv7l.rpm"
+      ],
+      [
+        685,
+        "[  310s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libmtdev-1.1.6-1.1.armv7l.rpm"
+      ],
+      [
+        686,
+        "[  310s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/mtdev-devel-1.1.6-1.1.armv7l.rpm"
+      ],
+      [
+        687,
+        "[  310s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/mtdev-debuginfo-1.1.6-1.1.armv7l.rpm"
+      ],
+      [
+        688,
+        "[  310s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libmtdev-debuginfo-1.1.6-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

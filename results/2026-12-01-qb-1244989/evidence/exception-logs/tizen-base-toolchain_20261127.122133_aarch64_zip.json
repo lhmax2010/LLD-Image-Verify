@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "zip",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/zip.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1569,
+  "bytes": 130620,
+  "sha256": "2c2f529d6536d3eed27d47f9497e3e6ce2dc9c5f3376a34d89c62184faff9c3e",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 4,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   34s] [44/109] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        158,
+        "[   34s] [79/109] cumulate binutils-2.43-1.8"
+      ],
+      [
+        161,
+        "[   34s] [82/109] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        168,
+        "[   34s] [89/109] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        182,
+        "[   34s] [103/109] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        185,
+        "[   34s] [106/109] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        388,
+        "[  175s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        389,
+        "[  175s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        390,
+        "[  175s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        392,
+        "[  175s] + make -j12 -f unix/Makefile generic 'CC=aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DLARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -fPIC -pie' 'CPP=aarch64-tizen-linux-gnu-clang -E' prefix=/usr"
+      ],
+      [
+        1429,
+        "[  179s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1430,
+        "[  179s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1431,
+        "[  179s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        1413,
+        "[  179s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DLARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -fPIC -pie -o zipcloak  zipcloak.o zipfile_.o fileio_.o util_.o globals.o unix_.o crc32_.o   crypt_.o ttyio.o"
+      ],
+      [
+        1414,
+        "[  179s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DLARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -fPIC -pie -o zipnote  zipnote.o  zipfile_.o fileio_.o util_.o globals.o unix_.o crc32_.o"
+      ],
+      [
+        1415,
+        "[  179s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DLARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -fPIC -pie -o zipsplit  zipsplit.o zipfile_.o fileio_.o util_.o globals.o unix_.o crc32_.o"
+      ],
+      [
+        1417,
+        "[  179s] aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DLARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -fPIC -pie -o zip  zip.o zipfile.o zipup.o fileio.o util.o globals.o crypt.o ttyio.o unix.o crc32.o zbz2err.o deflate.o trees.o"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1548,
+        "[  184s] Wrote: /home/abuild/rpmbuild/SRPMS/zip-3.0-1.1.src.rpm"
+      ],
+      [
+        1549,
+        "[  184s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zip-3.0-1.1.aarch64.rpm"
+      ],
+      [
+        1550,
+        "[  185s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zip-debugsource-3.0-1.1.aarch64.rpm"
+      ],
+      [
+        1551,
+        "[  185s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/zip-debuginfo-3.0-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

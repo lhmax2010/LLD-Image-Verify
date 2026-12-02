@@ -1,0 +1,99 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "fribidi",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/fribidi.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 856,
+  "bytes": 58083,
+  "sha256": "db9344405f9a6965d93700cc4ef446c311be952c5f987fd30ac1fe285beb3be0",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[   31s] [43/109] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        158,
+        "[   31s] [79/109] cumulate binutils-2.43-1.8"
+      ],
+      [
+        161,
+        "[   31s] [82/109] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        168,
+        "[   31s] [89/109] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        182,
+        "[   31s] [103/109] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        185,
+        "[   31s] [106/109] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        373,
+        "[  118s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        374,
+        "[  118s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        375,
+        "[  118s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        670,
+        "[  176s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        671,
+        "[  176s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        672,
+        "[  176s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        465,
+        "[  155s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        833,
+        "[  182s] Wrote: /home/abuild/rpmbuild/SRPMS/fribidi-1.0.10-1.1.src.rpm"
+      ],
+      [
+        834,
+        "[  182s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/fribidi-1.0.10-1.1.aarch64.rpm"
+      ],
+      [
+        835,
+        "[  182s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/fribidi-debugsource-1.0.10-1.1.aarch64.rpm"
+      ],
+      [
+        836,
+        "[  183s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/fribidi-devel-1.0.10-1.1.aarch64.rpm"
+      ],
+      [
+        837,
+        "[  183s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/fribidi-debuginfo-1.0.10-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

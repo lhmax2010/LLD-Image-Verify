@@ -1,0 +1,142 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "pcre",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/pcre.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1093,
+  "bytes": 82645,
+  "sha256": "93251bee50016320958cf85ec1f1bf8cd35d93698dadc8e67940b82f937ed3fd",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 2,
+    "rpm-write": 12
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[   72s] [44/115] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[   72s] [64/115] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[   72s] [77/115] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[   72s] [86/115] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[   72s] [109/115] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        187,
+        "[   72s] [111/115] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        376,
+        "[  225s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        377,
+        "[  225s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        378,
+        "[  225s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        710,
+        "[  283s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        711,
+        "[  283s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        712,
+        "[  283s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        476,
+        "[  255s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        519,
+        "[  257s] checking for ld used by armv7l-tizen-linux-gnueabi-clang++... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        724,
+        "[  284s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/pcre-8.45; /bin/sh \"/home/abuild/rpmbuild/BUILD/pcre-8.45/libtool\"  --silent --tag CC --mode=relink armv7l-tizen-linux-gnueabi-clang -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -version-info 0:7:0 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libpcreposix.la -rpath /usr/lib libpcreposix_la-pcreposix.lo libpcre.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/pcre-8.45-1.16.arm)"
+      ],
+      [
+        730,
+        "[  285s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/pcre-8.45; /bin/sh \"/home/abuild/rpmbuild/BUILD/pcre-8.45/libtool\"  --silent --tag CXX --mode=relink armv7l-tizen-linux-gnueabi-clang++ -fvisibility=hidden -fvisibility-inlines-hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -version-info 0:2:0 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -o libpcrecpp.la -rpath /usr/lib libpcrecpp_la-pcrecpp.lo libpcrecpp_la-pcre_scanner.lo libpcrecpp_la-pcre_stringpiece.lo libpcre.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/pcre-8.45-1.16.arm)"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1069,
+        "[  289s] Wrote: /home/abuild/rpmbuild/SRPMS/pcre-8.45-1.16.src.rpm"
+      ],
+      [
+        1070,
+        "[  290s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pcre-debugsource-8.45-1.16.armv7l.rpm"
+      ],
+      [
+        1071,
+        "[  290s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pcre-devel-8.45-1.16.armv7l.rpm"
+      ],
+      [
+        1072,
+        "[  290s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pcre-devel-static-8.45-1.16.armv7l.rpm"
+      ],
+      [
+        1073,
+        "[  291s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpcre-8.45-1.16.armv7l.rpm"
+      ],
+      [
+        1074,
+        "[  291s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpcreposix-8.45-1.16.armv7l.rpm"
+      ],
+      [
+        1075,
+        "[  291s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpcrecpp-8.45-1.16.armv7l.rpm"
+      ],
+      [
+        1076,
+        "[  291s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pcre-tools-8.45-1.16.armv7l.rpm"
+      ],
+      [
+        1077,
+        "[  291s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpcre-debuginfo-8.45-1.16.armv7l.rpm"
+      ],
+      [
+        1078,
+        "[  291s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpcreposix-debuginfo-8.45-1.16.armv7l.rpm"
+      ],
+      [
+        1079,
+        "[  291s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libpcrecpp-debuginfo-8.45-1.16.armv7l.rpm"
+      ],
+      [
+        1080,
+        "[  291s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/pcre-tools-debuginfo-8.45-1.16.armv7l.rpm"
+      ]
+    ]
+  }
+}

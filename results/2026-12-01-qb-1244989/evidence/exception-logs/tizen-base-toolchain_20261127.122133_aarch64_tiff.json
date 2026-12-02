@@ -1,0 +1,123 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "tiff",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/tiff.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 932,
+  "bytes": 105892,
+  "sha256": "b55c1ee6e0f27db7c7a01bef7696586394b3888ca523a6f94cb6a26adad7e15c",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "final-link": 3,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        124,
+        "[  180s] [45/122] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        165,
+        "[  180s] [86/122] cumulate binutils-2.43-1.17"
+      ],
+      [
+        169,
+        "[  180s] [90/122] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        176,
+        "[  180s] [97/122] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        194,
+        "[  180s] [115/122] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        197,
+        "[  180s] [118/122] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        398,
+        "[  438s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        399,
+        "[  438s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        400,
+        "[  438s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        427,
+        "[  446s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        428,
+        "[  447s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        734,
+        "[  456s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        735,
+        "[  456s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        736,
+        "[  456s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        691,
+        "[  455s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Winline -Wformat-security -Wpointer-arith -Wdisabled-optimization -Wno-unknown-pragmas -fstrict-aliasing -Wl,--version-script=/home/abuild/rpmbuild/BUILD/tiff-4.7.0/libtiff/libtiff.lld.map -Xlinker --dependency-file=CMakeFiles/tiff.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libtiff.so.6 -o libtiff.so.6.1.0 CMakeFiles/tiff.dir/tif_aux.c.o CMakeFiles/tiff.dir/tif_close.c.o CMakeFiles/tiff.dir/tif_codec.c.o CMakeFiles/tiff.dir/tif_color.c.o CMakeFiles/tiff.dir/tif_compress.c.o CMakeFiles/tiff.dir/tif_dir.c.o CMakeFiles/tiff.dir/tif_dirinfo.c.o CMakeFiles/tiff.dir/tif_dirread.c.o CMakeFiles/tiff.dir/tif_dirwrite.c.o CMakeFiles/tiff.dir/tif_dumpmode.c.o CMakeFiles/tiff.dir/tif_error.c.o CMakeFiles/tiff.dir/tif_extension.c.o CMakeFiles/tiff.dir/tif_fax3.c.o CMakeFiles/tiff.dir/tif_fax3sm.c.o CMakeFiles/tiff.dir/tif_flush.c.o CMakeFiles/tiff.dir/tif_getimage.c.o CMakeFiles/tiff.dir/tif_hash_set.c.o CMakeFiles/tiff.dir/tif_jbig.c.o CMakeFiles/tiff.dir/tif_jpeg.c.o CMakeFiles/tiff.dir/tif_jpeg_12.c.o CMakeFiles/tiff.dir/tif_lerc.c.o CMakeFiles/tiff.dir/tif_luv.c.o CMakeFiles/tiff.dir/tif_lzma.c.o CMakeFiles/tiff.dir/tif_lzw.c.o CMakeFiles/tiff.dir/tif_next.c.o CMakeFiles/tiff.dir/tif_ojpeg.c.o CMakeFiles/tiff.dir/tif_open.c.o CMakeFiles/tiff.dir/tif_packbits.c.o CMakeFiles/tiff.dir/tif_pixarlog.c.o CMakeFiles/tiff.dir/tif_predict.c.o CMakeFiles/tiff.dir/tif_print.c.o CMakeFiles/tiff.dir/tif_read.c.o CMakeFiles/tiff.dir/tif_strip.c.o CMakeFiles/tiff.dir/tif_swab.c.o CMakeFiles/tiff.dir/tif_thunder.c.o CMakeFiles/tiff.dir/tif_tile.c.o CMakeFiles/tiff.dir/tif_version.c.o CMakeFiles/tiff.dir/tif_warning.c.o CMakeFiles/tiff.dir/tif_webp.c.o CMakeFiles/tiff.dir/tif_write.c.o CMakeFiles/tiff.dir/tif_zip.c.o CMakeFiles/tiff.dir/tif_zstd.c.o CMakeFiles/tiff.dir/tif_unix.c.o  /usr/lib64/libz.so /usr/lib64/libjpeg.so /usr/lib64/liblzma.so /usr/lib64/libm.so"
+      ],
+      [
+        713,
+        "[  455s] /bin/aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Winline -Wformat-security -Wpointer-arith -Wdisabled-optimization -Wno-unknown-pragmas -fstrict-aliasing -Wl,-z,relro,--as-needed -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/tiff_mkg3states.dir/link.d CMakeFiles/tiff_mkg3states.dir/mkg3states.c.o -o tiff_mkg3states  libtiff.so.6.1.0"
+      ],
+      [
+        718,
+        "[  456s] /bin/aarch64-tizen-linux-gnu-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wl,--version-script=/home/abuild/rpmbuild/BUILD/tiff-4.7.0/libtiff/libtiffxx.map -Xlinker --dependency-file=CMakeFiles/tiffxx.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libtiffxx.so.6 -o libtiffxx.so.6.1.0 CMakeFiles/tiffxx.dir/tif_stream.cxx.o  libtiff.so.6.1.0"
+      ]
+    ],
+    "rpm-write": [
+      [
+        902,
+        "[  459s] Wrote: /home/abuild/rpmbuild/SRPMS/tiff-4.7.0-2.1.src.rpm"
+      ],
+      [
+        903,
+        "[  459s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tiff-4.7.0-2.1.aarch64.rpm"
+      ],
+      [
+        904,
+        "[  460s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tiff-debugsource-4.7.0-2.1.aarch64.rpm"
+      ],
+      [
+        905,
+        "[  460s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libtiff-4.7.0-2.1.aarch64.rpm"
+      ],
+      [
+        906,
+        "[  460s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libtiff-devel-4.7.0-2.1.aarch64.rpm"
+      ],
+      [
+        907,
+        "[  460s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tiff-docs-4.7.0-2.1.aarch64.rpm"
+      ],
+      [
+        908,
+        "[  460s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libtiff-debuginfo-4.7.0-2.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

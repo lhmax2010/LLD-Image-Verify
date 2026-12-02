@@ -1,0 +1,107 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "acl",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/acl.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 793,
+  "bytes": 53632,
+  "sha256": "d6311239381fe33bd422bddc6864d776a546f58c811cbb9a27b82e2c17998f88",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  238s] [44/116] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  238s] [64/116] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  238s] [77/116] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  238s] [86/116] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[  238s] [109/116] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        187,
+        "[  238s] [111/116] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        376,
+        "[  591s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        377,
+        "[  591s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        378,
+        "[  591s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        591,
+        "[  617s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        592,
+        "[  617s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        593,
+        "[  617s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        432,
+        "[  601s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        774,
+        "[  622s] Wrote: /home/abuild/rpmbuild/SRPMS/acl-2.3.2-1.14.src.rpm"
+      ],
+      [
+        775,
+        "[  622s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/acl-2.3.2-1.14.armv7l.rpm"
+      ],
+      [
+        776,
+        "[  622s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/acl-debugsource-2.3.2-1.14.armv7l.rpm"
+      ],
+      [
+        777,
+        "[  622s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libacl-2.3.2-1.14.armv7l.rpm"
+      ],
+      [
+        778,
+        "[  622s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libacl-devel-2.3.2-1.14.armv7l.rpm"
+      ],
+      [
+        779,
+        "[  622s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/acl-debuginfo-2.3.2-1.14.armv7l.rpm"
+      ],
+      [
+        780,
+        "[  622s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libacl-debuginfo-2.3.2-1.14.armv7l.rpm"
+      ]
+    ]
+  }
+}

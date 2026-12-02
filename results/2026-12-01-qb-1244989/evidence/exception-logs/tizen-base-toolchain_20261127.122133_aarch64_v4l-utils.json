@@ -1,0 +1,126 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "v4l-utils",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/v4l-utils.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 7604,
+  "bytes": 447281,
+  "sha256": "dc59df03ef9b9bc2a771d3ec714cdf56c43e1743b2a8aa1b0e99c81008fe0f30",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 4,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[   23s] [43/111] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        159,
+        "[   23s] [80/111] cumulate binutils-2.43-1.8"
+      ],
+      [
+        162,
+        "[   23s] [83/111] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        170,
+        "[   23s] [91/111] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        184,
+        "[   23s] [105/111] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        187,
+        "[   23s] [108/111] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        426,
+        "[   82s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        427,
+        "[   82s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        428,
+        "[   82s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        7167,
+        "[  181s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        7168,
+        "[  181s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        7169,
+        "[  181s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        505,
+        "[  129s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        559,
+        "[  136s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        7198,
+        "[  182s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/v4l-utils-1.6.0/lib/libv4l2; /bin/sh \"/home/abuild/rpmbuild/BUILD/v4l-utils-1.6.0/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -version-info 0 -lpthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libv4l2.la -rpath /usr/lib64 libv4l2_la-libv4l2.lo libv4l2_la-v4l2-plugin.lo libv4l2_la-log.lo ../libv4lconvert/libv4lconvert.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/v4l-utils-1.6.0-7.1.aarch64)"
+      ],
+      [
+        7217,
+        "[  183s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/v4l-utils-1.6.0/lib/libv4l2; /bin/sh \"/home/abuild/rpmbuild/BUILD/v4l-utils-1.6.0/libtool\"  --silent --tag CC --tag disable-static --mode=relink aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -avoid-version -module -shared -export-dynamic -Wl,-z,relro,--as-needed -Wl,--gc-sections -o v4l2convert.la -rpath /usr/lib64/libv4l v4l2convert_la-v4l2convert.lo libv4l2.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/v4l-utils-1.6.0-7.1.aarch64)"
+      ],
+      [
+        7231,
+        "[  183s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/v4l-utils-1.6.0/lib/libv4l1; /bin/sh \"/home/abuild/rpmbuild/BUILD/v4l-utils-1.6.0/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -version-info 0 -lpthread -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libv4l1.la -rpath /usr/lib64 libv4l1_la-libv4l1.lo libv4l1_la-log.lo ../libv4l2/libv4l2.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/v4l-utils-1.6.0-7.1.aarch64)"
+      ],
+      [
+        7250,
+        "[  184s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/v4l-utils-1.6.0/lib/libv4l1; /bin/sh \"/home/abuild/rpmbuild/BUILD/v4l-utils-1.6.0/libtool\"  --silent --tag CC --tag disable-static --mode=relink aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fno-strict-aliasing -avoid-version -module -shared -export-dynamic -Wl,-z,relro,--as-needed -Wl,--gc-sections -o v4l1compat.la -rpath /usr/lib64/libv4l v4l1compat_la-v4l1compat.lo libv4l1.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/v4l-utils-1.6.0-7.1.aarch64)"
+      ]
+    ],
+    "rpm-write": [
+      [
+        7582,
+        "[  192s] Wrote: /home/abuild/rpmbuild/SRPMS/v4l-utils-1.6.0-7.1.src.rpm"
+      ],
+      [
+        7583,
+        "[  192s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/v4l-utils-1.6.0-7.1.aarch64.rpm"
+      ],
+      [
+        7584,
+        "[  192s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/v4l-utils-debugsource-1.6.0-7.1.aarch64.rpm"
+      ],
+      [
+        7585,
+        "[  192s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libv4l-1.6.0-7.1.aarch64.rpm"
+      ],
+      [
+        7586,
+        "[  192s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libv4l-devel-1.6.0-7.1.aarch64.rpm"
+      ],
+      [
+        7587,
+        "[  192s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libv4l-debuginfo-1.6.0-7.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261130.074219/builddata/buildlogs/standard/armv7l/succeeded/tizen-debug.buildlog.txt
+20:[   11s] [1/1] downloading http://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.134540/repos/standard/debug/glibc-debuginfo-2.40-1.8.armv7l.rpm ... 
+211:[   21s] + eu-elfcompress /usr/lib/debug//lib/libc.so.6.debug -o /home/abuild/rpmbuild/BUILDROOT/tizen-debug-2.40-1.arm/usr/lib/debug//lib/libc.so.6.debug
+213:[   24s] + eu-elfcompress /usr/lib/debug//lib/ld-linux.so.3.debug -o /home/abuild/rpmbuild/BUILDROOT/tizen-debug-2.40-1.arm/usr/lib/debug//lib/ld-linux.so.3.debug

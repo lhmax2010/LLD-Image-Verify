@@ -1,0 +1,126 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libnl3",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libnl3.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1497,
+  "bytes": 117841,
+  "sha256": "373c35391e0627083ea66645ad4965ce2ad235f4a110cbe683092c9fa37489de",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 4,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   34s] [44/111] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        160,
+        "[   34s] [81/111] cumulate binutils-2.43-1.8"
+      ],
+      [
+        163,
+        "[   34s] [84/111] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        170,
+        "[   34s] [91/111] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        184,
+        "[   34s] [105/111] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        187,
+        "[   34s] [108/111] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        390,
+        "[  180s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        391,
+        "[  180s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        392,
+        "[  180s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        884,
+        "[  339s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        885,
+        "[  339s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        886,
+        "[  339s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        460,
+        "[  221s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        927,
+        "[  341s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/libnl3-3.2.22/lib; /bin/sh \"/home/abuild/rpmbuild/BUILD/libnl3-3.2.22/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -version-info 217:0:17 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libnl-genl-3.la -rpath /usr/lib64 genl/ctrl.lo genl/family.lo genl/genl.lo genl/mngt.lo libnl-3.la -lpthread -lm -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/libnl3-3.2.22-1.1.aarch64)"
+      ],
+      [
+        933,
+        "[  341s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/libnl3-3.2.22/lib; /bin/sh \"/home/abuild/rpmbuild/BUILD/libnl3-3.2.22/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -version-info 217:0:17 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libnl-route-3.la -rpath /usr/lib64 route/addr.lo route/class.lo route/cls.lo route/link.lo route/neigh.lo route/neightbl.lo route/nexthop.lo route/qdisc.lo route/route.lo route/route_obj.lo route/route_utils.lo route/rtnl.lo route/rule.lo route/tc.lo route/classid.lo route/cls/fw.lo route/cls/police.lo route/cls/u32.lo route/cls/basic.lo route/cls/cgroup.lo route/cls/ematch.lo route/cls/ematch/container.lo route/cls/ematch/cmp.lo route/cls/ematch/nbyte.lo route/cls/ematch/text.lo route/cls/ematch/meta.lo route/link/api.lo route/link/vlan.lo route/link/dummy.lo route/link/bridge.lo route/link/inet6.lo route/link/inet.lo route/link/bonding.lo route/link/can.lo route/qdisc/blackhole.lo route/qdisc/cbq.lo route/qdisc/dsmark.lo route/qdisc/fifo.lo route/qdisc/htb.lo route/qdisc/netem.lo route/qdisc/prio.lo route/qdisc/red.lo route/qdisc/sfq.lo route/qdisc/tbf.lo route/qdisc/plug.lo fib_lookup/lookup.lo fib_lookup/request.lo route/pktloc.lo route/pktloc_syntax.lo route/pktloc_grammar.lo route/cls/ematch_syntax.lo route/cls/ematch_grammar.lo libnl-3.la -lpthread -lm -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/libnl3-3.2.22-1.1.aarch64)"
+      ],
+      [
+        939,
+        "[  342s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/libnl3-3.2.22/lib; /bin/sh \"/home/abuild/rpmbuild/BUILD/libnl3-3.2.22/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -version-info 217:0:17 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libnl-nf-3.la -rpath /usr/lib64 netfilter/ct.lo netfilter/ct_obj.lo netfilter/log.lo netfilter/log_msg.lo netfilter/log_msg_obj.lo netfilter/log_obj.lo netfilter/netfilter.lo netfilter/nfnl.lo netfilter/queue.lo netfilter/queue_msg.lo netfilter/queue_msg_obj.lo netfilter/queue_obj.lo netfilter/exp.lo netfilter/exp_obj.lo libnl-route-3.la -lpthread -lm -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/libnl3-3.2.22-1.1.aarch64)"
+      ],
+      [
+        1051,
+        "[  344s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/libnl3-3.2.22/src/lib; /bin/sh \"/home/abuild/rpmbuild/BUILD/libnl3-3.2.22/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -L../../lib -ldl -version-info 217:0:17 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libnl-cli-3.la -rpath /usr/lib64 utils.lo addr.lo ct.lo link.lo neigh.lo rule.lo route.lo tc.lo qdisc.lo class.lo cls.lo exp.lo ../../lib/libnl-3.la ../../lib/libnl-route-3.la ../../lib/libnl-nf-3.la ../../lib/libnl-genl-3.la -lpthread -lm -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/libnl3-3.2.22-1.1.aarch64)"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1473,
+        "[  357s] Wrote: /home/abuild/rpmbuild/SRPMS/libnl3-3.2.22-1.1.src.rpm"
+      ],
+      [
+        1474,
+        "[  358s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libnl3-3.2.22-1.1.aarch64.rpm"
+      ],
+      [
+        1475,
+        "[  358s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libnl3-debugsource-3.2.22-1.1.aarch64.rpm"
+      ],
+      [
+        1476,
+        "[  358s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libnl3-devel-3.2.22-1.1.aarch64.rpm"
+      ],
+      [
+        1477,
+        "[  358s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libnl3-cli-3.2.22-1.1.aarch64.rpm"
+      ],
+      [
+        1478,
+        "[  359s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libnl3-debuginfo-3.2.22-1.1.aarch64.rpm"
+      ],
+      [
+        1479,
+        "[  359s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libnl3-cli-debuginfo-3.2.22-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

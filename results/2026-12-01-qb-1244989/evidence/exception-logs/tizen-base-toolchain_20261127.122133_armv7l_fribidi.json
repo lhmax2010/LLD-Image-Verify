@@ -1,0 +1,99 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "fribidi",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/fribidi.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 850,
+  "bytes": 57818,
+  "sha256": "d425d199e829e1f8621b1f770b2bbb623c1b961389e4354b435eef3b45d33d76",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  100s] [44/108] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        142,
+        "[  100s] [66/108] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        153,
+        "[  100s] [77/108] cumulate binutils-2.43-1.7"
+      ],
+      [
+        158,
+        "[  100s] [82/108] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        178,
+        "[  100s] [102/108] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        180,
+        "[  100s] [104/108] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        368,
+        "[  226s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        369,
+        "[  226s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        370,
+        "[  226s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        665,
+        "[  280s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        666,
+        "[  280s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        667,
+        "[  280s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        460,
+        "[  258s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        829,
+        "[  286s] Wrote: /home/abuild/rpmbuild/SRPMS/fribidi-1.0.10-1.1.src.rpm"
+      ],
+      [
+        830,
+        "[  286s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/fribidi-1.0.10-1.1.armv7l.rpm"
+      ],
+      [
+        831,
+        "[  286s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/fribidi-debugsource-1.0.10-1.1.armv7l.rpm"
+      ],
+      [
+        832,
+        "[  286s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/fribidi-devel-1.0.10-1.1.armv7l.rpm"
+      ],
+      [
+        833,
+        "[  286s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/fribidi-debuginfo-1.0.10-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

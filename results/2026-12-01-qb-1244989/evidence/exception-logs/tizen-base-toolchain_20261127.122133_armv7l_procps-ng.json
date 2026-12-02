@@ -1,0 +1,103 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "procps-ng",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/procps-ng.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1455,
+  "bytes": 99142,
+  "sha256": "d7fbf41827ff624e9528630782d2b645fa6418daed12fe499f1c3a33a7968b57",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[  103s] [45/112] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        145,
+        "[  103s] [69/112] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        154,
+        "[  103s] [78/112] cumulate binutils-2.43-1.7"
+      ],
+      [
+        160,
+        "[  103s] [84/112] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        182,
+        "[  103s] [106/112] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        184,
+        "[  103s] [108/112] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        365,
+        "[  285s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        366,
+        "[  285s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        367,
+        "[  285s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1039,
+        "[  370s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1040,
+        "[  370s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1041,
+        "[  370s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        577,
+        "[  341s] checking for ld used by armv7l-tizen-linux-gnueabi-clang -std=gnu99... /usr/bin/ld"
+      ],
+      [
+        636,
+        "[  348s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1435,
+        "[  390s] Wrote: /home/abuild/rpmbuild/SRPMS/procps-ng-4.0.5-1.1.src.rpm"
+      ],
+      [
+        1436,
+        "[  391s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/procps-ng-4.0.5-1.1.armv7l.rpm"
+      ],
+      [
+        1437,
+        "[  391s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/procps-ng-debugsource-4.0.5-1.1.armv7l.rpm"
+      ],
+      [
+        1438,
+        "[  391s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/procps-ng-devel-4.0.5-1.1.armv7l.rpm"
+      ],
+      [
+        1439,
+        "[  392s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/procps-ng-debuginfo-4.0.5-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "wayland",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/wayland.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 767,
+  "bytes": 52742,
+  "sha256": "d1e7d3883aecbe09af046387c95bc3f7c1b08318e709969d6ef76768c0050b7c",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "rpm-write": 12
+  },
+  "evidence": {
+    "build-root": [
+      [
+        84,
+        "[   16s] [49/139] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        111,
+        "[   16s] [76/139] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        125,
+        "[   16s] [90/139] keeping binutils-2.43-1.18"
+      ],
+      [
+        134,
+        "[   16s] [99/139] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        166,
+        "[   17s] [131/139] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        168,
+        "[   17s] [133/139] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        309,
+        "[   27s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        310,
+        "[   27s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        311,
+        "[   27s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        490,
+        "[   60s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        491,
+        "[   60s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        492,
+        "[   60s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        325,
+        "[   52s] C linker for the host machine: armv7l-tizen-linux-gnueabi-clang ld.lld 22.1.8"
+      ],
+      [
+        366,
+        "[   52s] C++ linker for the host machine: armv7l-tizen-linux-gnueabi-clang++ ld.lld 22.1.8"
+      ]
+    ],
+    "rpm-write": [
+      [
+        743,
+        "[   73s] Wrote: /home/abuild/rpmbuild/SRPMS/wayland-1.23.1-0.src.rpm"
+      ],
+      [
+        744,
+        "[   74s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/wayland-debugsource-1.23.1-0.armv7l.rpm"
+      ],
+      [
+        745,
+        "[   74s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-client-1.23.1-0.armv7l.rpm"
+      ],
+      [
+        746,
+        "[   75s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-cursor-1.23.1-0.armv7l.rpm"
+      ],
+      [
+        747,
+        "[   75s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-server-1.23.1-0.armv7l.rpm"
+      ],
+      [
+        748,
+        "[   75s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-egl-1.23.1-0.armv7l.rpm"
+      ],
+      [
+        749,
+        "[   76s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/wayland-devel-1.23.1-0.armv7l.rpm"
+      ],
+      [
+        750,
+        "[   76s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-client-debuginfo-1.23.1-0.armv7l.rpm"
+      ],
+      [
+        751,
+        "[   77s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-cursor-debuginfo-1.23.1-0.armv7l.rpm"
+      ],
+      [
+        752,
+        "[   77s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-server-debuginfo-1.23.1-0.armv7l.rpm"
+      ],
+      [
+        753,
+        "[   77s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libwayland-egl-debuginfo-1.23.1-0.armv7l.rpm"
+      ],
+      [
+        754,
+        "[   78s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/wayland-devel-debuginfo-1.23.1-0.armv7l.rpm"
+      ]
+    ]
+  }
+}

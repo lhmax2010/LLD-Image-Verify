@@ -1,0 +1,92 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "wakeup-engine-default",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/wakeup-engine-default.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 445,
+  "bytes": 29310,
+  "sha256": "95e091ee67f9b6b66dd95c5e90e50576a0b0e466db5cd388bfc02e483f32b7a5",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "rpm-write": 3
+  },
+  "evidence": {
+    "build-root": [
+      [
+        154,
+        "[   30s] [44/121] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        194,
+        "[   30s] [84/121] keeping binutils-2.43-1.17"
+      ],
+      [
+        198,
+        "[   30s] [88/121] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        206,
+        "[   30s] [96/121] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        225,
+        "[   30s] [115/121] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        228,
+        "[   30s] [118/121] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        284,
+        "[   42s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        285,
+        "[   42s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        286,
+        "[   42s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        302,
+        "[   43s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        303,
+        "[   43s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        343,
+        "[   44s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        344,
+        "[   44s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        345,
+        "[   44s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        431,
+        "[   47s] Wrote: /home/abuild/rpmbuild/SRPMS/wakeup-engine-default-0.2.5-1.src.rpm"
+      ],
+      [
+        432,
+        "[   50s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/wakeup-engine-default-0.2.5-1.aarch64.rpm"
+      ],
+      [
+        433,
+        "[   50s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/wakeup-engine-default-debugsource-0.2.5-1.aarch64.rpm"
+      ]
+    ]
+  }
+}

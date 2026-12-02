@@ -1,0 +1,68 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "tizen-debug",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/tizen-debug.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 323,
+  "bytes": 19901,
+  "sha256": "cae76371d3bed2dfc807667cdb48823a1a489a10582733a5716348f930431ad9",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 3,
+    "rpm-write": 2
+  },
+  "evidence": {
+    "build-root": [
+      [
+        97,
+        "[   18s] [45/116] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        117,
+        "[   18s] [65/116] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        130,
+        "[   18s] [78/116] keeping binutils-2.43-1.18"
+      ],
+      [
+        139,
+        "[   18s] [87/116] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        162,
+        "[   18s] [110/116] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        164,
+        "[   18s] [112/116] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        207,
+        "[   21s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        208,
+        "[   21s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        209,
+        "[   21s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        310,
+        "[   26s] Wrote: /home/abuild/rpmbuild/SRPMS/tizen-debug-2.40-1.src.rpm"
+      ],
+      [
+        311,
+        "[   28s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tizen-debug-2.40-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

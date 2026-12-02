@@ -1,0 +1,124 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "voice-control",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/voice-control.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1039,
+  "bytes": 76308,
+  "sha256": "7e96f30cd7057b736643ed8c3f6339cb4448d90f3aafeccddd8e0f1b37647526",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "rpm-write": 11
+  },
+  "evidence": {
+    "build-root": [
+      [
+        130,
+        "[   10s] [68/285] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        200,
+        "[   10s] [138/285] keeping binutils-2.43-1.17"
+      ],
+      [
+        207,
+        "[   10s] [145/285] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        225,
+        "[   10s] [163/285] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        283,
+        "[   11s] [221/285] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        289,
+        "[   11s] [227/285] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        516,
+        "[   56s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        517,
+        "[   56s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        518,
+        "[   56s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        531,
+        "[   56s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        532,
+        "[   56s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        751,
+        "[   77s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        752,
+        "[   77s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        753,
+        "[   77s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1017,
+        "[   83s] Wrote: /home/abuild/rpmbuild/SRPMS/voice-control-1.101.6-1.src.rpm"
+      ],
+      [
+        1018,
+        "[   83s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/voice-control-1.101.6-1.aarch64.rpm"
+      ],
+      [
+        1019,
+        "[   84s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/voice-control-debugsource-1.101.6-1.aarch64.rpm"
+      ],
+      [
+        1020,
+        "[   84s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/voice-control-devel-1.101.6-1.aarch64.rpm"
+      ],
+      [
+        1021,
+        "[   84s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/voice-control-widget-devel-1.101.6-1.aarch64.rpm"
+      ],
+      [
+        1022,
+        "[   84s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/voice-control-manager-devel-1.101.6-1.aarch64.rpm"
+      ],
+      [
+        1023,
+        "[   84s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/voice-control-setting-devel-1.101.6-1.aarch64.rpm"
+      ],
+      [
+        1024,
+        "[   84s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/voice-control-engine-devel-1.101.6-1.aarch64.rpm"
+      ],
+      [
+        1025,
+        "[   84s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/voice-control-unittests-1.101.6-1.aarch64.rpm"
+      ],
+      [
+        1026,
+        "[   87s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/voice-control-debuginfo-1.101.6-1.aarch64.rpm"
+      ],
+      [
+        1027,
+        "[   88s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/voice-control-unittests-debuginfo-1.101.6-1.aarch64.rpm"
+      ]
+    ]
+  }
+}

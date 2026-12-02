@@ -1,0 +1,130 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "xmlsec1",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/xmlsec1.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1197,
+  "bytes": 84845,
+  "sha256": "2ddc67eccaaf63a38b2f3023c9d1ecfdf59234b865198b15157f2dfd33a2654e",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 2,
+    "rpm-write": 10
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[   49s] [46/124] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        148,
+        "[   49s] [72/124] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        159,
+        "[   49s] [83/124] cumulate binutils-2.43-1.7"
+      ],
+      [
+        165,
+        "[   49s] [89/124] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        188,
+        "[   49s] [112/124] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        190,
+        "[   49s] [114/124] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        404,
+        "[  140s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        405,
+        "[  140s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        406,
+        "[  140s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        780,
+        "[  257s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        781,
+        "[  257s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        782,
+        "[  257s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        471,
+        "[  200s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        852,
+        "[  260s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/xmlsec1-1.3.9/src/openssl; /bin/sh \"/home/abuild/rpmbuild/BUILD/xmlsec1-1.3.9/libtool\"  --silent --tag CC --mode=relink armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -version-info 4:9:3 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o libxmlsec1-openssl.la -rpath /usr/lib libxmlsec1_openssl_la-app.lo libxmlsec1_openssl_la-ciphers.lo libxmlsec1_openssl_la-crypto.lo libxmlsec1_openssl_la-digests.lo libxmlsec1_openssl_la-evp.lo libxmlsec1_openssl_la-kdf.lo libxmlsec1_openssl_la-key_agrmnt.lo libxmlsec1_openssl_la-keysstore.lo libxmlsec1_openssl_la-hmac.lo libxmlsec1_openssl_la-kw_aes.lo libxmlsec1_openssl_la-kw_des.lo libxmlsec1_openssl_la-kt_rsa.lo libxmlsec1_openssl_la-signatures.lo libxmlsec1_openssl_la-signatures_legacy.lo libxmlsec1_openssl_la-symkeys.lo libxmlsec1_openssl_la-x509.lo libxmlsec1_openssl_la-x509vfy.lo -Wl,-rpath-link -Wl,/usr/lib -L/usr/lib -lcrypto -L/usr//usr/lib -lxslt -lxml2 -L/usr//usr/lib -lxml2 ../libxmlsec1.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/xmlsec1-1.3.9-1.1.arm)"
+      ],
+      [
+        870,
+        "[  262s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/xmlsec1-1.3.9/src/gcrypt; /bin/sh \"/home/abuild/rpmbuild/BUILD/xmlsec1-1.3.9/libtool\"  --silent --tag CC --mode=relink armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIE -version-info 4:9:3 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -o libxmlsec1-gcrypt.la -rpath /usr/lib libxmlsec1_gcrypt_la-app.lo libxmlsec1_gcrypt_la-asn1.lo libxmlsec1_gcrypt_la-ciphers.lo libxmlsec1_gcrypt_la-crypto.lo libxmlsec1_gcrypt_la-digests.lo libxmlsec1_gcrypt_la-hmac.lo libxmlsec1_gcrypt_la-kt_rsa.lo libxmlsec1_gcrypt_la-kw_aes.lo libxmlsec1_gcrypt_la-kw_des.lo libxmlsec1_gcrypt_la-symkeys.lo libxmlsec1_gcrypt_la-asymkeys.lo libxmlsec1_gcrypt_la-signatures.lo -lgcrypt -L/usr//usr/lib -lxslt -lxml2 -L/usr//usr/lib -lxml2 ../libxmlsec1.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/xmlsec1-1.3.9-1.1.arm)"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1172,
+        "[  275s] Wrote: /home/abuild/rpmbuild/SRPMS/xmlsec1-1.3.9-1.1.src.rpm"
+      ],
+      [
+        1173,
+        "[  276s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xmlsec1-1.3.9-1.1.armv7l.rpm"
+      ],
+      [
+        1174,
+        "[  276s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xmlsec1-debugsource-1.3.9-1.1.armv7l.rpm"
+      ],
+      [
+        1175,
+        "[  276s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xmlsec1-gcrypt-1.3.9-1.1.armv7l.rpm"
+      ],
+      [
+        1176,
+        "[  276s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xmlsec1-openssl-1.3.9-1.1.armv7l.rpm"
+      ],
+      [
+        1177,
+        "[  277s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xmlsec1-devel-1.3.9-1.1.armv7l.rpm"
+      ],
+      [
+        1178,
+        "[  278s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xmlsec1-devel-static-1.3.9-1.1.armv7l.rpm"
+      ],
+      [
+        1179,
+        "[  279s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xmlsec1-debuginfo-1.3.9-1.1.armv7l.rpm"
+      ],
+      [
+        1180,
+        "[  279s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xmlsec1-gcrypt-debuginfo-1.3.9-1.1.armv7l.rpm"
+      ],
+      [
+        1181,
+        "[  279s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xmlsec1-openssl-debuginfo-1.3.9-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "update-alternatives",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/update-alternatives.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 905,
+  "bytes": 58235,
+  "sha256": "fde920f49ec54a3647a62af3d66abac0488a452b1dc04b60ef454ee9d139fc4a",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 3,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[   36s] [45/114] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        145,
+        "[   36s] [69/114] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        156,
+        "[   36s] [80/114] cumulate binutils-2.43-1.7"
+      ],
+      [
+        162,
+        "[   36s] [86/114] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        184,
+        "[   36s] [108/114] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        186,
+        "[   37s] [110/114] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        372,
+        "[  128s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        373,
+        "[  128s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        374,
+        "[  128s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        802,
+        "[  192s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        803,
+        "[  192s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        804,
+        "[  192s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        433,
+        "[  136s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        453,
+        "[  138s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        519,
+        "[  146s] checking for ld used by armv7l-tizen-linux-gnueabi-clang++... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        886,
+        "[  196s] Wrote: /home/abuild/rpmbuild/SRPMS/update-alternatives-1.22.21-1.1.src.rpm"
+      ],
+      [
+        887,
+        "[  196s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/update-alternatives-1.22.21-1.1.armv7l.rpm"
+      ],
+      [
+        888,
+        "[  196s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/update-alternatives-debugsource-1.22.21-1.1.armv7l.rpm"
+      ],
+      [
+        889,
+        "[  197s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/update-alternatives-debuginfo-1.22.21-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

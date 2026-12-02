@@ -1,0 +1,126 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libogg",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libogg.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 732,
+  "bytes": 56064,
+  "sha256": "9eac61ba2d138f4736b0ae0e2de301ef4371b9386865c783a4cb0166f13258e2",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 6,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   25s] [44/109] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        158,
+        "[   25s] [79/109] cumulate binutils-2.43-1.8"
+      ],
+      [
+        161,
+        "[   25s] [82/109] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        168,
+        "[   25s] [89/109] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        182,
+        "[   25s] [103/109] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        185,
+        "[   25s] [106/109] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        375,
+        "[   88s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        376,
+        "[   88s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        377,
+        "[   88s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        556,
+        "[  114s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        557,
+        "[  114s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        558,
+        "[  114s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        411,
+        "[   94s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        513,
+        "[  114s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -D_V_SELFTEST -O3 -Wall -ffast-math -fsigned-char -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test_bitwise test_bitwise-bitwise.o"
+      ],
+      [
+        514,
+        "[  114s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -O3 -Wall -ffast-math -fsigned-char -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -no-undefined -version-info 8:2:8 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libogg.la -rpath /usr/lib64 framing.lo bitwise.lo"
+      ],
+      [
+        515,
+        "[  114s] libtool: link: aarch64-tizen-linux-gnu-clang -D_V_SELFTEST -O3 -Wall -ffast-math -fsigned-char -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o test_bitwise test_bitwise-bitwise.o"
+      ],
+      [
+        516,
+        "[  114s] libtool: link: aarch64-tizen-linux-gnu-clang -shared  -fPIC -DPIC  .libs/framing.o .libs/bitwise.o    -O3 -Os -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections   -Wl,-soname -Wl,libogg.so.0 -o .libs/libogg.so.0.8.2"
+      ],
+      [
+        517,
+        "[  114s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -D_V_SELFTEST -O3 -Wall -ffast-math -fsigned-char -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o test_framing test_framing-framing.o"
+      ],
+      [
+        519,
+        "[  114s] libtool: link: aarch64-tizen-linux-gnu-clang -D_V_SELFTEST -O3 -Wall -ffast-math -fsigned-char -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o test_framing test_framing-framing.o"
+      ]
+    ],
+    "rpm-write": [
+      [
+        709,
+        "[  120s] Wrote: /home/abuild/rpmbuild/SRPMS/libogg-1.3.2-1.1.src.rpm"
+      ],
+      [
+        710,
+        "[  120s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libogg-1.3.2-1.1.aarch64.rpm"
+      ],
+      [
+        711,
+        "[  121s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libogg-debugsource-1.3.2-1.1.aarch64.rpm"
+      ],
+      [
+        712,
+        "[  121s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libogg-devel-1.3.2-1.1.aarch64.rpm"
+      ],
+      [
+        713,
+        "[  121s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libogg-debuginfo-1.3.2-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

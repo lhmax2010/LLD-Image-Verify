@@ -1,0 +1,154 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "iptables",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/iptables.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2495,
+  "bytes": 219157,
+  "sha256": "6b64233c67ccea4c91067d90708fdce9046802c127138bd5c160dfb910f3981e",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 12,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[   21s] [45/108] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        144,
+        "[   21s] [68/108] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        153,
+        "[   21s] [77/108] cumulate binutils-2.43-1.7"
+      ],
+      [
+        158,
+        "[   21s] [82/108] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        178,
+        "[   21s] [102/108] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        180,
+        "[   21s] [104/108] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        843,
+        "[   75s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        844,
+        "[   75s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        845,
+        "[   75s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1578,
+        "[  148s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1579,
+        "[  148s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1580,
+        "[  148s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        914,
+        "[  125s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        1043,
+        "[  141s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Waggregate-return -Wmissing-declarations \t-Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes \t-Winline -pipe -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Werror -O2 -D_FORTIFY_SOURCE=2 -fstack-protector-strong -fPIE -fno-strict-aliasing -Wno-unused-value  -Wno-format-truncation -fPIC -version-info 1:0:1 -Wl,--no-as-needed -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro,--as-needed -o libip6tc.la -rpath /usr/lib libip6tc.lo"
+      ],
+      [
+        1044,
+        "[  141s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Waggregate-return -Wmissing-declarations \t-Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes \t-Winline -pipe -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Werror -O2 -D_FORTIFY_SOURCE=2 -fstack-protector-strong -fPIE -fno-strict-aliasing -Wno-unused-value  -Wno-format-truncation -fPIC -version-info 1:0:1 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro,--as-needed -o libip4tc.la -rpath /usr/lib libip4tc.lo"
+      ],
+      [
+        1045,
+        "[  141s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Wall -Waggregate-return -Wmissing-declarations -Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes -Winline -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wall -Werror -O2 -fstack-protector-strong -Wno-unused-value -Wno-format-truncation -Wl,--no-as-needed -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -Wl,-z -Wl,relro -Wl,--as-needed    .libs/libip6tc.o   -Wl,-soname -Wl,libip6tc.so.0 -o .libs/libip6tc.so.0.1.0"
+      ],
+      [
+        1046,
+        "[  141s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Wall -Waggregate-return -Wmissing-declarations -Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes -Winline -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wall -Werror -O2 -fstack-protector-strong -Wno-unused-value -Wno-format-truncation -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -Wl,-z -Wl,relro -Wl,--as-needed    .libs/libip4tc.o   -Wl,-soname -Wl,libip4tc.so.0 -o .libs/libip4tc.so.0.1.0"
+      ],
+      [
+        1053,
+        "[  141s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Waggregate-return -Wmissing-declarations \t-Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes \t-Winline -pipe -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Werror -O2 -D_FORTIFY_SOURCE=2 -fstack-protector-strong -fPIE -fno-strict-aliasing -Wno-unused-value  -Wno-format-truncation -fPIC -version-info 0:0:0 -Wl,--no-as-needed -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro,--as-needed -o libiptc.la -rpath /usr/lib  libip4tc.la libip6tc.la"
+      ],
+      [
+        1054,
+        "[  142s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Wall -Waggregate-return -Wmissing-declarations -Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes -Winline -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wall -Werror -O2 -fstack-protector-strong -Wno-unused-value -Wno-format-truncation -Wl,--no-as-needed -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -Wl,-z -Wl,relro -Wl,--as-needed     ./.libs/libip4tc.so ./.libs/libip6tc.so -Wl,-soname -Wl,libiptc.so.0 -o .libs/libiptc.so.0.0.0"
+      ],
+      [
+        1067,
+        "[  143s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Waggregate-return -Wmissing-declarations \t-Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes \t-Winline -pipe -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Werror -O2 -D_FORTIFY_SOURCE=2 -fstack-protector-strong -fPIE -fno-strict-aliasing -Wno-unused-value  -Wno-format-truncation -fPIC -version-info 12:0:0 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro,--as-needed -o libxtables.la -rpath /usr/lib libxtables_la-xtables.lo libxtables_la-xtoptions.lo  -ldl"
+      ],
+      [
+        1068,
+        "[  143s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Wall -Waggregate-return -Wmissing-declarations -Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes -Winline -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wall -Werror -O2 -fstack-protector-strong -Wno-unused-value -Wno-format-truncation -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -Wl,-z -Wl,relro -Wl,--as-needed    .libs/libxtables_la-xtables.o .libs/libxtables_la-xtoptions.o   -ldl -Wl,-soname -Wl,libxtables.so.12 -o .libs/libxtables.so.12.0.0"
+      ],
+      [
+        1561,
+        "[  148s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -Wall -Waggregate-return -Wmissing-declarations \t-Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes \t-Winline -pipe -fPIE  -DENABLE_IPV4 -DENABLE_IPV6 -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Werror -O2 -D_FORTIFY_SOURCE=2 -fstack-protector-strong -fPIE -fno-strict-aliasing -Wno-unused-value  -Wno-format-truncation -fPIC -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro,--as-needed -pie -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro,--as-needed -o xtables-multi xtables_multi-xtables-multi.o xtables_multi-iptables-xml.o xtables_multi-iptables-save.o xtables_multi-iptables-restore.o xtables_multi-iptables-standalone.o xtables_multi-iptables.o xtables_multi-ip6tables-save.o xtables_multi-ip6tables-restore.o xtables_multi-ip6tables-standalone.o xtables_multi-ip6tables.o xtables_multi-xshared.o ../extensions/libext.a ../libiptc/libip4tc.la ../extensions/libext4.a ../libiptc/libip6tc.la ../extensions/libext6.a ../libxtables/libxtables.la -lm"
+      ],
+      [
+        1562,
+        "[  148s] libtool: link: armv7l-tizen-linux-gnueabi-clang -Wall -Waggregate-return -Wmissing-declarations -Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes -Winline -pipe -fPIE -DENABLE_IPV4 -DENABLE_IPV6 -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Werror -O2 -D_FORTIFY_SOURCE=2 -fstack-protector-strong -fPIE -fno-strict-aliasing -Wno-unused-value -Wno-format-truncation -fPIC -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z -Wl,relro -Wl,--as-needed -pie -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z -Wl,relro -Wl,--as-needed -o .libs/xtables-multi xtables_multi-xtables-multi.o xtables_multi-iptables-xml.o xtables_multi-iptables-save.o xtables_multi-iptables-restore.o xtables_multi-iptables-standalone.o xtables_multi-iptables.o xtables_multi-ip6tables-save.o xtables_multi-ip6tables-restore.o xtables_multi-ip6tables-standalone.o xtables_multi-ip6tables.o xtables_multi-xshared.o  ../extensions/libext.a ../libiptc/.libs/libip4tc.so ../extensions/libext4.a ../libiptc/.libs/libip6tc.so ../extensions/libext6.a ../libxtables/.libs/libxtables.so -ldl -lm"
+      ],
+      [
+        1596,
+        "[  149s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/iptables-1.6.1/libiptc; /bin/sh \"/home/abuild/rpmbuild/BUILD/iptables-1.6.1/libtool\"  --tag CC --mode=relink armv7l-tizen-linux-gnueabi-clang -Wall -Waggregate-return -Wmissing-declarations -Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes -Winline -pipe -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Werror -O2 -D_FORTIFY_SOURCE=2 -fstack-protector-strong -fPIE -fno-strict-aliasing -Wno-unused-value -Wno-format-truncation -fPIC -version-info 0:0:0 -Wl,--no-as-needed -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -pie -Wl,-z,relro,--as-needed -o libiptc.la -rpath /usr/lib libip4tc.la libip6tc.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/iptables-1.6.1-2.1.arm)"
+      ],
+      [
+        1597,
+        "[  149s] libtool: relink: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Wall -Waggregate-return -Wmissing-declarations -Wmissing-prototypes -Wredundant-decls -Wshadow -Wstrict-prototypes -Winline -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wall -Werror -O2 -fstack-protector-strong -Wno-unused-value -Wno-format-truncation -Wl,--no-as-needed -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 -Wl,--gc-sections -Wl,-z -Wl,relro -Wl,--as-needed     -L/home/abuild/rpmbuild/BUILDROOT/iptables-1.6.1-2.1.arm/usr/lib -L/usr/lib -lip4tc -lip6tc -Wl,-soname -Wl,libiptc.so.0 -o .libs/libiptc.so.0.0.0"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2472,
+        "[  179s] Wrote: /home/abuild/rpmbuild/SRPMS/iptables-1.6.1-2.1.src.rpm"
+      ],
+      [
+        2473,
+        "[  179s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iptables-1.6.1-2.1.armv7l.rpm"
+      ],
+      [
+        2474,
+        "[  180s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iptables-debugsource-1.6.1-2.1.armv7l.rpm"
+      ],
+      [
+        2475,
+        "[  180s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iptables-devel-1.6.1-2.1.armv7l.rpm"
+      ],
+      [
+        2476,
+        "[  180s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iptables-docs-1.6.1-2.1.armv7l.rpm"
+      ],
+      [
+        2477,
+        "[  180s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/iptables-debuginfo-1.6.1-2.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

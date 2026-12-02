@@ -1,0 +1,107 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "readline",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/readline.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 5159,
+  "bytes": 397537,
+  "sha256": "bcd0ca200f6f13899a738bdda8b42082adbbb32be776bb4e16093009667c7d15",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "final-link": 3,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[  192s] [44/120] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        163,
+        "[  192s] [84/120] cumulate binutils-2.43-1.17"
+      ],
+      [
+        167,
+        "[  192s] [88/120] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        175,
+        "[  192s] [96/120] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        193,
+        "[  192s] [114/120] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        196,
+        "[  192s] [117/120] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        493,
+        "[  544s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        494,
+        "[  544s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        495,
+        "[  544s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        4878,
+        "[  581s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        4879,
+        "[  581s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        4880,
+        "[  581s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        699,
+        "[  547s] + aarch64-tizen-linux-gnu-clang -x c -o test64 -"
+      ],
+      [
+        4851,
+        "[  581s] aarch64-tizen-linux-gnu-clang -shared -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-z,relro,--as-needed,-O,2 -Wl,-rpath-link,/usr/lib64 -Wl,-soname,`basename libreadline.so.5.2 .2` -o libreadline.so.5.2 readline.so vi_mode.so funmap.so keymaps.so parens.so search.so rltty.so complete.so bind.so isearch.so display.so signals.so util.so kill.so undo.so macro.so input.so callback.so terminal.so text.so nls.so misc.so xmalloc.so history.so histexpand.so histfile.so histsearch.so shell.so mbutil.so tilde.so compat.so -lncurses -ltinfo"
+      ],
+      [
+        4853,
+        "[  581s] aarch64-tizen-linux-gnu-clang -shared -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,-z,relro,--as-needed,-O,2 -Wl,-rpath-link,/usr/lib64 -Wl,-soname,`basename libhistory.so.5.2 .2` -o libhistory.so.5.2 history.so histexpand.so histfile.so histsearch.so shell.so mbutil.so xmalloc.so -lncurses -ltinfo"
+      ]
+    ],
+    "rpm-write": [
+      [
+        5142,
+        "[  584s] Wrote: /home/abuild/rpmbuild/SRPMS/readline-5.2-1.15.src.rpm"
+      ],
+      [
+        5143,
+        "[  585s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/readline-debugsource-5.2-1.15.aarch64.rpm"
+      ],
+      [
+        5144,
+        "[  585s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/readline-devel-5.2-1.15.aarch64.rpm"
+      ],
+      [
+        5145,
+        "[  585s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libreadline-5.2-1.15.aarch64.rpm"
+      ],
+      [
+        5146,
+        "[  585s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libreadline-debuginfo-5.2-1.15.aarch64.rpm"
+      ]
+    ]
+  }
+}

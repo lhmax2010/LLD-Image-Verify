@@ -1,0 +1,99 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "opus",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/opus.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 860,
+  "bytes": 52023,
+  "sha256": "f37d6aedb378ccde547285cddb99c5fef772af84d8332681a60cde1b629e3b72",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   29s] [44/109] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        158,
+        "[   29s] [79/109] cumulate binutils-2.43-1.8"
+      ],
+      [
+        161,
+        "[   29s] [82/109] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        168,
+        "[   29s] [89/109] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        182,
+        "[   29s] [103/109] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        185,
+        "[   29s] [106/109] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        366,
+        "[   85s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        367,
+        "[   85s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        368,
+        "[   85s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        731,
+        "[  125s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        732,
+        "[  125s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        733,
+        "[  125s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        402,
+        "[   92s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        838,
+        "[  131s] Wrote: /home/abuild/rpmbuild/SRPMS/opus-1.3.1-2.1.src.rpm"
+      ],
+      [
+        839,
+        "[  131s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/opus-1.3.1-2.1.aarch64.rpm"
+      ],
+      [
+        840,
+        "[  132s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/opus-debugsource-1.3.1-2.1.aarch64.rpm"
+      ],
+      [
+        841,
+        "[  132s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/opus-devel-1.3.1-2.1.aarch64.rpm"
+      ],
+      [
+        842,
+        "[  132s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/opus-debuginfo-1.3.1-2.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

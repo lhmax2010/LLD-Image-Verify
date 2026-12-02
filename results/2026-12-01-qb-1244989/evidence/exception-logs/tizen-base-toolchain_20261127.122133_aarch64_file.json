@@ -1,0 +1,130 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "file",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/file.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 10795,
+  "bytes": 1991208,
+  "sha256": "87f15e5946dafbd989afe6fcbbb22b1da54310fe2dd15c5a37b10a33a225484e",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 4,
+    "rpm-write": 8
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  280s] [43/117] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  280s] [82/117] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  280s] [86/117] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        172,
+        "[  280s] [93/117] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        189,
+        "[  280s] [110/117] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  280s] [113/117] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        371,
+        "[  610s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        372,
+        "[  610s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        373,
+        "[  610s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        776,
+        "[  669s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        777,
+        "[  669s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        778,
+        "[  669s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        470,
+        "[  646s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        727,
+        "[  667s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fvisibility=hidden -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith        -Wmissing-declarations -Wredundant-decls -Wnested-externs        -Wsign-compare -Wreturn-type -Wswitch -Wshadow        -Wcast-qual -Wwrite-strings -Wextra -Wunused-parameter -Wformat=2 -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fPIE -Wl,-z,relro -DHOWMANY=69632 -no-undefined -version-info 1:0:0 -pie -o libmagic.la -rpath /usr/lib64 buffer.lo magic.lo apprentice.lo softmagic.lo ascmagic.lo encoding.lo compress.lo is_csv.lo is_json.lo is_simh.lo is_tar.lo readelf.lo print.lo fsmagic.lo funcs.lo apptype.lo der.lo cdf.lo cdf_time.lo readcdf.lo -lm fmtcheck.lo  -lz"
+      ],
+      [
+        728,
+        "[  667s] libtool: link: aarch64-tizen-linux-gnu-clang -shared  -fPIC -DPIC  -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wmissing-declarations -Wredundant-decls -Wnested-externs -Wsign-compare -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wunused-parameter -Wformat=2 -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wl,-z -Wl,relro    .libs/buffer.o .libs/magic.o .libs/apprentice.o .libs/softmagic.o .libs/ascmagic.o .libs/encoding.o .libs/compress.o .libs/is_csv.o .libs/is_json.o .libs/is_simh.o .libs/is_tar.o .libs/readelf.o .libs/print.o .libs/fsmagic.o .libs/funcs.o .libs/apptype.o .libs/der.o .libs/cdf.o .libs/cdf_time.o .libs/readcdf.o .libs/fmtcheck.o   -lm -lz -Wl,-soname -Wl,libmagic.so.1 -o .libs/libmagic.so.1.0.0"
+      ],
+      [
+        732,
+        "[  667s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang -fvisibility=hidden -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith        -Wmissing-declarations -Wredundant-decls -Wnested-externs        -Wsign-compare -Wreturn-type -Wswitch -Wshadow        -Wcast-qual -Wwrite-strings -Wextra -Wunused-parameter -Wformat=2 -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fPIE -Wl,-z,relro -DHOWMANY=69632  -pie -o file file.o seccomp.o libmagic.la -lm -lz"
+      ],
+      [
+        733,
+        "[  668s] libtool: link: DIE_RPATH_DIE=\"/usr/lib64:\" aarch64-tizen-linux-gnu-clang -fvisibility=hidden -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wmissing-declarations -Wredundant-decls -Wnested-externs -Wsign-compare -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wunused-parameter -Wformat=2 -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -fPIE -Wl,-z -Wl,relro -DHOWMANY=69632 -pie -o .libs/file file.o seccomp.o  ./.libs/libmagic.so -lm -lz"
+      ]
+    ],
+    "rpm-write": [
+      [
+        10775,
+        "[  754s] Wrote: /home/abuild/rpmbuild/SRPMS/file-5.46-2.6.src.rpm"
+      ],
+      [
+        10776,
+        "[  754s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/file-5.46-2.6.aarch64.rpm"
+      ],
+      [
+        10777,
+        "[  755s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/file-debugsource-5.46-2.6.aarch64.rpm"
+      ],
+      [
+        10778,
+        "[  755s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libmagic-data-5.46-2.6.aarch64.rpm"
+      ],
+      [
+        10779,
+        "[  755s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libmagic-5.46-2.6.aarch64.rpm"
+      ],
+      [
+        10780,
+        "[  755s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/file-devel-5.46-2.6.aarch64.rpm"
+      ],
+      [
+        10781,
+        "[  756s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/file-debuginfo-5.46-2.6.aarch64.rpm"
+      ],
+      [
+        10782,
+        "[  756s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libmagic-debuginfo-5.46-2.6.aarch64.rpm"
+      ]
+    ]
+  }
+}

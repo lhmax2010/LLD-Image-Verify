@@ -1,0 +1,103 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "procps-ng",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/procps-ng.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1459,
+  "bytes": 99469,
+  "sha256": "17ac413b9224ae7335358220ab74fd33c90d980990eb32ca78ff7d8a9782d5c0",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[   32s] [43/113] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        159,
+        "[   32s] [80/113] cumulate binutils-2.43-1.8"
+      ],
+      [
+        162,
+        "[   32s] [83/113] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        170,
+        "[   32s] [91/113] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        186,
+        "[   32s] [107/113] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        189,
+        "[   32s] [110/113] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        370,
+        "[   99s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        371,
+        "[   99s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        372,
+        "[   99s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1041,
+        "[  188s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1042,
+        "[  188s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1043,
+        "[  188s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        582,
+        "[  155s] checking for ld used by aarch64-tizen-linux-gnu-clang -std=gnu99... /usr/bin/ld"
+      ],
+      [
+        641,
+        "[  163s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1439,
+        "[  206s] Wrote: /home/abuild/rpmbuild/SRPMS/procps-ng-4.0.5-1.1.src.rpm"
+      ],
+      [
+        1440,
+        "[  207s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/procps-ng-4.0.5-1.1.aarch64.rpm"
+      ],
+      [
+        1441,
+        "[  207s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/procps-ng-debugsource-4.0.5-1.1.aarch64.rpm"
+      ],
+      [
+        1442,
+        "[  207s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/procps-ng-devel-4.0.5-1.1.aarch64.rpm"
+      ],
+      [
+        1443,
+        "[  208s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/procps-ng-debuginfo-4.0.5-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

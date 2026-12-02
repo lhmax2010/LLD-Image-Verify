@@ -1,0 +1,185 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "linux-tizen-modules",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/linux-tizen-modules.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 795,
+  "bytes": 52284,
+  "sha256": "8e2af015c5e35bb522c2165b1f701cf8a42caab8b9af92b2b9b529bf198afd25",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "kbuild-context": 6,
+    "kbuild-ld-m": 14,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        320,
+        "[   23s] [48/126] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        341,
+        "[   23s] [69/126] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        355,
+        "[   23s] [83/126] keeping binutils-2.43-1.18"
+      ],
+      [
+        365,
+        "[   23s] [93/126] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        392,
+        "[   23s] [120/126] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        394,
+        "[   23s] [122/126] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        459,
+        "[   51s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        460,
+        "[   51s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        461,
+        "[   51s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        697,
+        "[   89s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        698,
+        "[   89s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        699,
+        "[   89s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        490,
+        "[   51s] + export LLVM=1"
+      ],
+      [
+        491,
+        "[   51s] + LLVM=1"
+      ]
+    ],
+    "rpm-write": [
+      [
+        778,
+        "[   90s] Wrote: /home/abuild/rpmbuild/SRPMS/linux-tizen-modules-11.0.0-0.src.rpm"
+      ],
+      [
+        779,
+        "[   91s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/linux-tizen-modules-debugsource-11.0.0-0.armv7l.rpm"
+      ],
+      [
+        780,
+        "[   91s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/linux-tizen-modules-rpi4-11.0.0-0.armv7l.rpm"
+      ],
+      [
+        781,
+        "[   91s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/linux-tizen-modules-rpi4-rt-11.0.0-0.armv7l.rpm"
+      ]
+    ],
+    "kbuild-context": [
+      [
+        493,
+        "[   51s] + make -C kernel clean KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4"
+      ],
+      [
+        499,
+        "[   51s] + make -C kernel KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4"
+      ],
+      [
+        568,
+        "[   71s] + make -C kernel modules_install KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4 INSTALL_MOD_STRIP=1 INSTALL_MOD_DIR=extra"
+      ],
+      [
+        589,
+        "[   71s] + make -C kernel clean KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4-rt"
+      ],
+      [
+        596,
+        "[   71s] + make -C kernel KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4-rt"
+      ],
+      [
+        665,
+        "[   89s] + make -C kernel modules_install KERNELDIR=/boot/kernel/devel/kernel-devel-arm-rpi4-rt INSTALL_MOD_STRIP=1 INSTALL_MOD_DIR=extra"
+      ]
+    ],
+    "kbuild-ld-m": [
+      [
+        546,
+        "[   66s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.ko"
+      ],
+      [
+        549,
+        "[   67s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko"
+      ],
+      [
+        552,
+        "[   68s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.ko"
+      ],
+      [
+        555,
+        "[   68s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko"
+      ],
+      [
+        558,
+        "[   69s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko"
+      ],
+      [
+        561,
+        "[   70s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.ko"
+      ],
+      [
+        564,
+        "[   70s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.ko"
+      ],
+      [
+        643,
+        "[   85s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/dm-bow.ko"
+      ],
+      [
+        646,
+        "[   85s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/extcon-usb-fixed.ko"
+      ],
+      [
+        649,
+        "[   86s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/inform-reboot.ko"
+      ],
+      [
+        652,
+        "[   86s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/logger.ko"
+      ],
+      [
+        655,
+        "[   87s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/proc-tsm.ko"
+      ],
+      [
+        658,
+        "[   88s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/kdbus/kdbus.ko"
+      ],
+      [
+        661,
+        "[   89s]   LD [M]  /home/abuild/rpmbuild/BUILD/linux-tizen-modules-11.0.0/kernel/zlogger/zlogger.ko"
+      ]
+    ]
+  }
+}

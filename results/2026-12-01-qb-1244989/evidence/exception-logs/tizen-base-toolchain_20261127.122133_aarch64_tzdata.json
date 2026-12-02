@@ -1,0 +1,100 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "tzdata",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/tzdata.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 655,
+  "bytes": 45512,
+  "sha256": "ebf17d3c7de9ef54f8f65d158bc306277aa16a240970c0d868485b50a87d08ad",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 9,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  268s] [43/115] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        162,
+        "[  268s] [83/115] cumulate binutils-2.43-1.14"
+      ],
+      [
+        165,
+        "[  268s] [86/115] cumulate libllvm-22.1.8-1.9"
+      ],
+      [
+        171,
+        "[  268s] [92/115] cumulate gcc-14.2.0-1.10"
+      ],
+      [
+        188,
+        "[  268s] [109/115] cumulate llvm-22.1.8-1.9"
+      ],
+      [
+        191,
+        "[  268s] [112/115] cumulate clang-22.1.8-1.9"
+      ]
+    ],
+    "compiler-export": [
+      [
+        434,
+        "[  665s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        435,
+        "[  665s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        436,
+        "[  665s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        442,
+        "[  665s] + /bin/make -j12 CC=aarch64-tizen-linux-gnu-clang TZDIR=/usr/share/zoneinfo 'CFLAGS=-Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DHAVE_GETTEXT=1 -DTZDEFAULT='\\''\"/etc/localtime\"'\\'' -fPIE' 'LDFLAGS= -pie ' AWK=awk KSHELL=/bin/sh"
+      ],
+      [
+        513,
+        "[  667s] + /bin/make -j12 CC=aarch64-tizen-linux-gnu-clang TZDIR=zoneinfo 'CFLAGS= -fPIE ' 'LDFLAGS= -pie ' AWK=awk KSHELL=/bin/sh zones"
+      ],
+      [
+        515,
+        "[  667s] + /bin/make -j12 CC=aarch64-tizen-linux-gnu-clang TZDIR=zoneinfo-leaps 'CFLAGS= -fPIE ' 'LDFLAGS= -pie ' AWK=awk KSHELL=/bin/sh right_only"
+      ],
+      [
+        530,
+        "[  668s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        531,
+        "[  668s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        532,
+        "[  668s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        625,
+        "[  684s] Wrote: /home/abuild/rpmbuild/SRPMS/tzdata-2026d-2.1.src.rpm"
+      ],
+      [
+        626,
+        "[  685s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tzdata-2026d-2.1.aarch64.rpm"
+      ],
+      [
+        627,
+        "[  685s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tzdata-debugsource-2026d-2.1.aarch64.rpm"
+      ],
+      [
+        628,
+        "[  685s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/tzdata-debuginfo-2026d-2.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

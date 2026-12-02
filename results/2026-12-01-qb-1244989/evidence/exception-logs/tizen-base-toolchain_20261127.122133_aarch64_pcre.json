@@ -1,0 +1,142 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "pcre",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/pcre.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1085,
+  "bytes": 82138,
+  "sha256": "bfba5d6ae5abf45d9c2704295fa4f93ff8c7c08c65dcccd0aa761d7716b9a836",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "final-link": 2,
+    "rpm-write": 12
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  266s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-2.1"
+      ],
+      [
+        161,
+        "[  266s] [82/116] cumulate binutils-2.43-1.17"
+      ],
+      [
+        165,
+        "[  266s] [86/116] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        172,
+        "[  266s] [93/116] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        189,
+        "[  266s] [110/116] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  266s] [113/116] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        381,
+        "[  699s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        382,
+        "[  699s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        383,
+        "[  699s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        702,
+        "[  773s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        703,
+        "[  773s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        704,
+        "[  773s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        481,
+        "[  744s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ],
+      [
+        524,
+        "[  748s] checking for ld used by aarch64-tizen-linux-gnu-clang++... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        716,
+        "[  774s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/pcre-8.45; /bin/sh \"/home/abuild/rpmbuild/BUILD/pcre-8.45/libtool\"  --silent --tag CC --mode=relink aarch64-tizen-linux-gnu-clang -fvisibility=hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -fPIC -version-info 0:7:0 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libpcreposix.la -rpath /usr/lib64 libpcreposix_la-pcreposix.lo libpcre.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/pcre-8.45-1.13.aarch64)"
+      ],
+      [
+        722,
+        "[  774s] libtool: install: (cd /home/abuild/rpmbuild/BUILD/pcre-8.45; /bin/sh \"/home/abuild/rpmbuild/BUILD/pcre-8.45/libtool\"  --silent --tag CXX --mode=relink aarch64-tizen-linux-gnu-clang++ -fvisibility=hidden -fvisibility-inlines-hidden -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -version-info 0:2:0 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libpcrecpp.la -rpath /usr/lib64 libpcrecpp_la-pcrecpp.lo libpcrecpp_la-pcre_scanner.lo libpcrecpp_la-pcre_stringpiece.lo libpcre.la -inst-prefix-dir /home/abuild/rpmbuild/BUILDROOT/pcre-8.45-1.13.aarch64)"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1061,
+        "[  781s] Wrote: /home/abuild/rpmbuild/SRPMS/pcre-8.45-1.13.src.rpm"
+      ],
+      [
+        1062,
+        "[  781s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pcre-debugsource-8.45-1.13.aarch64.rpm"
+      ],
+      [
+        1063,
+        "[  781s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pcre-devel-8.45-1.13.aarch64.rpm"
+      ],
+      [
+        1064,
+        "[  782s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pcre-devel-static-8.45-1.13.aarch64.rpm"
+      ],
+      [
+        1065,
+        "[  782s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpcre-8.45-1.13.aarch64.rpm"
+      ],
+      [
+        1066,
+        "[  782s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpcreposix-8.45-1.13.aarch64.rpm"
+      ],
+      [
+        1067,
+        "[  782s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpcrecpp-8.45-1.13.aarch64.rpm"
+      ],
+      [
+        1068,
+        "[  782s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pcre-tools-8.45-1.13.aarch64.rpm"
+      ],
+      [
+        1069,
+        "[  782s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpcre-debuginfo-8.45-1.13.aarch64.rpm"
+      ],
+      [
+        1070,
+        "[  782s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpcreposix-debuginfo-8.45-1.13.aarch64.rpm"
+      ],
+      [
+        1071,
+        "[  783s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libpcrecpp-debuginfo-8.45-1.13.aarch64.rpm"
+      ],
+      [
+        1072,
+        "[  783s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pcre-tools-debuginfo-8.45-1.13.aarch64.rpm"
+      ]
+    ]
+  }
+}

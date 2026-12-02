@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "xdgmime",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/xdgmime.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 689,
+  "bytes": 62059,
+  "sha256": "0f9e368245ed7e0d491e1adee8f1d4c6897696a4f169b1dc1cab01eeb1797b0c",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 3,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[   24s] [45/110] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        143,
+        "[   24s] [67/110] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        154,
+        "[   24s] [78/110] cumulate binutils-2.43-1.7"
+      ],
+      [
+        159,
+        "[   24s] [83/110] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        180,
+        "[   24s] [104/110] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        182,
+        "[   24s] [106/110] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        352,
+        "[   94s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        353,
+        "[   94s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        354,
+        "[   94s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        373,
+        "[   94s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        497,
+        "[   95s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        498,
+        "[   95s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        499,
+        "[   95s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        448,
+        "[   95s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=implicit-function-declaration  -Wl,-zdefs -fvisibility=hidden -Wall -Wmissing-prototypes -Wno-sign-compare -g -DHAVE_MMAP -O2 -Xlinker --dependency-file=CMakeFiles/xdgmime.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libxdgmime.so.1 -o libxdgmime.so.1.1.0 CMakeFiles/xdgmime.dir/xdgmime/src/xdgmime.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimeglob.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimeint.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimemagic.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimealias.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimeparent.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimecache.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimeicon.c.o CMakeFiles/xdgmime.dir/xdgmime/src/xdgmimeglobs2.c.o"
+      ],
+      [
+        479,
+        "[   95s] /bin/armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=implicit-function-declaration  -Wl,-zdefs -fvisibility=hidden -Wall -Wmissing-prototypes -Wno-sign-compare -g -DHAVE_MMAP -O2 -Wl,--as-needed -rdynamic -Xlinker --dependency-file=CMakeFiles/xdgmime_test.dir/link.d CMakeFiles/xdgmime_test.dir/xdgmime_test.c.o -o xdgmime_test  ../libxdgmime.so.1.1.0"
+      ],
+      [
+        481,
+        "[   95s] /bin/armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wno-error=implicit-function-declaration  -Wl,-zdefs -fvisibility=hidden -Wall -Wmissing-prototypes -Wno-sign-compare -g -DHAVE_MMAP -O2 -Wl,--as-needed -rdynamic -Xlinker --dependency-file=CMakeFiles/xdgmime_unittest.dir/link.d CMakeFiles/xdgmime_unittest.dir/xdgmime_unittest.c.o -o xdgmime_unittest  ../libxdgmime.so.1.1.0"
+      ]
+    ],
+    "rpm-write": [
+      [
+        669,
+        "[   98s] Wrote: /home/abuild/rpmbuild/SRPMS/xdgmime-0.0.20-1.1.src.rpm"
+      ],
+      [
+        670,
+        "[   98s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xdgmime-0.0.20-1.1.armv7l.rpm"
+      ],
+      [
+        671,
+        "[   98s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xdgmime-debugsource-0.0.20-1.1.armv7l.rpm"
+      ],
+      [
+        672,
+        "[   98s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xdgmime-devel-0.0.20-1.1.armv7l.rpm"
+      ],
+      [
+        673,
+        "[   99s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/xdgmime-debuginfo-0.0.20-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

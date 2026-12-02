@@ -1,0 +1,14 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "system-plugin-backend-deviced-headless",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/system-plugin-backend-deviced-headless.buildlog.txt",
+  "status": 404,
+  "limit": "",
+  "lines": 0,
+  "bytes": 0,
+  "sha256": "",
+  "matches": {},
+  "evidence": {},
+  "error": "HTTP Error 404: Not Found"
+}

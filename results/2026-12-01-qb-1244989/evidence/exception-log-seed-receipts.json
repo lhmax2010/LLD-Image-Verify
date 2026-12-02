@@ -1,0 +1,983 @@
+[
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "aarch64",
+    "package": "boost",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/boost.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 24820,
+    "bytes": 3213438,
+    "sha256": "1742ccb979b5b6d92ac514880b082d4a27770d539c81458b0bed1212194c6599",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 7,
+      "rpm-write": 58
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "aarch64",
+    "package": "glibc",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/glibc.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 28752,
+    "bytes": 17441436,
+    "sha256": "8de4062bec9330e1f43207c8da2551ae6e52b90a46112a43ec5de36b8fc859ea",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 17,
+      "final-link": 310,
+      "configured-linker": 1,
+      "rpm-write": 16
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "aarch64",
+    "package": "icu",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/icu.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 7909,
+    "bytes": 1217885,
+    "sha256": "d3c14f3c392d503967d395390536ec6fefb515dc58f1b9969f16246b778b1a76",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "rust-driver": 1,
+      "final-link": 27,
+      "rpm-write": 10
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "aarch64",
+    "package": "libsndfile",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libsndfile.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 993,
+    "bytes": 65610,
+    "sha256": "bcdb959af4dcc62241daf973aabb70c8bc769935e3ec55f1a05ef3853917f65c",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 2,
+      "rpm-write": 5
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "aarch64",
+    "package": "llvm",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/llvm.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 16599,
+    "bytes": 1815829,
+    "sha256": "cb1d10b3d2e4f36211e2bd1a21c8e8fb3f208b409eca37249bc935a966c287ff",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 8,
+      "configured-linker": 1,
+      "explicit-link-mode": 1,
+      "rpm-write": 23
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "aarch64",
+    "package": "rust",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/rust.buildlog.txt",
+    "status": 404,
+    "limit": "",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "",
+    "matches": {},
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "aarch64",
+    "package": "toybox",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/toybox.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 2602,
+    "bytes": 149607,
+    "sha256": "8cbcfa2015cb45318715d0fbe3ce97636825ef36878eead57652684eb153cc27",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "rpm-write": 4
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "aarch64",
+    "package": "util-linux",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/util-linux.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 4375,
+    "bytes": 1535978,
+    "sha256": "60f95ac5128e0833d346290bf2f93b0f03f6b2a6946ac5f299130c40c5129cdd",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 3,
+      "final-link": 271,
+      "rpm-write": 27
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "armv7l",
+    "package": "boost",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/boost.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 28314,
+    "bytes": 3532361,
+    "sha256": "2bf476a78c461e50f42c77a8fa37f3180e4d5948bdb2be784b85cdad00df9a90",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 7,
+      "rpm-write": 64
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "armv7l",
+    "package": "glibc",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/glibc.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 27196,
+    "bytes": 17807712,
+    "sha256": "398d53540f2f3be9c496bbc7f03d57acddcc32867c13ecab8e5e0fdf8381e516",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 16,
+      "final-link": 307,
+      "configured-linker": 1,
+      "rpm-write": 16
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "armv7l",
+    "package": "icu",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/icu.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 7909,
+    "bytes": 1220670,
+    "sha256": "8ba93bba54f86b66988cdd4a409e5cf771e531502261aa65af7113646f2652da",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "final-link": 27,
+      "rpm-write": 10
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "armv7l",
+    "package": "libsndfile",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/libsndfile.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 974,
+    "bytes": 64505,
+    "sha256": "f613414b6d1592fd2740b5b004bb252c7c8636bcd8b36c96071400fc48f0a631",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 2,
+      "rpm-write": 5
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "armv7l",
+    "package": "llvm",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/llvm.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 15714,
+    "bytes": 1695291,
+    "sha256": "7817056f3bd79474c93187eef262f673056488717396b1cc30ae2dcf94f503f3",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 8,
+      "configured-linker": 1,
+      "explicit-link-mode": 1,
+      "rpm-write": 23
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "armv7l",
+    "package": "rust",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/rust.buildlog.txt",
+    "status": 404,
+    "limit": "",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "",
+    "matches": {},
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "armv7l",
+    "package": "toybox",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/toybox.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 2609,
+    "bytes": 148123,
+    "sha256": "86acf66e1e235295503314b27ba381346d96dedca72561db881540e2f42d77ca",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "rpm-write": 4
+    }
+  },
+  {
+    "repo": "tizen-base-toolchain_20261127.122133",
+    "arch": "armv7l",
+    "package": "util-linux",
+    "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/util-linux.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 4370,
+    "bytes": 1616211,
+    "sha256": "27e6c4460ceedfabfec930598cb9bf0522096442afd78e0193699b5ff1262bdd",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 3,
+      "final-link": 271,
+      "rpm-write": 27
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "angle",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/angle.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 5873,
+    "bytes": 1502836,
+    "sha256": "b621bb60d0760c54ce8ba93d856d4e6fa46e09ab3e83958edb0f0779edd1011a",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "explicit-link-mode": 6,
+      "final-link": 4,
+      "rpm-write": 4
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "appcore-agent",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/appcore-agent.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 1391,
+    "bytes": 171377,
+    "sha256": "f71cd7b03edd7f4e3de813199830c5b92f41da5bb59ef4288526b9141b346c01",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 8,
+      "final-link": 3,
+      "rust-driver": 2,
+      "rpm-write": 12
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "bundle",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/bundle.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 2018,
+    "bytes": 199577,
+    "sha256": "d763b0d8d0fd9ae96aaa45d5c6e2187be4c72b56f5523ac13015cff7b4633f7c",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 8,
+      "final-link": 9,
+      "rust-driver": 4,
+      "rpm-write": 28
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "dbus",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/dbus.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 5435,
+    "bytes": 1434804,
+    "sha256": "cebe8d81d465f89ea209568596b19e5e5b4f5f559fa31d9a61d983e1a8ede76f",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 4,
+      "final-link": 145,
+      "rpm-write": 11
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "hdf5",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/hdf5.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 16523,
+    "bytes": 2190560,
+    "sha256": "8ea770bbca9ebc1bb0c40b5720dfb4af44cc888149cfb3facd3ae2dc80760287",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 8,
+      "configured-linker": 2,
+      "final-link": 368,
+      "rpm-write": 21
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "lapack",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/lapack.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 30688,
+    "bytes": 5838284,
+    "sha256": "8cce118707a5e8fbc0d82f84f6a6338f0e629dee99b0cbca4849a043ddb47d7e",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 8,
+      "final-link": 44,
+      "rpm-write": 19
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "linux-rpi",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/linux-rpi.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 15447,
+    "bytes": 971429,
+    "sha256": "6cd0e8568e23a40a76dd058169c8fb632553f24b887715130fc6b6e9077b9818",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 4,
+      "kbuild-ld-m": 120,
+      "rpm-write": 16
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "linux-tizen-modules",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/linux-tizen-modules.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 968,
+    "bytes": 71345,
+    "sha256": "47528f3b004713ea67735056225fa01d0e87412b1098a50cb09f68619cf08902",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "kbuild-ld-m": 24,
+      "configured-linker": 4,
+      "rpm-write": 8
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "nnfw",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/nnfw.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 1188,
+    "bytes": 112940,
+    "sha256": "9b4fb0063456bfe4383f7fa0dd6bbf4472b9911ddf4e087861c2abb6f92c4e95",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 8,
+      "rpm-write": 6
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "nntrainer",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/nntrainer.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 1839,
+    "bytes": 166007,
+    "sha256": "e6b740cbbfc7701b263bb6a0db74a93defbfa3c1ad0d397a291ef1537ca69fd9",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 2,
+      "rpm-write": 24
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "onnxruntime",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/onnxruntime.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 12024,
+    "bytes": 1583463,
+    "sha256": "fb974ecfb9f5357ed8e5c4501e8b98b620d1317238f0b61f4cface560c8abf60",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 8,
+      "rpm-write": 6
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "openblas",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/openblas.buildlog.txt",
+    "status": 200,
+    "limit": "bytes",
+    "lines": 32621,
+    "bytes": 20973931,
+    "sha256": "04eb74282a8bad0b330c1825048ba47153427eb9d1436b539bf785b5c13877b7",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 6,
+      "final-link": 4
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "pkgmgr-server",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/pkgmgr-server.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 2518,
+    "bytes": 652541,
+    "sha256": "a092be16f726d6e53971073ba26b49daedc6feb368109e7acd73d186b2725b30",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 7,
+      "final-link": 5,
+      "rpm-write": 4
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "pulseaudio",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/pulseaudio.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 3217,
+    "bytes": 644165,
+    "sha256": "73823d402c9ac625bdf5c711f22d0c33894137e0e74c7f2ca7142d7d54418642",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 2,
+      "final-link": 86,
+      "rpm-write": 27
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "rust",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/rust.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 692,
+    "bytes": 65537,
+    "sha256": "7aace5e178a0953ba4cbff7f92ed92fcd421edd454be9c73320807dfd912119d",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "rust-driver": 1,
+      "rpm-write": 6
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "rust-dlog",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/rust-dlog.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 543,
+    "bytes": 51760,
+    "sha256": "48d4d29bebbb0d942e1d8865bdf4b994e76caede5424e35ecc34891a5934162c",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 6,
+      "rust-driver": 11,
+      "rpm-write": 10
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "rust-regex",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/rust-regex.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 308,
+    "bytes": 18737,
+    "sha256": "7cdcb4fd915694b5d1b0bc57a807c42c0179d8f5a6e0532c8494ddad1db8b39f",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 6,
+      "rust-driver": 1,
+      "rpm-write": 2
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "systemd",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/systemd.buildlog.txt",
+    "status": 200,
+    "limit": "bytes",
+    "lines": 251800,
+    "bytes": 20971638,
+    "sha256": "79de0b47e81e503c480b99bdb1b30f53557c8e4cbe282da44828f13863fe5ebc",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 7,
+      "configured-linker": 3
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "u-boot-tools",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/u-boot-tools.buildlog.txt",
+    "status": 404,
+    "limit": "",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "",
+    "matches": {},
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "wayland",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/wayland.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 763,
+    "bytes": 52765,
+    "sha256": "5a286ed949b4943b6599e0f84023bf447cc0603291d682f44b9956c72cf8e592",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 2,
+      "rpm-write": 12
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "aarch64",
+    "package": "yaca",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/yaca.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 1436,
+    "bytes": 233039,
+    "sha256": "19cacdfe00854f2dff68323169c43c7f1bd6bee5ad0bb2e1699f42f8908ae37b",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 8,
+      "final-link": 22,
+      "rpm-write": 10
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "angle",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/angle.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 1853,
+    "bytes": 1185736,
+    "sha256": "83d0ca9c0ea2e0fc8af5a68a29e78a29c776504cf994f78df44c50b1b756ccb9",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "explicit-link-mode": 5,
+      "final-link": 4,
+      "rpm-write": 4
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "appcore-agent",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/appcore-agent.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 1253,
+    "bytes": 162109,
+    "sha256": "6f7369a267f8aafe30958025176cc758b3f0a30b2a20fee5f0d4563f1c93aeeb",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 8,
+      "final-link": 3,
+      "rust-driver": 2,
+      "rpm-write": 12
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "bundle",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/bundle.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 2016,
+    "bytes": 200859,
+    "sha256": "7e64d37cbe3e12720a3371f0f655bf72f5cd004f9b90f8d9e12abc51157c0058",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 8,
+      "final-link": 9,
+      "rust-driver": 4,
+      "rpm-write": 28
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "dbus",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/dbus.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 5437,
+    "bytes": 1481646,
+    "sha256": "bade2cc38558b75e0b413082fac028cd6f17c6bc15f583f53d3991b20472e828",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 4,
+      "final-link": 145,
+      "rpm-write": 11
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "hdf5",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/hdf5.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 16438,
+    "bytes": 2326947,
+    "sha256": "bd2f7482b2b85a288b99f54148c8b6cb360679a76a9e03bd5f7f36012800786c",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 8,
+      "configured-linker": 2,
+      "final-link": 368,
+      "rpm-write": 21
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "lapack",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/lapack.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 30819,
+    "bytes": 6270012,
+    "sha256": "e26bf926d2dae9ce1ab82d128f9d0e381db64c2ddcf3e672c0fa6bffc5060fc7",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 8,
+      "final-link": 45,
+      "rpm-write": 19
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "linux-rpi",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/linux-rpi.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 15267,
+    "bytes": 937692,
+    "sha256": "f817de3fec1e74f8fae9bad3b69cf203cb3d8eade0e3205c997f4a5ccdd5bc88",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 4,
+      "kbuild-ld-m": 104,
+      "rpm-write": 16
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "linux-tizen-modules",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/linux-tizen-modules.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 795,
+    "bytes": 52284,
+    "sha256": "8e2af015c5e35bb522c2165b1f701cf8a42caab8b9af92b2b9b529bf198afd25",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 2,
+      "kbuild-ld-m": 14,
+      "rpm-write": 4
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "nnfw",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/nnfw.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 1165,
+    "bytes": 110923,
+    "sha256": "0956b11c9a0e0444ec7c8f87918fb38c88e61cb9cfbcdf5f068dd7e422ef378d",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 8,
+      "rpm-write": 6
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "nntrainer",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/nntrainer.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 1894,
+    "bytes": 173072,
+    "sha256": "89eaeb6794430172f5b9ddd8ea41bcbe119b9c9d53f6eb5ddcd76024e78ec482",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 2,
+      "rpm-write": 24
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "onnxruntime",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/onnxruntime.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 22096,
+    "bytes": 3420867,
+    "sha256": "2275cf5b384de25af284d95373b9e43abd7d7edf523a8522de800e22b8833d44",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 8,
+      "rpm-write": 6
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "openblas",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/openblas.buildlog.txt",
+    "status": 200,
+    "limit": "bytes",
+    "lines": 31390,
+    "bytes": 20973395,
+    "sha256": "efb545d389efe19e7efe5629a7979d2887da34d3af261a345bba93f1df66d4bb",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 6,
+      "final-link": 4
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "pkgmgr-server",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/pkgmgr-server.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 2553,
+    "bytes": 674791,
+    "sha256": "d0fc5fe7cab374e2eb826c98d8bbc847322fb82d51060d5500865231b870a82d",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 7,
+      "final-link": 5,
+      "rpm-write": 4
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "pulseaudio",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/pulseaudio.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 3393,
+    "bytes": 682296,
+    "sha256": "ac0e4e3464f058ac4a484c87582db1b2dadacd839379d6e6dfe9be38c1dbc9c0",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 2,
+      "final-link": 86,
+      "rpm-write": 27
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "rust",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/rust.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 679,
+    "bytes": 64895,
+    "sha256": "a389827da251789557f17e756f99d9af08a85ff72ddd1b24bb91a8a02acc8390",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "rust-driver": 1,
+      "rpm-write": 6
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "rust-dlog",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/rust-dlog.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 549,
+    "bytes": 51995,
+    "sha256": "19a01d2a163c7a2d185db0a2d4ac0e79ff0b9f72a68078713bc2b78237652142",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 6,
+      "rust-driver": 11,
+      "rpm-write": 10
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "rust-regex",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/rust-regex.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 311,
+    "bytes": 19275,
+    "sha256": "5d663f06589e1aa0eece3fb045905e97d8f29e2519cc046c7383e0d01600f559",
+    "matches": {
+      "build-root": 7,
+      "compiler-export": 6,
+      "rust-driver": 1,
+      "rpm-write": 2
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "systemd",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/systemd.buildlog.txt",
+    "status": 200,
+    "limit": "bytes",
+    "lines": 251734,
+    "bytes": 20971536,
+    "sha256": "25b7f839091c1742eeb362bacc6ebbdfecf9777af8f1ef1caae49d54a8fe7a0b",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 7,
+      "configured-linker": 3
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "u-boot-tools",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/u-boot-tools.buildlog.txt",
+    "status": 404,
+    "limit": "",
+    "lines": 0,
+    "bytes": 0,
+    "sha256": "",
+    "matches": {},
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "wayland",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/wayland.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 767,
+    "bytes": 52742,
+    "sha256": "d1e7d3883aecbe09af046387c95bc3f7c1b08318e709969d6ef76768c0050b7c",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 6,
+      "configured-linker": 2,
+      "rpm-write": 12
+    }
+  },
+  {
+    "repo": "tizen-unified-toolchain_20261201.085118",
+    "arch": "armv7l",
+    "package": "yaca",
+    "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/yaca.buildlog.txt",
+    "status": 200,
+    "limit": "",
+    "lines": 1440,
+    "bytes": 243693,
+    "sha256": "15a16c3c9d95e920b7df05960a7dcfbf68e2819b7a1a9839a54054bc1b8aa9e8",
+    "matches": {
+      "build-root": 6,
+      "compiler-export": 8,
+      "final-link": 22,
+      "rpm-write": 10
+    }
+  }
+]

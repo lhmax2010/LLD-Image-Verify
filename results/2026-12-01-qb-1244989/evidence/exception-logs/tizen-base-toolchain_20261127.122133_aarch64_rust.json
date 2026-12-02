@@ -1,0 +1,14 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "rust",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/rust.buildlog.txt",
+  "status": 404,
+  "limit": "",
+  "lines": 0,
+  "bytes": 0,
+  "sha256": "",
+  "matches": {},
+  "evidence": {},
+  "error": "HTTP Error 404: Not Found"
+}

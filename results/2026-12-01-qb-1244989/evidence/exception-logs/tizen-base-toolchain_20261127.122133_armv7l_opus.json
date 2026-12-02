@@ -1,0 +1,99 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "opus",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/opus.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 856,
+  "bytes": 51905,
+  "sha256": "1a65807b7edf548675ceedbb1ae43ecd07781bfa2b38080f2823c270f29c6189",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[   22s] [45/108] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        144,
+        "[   22s] [68/108] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        153,
+        "[   22s] [77/108] cumulate binutils-2.43-1.7"
+      ],
+      [
+        158,
+        "[   22s] [82/108] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        178,
+        "[   22s] [102/108] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        180,
+        "[   22s] [104/108] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        361,
+        "[   71s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        362,
+        "[   71s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        363,
+        "[   71s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        727,
+        "[  110s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        728,
+        "[  110s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        729,
+        "[  110s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        397,
+        "[   77s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        834,
+        "[  116s] Wrote: /home/abuild/rpmbuild/SRPMS/opus-1.3.1-2.1.src.rpm"
+      ],
+      [
+        835,
+        "[  116s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/opus-1.3.1-2.1.armv7l.rpm"
+      ],
+      [
+        836,
+        "[  117s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/opus-debugsource-1.3.1-2.1.armv7l.rpm"
+      ],
+      [
+        837,
+        "[  117s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/opus-devel-1.3.1-2.1.armv7l.rpm"
+      ],
+      [
+        838,
+        "[  117s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/opus-debuginfo-1.3.1-2.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

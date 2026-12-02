@@ -1,0 +1,131 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "wayland",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/wayland.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 763,
+  "bytes": 52765,
+  "sha256": "5a286ed949b4943b6599e0f84023bf447cc0603291d682f44b9956c72cf8e592",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "rpm-write": 12
+  },
+  "evidence": {
+    "build-root": [
+      [
+        78,
+        "[   17s] [47/139] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        123,
+        "[   18s] [92/139] keeping binutils-2.43-1.17"
+      ],
+      [
+        128,
+        "[   18s] [97/139] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        137,
+        "[   18s] [106/139] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        162,
+        "[   18s] [131/139] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        165,
+        "[   18s] [134/139] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        305,
+        "[   32s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        306,
+        "[   32s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        307,
+        "[   32s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        486,
+        "[   88s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        487,
+        "[   88s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        488,
+        "[   88s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        321,
+        "[   72s] C linker for the host machine: aarch64-tizen-linux-gnu-clang ld.lld 22.1.8"
+      ],
+      [
+        362,
+        "[   72s] C++ linker for the host machine: aarch64-tizen-linux-gnu-clang++ ld.lld 22.1.8"
+      ]
+    ],
+    "rpm-write": [
+      [
+        739,
+        "[  108s] Wrote: /home/abuild/rpmbuild/SRPMS/wayland-1.23.1-0.src.rpm"
+      ],
+      [
+        740,
+        "[  109s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/wayland-debugsource-1.23.1-0.aarch64.rpm"
+      ],
+      [
+        741,
+        "[  109s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwayland-client-1.23.1-0.aarch64.rpm"
+      ],
+      [
+        742,
+        "[  110s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwayland-cursor-1.23.1-0.aarch64.rpm"
+      ],
+      [
+        743,
+        "[  110s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwayland-server-1.23.1-0.aarch64.rpm"
+      ],
+      [
+        744,
+        "[  110s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwayland-egl-1.23.1-0.aarch64.rpm"
+      ],
+      [
+        745,
+        "[  111s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/wayland-devel-1.23.1-0.aarch64.rpm"
+      ],
+      [
+        746,
+        "[  111s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwayland-client-debuginfo-1.23.1-0.aarch64.rpm"
+      ],
+      [
+        747,
+        "[  111s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwayland-cursor-debuginfo-1.23.1-0.aarch64.rpm"
+      ],
+      [
+        748,
+        "[  112s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwayland-server-debuginfo-1.23.1-0.aarch64.rpm"
+      ],
+      [
+        749,
+        "[  112s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libwayland-egl-debuginfo-1.23.1-0.aarch64.rpm"
+      ],
+      [
+        750,
+        "[  112s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/wayland-devel-debuginfo-1.23.1-0.aarch64.rpm"
+      ]
+    ]
+  }
+}

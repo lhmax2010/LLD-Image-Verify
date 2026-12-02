@@ -1,0 +1,158 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "armv7l",
+  "package": "appcore-agent",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/armv7l/succeeded/appcore-agent.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1253,
+  "bytes": 162109,
+  "sha256": "6f7369a267f8aafe30958025176cc758b3f0a30b2a20fee5f0d4563f1c93aeeb",
+  "matches": {
+    "build-root": 7,
+    "compiler-export": 8,
+    "final-link": 3,
+    "rust-driver": 2,
+    "rpm-write": 12
+  },
+  "evidence": {
+    "build-root": [
+      [
+        313,
+        "[    6s] [75/372] keeping clang-accel-x86_64-armv7l-0.4-2.2"
+      ],
+      [
+        354,
+        "[    6s] [116/372] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        359,
+        "[    6s] [121/372] cumulate rust-1.90.0-1"
+      ],
+      [
+        386,
+        "[    7s] [148/372] keeping binutils-2.43-1.18"
+      ],
+      [
+        409,
+        "[    7s] [171/372] keeping gcc-14.2.0-1.12"
+      ],
+      [
+        492,
+        "[    7s] [254/372] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        497,
+        "[    7s] [259/372] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        698,
+        "[   33s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        699,
+        "[   33s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        700,
+        "[   33s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        722,
+        "[   33s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        723,
+        "[   33s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        884,
+        "[  191s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        885,
+        "[  191s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        886,
+        "[  191s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        831,
+        "[   50s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Werror -Wl,-zdefs -fvisibility=hidden -Wl,--as-needed -std=c++23 -Xlinker --dependency-file=CMakeFiles/appcore-agent.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libappcore-agent.so.1 -o libappcore-agent.so.1.7.10 \"CMakeFiles/appcore-agent.dir/job-handler.cc.o\" \"CMakeFiles/appcore-agent.dir/job-manager.cc.o\" \"CMakeFiles/appcore-agent.dir/job.cc.o\" \"CMakeFiles/appcore-agent.dir/service_app_main.cc.o\" \"CMakeFiles/appcore-agent.dir/event_loop/ecore_event_loop.cc.o\" \"CMakeFiles/appcore-agent.dir/event_loop/event_loop_factory.cc.o\" \"CMakeFiles/appcore-agent.dir/event_loop/tcore_event_loop.cc.o\"  -lapp-core-cpp -laul -lbundle -lcapi-base-common -lglib-2.0 -lxdgmime -lvconf -ldlog -lcapi-appfw-app-common -lcapi-base-common -lapp-core-cpp -lcapi-appfw-app-control -lcapi-appfw-app-control-uri -lcapi-base-common -lcapi-system-info -lcapi-base-common -ldlog -lecore -lefl -leo -leina -lpthread -lm -lrt -ldl -lvconf -ldl -lapp-core-cpp -laul -lbundle -lcapi-base-common -lglib-2.0 -lxdgmime -ldlog -lcapi-appfw-app-common -lcapi-appfw-app-control -lcapi-appfw-app-control-uri -lcapi-system-info -lecore -lefl -leo -leina -lpthread -lm -lrt -ldl -ldl"
+      ],
+      [
+        853,
+        "[   52s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Werror -Wl,-zdefs -fvisibility=hidden -Wl,--as-needed -std=c++23 -Xlinker --dependency-file=CMakeFiles/capi-appfw-united-service.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libcapi-appfw-united-service.so.1 -o libcapi-appfw-united-service.so.1.7.10 \"CMakeFiles/capi-appfw-united-service.dir/exception.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/locale_changed_event_args.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/low_battery_event_args.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/low_memory_event_args.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/region_format_changed_event_args.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/service.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/service_assembly.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/service_info.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/service_manager.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/stub_service.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/stub_service_info.cc.o\" \"CMakeFiles/capi-appfw-united-service.dir/stub_service_manager.cc.o\"  -lapp-core-cpp -laul -lbundle -lcapi-base-common -lglib-2.0 -lxdgmime -lvconf -ldlog -lcapi-appfw-app-common -lcapi-base-common -lapp-core-cpp -lcapi-appfw-app-control -lcapi-appfw-app-control-uri -lcapi-base-common -ldlog -lpkgmgr-info -lglib-2.0 -lparcel -lcapi-base-common -ltizen-core -lcapi-base-common -lvconf -ldl -lpthread -lapp-core-cpp -laul -lbundle -lglib-2.0 -lxdgmime -ldlog -lcapi-appfw-app-common -lcapi-appfw-app-control -lcapi-appfw-app-control-uri -lpkgmgr-info -lparcel -ltizen-core -ldl -lpthread"
+      ],
+      [
+        859,
+        "[   54s] /bin/armv7l-tizen-linux-gnueabi-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Werror -Wl,-zdefs -fvisibility=hidden -Wl,--as-needed -std=c++23 -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -rdynamic -Xlinker --dependency-file=CMakeFiles/appcore-agent-test.dir/link.d \"CMakeFiles/appcore-agent-test.dir/service_app_cpp_test.cc.o\" \"CMakeFiles/appcore-agent-test.dir/service_app_test.cc.o\" \"CMakeFiles/appcore-agent-test.dir/mock/appcore_mock.cc.o\" \"CMakeFiles/appcore-agent-test.dir/mock/test_fixture.cc.o\" \"CMakeFiles/appcore-agent-test.dir/__/__/src/appcore-agent/event_loop/tcore_event_loop.cc.o\" -o appcore-agent-test  -lapp-core-cpp -lbundle -lcapi-base-common -lcapi-appfw-app-control -lcapi-appfw-app-control-uri -lcapi-base-common -ldlog -lglib-2.0 -lgmock -lgtest ../../src/appcore-agent/libappcore-agent.so.1.7.10 -laul -lxdgmime -lvconf -lcapi-appfw-app-common -lcapi-system-info -lecore -lefl -leo -leina -lpthread -lm -lrt -ldl -lvconf -lcapi-appfw-app-common -lcapi-system-info -lecore -lefl -leo -leina -lpthread -lm -lrt -ldl -lapp-core-cpp -lbundle -lcapi-base-common -lcapi-appfw-app-control -lcapi-appfw-app-control-uri -lcapi-base-common -lcapi-appfw-app-control -lcapi-appfw-app-control-uri -lglib-2.0 -ldlog -ldl"
+      ]
+    ],
+    "rust-driver": [
+      [
+        868,
+        "[   54s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib/libstd-82981c869470ee41.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib/rustlib -L/usr/lib/rustlib/dylib --crate-type=dylib --crate-name=appcore_agent --extern app_common=/usr/lib/rustlib/dylib/libapp_common.so --extern app_control=/usr/lib/rustlib/dylib/libapp_control.so -L native=./src/appcore-agent/ --extern libc=/usr/lib/rustlib/dylib/liblibc.so ./src/rust-appcore-agent/src/lib.rs"
+      ],
+      [
+        873,
+        "[   67s] + /usr/bin/rustc -C prefer-dynamic --extern std=/usr/lib/libstd-82981c869470ee41.so -C codegen-units=1 -C debuginfo=2 -C opt-level=3 -C relocation-model=pic -C overflow-checks=on -C symbol-mangling-version=v0 -L/usr/lib/rustlib -L/usr/lib/rustlib/dylib --test --crate-type=bin --extern mockall=/usr/lib/rustlib/dylib/libmockall.so --extern mockall_double=/usr/lib/rustlib/dylib/libmockall_double.so --crate-name=unittests_appcore_agent -L native=./src/appcore-agent/ --extern libc=/usr/lib/rustlib/dylib/liblibc.so ./src/rust-appcore-agent/src/lib.rs"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1230,
+        "[  196s] Wrote: /home/abuild/rpmbuild/SRPMS/appcore-agent-1.7.10-1.src.rpm"
+      ],
+      [
+        1231,
+        "[  196s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/appcore-agent-1.7.10-1.armv7l.rpm"
+      ],
+      [
+        1232,
+        "[  196s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/appcore-agent-debugsource-1.7.10-1.armv7l.rpm"
+      ],
+      [
+        1233,
+        "[  196s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/appcore-agent-devel-1.7.10-1.armv7l.rpm"
+      ],
+      [
+        1234,
+        "[  196s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/capi-appfw-service-application-devel-1.7.10-1.armv7l.rpm"
+      ],
+      [
+        1235,
+        "[  196s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/rust-appcore-agent-1.7.10-1.armv7l.rpm"
+      ],
+      [
+        1236,
+        "[  196s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/capi-appfw-united-service-1.7.10-1.armv7l.rpm"
+      ],
+      [
+        1237,
+        "[  196s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/capi-appfw-united-service-devel-1.7.10-1.armv7l.rpm"
+      ],
+      [
+        1238,
+        "[  197s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/appcore-agent-unittests-1.7.10-1.armv7l.rpm"
+      ],
+      [
+        1239,
+        "[  197s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/appcore-agent-debuginfo-1.7.10-1.armv7l.rpm"
+      ],
+      [
+        1240,
+        "[  197s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/capi-appfw-united-service-debuginfo-1.7.10-1.armv7l.rpm"
+      ],
+      [
+        1241,
+        "[  198s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/appcore-agent-unittests-debuginfo-1.7.10-1.armv7l.rpm"
+      ]
+    ]
+  }
+}

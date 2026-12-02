@@ -1,0 +1,210 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "libgpg-error",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/libgpg-error.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1117,
+  "bytes": 132009,
+  "sha256": "0a1a2396f0314eead8adf2a02041206476d65d4388e12842367bae93f68aef90",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 36,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   34s] [44/111] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        159,
+        "[   34s] [80/111] cumulate binutils-2.43-1.8"
+      ],
+      [
+        162,
+        "[   34s] [83/111] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        170,
+        "[   34s] [91/111] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        184,
+        "[   34s] [105/111] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        187,
+        "[   34s] [108/111] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        375,
+        "[  180s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        376,
+        "[  180s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        377,
+        "[  180s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        871,
+        "[  288s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        872,
+        "[  288s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        873,
+        "[  288s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        493,
+        "[  243s] checking for ld used by aarch64-tizen-linux-gnu-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        690,
+        "[  275s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o gen-posix-lock-obj gen-posix-lock-obj.o"
+      ],
+      [
+        691,
+        "[  275s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o gen-posix-lock-obj gen-posix-lock-obj.o"
+      ],
+      [
+        769,
+        "[  276s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-undefined  -Wl,--version-script=./gpg-error.vers  -version-info 42:1:42 -Wl,-z,relro,--as-needed -Wl,--gc-sections -o libgpg-error.la -rpath /usr/lib64 libgpg_error_la-posix-lock.lo libgpg_error_la-posix-thread.lo libgpg_error_la-spawn-posix.lo libgpg_error_la-init.lo libgpg_error_la-version.lo libgpg_error_la-estream.lo libgpg_error_la-estream-printf.lo libgpg_error_la-strsource.lo libgpg_error_la-strerror.lo libgpg_error_la-code-to-errno.lo libgpg_error_la-code-from-errno.lo libgpg_error_la-visibility.lo libgpg_error_la-sysutils.lo libgpg_error_la-stringutils.lo libgpg_error_la-strlist.lo libgpg_error_la-name-value.lo libgpg_error_la-syscall-clamp.lo libgpg_error_la-logging.lo libgpg_error_la-b64dec.lo libgpg_error_la-b64enc.lo libgpg_error_la-argparse.lo"
+      ],
+      [
+        770,
+        "[  277s] libtool: link: aarch64-tizen-linux-gnu-clang -shared  -fPIC -DPIC  -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -Wl,--version-script=./gpg-error.vers -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections    .libs/libgpg_error_la-posix-lock.o .libs/libgpg_error_la-posix-thread.o .libs/libgpg_error_la-spawn-posix.o .libs/libgpg_error_la-init.o .libs/libgpg_error_la-version.o .libs/libgpg_error_la-estream.o .libs/libgpg_error_la-estream-printf.o .libs/libgpg_error_la-strsource.o .libs/libgpg_error_la-strerror.o .libs/libgpg_error_la-code-to-errno.o .libs/libgpg_error_la-code-from-errno.o .libs/libgpg_error_la-visibility.o .libs/libgpg_error_la-sysutils.o .libs/libgpg_error_la-stringutils.o .libs/libgpg_error_la-strlist.o .libs/libgpg_error_la-name-value.o .libs/libgpg_error_la-syscall-clamp.o .libs/libgpg_error_la-logging.o .libs/libgpg_error_la-b64dec.o .libs/libgpg_error_la-b64enc.o .libs/libgpg_error_la-argparse.o   -Wl,-soname -Wl,libgpg-error.so.0 -o .libs/libgpg-error.so.0.42.1"
+      ],
+      [
+        774,
+        "[  277s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden  -Wl,-z,relro,--as-needed -Wl,--gc-sections -o gpg-error gpg_error-strsource-sym.o gpg_error-strerror-sym.o gpg_error-gpg-error.o libgpg-error.la"
+      ],
+      [
+        775,
+        "[  277s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o .libs/gpg-error gpg_error-strsource-sym.o gpg_error-strerror-sym.o gpg_error-gpg-error.o  ./.libs/libgpg-error.so -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        808,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-strerror t-strerror.o ../src/libgpg-error.la"
+      ],
+      [
+        809,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-argparse t-argparse.o ../src/libgpg-error.la"
+      ],
+      [
+        810,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-syserror t-syserror.o ../src/libgpg-error.la"
+      ],
+      [
+        811,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-malloc t-malloc.o ../src/libgpg-error.la"
+      ],
+      [
+        812,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-spawn t-spawn.o ../src/libgpg-error.la"
+      ],
+      [
+        814,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-version t-version.o ../src/libgpg-error.la"
+      ],
+      [
+        816,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-lock t-lock.o ../src/libgpg-error.la"
+      ],
+      [
+        818,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-b64 t-b64.o ../src/libgpg-error.la"
+      ],
+      [
+        820,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-logging t-logging.o ../src/libgpg-error.la"
+      ],
+      [
+        821,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-stringutils t-stringutils.o ../src/libgpg-error.la"
+      ],
+      [
+        822,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-lock-single-posix t-lock-single-posix.o ../src/libgpg-error.la"
+      ],
+      [
+        823,
+        "[  287s] /bin/sh ../libtool  --tag=CC   --mode=link aarch64-tizen-linux-gnu-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -no-install -Wl,-z,relro,--as-needed -Wl,--gc-sections -o t-printf t-printf.o ../src/libgpg-error.la"
+      ],
+      [
+        824,
+        "[  287s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o t-strerror t-strerror.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        825,
+        "[  287s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o t-syserror t-syserror.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        826,
+        "[  287s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o t-lock t-lock.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        827,
+        "[  287s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o t-argparse t-argparse.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        828,
+        "[  287s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o t-spawn t-spawn.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        829,
+        "[  287s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o t-malloc t-malloc.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs -Wl,-rpath -Wl,/usr/lib64"
+      ],
+      [
+        830,
+        "[  287s] libtool: link: aarch64-tizen-linux-gnu-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -Wall -Wpointer-arith -fvisibility=hidden -Wl,-z -Wl,relro -Wl,--as-needed -Wl,--gc-sections -o t-version t-version.o  ../src/.libs/libgpg-error.so -Wl,-rpath -Wl,/home/abuild/rpmbuild/BUILD/libgpg-error-1.61/src/.libs -Wl,-rpath -Wl,/usr/lib64"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1092,
+        "[  300s] Wrote: /home/abuild/rpmbuild/SRPMS/libgpg-error-1.61-1.1.src.rpm"
+      ],
+      [
+        1093,
+        "[  300s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libgpg-error-1.61-1.1.aarch64.rpm"
+      ],
+      [
+        1094,
+        "[  300s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libgpg-error-debugsource-1.61-1.1.aarch64.rpm"
+      ],
+      [
+        1095,
+        "[  300s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libgpg-error-devel-1.61-1.1.aarch64.rpm"
+      ],
+      [
+        1096,
+        "[  301s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/libgpg-error-locale-1.61-1.1.noarch.rpm"
+      ],
+      [
+        1097,
+        "[  301s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libgpg-error-debuginfo-1.61-1.1.aarch64.rpm"
+      ],
+      [
+        1098,
+        "[  301s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/libgpg-error-devel-debuginfo-1.61-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

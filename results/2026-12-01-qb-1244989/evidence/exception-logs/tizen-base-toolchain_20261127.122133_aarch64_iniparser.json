@@ -1,0 +1,103 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "iniparser",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/iniparser.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 561,
+  "bytes": 41008,
+  "sha256": "a0608dfe6563b4218e2bc40ca5bbe468b1e8093a363f8b0486e68ca8a30968fa",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 1,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        123,
+        "[   39s] [44/111] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        159,
+        "[   39s] [80/111] cumulate binutils-2.43-1.8"
+      ],
+      [
+        162,
+        "[   39s] [83/111] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        169,
+        "[   39s] [90/111] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        184,
+        "[   39s] [105/111] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        187,
+        "[   39s] [108/111] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        361,
+        "[  128s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        362,
+        "[  128s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        363,
+        "[  128s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        371,
+        "[  129s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        423,
+        "[  129s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        424,
+        "[  129s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        425,
+        "[  129s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        407,
+        "[  129s] /bin/aarch64-tizen-linux-gnu-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -O3 -DNDEBUG -Xlinker --dependency-file=CMakeFiles/iniparser-shared.dir/link.d -Wl,-z,relro,--as-needed -Wl,--gc-sections -shared -Wl,-soname,libiniparser.so.4 -o libiniparser.so.4.2.6 \"CMakeFiles/iniparser-shared.dir/src/iniparser.c.o\" \"CMakeFiles/iniparser-shared.dir/src/dictionary.c.o\""
+      ]
+    ],
+    "rpm-write": [
+      [
+        539,
+        "[  134s] Wrote: /home/abuild/rpmbuild/SRPMS/iniparser-4.2.6-1.1.src.rpm"
+      ],
+      [
+        540,
+        "[  134s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/iniparser-4.2.6-1.1.aarch64.rpm"
+      ],
+      [
+        541,
+        "[  134s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/iniparser-debugsource-4.2.6-1.1.aarch64.rpm"
+      ],
+      [
+        542,
+        "[  134s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/iniparser-devel-4.2.6-1.1.aarch64.rpm"
+      ],
+      [
+        543,
+        "[  134s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/iniparser-debuginfo-4.2.6-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "arch": "armv7l",
+    "binary_rpm": {
+      "package": "dbus",
+      "version": "1.12.20-3",
+      "arch": "armv7l",
+      "checksum": "2901ad7c91bb21a60856c2f3eeabdc21e1f82a5abb798e9bfa8eeb1bf23c0bc0",
+      "algorithm": "sha256",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/armv7l/dbus-1.12.20-3.armv7l.rpm",
+      "repomd_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/repodata/repomd.xml",
+      "primary_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/repodata/f547bd8c67a5fab4e801193e73b33654e8afe08caad3c5c5245b67b5705ff9bd-primary.xml.gz",
+      "primary_checksum": "f547bd8c67a5fab4e801193e73b33654e8afe08caad3c5c5245b67b5705ff9bd",
+      "package_list_line": "dbus.armv7l 1.12.20-3 platform/upstream/dbus#29ef2b8176b2f0721c14fca152525de5eaf827a8"
+    },
+    "debug_rpm": {
+      "package": "dbus-debuginfo",
+      "version": "1.12.20-3",
+      "arch": "armv7l",
+      "checksum": "877b0e114a91e1293ab54dd4cf23c94dc761f57366368270aed82232570dc719",
+      "algorithm": "sha256",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/debug/dbus-debuginfo-1.12.20-3.armv7l.rpm",
+      "repomd_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/debug/repodata/repomd.xml",
+      "primary_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/debug/repodata/e472bb54fcd2942d2a5a80f54d673ea8c471197c244cd058cf9e9bc6b7c49f00-primary.xml.gz",
+      "primary_checksum": "e472bb54fcd2942d2a5a80f54d673ea8c471197c244cd058cf9e9bc6b7c49f00",
+      "package_list_line": "dbus.armv7l 1.12.20-3 platform/upstream/dbus#29ef2b8176b2f0721c14fca152525de5eaf827a8"
+    },
+    "elf_sha256": "44affa4217006f0053fe77d42c9e44fb0f279b508a19b9cf8baa531708429434",
+    "debug_sha256": "370328358f74a6d86b3492a97be70e4b82d262be68f35b1021bb852e61eb6f04",
+    "debug_path": "/usr/lib/debug/usr/bin/dbus-daemon.debug",
+    "shipped_build_id": "",
+    "debug_build_id": "",
+    "shipped_debuglink": "dbus-daemon.debug",
+    "expected_crc32": "ffb91b3c",
+    "actual_crc32": "ffb91b3c",
+    "debug_comments": [
+      "clang version 22.1.8",
+      "Linker: LLD 22.1.8",
+      "GCC: (Tizen GCC 14.2.0 20240801 1.1) 14.2.0"
+    ],
+    "crc_and_optional_build_id_match": true,
+    "expected_lld_marker_present": true
+  },
+  {
+    "arch": "aarch64",
+    "binary_rpm": {
+      "package": "dbus",
+      "version": "1.12.20-3",
+      "arch": "aarch64",
+      "checksum": "6a7b8ac8032a7990c26a7f6995fff35edcc58278d4c5cadfd9637ee2ec3b90c4",
+      "algorithm": "sha256",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/aarch64/dbus-1.12.20-3.aarch64.rpm",
+      "repomd_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/repodata/repomd.xml",
+      "primary_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/repodata/f547bd8c67a5fab4e801193e73b33654e8afe08caad3c5c5245b67b5705ff9bd-primary.xml.gz",
+      "primary_checksum": "f547bd8c67a5fab4e801193e73b33654e8afe08caad3c5c5245b67b5705ff9bd",
+      "package_list_line": "dbus.aarch64 1.12.20-3 platform/upstream/dbus#29ef2b8176b2f0721c14fca152525de5eaf827a8"
+    },
+    "debug_rpm": {
+      "package": "dbus-debuginfo",
+      "version": "1.12.20-3",
+      "arch": "aarch64",
+      "checksum": "2413d64028d55262726f80d19089b7c469b81993d41da4de488c4432b832d3c8",
+      "algorithm": "sha256",
+      "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/debug/dbus-debuginfo-1.12.20-3.aarch64.rpm",
+      "repomd_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/debug/repodata/repomd.xml",
+      "primary_url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/debug/repodata/e472bb54fcd2942d2a5a80f54d673ea8c471197c244cd058cf9e9bc6b7c49f00-primary.xml.gz",
+      "primary_checksum": "e472bb54fcd2942d2a5a80f54d673ea8c471197c244cd058cf9e9bc6b7c49f00",
+      "package_list_line": "dbus.aarch64 1.12.20-3 platform/upstream/dbus#29ef2b8176b2f0721c14fca152525de5eaf827a8"
+    },
+    "elf_sha256": "ccf9337764731a394552265bcc9a815783c30e9f56edac6dd656ee033ddc3510",
+    "debug_sha256": "779eb23e050c5901493090aac8bee641b6111e97738098d6891b0084541c8a9f",
+    "debug_path": "/usr/lib/debug/usr/bin/dbus-daemon.debug",
+    "shipped_build_id": "",
+    "debug_build_id": "",
+    "shipped_debuglink": "dbus-daemon.debug",
+    "expected_crc32": "9b9ad981",
+    "actual_crc32": "9b9ad981",
+    "debug_comments": [
+      "clang version 22.1.8",
+      "Linker: LLD 22.1.8",
+      "GCC: (Tizen GCC 14.2.0 20240801 1.1) 14.2.0"
+    ],
+    "crc_and_optional_build_id_match": true,
+    "expected_lld_marker_present": true
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "pkgmgr-server",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/pkgmgr-server.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2518,
+  "bytes": 652541,
+  "sha256": "a092be16f726d6e53971073ba26b49daedc6feb368109e7acd73d186b2725b30",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 5,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        99,
+        "[    8s] [60/216] keeping clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        161,
+        "[    9s] [122/216] keeping binutils-2.43-1.17"
+      ],
+      [
+        166,
+        "[    9s] [127/216] keeping libllvm-22.1.8-2.3"
+      ],
+      [
+        181,
+        "[    9s] [142/216] keeping gcc-14.2.0-1.13"
+      ],
+      [
+        222,
+        "[    9s] [183/216] keeping llvm-22.1.8-2.3"
+      ],
+      [
+        228,
+        "[    9s] [189/216] keeping clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        375,
+        "[   26s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        376,
+        "[   26s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        377,
+        "[   26s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        391,
+        "[   26s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        1012,
+        "[  137s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        1013,
+        "[  137s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        1014,
+        "[  137s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        487,
+        "[   39s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DTIZEN_DEBUG_ENABLE  -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--as-needed -Xlinker --dependency-file=CMakeFiles/process_test_helper.dir/link.d CMakeFiles/process_test_helper.dir/process_test_helper.cc.o -o process_test_helper"
+      ],
+      [
+        634,
+        "[   68s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DTIZEN_DEBUG_ENABLE  -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--as-needed -Wl,--wrap=getpwuid_r -Wl,--wrap=getgroups -Wl,--wrap=pipe2 -Wl,--wrap=fork -Wl,--wrap=syscall -Wl,--wrap=sigprocmask -Wl,--wrap=sigaction -Wl,--wrap=execve -Wl,--wrap=_exit -Wl,--wrap=exit -Wl,--wrap=read -Wl,--wrap=kill -Wl,--wrap=waitpid -Xlinker --dependency-file=CMakeFiles/process_tests.dir/link.d CMakeFiles/process_tests.dir/process_launcher_test.cc.o CMakeFiles/process_tests.dir/__/__/src/common/logging.cc.o CMakeFiles/process_tests.dir/__/__/src/process/application_manager.cc.o CMakeFiles/process_tests.dir/__/__/src/process/launch_context.cc.o CMakeFiles/process_tests.dir/__/__/src/process/process_launcher.cc.o CMakeFiles/process_tests.dir/__/__/src/util/admin_user.cc.o CMakeFiles/process_tests.dir/__/__/src/util/csr_checker.cc.o CMakeFiles/process_tests.dir/__/__/src/util/data_path_validator.cc.o CMakeFiles/process_tests.dir/__/__/src/util/path_adjuster.cc.o CMakeFiles/process_tests.dir/__/__/src/util/platform_user_scope.cc.o CMakeFiles/process_tests.dir/__/__/src/util/power_lock.cc.o CMakeFiles/process_tests.dir/__/__/src/queue/backend_command.cc.o CMakeFiles/process_tests.dir/__/__/src/queue/backend_queue.cc.o CMakeFiles/process_tests.dir/__/__/src/queue/child_watcher.cc.o CMakeFiles/process_tests.dir/__/__/src/queue/queue_dispatcher.cc.o CMakeFiles/process_tests.dir/__/__/src/plugin/sequential_plugin_registry.cc.o CMakeFiles/process_tests.dir/__/__/src/signal/app_signal_sender.cc.o CMakeFiles/process_tests.dir/__/__/src/signal/package_failure_signal.cc.o -o process_tests  -lgtest_main -lgtest -ldlog -lglib-2.0 -lgum -lgio-2.0 -lgobject-2.0 -lgmodule-2.0 -lglib-2.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0 -laul -lbundle -lcapi-base-common -lglib-2.0 -lxdgmime -lvconf -ldlog -lpkgmgr_installer -lpkgmgr_common -lsystemd -ltzplatform-config-2.0 -ldl -lglib-2.0 -lgum -lgio-2.0 -lgobject-2.0 -lgmodule-2.0 -laul -lbundle -lcapi-base-common -lxdgmime -lvconf -lpkgmgr_installer -lpkgmgr_common -lsystemd -ltzplatform-config-2.0 -ldl"
+      ],
+      [
+        855,
+        "[  115s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DTIZEN_DEBUG_ENABLE  -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--as-needed -fPIE -pie -Xlinker --dependency-file=CMakeFiles/pkgmgr-server.dir/link.d \"CMakeFiles/pkgmgr-server.dir/main.cc.o\" \"CMakeFiles/pkgmgr-server.dir/__/generated-cxx/pkgmgr_stub.cc.o\" \"CMakeFiles/pkgmgr-server.dir/common/logging.cc.o\" \"CMakeFiles/pkgmgr-server.dir/plugin/sequential_plugin_registry.cc.o\" \"CMakeFiles/pkgmgr-server.dir/queue/backend_command.cc.o\" \"CMakeFiles/pkgmgr-server.dir/queue/backend_queue.cc.o\" \"CMakeFiles/pkgmgr-server.dir/queue/child_watcher.cc.o\" \"CMakeFiles/pkgmgr-server.dir/queue/queue_dispatcher.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/app_state_job_factory.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/app_state_operation.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/backend_path_registry.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/data_job_factory.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/install_job_factory.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/job_factory.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/metadata_job_factory.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/package_array_job_factory.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/package_job_factory.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/prepared_job.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/resource_job_factory.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/result_job.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/update_info_job_factory.cc.o\" \"CMakeFiles/pkgmgr-server.dir/request/update_info_validator.cc.o\" \"CMakeFiles/pkgmgr-server.dir/pkginfo/application_info.cc.o\" \"CMakeFiles/pkgmgr-server.dir/pkginfo/application_metadata.cc.o\" \"CMakeFiles/pkgmgr-server.dir/pkginfo/application_state.cc.o\" \"CMakeFiles/pkgmgr-server.dir/pkginfo/archive_info.cc.o\" \"CMakeFiles/pkgmgr-server.dir/pkginfo/package_info.cc.o\" \"CMakeFiles/pkgmgr-server.dir/pkginfo/update_info.cc.o\" \"CMakeFiles/pkgmgr-server.dir/process/application_manager.cc.o\" \"CMakeFiles/pkgmgr-server.dir/process/launch_context.cc.o\" \"CMakeFiles/pkgmgr-server.dir/process/process_launcher.cc.o\" \"CMakeFiles/pkgmgr-server.dir/server/idle_exit_timer.cc.o\" \"CMakeFiles/pkgmgr-server.dir/server/server.cc.o\" \"CMakeFiles/pkgmgr-server.dir/server/server_configu"
+      ],
+      [
+        872,
+        "[  117s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DTIZEN_DEBUG_ENABLE  -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--as-needed -Wl,--export-dynamic -Wl,--wrap=signalfd -Wl,--wrap=getpwuid_r -Xlinker --dependency-file=CMakeFiles/server_tests.dir/link.d CMakeFiles/server_tests.dir/server_test.cc.o CMakeFiles/server_tests.dir/__/unit_tests/rpc_test_support.cc.o \"CMakeFiles/server_tests.dir/__/__/generated-cxx/pkgmgr_stub.cc.o\" CMakeFiles/server_tests.dir/__/__/src/service/admin_app_session.cc.o CMakeFiles/server_tests.dir/__/__/src/service/admin_install_session.cc.o CMakeFiles/server_tests.dir/__/__/src/service/admin_package_session.cc.o CMakeFiles/server_tests.dir/__/__/src/service/admin_resource_session.cc.o CMakeFiles/server_tests.dir/__/__/src/service/admin_service.cc.o CMakeFiles/server_tests.dir/__/__/src/service/admin_session.cc.o CMakeFiles/server_tests.dir/__/__/src/service/admin_update_session.cc.o CMakeFiles/server_tests.dir/__/__/src/service/cache_service.cc.o CMakeFiles/server_tests.dir/__/__/src/service/cache_session.cc.o CMakeFiles/server_tests.dir/__/__/src/service/info_service.cc.o CMakeFiles/server_tests.dir/__/__/src/service/info_session.cc.o CMakeFiles/server_tests.dir/__/__/src/service/package_checker.cc.o CMakeFiles/server_tests.dir/__/__/src/service/package_killer.cc.o CMakeFiles/server_tests.dir/__/__/src/size/size_request.cc.o CMakeFiles/server_tests.dir/__/__/src/size/size_request_manager.cc.o CMakeFiles/server_tests.dir/__/__/src/size/size_result_reader.cc.o CMakeFiles/server_tests.dir/__/__/src/common/logging.cc.o CMakeFiles/server_tests.dir/__/__/src/plugin/sequential_plugin_registry.cc.o CMakeFiles/server_tests.dir/__/__/src/queue/backend_command.cc.o CMakeFiles/server_tests.dir/__/__/src/queue/backend_queue.cc.o CMakeFiles/server_tests.dir/__/__/src/queue/child_watcher.cc.o CMakeFiles/server_tests.dir/__/__/src/queue/queue_dispatcher.cc.o CMakeFiles/server_tests.dir/__/__/src/request/app_state_job_factory.cc.o CMakeFiles/server_tests.dir/__/__/src/request/app_state_operation.cc.o CMakeFiles/server_tests.dir/__/__/src/request/backend_path_registry.cc.o CMakeFiles/server_tests.dir/__/__/src/request/data_job_factory.cc.o CMakeFiles/server_tests.dir/__/__/src/request/install_job_fact"
+      ],
+      [
+        997,
+        "[  137s] /bin/aarch64-tizen-linux-gnu-clang++ -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv8-a+fp+simd+crc+crypto -mtune=cortex-a53 -g -DTIZEN_DEBUG_ENABLE  -Wl,-z,relro,--as-needed -Wl,--gc-sections -Wl,--as-needed -Wl,--export-dynamic -Wl,--wrap=dlopen -Wl,--wrap=dlsym -Wl,--wrap=dlclose -Wl,--wrap=__realpath_chk -Wl,--wrap=realpath -Wl,--wrap=free -Wl,--wrap=getpwuid_r -Wl,--wrap=getgroups -Wl,--wrap=signalfd -Wl,--wrap=pthread_sigmask -Wl,--wrap=waitpid -Xlinker --dependency-file=CMakeFiles/unit_tests.dir/link.d CMakeFiles/unit_tests.dir/admin_app_wire_test.cc.o CMakeFiles/unit_tests.dir/admin_install_wire_test.cc.o CMakeFiles/unit_tests.dir/admin_package_session_test.cc.o CMakeFiles/unit_tests.dir/admin_resource_wire_test.cc.o CMakeFiles/unit_tests.dir/admin_update_session_test.cc.o CMakeFiles/unit_tests.dir/admin_user_test.cc.o CMakeFiles/unit_tests.dir/app_signal_sender_test.cc.o CMakeFiles/unit_tests.dir/app_state_job_factory_test.cc.o CMakeFiles/unit_tests.dir/app_state_operation_test.cc.o CMakeFiles/unit_tests.dir/application_info_test.cc.o CMakeFiles/unit_tests.dir/application_manager_test.cc.o CMakeFiles/unit_tests.dir/application_metadata_test.cc.o CMakeFiles/unit_tests.dir/application_state_test.cc.o CMakeFiles/unit_tests.dir/archive_info_test.cc.o CMakeFiles/unit_tests.dir/backend_path_registry_test.cc.o CMakeFiles/unit_tests.dir/backend_queue_test.cc.o CMakeFiles/unit_tests.dir/cache_service_test.cc.o CMakeFiles/unit_tests.dir/child_watcher_test.cc.o CMakeFiles/unit_tests.dir/csr_checker_test.cc.o CMakeFiles/unit_tests.dir/data_job_factory_test.cc.o CMakeFiles/unit_tests.dir/free_tracker.cc.o CMakeFiles/unit_tests.dir/idle_exit_timer_test.cc.o CMakeFiles/unit_tests.dir/info_service_test.cc.o CMakeFiles/unit_tests.dir/install_job_factory_test.cc.o CMakeFiles/unit_tests.dir/launch_context_test.cc.o CMakeFiles/unit_tests.dir/logging_test.cc.o CMakeFiles/unit_tests.dir/main_test.cc.o CMakeFiles/unit_tests.dir/metadata_job_factory_test.cc.o CMakeFiles/unit_tests.dir/package_array_job_factory_test.cc.o CMakeFiles/unit_tests.dir/package_failure_signal_test.cc.o CMakeFiles/unit_tests.dir/package_info_test.cc.o CMakeFiles/unit_tests.dir/package_job_factory_test.cc.o CMakeFiles/unit_tests.dir/path_adjuster_test.cc.o CMakeFiles/unit_tests.dir/plugin_directory_test.cc.o CMakeFiles/unit_test"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2503,
+        "[  142s] Wrote: /home/abuild/rpmbuild/SRPMS/pkgmgr-server-1.2.1-1.src.rpm"
+      ],
+      [
+        2504,
+        "[  142s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pkgmgr-server-1.2.1-1.aarch64.rpm"
+      ],
+      [
+        2505,
+        "[  142s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pkgmgr-server-debugsource-1.2.1-1.aarch64.rpm"
+      ],
+      [
+        2506,
+        "[  147s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/pkgmgr-server-debuginfo-1.2.1-1.aarch64.rpm"
+      ]
+    ]
+  }
+}

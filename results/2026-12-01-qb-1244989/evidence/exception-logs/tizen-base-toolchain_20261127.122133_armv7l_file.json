@@ -1,0 +1,130 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "file",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/file.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 11436,
+  "bytes": 2110634,
+  "sha256": "edcc62c82fc87808ab6d2c21f3d24bafae3ff58c297bf8326b05145a38aa418b",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 4,
+    "rpm-write": 8
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  217s] [44/116] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        140,
+        "[  217s] [64/116] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        153,
+        "[  217s] [77/116] cumulate binutils-2.43-1.18"
+      ],
+      [
+        162,
+        "[  217s] [86/116] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        185,
+        "[  217s] [109/116] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        187,
+        "[  217s] [111/116] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        366,
+        "[  361s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        367,
+        "[  361s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        368,
+        "[  361s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        771,
+        "[  406s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        772,
+        "[  406s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        773,
+        "[  406s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        465,
+        "[  386s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        722,
+        "[  404s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fvisibility=hidden -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith        -Wmissing-declarations -Wredundant-decls -Wnested-externs        -Wsign-compare -Wreturn-type -Wswitch -Wshadow        -Wcast-qual -Wwrite-strings -Wextra -Wunused-parameter -Wformat=2 -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fPIE -Wl,-z,relro -DHOWMANY=69632 -no-undefined -version-info 1:0:0 -pie -o libmagic.la -rpath /usr/lib buffer.lo magic.lo apprentice.lo softmagic.lo ascmagic.lo encoding.lo compress.lo is_csv.lo is_json.lo is_simh.lo is_tar.lo readelf.lo print.lo fsmagic.lo funcs.lo apptype.lo der.lo cdf.lo cdf_time.lo readcdf.lo -lm fmtcheck.lo  -lz"
+      ],
+      [
+        723,
+        "[  404s] libtool: link: armv7l-tizen-linux-gnueabi-clang -shared  -fPIC -DPIC  -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wmissing-declarations -Wredundant-decls -Wnested-externs -Wsign-compare -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wunused-parameter -Wformat=2 -Os -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -Wall -Wp,-D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -g -Wl,-z -Wl,relro    .libs/buffer.o .libs/magic.o .libs/apprentice.o .libs/softmagic.o .libs/ascmagic.o .libs/encoding.o .libs/compress.o .libs/is_csv.o .libs/is_json.o .libs/is_simh.o .libs/is_tar.o .libs/readelf.o .libs/print.o .libs/fsmagic.o .libs/funcs.o .libs/apptype.o .libs/der.o .libs/cdf.o .libs/cdf_time.o .libs/readcdf.o .libs/fmtcheck.o   -lm -lz -Wl,-soname -Wl,libmagic.so.1 -o .libs/libmagic.so.1.0.0"
+      ],
+      [
+        727,
+        "[  405s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-clang -fvisibility=hidden -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith        -Wmissing-declarations -Wredundant-decls -Wnested-externs        -Wsign-compare -Wreturn-type -Wswitch -Wshadow        -Wcast-qual -Wwrite-strings -Wextra -Wunused-parameter -Wformat=2 -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fPIE -Wl,-z,relro -DHOWMANY=69632  -pie -o file file.o seccomp.o libmagic.la -lm -lz"
+      ],
+      [
+        728,
+        "[  405s] libtool: link: armv7l-tizen-linux-gnueabi-clang -fvisibility=hidden -Wall -Wstrict-prototypes -Wmissing-prototypes -Wpointer-arith -Wmissing-declarations -Wredundant-decls -Wnested-externs -Wsign-compare -Wreturn-type -Wswitch -Wshadow -Wcast-qual -Wwrite-strings -Wextra -Wunused-parameter -Wformat=2 -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -fPIC -fPIE -Wl,-z -Wl,relro -DHOWMANY=69632 -pie -o .libs/file file.o seccomp.o  ./.libs/libmagic.so -lm -lz"
+      ]
+    ],
+    "rpm-write": [
+      [
+        11416,
+        "[  470s] Wrote: /home/abuild/rpmbuild/SRPMS/file-5.46-2.7.src.rpm"
+      ],
+      [
+        11417,
+        "[  470s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/file-5.46-2.7.armv7l.rpm"
+      ],
+      [
+        11418,
+        "[  470s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/file-debugsource-5.46-2.7.armv7l.rpm"
+      ],
+      [
+        11419,
+        "[  471s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libmagic-data-5.46-2.7.armv7l.rpm"
+      ],
+      [
+        11420,
+        "[  471s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libmagic-5.46-2.7.armv7l.rpm"
+      ],
+      [
+        11421,
+        "[  471s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/file-devel-5.46-2.7.armv7l.rpm"
+      ],
+      [
+        11422,
+        "[  471s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/file-debuginfo-5.46-2.7.armv7l.rpm"
+      ],
+      [
+        11423,
+        "[  471s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libmagic-debuginfo-5.46-2.7.armv7l.rpm"
+      ]
+    ]
+  }
+}

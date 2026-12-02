@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "libarchive",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/libarchive.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1278,
+  "bytes": 79835,
+  "sha256": "cfd4dbde3f2327f2f173fdd8d6ca3c512673864088c77423995504aaad51228f",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 2,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  140s] [46/130] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        146,
+        "[  140s] [70/130] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        159,
+        "[  140s] [83/130] cumulate binutils-2.43-1.15"
+      ],
+      [
+        168,
+        "[  140s] [92/130] cumulate gcc-14.2.0-1.11"
+      ],
+      [
+        192,
+        "[  140s] [116/130] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        194,
+        "[  140s] [118/130] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        416,
+        "[  316s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        417,
+        "[  316s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        418,
+        "[  316s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1083,
+        "[  491s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1084,
+        "[  491s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1085,
+        "[  491s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        486,
+        "[  382s] checking for ld used by armv7l-tizen-linux-gnueabi-clang... /usr/bin/ld"
+      ],
+      [
+        605,
+        "[  397s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1260,
+        "[  500s] Wrote: /home/abuild/rpmbuild/SRPMS/libarchive-3.8.1-1.15.src.rpm"
+      ],
+      [
+        1261,
+        "[  500s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libarchive-3.8.1-1.15.armv7l.rpm"
+      ],
+      [
+        1262,
+        "[  502s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libarchive-debugsource-3.8.1-1.15.armv7l.rpm"
+      ],
+      [
+        1263,
+        "[  502s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libarchive-tools-3.8.1-1.15.armv7l.rpm"
+      ],
+      [
+        1264,
+        "[  502s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libarchive-devel-3.8.1-1.15.armv7l.rpm"
+      ],
+      [
+        1265,
+        "[  503s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libarchive-debuginfo-3.8.1-1.15.armv7l.rpm"
+      ],
+      [
+        1266,
+        "[  504s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libarchive-tools-debuginfo-3.8.1-1.15.armv7l.rpm"
+      ]
+    ]
+  }
+}

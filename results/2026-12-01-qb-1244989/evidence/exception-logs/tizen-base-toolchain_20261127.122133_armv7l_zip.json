@@ -1,0 +1,111 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "zip",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/zip.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 1564,
+  "bytes": 132374,
+  "sha256": "6d1f30a5be8deb365e9942a6056b5f48ddc8698ba5d0eb9b41937887876ee83a",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "final-link": 4,
+    "rpm-write": 4
+  },
+  "evidence": {
+    "build-root": [
+      [
+        121,
+        "[   35s] [45/108] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        144,
+        "[   35s] [68/108] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        153,
+        "[   35s] [77/108] cumulate binutils-2.43-1.7"
+      ],
+      [
+        158,
+        "[   35s] [82/108] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        178,
+        "[   35s] [102/108] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        180,
+        "[   35s] [104/108] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        383,
+        "[  122s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        384,
+        "[  122s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        385,
+        "[  122s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        387,
+        "[  122s] + make -j12 -f unix/Makefile generic 'CC=armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DLARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -fPIC -pie' 'CPP=armv7l-tizen-linux-gnueabi-clang -E' prefix=/usr"
+      ],
+      [
+        1424,
+        "[  127s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        1425,
+        "[  127s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        1426,
+        "[  127s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        1407,
+        "[  126s] armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DLARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -fPIC -pie -o zipcloak  zipcloak.o zipfile_.o fileio_.o util_.o globals.o unix_.o crc32_.o   crypt_.o ttyio.o"
+      ],
+      [
+        1408,
+        "[  126s] armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DLARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -fPIC -pie -o zipnote  zipnote.o  zipfile_.o fileio_.o util_.o globals.o unix_.o crc32_.o"
+      ],
+      [
+        1409,
+        "[  126s] armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DLARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -fPIC -pie -o zipsplit  zipsplit.o zipfile_.o fileio_.o util_.o globals.o unix_.o crc32_.o"
+      ],
+      [
+        1412,
+        "[  127s] armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DLARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -fPIC -pie -o zip  zip.o zipfile.o zipup.o fileio.o util.o globals.o crypt.o ttyio.o unix.o crc32.o zbz2err.o deflate.o trees.o"
+      ]
+    ],
+    "rpm-write": [
+      [
+        1543,
+        "[  132s] Wrote: /home/abuild/rpmbuild/SRPMS/zip-3.0-1.1.src.rpm"
+      ],
+      [
+        1544,
+        "[  133s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/zip-3.0-1.1.armv7l.rpm"
+      ],
+      [
+        1545,
+        "[  133s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/zip-debugsource-3.0-1.1.armv7l.rpm"
+      ],
+      [
+        1546,
+        "[  133s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/zip-debuginfo-3.0-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

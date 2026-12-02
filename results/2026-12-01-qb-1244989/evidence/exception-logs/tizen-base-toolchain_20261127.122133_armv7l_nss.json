@@ -1,0 +1,175 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "nss",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/nss.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 7544,
+  "bytes": 1776196,
+  "sha256": "cbc564ddce2d3c7de1ba84242d0a91aa6c59bf329ab4aaaaab3b266252ed1b77",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "final-link": 10,
+    "rpm-write": 15
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[   26s] [44/111] cumulate clang-accel-x86_64-armv7l-0.4-1.1"
+      ],
+      [
+        143,
+        "[   26s] [67/111] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        154,
+        "[   26s] [78/111] cumulate binutils-2.43-1.7"
+      ],
+      [
+        159,
+        "[   26s] [83/111] cumulate gcc-14.2.0-1.6"
+      ],
+      [
+        179,
+        "[   26s] [103/111] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        181,
+        "[   26s] [105/111] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        5268,
+        "[  159s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        5269,
+        "[  159s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        5270,
+        "[  159s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        7071,
+        "[  383s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        7072,
+        "[  383s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        7073,
+        "[  383s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        6179,
+        "[  238s] armv7l-tizen-linux-gnueabi-clang -shared  -Wl,--as-needed -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,-z,defs -Wl,-soname -Wl,libnssutil3.so  -Wl,--version-script,Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nssutil.def -o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/libnssutil3.so Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/quickder.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secdig.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/derdec.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/derenc.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/dersubr.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/dertime.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/errstrs.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nssb64d.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nssb64e.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nsshash.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nssrwlk.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/oidstring.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pkcs1sig.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/portreg.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secalgid.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secasn1d.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secasn1e.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secasn1u.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secitem.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secload.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secoid.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sectime.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secport.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/templates.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/utf8.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/utilmod.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/utilpars.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pkcs11uri.o    -L../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib -L/usr/lib -lplc4 -lplds4 -lnspr4  -lpthread  -ldl -lc"
+      ],
+      [
+        6195,
+        "[  254s] armv7l-tizen-linux-gnueabi-clang -shared  -Wl,--as-needed -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,-z,defs -Wl,-soname -Wl,libnss3.so  -Wl,--version-script,Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nss.def -o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/libnss3.so Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nssinit.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nssoptions.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nssver.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/utilwrap.o ../certhigh/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/certhtml.o ../certhigh/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/certreq.o ../certhigh/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/crlv2.o ../certhigh/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ocsp.o ../certhigh/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ocspsig.o ../certhigh/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/certhigh.o ../certhigh/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/certvfy.o ../certhigh/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/certvfypkix.o ../certhigh/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/xcrldist.o ../cryptohi/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sechash.o ../cryptohi/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/seckey.o ../cryptohi/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secsign.o ../cryptohi/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/secvfy.o ../cryptohi/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/dsautil.o ../pk11wrap/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/dev3hack.o ../pk11wrap/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pk11akey.o ../pk11wrap/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pk11auth.o ../pk11wrap/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pk11cert.o ../pk11wrap/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pk11cxt.o ../pk11wrap/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pk11err.o ../pk11wrap/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pk11hpke.o ../pk11wrap/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pk11kea.o ../pk11wrap/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pk11list.o ."
+      ],
+      [
+        6235,
+        "[  262s] armv7l-tizen-linux-gnueabi-clang -shared  -Wl,--as-needed -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,-z,defs -Wl,-soname -Wl,libnssckbi.so  -Wl,--version-script,Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nssckbi.def -o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/libnssckbi.so Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/anchor.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/constants.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/bfind.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/binst.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/bobject.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/bsession.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/bslot.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/btoken.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/certdata.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ckbiver.o   ../../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib/libnssckfw.a ../../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib/libnssb.a  -L/usr/lib -lplc4 -lplds4 -lnspr4  -lpthread  -ldl -lc"
+      ],
+      [
+        6252,
+        "[  264s] armv7l-tizen-linux-gnueabi-clang -shared  -Wl,--as-needed -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,-z,defs -Wl,-soname -Wl,libnssckbi-testlib.so  -o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/libnssckbi-testlib.so Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/anchor.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/bfind.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/binst.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/bobject.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/bsession.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/bslot.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/btoken.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ckbiver.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/constants.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/certdata-testlib.o   ../../../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib/libnssckfw.a ../../../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib/libnssb.a  -L/usr/lib -lplc4 -lplds4 -lnspr4  -lpthread  -ldl -lc"
+      ],
+      [
+        6352,
+        "[  281s] armv7l-tizen-linux-gnueabi-clang -shared  -Wl,--as-needed -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,-z,defs -Wl,-soname -Wl,libsmime3.so  -Wl,--version-script,Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/smime.def -o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/libsmime3.so Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsarray.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsasn1.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsattr.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmscinfo.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmscipher.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsdecode.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsdigdata.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsdigest.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsencdata.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsencode.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsauthenvdata.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsenvdata.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsmessage.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmspubkey.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsrecinfo.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsreclist.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmssigdata.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmssiginfo.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsudf.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmsutil.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/smimeutil.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/smimever.o ../pkcs12/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/p12local.o ../pkcs12/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/p12plcy.o ../pkcs12/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/p12tmpl.o ../pkcs12/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/p12e.o ../pkcs12/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/p12d.o ../pkcs7/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/certread.o ../pkcs7/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/p7common.o ../pkcs7/Linux7.0_arm_"
+      ],
+      [
+        6408,
+        "[  296s] armv7l-tizen-linux-gnueabi-clang -shared  -Wl,--as-needed -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,-z,defs -Wl,-soname -Wl,libssl3.so  -Wl,--version-script,Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ssl.def -o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/libssl3.so Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/authcert.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/cmpcert.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/dtls13con.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/dtlscon.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/prelib.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/selfencrypt.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ssl3con.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ssl3ecc.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ssl3ext.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ssl3exthandle.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ssl3gthr.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslauth.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslbloom.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslcert.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslcon.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/ssldef.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslencode.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslenum.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslerr.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslerrstrs.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslgrp.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslinfo.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslinit.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslmutex.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslnonce.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslprimitive.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslreveal.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslsecur.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslsnce.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sslsock.o Linux7.0_arm_armv7l-tizen-linux-gnueabi"
+      ],
+      [
+        6421,
+        "[  298s] armv7l-tizen-linux-gnueabi-clang -shared  -Wl,--as-needed -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,-z,defs -Wl,-soname -Wl,libnsssysinit.so  -Wl,--version-script,Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nsssysinit.def -o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/libnsssysinit.so Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nsssysinit.o    -L../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib -L../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib -lnssutil3 -L/usr/lib -lplc4 -lplds4 -lnspr4  -lpthread  -ldl -lc"
+      ],
+      [
+        6539,
+        "[  336s] armv7l-tizen-linux-gnueabi-clang -shared  -Wl,--as-needed -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,-z,defs -Wl,-soname -Wl,libfreebl3.so  -Wl,--version-script,Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/freebl.def -Wl,-Bsymbolic -o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/libfreebl3.so Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/freeblver.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/ldvector.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/sysrand.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/sha_fast.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/md2.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/md5.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/sha512.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/sha3.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/shake.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/cmac.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/alghmac.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/rawhash.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/arcfour.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/arcfive.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/crypto_primitives.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/blake2b.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/desblapi.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/des.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/drbg.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/chacha20poly1305.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/cts.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/ctr.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/blinit.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/Linux_SINGLE_SHLIB/fipsfreeb"
+      ],
+      [
+        6566,
+        "[  340s] armv7l-tizen-linux-gnueabi-clang -shared  -Wl,--as-needed -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,-z,defs -Wl,-soname -Wl,libnssdbm3.so  -Wl,--version-script,Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/nssdbm.def -o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/libnssdbm3.so Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/dbmshim.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/keydb.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lgattr.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lgcreate.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lgdestroy.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lgfind.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lgfips.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lginit.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lgutil.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lowcert.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lowkey.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pcertdb.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pk11db.o   ../../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib/libfreebl.a ../../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib/libdbm.a  -L../../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib -L../../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib -lnssutil3 -L/usr/lib -lplc4 -lplds4 -lnspr4  -lpthread  -ldl -lc"
+      ],
+      [
+        6600,
+        "[  346s] armv7l-tizen-linux-gnueabi-clang -shared  -Wl,--as-needed -Wl,--gc-sections -Wl,-z,relro,-z,now -Wl,-z,defs -Wl,-soname -Wl,libsoftokn3.so  -Wl,--version-script,Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/softokn.def -o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/libsoftokn3.so Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/fipsaudt.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/fipstest.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/fipstokn.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/kbkdf.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/kem.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lowkey.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lowpbe.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/padbuf.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pkcs11.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pkcs11c.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/pkcs11u.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sdb.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sftkdb.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sftkdhverify.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sftkhmac.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sftkike.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sftkmessage.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sftkpars.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/sftkpwd.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/softkver.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/tlsprf.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/jpakesftk.o Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lgglue.o   ../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib/libfreebl.a  -L../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib -lsqlite3 -L../../../dist/Linux7.0_arm_armv7l-tizen-linux-gnueabi-clang_glibc_PTH_OPT.OBJ/lib -lnssutil3 -L/usr/lib -lplc4 -lplds4 -lnspr4  -lpthread  -ldl -lc"
+      ]
+    ],
+    "rpm-write": [
+      [
+        7513,
+        "[  399s] Wrote: /home/abuild/rpmbuild/SRPMS/nss-3.132-1.1.src.rpm"
+      ],
+      [
+        7514,
+        "[  400s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nss-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7515,
+        "[  405s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nss-debugsource-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7516,
+        "[  406s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nss-devel-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7517,
+        "[  406s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nss-tools-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7518,
+        "[  406s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nss-sysinit-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7519,
+        "[  407s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libfreebl3-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7520,
+        "[  407s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libsoftokn3-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7521,
+        "[  407s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nss-certs-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7522,
+        "[  411s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nss-debuginfo-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7523,
+        "[  413s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nss-tools-debuginfo-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7524,
+        "[  413s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nss-sysinit-debuginfo-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7525,
+        "[  415s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libfreebl3-debuginfo-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7526,
+        "[  416s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libsoftokn3-debuginfo-3.132-1.1.armv7l.rpm"
+      ],
+      [
+        7527,
+        "[  416s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/nss-certs-debuginfo-3.132-1.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

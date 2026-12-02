@@ -1,0 +1,382 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "gcc",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/gcc.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 28713,
+  "bytes": 15445847,
+  "sha256": "169daecda70525b64cc010901cea5f1ce3b0cf2ccae8742f06bb4072e169f7f5",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "configured-linker": 38,
+    "final-link": 105,
+    "rpm-write": 35
+  },
+  "evidence": {
+    "build-root": [
+      [
+        119,
+        "[  127s] [43/121] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        142,
+        "[  127s] [66/121] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        145,
+        "[  127s] [69/121] cumulate gcc-14.2.0-1.11"
+      ],
+      [
+        158,
+        "[  127s] [82/121] cumulate binutils-2.43-1.15"
+      ],
+      [
+        190,
+        "[  127s] [114/121] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        192,
+        "[  127s] [116/121] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        593,
+        "[  405s] + export CC=armv7l-tizen-linux-gnueabi-gcc CXX=armv7l-tizen-linux-gnueabi-g++"
+      ],
+      [
+        594,
+        "[  405s] + CC=armv7l-tizen-linux-gnueabi-gcc"
+      ],
+      [
+        595,
+        "[  405s] + CXX=armv7l-tizen-linux-gnueabi-g++"
+      ],
+      [
+        1256,
+        "[  444s]       CC=\"armv7l-tizen-linux-gnueabi-gcc\""
+      ],
+      [
+        26383,
+        "[ 1570s] + export CC=armv7l-tizen-linux-gnueabi-gcc CXX=armv7l-tizen-linux-gnueabi-g++"
+      ],
+      [
+        26384,
+        "[ 1570s] + CC=armv7l-tizen-linux-gnueabi-gcc"
+      ],
+      [
+        26385,
+        "[ 1570s] + CXX=armv7l-tizen-linux-gnueabi-g++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        1211,
+        "[  444s] checking for ld used by armv7l-tizen-linux-gnueabi-gcc... yes"
+      ],
+      [
+        1309,
+        "[  445s] checking for ld used by armv7l-tizen-linux-gnueabi-gcc... yes"
+      ],
+      [
+        1346,
+        "[  445s] checking fcntl.h presence... checking for ld used by armv7l-tizen-linux-gnueabi-gcc... yes"
+      ],
+      [
+        1987,
+        "[  459s] checking whether sys_nerr is declared... checking for random... checking for random... checking for ld used by GCC... yes"
+      ],
+      [
+        3580,
+        "[  514s] checking whether yytext is a pointer... checking for ld used by GCC... no"
+      ],
+      [
+        5341,
+        "[  626s] checking for ld used by armv7l-tizen-linux-gnueabi-gcc... checking build system type... armv7l-tizen-linux-gnueabi"
+      ],
+      [
+        5408,
+        "[  632s] checking for ld used by armv7l-tizen-linux-gnueabi-gcc... checking if armv7l-tizen-linux-gnueabi-gcc supports -fno-rtti -fno-exceptions... no"
+      ],
+      [
+        5510,
+        "[  639s] checking for ld used by armv7l-tizen-linux-gnueabi-g++... checking for setlocale... yes"
+      ],
+      [
+        7093,
+        "[  716s] checking for ld used by armv7l-tizen-linux-gnueabi-gcc... /usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/../../../../armv7l-tizen-linux-gnueabi/bin/ld"
+      ],
+      [
+        7695,
+        "[  789s] checking for ld used by GCC... /usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/../../../../armv7l-tizen-linux-gnueabi/bin/ld"
+      ],
+      [
+        7811,
+        "[  808s] checking for ld used by armv7l-tizen-linux-gnueabi-gcc... /usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/../../../../armv7l-tizen-linux-gnueabi/bin/ld"
+      ],
+      [
+        7844,
+        "[  811s] checking for ld used by armv7l-tizen-linux-gnueabi-g++... /usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/../../../../armv7l-tizen-linux-gnueabi/bin/ld"
+      ],
+      [
+        8407,
+        "[  831s] checking for ld used by armv7l-tizen-linux-gnueabi-gcc... build/genmodes > tmp-modes.cc"
+      ],
+      [
+        8522,
+        "[  837s] checking for ld used by armv7l-tizen-linux-gnueabi-g++... /usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/../../../../armv7l-tizen-linux-gnueabi/bin/ld"
+      ],
+      [
+        15441,
+        "[ 1163s] checking for ld used by /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include   ... /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include    -E"
+      ],
+      [
+        15469,
+        "[ 1164s] checking for ld used by /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include   ... yes"
+      ],
+      [
+        15527,
+        "[ 1166s] checking for string.h... checking for ld used by /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include   ... yes"
+      ],
+      [
+        15569,
+        "[ 1167s] checking for ld used by /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include   ... checking if /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include    supports -fno-rtti -fno-exceptions... checking for unistd.h... /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/collect-ld"
+      ],
+      [
+        15814,
+        "[ 1175s] checking for ld used by /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include   ... yes"
+      ],
+      [
+        15887,
+        "[ 1179s] checking for ld used by /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include   ... (cached) /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/collect-ld"
+      ],
+      [
+        16404,
+        "[ 1196s] checking for ld used by /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include   ... /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/collect-ld"
+      ],
+      [
+        16719,
+        "[ 1201s] checking for ld used by /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include   ... /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/collect-ld"
+      ],
+      [
+        16808,
+        "[ 1205s] checking for uintptr_t... checking for ld used by  /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -shared-libgcc -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc -nostdinc++ -L/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/armv7l-tizen-linux-gnueabi/libstdc++-v3/src -L/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/armv7l-tizen-linux-gnueabi/libstdc++-v3/src/.libs -L/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/armv7l-tizen-linux-gnueabi/libstdc++-v3/libsupc++/.libs -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include   ... /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/collect-ld"
+      ],
+      [
+        17103,
+        "[ 1217s] checking for atanhl... checking for ld used by /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/xgcc -B/emul/usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0/ -B/home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gcc/ -B/usr/armv7l-tizen-linux-gnueabi/bin/ -B/usr/armv7l-tizen-linux-gnueabi/lib/ -isystem /usr/armv7l-tizen-linux-gnueabi/include -isystem /usr/armv7l-tizen-linux-gnueabi/sys-include   ... yes"
+      ],
+      [
+        17403,
+        "[ 1232s] checking for ld used by GCC... no"
+      ]
+    ],
+    "final-link": [
+      [
+        2222,
+        "[  472s] /bin/sh ./libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc -funwind-tables -frandom-seed=libbacktrace.la -W -Wall -Wwrite-strings -Wstrict-prototypes -Wmissing-prototypes -Wold-style-definition -Wmissing-format-attribute -Wcast-qual   -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o libbacktrace.la  atomic.lo dwarf.lo fileline.lo posix.lo print.lo sort.lo state.lo backtrace.lo simple.lo elf.lo mmapio.lo mmap.lo"
+      ],
+      [
+        3354,
+        "[  488s] armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1  -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096   -o fixincl fixincl.o fixtests.o fixfixes.o server.o procopen.o fixlib.o fixopts.o ../libiberty/libiberty.a"
+      ],
+      [
+        3448,
+        "[  492s] armv7l-tizen-linux-gnueabi-gcc -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096   -o fixincl fixincl.o fixtests.o fixfixes.o server.o procopen.o fixlib.o fixopts.o ../libiberty/libiberty.a"
+      ],
+      [
+        3454,
+        "[  492s] checking minix/config.h usability... /bin/sh ./libtool --tag=CC --tag=disable-static  --mode=link armv7l-tizen-linux-gnueabi-gcc -Wall  -DBASE_VERSION='\"14.2.0\"' -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1 -Wc,-static-libgcc -pthread  -module -avoid-version -bindir /usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0 -Wl,--version-script=../../lto-plugin/lto-plugin.map    -Xcompiler '-static-libstdc++' -Xcompiler '-static-libgcc' '-Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096' -o liblto_plugin.la -rpath /usr/lib/gcc/armv7l-tizen-linux-gnueabi/14.2.0 lto-plugin.lo  -Wc,../libiberty/pic/libiberty.a"
+      ],
+      [
+        3466,
+        "[  493s] checking whether armv7l-tizen-linux-gnueabi-gcc supports -Wnarrowing... libtool: link: armv7l-tizen-linux-gnueabi-gcc -shared  -fPIC -DPIC  .libs/lto-plugin.o    -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -static-libgcc -pthread -Wl,--version-script=../../lto-plugin/lto-plugin.map -static-libstdc++ -static-libgcc -Wl,-z -Wl,relro -Wl,--as-needed -Wl,-O1 -Wl,--hash-style=gnu -Wl,-z -Wl,max-page-size=4096 ../libiberty/pic/libiberty.a   -pthread -Wl,-soname -Wl,liblto_plugin.so -o .libs/liblto_plugin.so"
+      ],
+      [
+        4002,
+        "[  587s] armv7l-tizen-linux-gnueabi-gcc `test -f 'gen-fac.c' || echo '../../gmp/'`gen-fac.c -o gen-fac"
+      ],
+      [
+        4003,
+        "[  587s] armv7l-tizen-linux-gnueabi-gcc `test -f 'gen-fib.c' || echo '../../gmp/'`gen-fib.c -o gen-fib"
+      ],
+      [
+        4004,
+        "[  587s] armv7l-tizen-linux-gnueabi-gcc `test -f 'gen-bases.c' || echo '../../gmp/'`gen-bases.c -o gen-bases -lm"
+      ],
+      [
+        4005,
+        "[  587s] armv7l-tizen-linux-gnueabi-gcc `test -f 'gen-trialdivtab.c' || echo '../../gmp/'`gen-trialdivtab.c -o gen-trialdivtab -lm"
+      ],
+      [
+        4006,
+        "[  587s] armv7l-tizen-linux-gnueabi-gcc `test -f 'gen-jacobitab.c' || echo '../../gmp/'`gen-jacobitab.c -o gen-jacobitab"
+      ],
+      [
+        4007,
+        "[  587s] armv7l-tizen-linux-gnueabi-gcc `test -f 'gen-psqr.c' || echo '../../gmp/'`gen-psqr.c -o gen-psqr -lm"
+      ],
+      [
+        4453,
+        "[  596s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc -DNO_ASM -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o libmpn.la  fib_table.lo mp_bases.lo add.lo add_1.lo add_n.lo sub.lo sub_1.lo sub_n.lo cnd_add_n.lo cnd_sub_n.lo cnd_swap.lo neg.lo com.lo mul_1.lo addmul_1.lo submul_1.lo add_err1_n.lo add_err2_n.lo add_err3_n.lo sub_err1_n.lo sub_err2_n.lo sub_err3_n.lo lshift.lo rshift.lo dive_1.lo diveby3.lo divis.lo divrem.lo divrem_1.lo divrem_2.lo fib2_ui.lo fib2m.lo mod_1.lo mod_34lsub1.lo mode1o.lo pre_divrem_1.lo pre_mod_1.lo dump.lo mod_1_1.lo mod_1_2.lo mod_1_3.lo mod_1_4.lo lshiftc.lo mul.lo mul_fft.lo mul_n.lo sqr.lo mul_basecase.lo sqr_basecase.lo nussbaumer_mul.lo mulmid_basecase.lo toom42_mulmid.lo mulmid_n.lo mulmid.lo random.lo random2.lo pow_1.lo rootrem.lo sqrtrem.lo sizeinbase.lo get_str.lo set_str.lo compute_powtab.lo scan0.lo scan1.lo popcount.lo hamdist.lo cmp.lo zero_p.lo perfsqr.lo perfpow.lo strongfibo.lo gcd_11.lo gcd_22.lo gcd_1.lo gcd.lo gcdext_1.lo gcdext.lo gcd_subdiv_step.lo gcdext_lehmer.lo div_q.lo tdiv_qr.lo jacbase.lo jacobi_2.lo jacobi.lo get_d.lo matrix22_mul.lo matrix22_mul1_inverse_vector.lo hgcd_matrix.lo hgcd2.lo hgcd_step.lo hgcd_reduce.lo hgcd.lo hgcd_appr.lo hgcd2_jacobi.lo hgcd_jacobi.lo mullo_n.lo mullo_basecase.lo sqrlo.lo sqrlo_basecase.lo toom22_mul.lo toom32_mul.lo toom42_mul.lo toom52_mul.lo toom62_mul.lo toom33_mul.lo toom43_mul.lo toom53_mul.lo toom54_mul.lo toom63_mul.lo toom44_mul.lo toom6h_mul.lo toom6_sqr.lo toom8h_mul.lo toom8_sqr.lo toom_couple_handling.lo toom2_sqr.lo toom3_sqr.lo toom4_sqr.lo toom_eval_dgr3_pm1.lo toom_eval_dgr3_pm2.lo toom_eval_pm1.lo toom_eval_pm2.lo toom_eval_pm2exp.lo toom_eval_pm2rexp.lo toom_interpolate_5pts.lo toom_interpolate_6pts.lo toom_interpolate_7pts.lo toom_interpolate_8pts.lo toom_interpolate_12pts.lo toom_interpolate_16pts.lo invertappr.lo invert.lo binvert.lo mulmod_bnm1.lo sqrmod_bnm1.lo div_qr_1.lo div_qr_1n_pi1.lo div_qr_2.lo div_qr_2n_pi1.lo div_qr_2u_pi1.lo sbpi1_div_q.lo sbpi1_div_qr.lo sbpi1_divappr_q.lo dcpi1_div_q.lo dcpi1_div_qr.lo dcpi1_divappr_q.lo mu_div_qr.lo mu_divappr_q.lo mu_div_q.lo bdiv_q_1.lo sbpi1_bdiv_q.lo sbpi1_bdiv_qr.lo sbpi1_bdiv_r.lo d"
+      ],
+      [
+        4780,
+        "[  603s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc -DNO_ASM -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o libmpz.la  2fac_ui.lo add.lo add_ui.lo abs.lo aorsmul.lo aorsmul_i.lo and.lo array_init.lo bin_ui.lo bin_uiui.lo cdiv_q.lo cdiv_q_ui.lo cdiv_qr.lo cdiv_qr_ui.lo cdiv_r.lo cdiv_r_ui.lo cdiv_ui.lo cfdiv_q_2exp.lo cfdiv_r_2exp.lo clear.lo clears.lo clrbit.lo cmp.lo cmp_d.lo cmp_si.lo cmp_ui.lo cmpabs.lo cmpabs_d.lo cmpabs_ui.lo com.lo combit.lo cong.lo cong_2exp.lo cong_ui.lo divexact.lo divegcd.lo dive_ui.lo divis.lo divis_ui.lo divis_2exp.lo dump.lo export.lo fac_ui.lo fdiv_q.lo fdiv_q_ui.lo fdiv_qr.lo fdiv_qr_ui.lo fdiv_r.lo fdiv_r_ui.lo fdiv_ui.lo fib_ui.lo fib2_ui.lo fits_sint.lo fits_slong.lo fits_sshort.lo fits_uint.lo fits_ulong.lo fits_ushort.lo gcd.lo gcd_ui.lo gcdext.lo get_d.lo get_d_2exp.lo get_si.lo get_str.lo get_ui.lo getlimbn.lo hamdist.lo import.lo init.lo init2.lo inits.lo inp_raw.lo inp_str.lo invert.lo ior.lo iset.lo iset_d.lo iset_si.lo iset_str.lo iset_ui.lo jacobi.lo kronsz.lo kronuz.lo kronzs.lo kronzu.lo lcm.lo lcm_ui.lo limbs_read.lo limbs_write.lo limbs_modify.lo limbs_finish.lo lucnum_ui.lo lucnum2_ui.lo lucmod.lo mfac_uiui.lo millerrabin.lo mod.lo mul.lo mul_2exp.lo mul_si.lo mul_ui.lo n_pow_ui.lo neg.lo nextprime.lo oddfac_1.lo out_raw.lo out_str.lo perfpow.lo perfsqr.lo popcount.lo pow_ui.lo powm.lo powm_sec.lo powm_ui.lo pprime_p.lo prodlimbs.lo primorial_ui.lo random.lo random2.lo realloc.lo realloc2.lo remove.lo roinit_n.lo root.lo rootrem.lo rrandomb.lo scan0.lo scan1.lo set.lo set_d.lo set_f.lo set_q.lo set_si.lo set_str.lo set_ui.lo setbit.lo size.lo sizeinbase.lo sqrt.lo sqrtrem.lo stronglucas.lo sub.lo sub_ui.lo swap.lo tdiv_ui.lo tdiv_q.lo tdiv_q_2exp.lo tdiv_q_ui.lo tdiv_qr.lo tdiv_qr_ui.lo tdiv_r.lo tdiv_r_2exp.lo tdiv_r_ui.lo tstbit.lo ui_pow_ui.lo ui_sub.lo urandomb.lo urandomm.lo xor.lo"
+      ],
+      [
+        4851,
+        "[  605s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc -DNO_ASM -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o libmpq.la  abs.lo aors.lo canonicalize.lo clear.lo clears.lo cmp.lo cmp_si.lo cmp_ui.lo div.lo equal.lo get_d.lo get_den.lo get_num.lo get_str.lo init.lo inits.lo inp_str.lo inv.lo md_2exp.lo mul.lo neg.lo out_str.lo set.lo set_den.lo set_num.lo set_si.lo set_str.lo set_ui.lo set_z.lo set_d.lo set_f.lo swap.lo"
+      ],
+      [
+        4992,
+        "[  607s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc -DNO_ASM -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o libmpf.la  init.lo init2.lo inits.lo set.lo set_ui.lo set_si.lo set_str.lo set_d.lo set_z.lo set_q.lo iset.lo iset_ui.lo iset_si.lo iset_str.lo iset_d.lo clear.lo clears.lo get_str.lo dump.lo size.lo eq.lo reldiff.lo sqrt.lo random2.lo inp_str.lo out_str.lo add.lo add_ui.lo sub.lo sub_ui.lo ui_sub.lo mul.lo mul_ui.lo div.lo div_ui.lo cmp.lo cmp_d.lo cmp_z.lo cmp_si.lo cmp_ui.lo mul_2exp.lo div_2exp.lo abs.lo neg.lo get_d.lo get_d_2exp.lo set_dfl_prec.lo set_prc.lo set_prc_raw.lo get_dfl_prec.lo get_prc.lo ui_div.lo sqrt_ui.lo pow_ui.lo urandomb.lo swap.lo get_si.lo get_ui.lo int_p.lo ceilfloor.lo trunc.lo fits_sint.lo fits_slong.lo fits_sshort.lo fits_uint.lo fits_ulong.lo fits_ushort.lo"
+      ],
+      [
+        5041,
+        "[  609s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc -DNO_ASM -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o libprintf.la  asprintf.lo asprntffuns.lo doprnt.lo doprntf.lo doprnti.lo fprintf.lo obprintf.lo obvprintf.lo obprntffuns.lo printf.lo printffuns.lo snprintf.lo snprntffuns.lo sprintf.lo sprintffuns.lo vasprintf.lo vfprintf.lo vprintf.lo vsnprintf.lo vsprintf.lo repl-vsnprintf.lo"
+      ],
+      [
+        5066,
+        "[  610s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc -DNO_ASM -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o libscanf.la  doscan.lo fscanf.lo fscanffuns.lo scanf.lo sscanf.lo sscanffuns.lo vfscanf.lo vscanf.lo vsscanf.lo"
+      ],
+      [
+        5099,
+        "[  611s] /bin/sh ../libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc -DNO_ASM -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o librandom.la  rand.lo randclr.lo randdef.lo randiset.lo randlc2s.lo randlc2x.lo randmt.lo randmts.lo rands.lo randsd.lo randsdui.lo randbui.lo randmui.lo"
+      ],
+      [
+        5166,
+        "[  613s] /bin/sh ./libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc -DNO_ASM -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1       -version-info 14:1:4 -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o libgmp.la -rpath /usr/lib assert.lo compat.lo errno.lo extract-dbl.lo invalid.lo memory.lo mp_bpl.lo mp_clz_tab.lo mp_dv_tab.lo mp_minv_tab.lo mp_get_fns.lo mp_set_fns.lo version.lo nextprime.lo primesieve.lo tal-reent.lo mpf/init.lo mpf/init2.lo mpf/inits.lo mpf/set.lo mpf/set_ui.lo mpf/set_si.lo mpf/set_str.lo mpf/set_d.lo mpf/set_z.lo mpf/iset.lo mpf/iset_ui.lo mpf/iset_si.lo mpf/iset_str.lo mpf/iset_d.lo mpf/clear.lo mpf/clears.lo mpf/get_str.lo mpf/dump.lo mpf/size.lo mpf/eq.lo mpf/reldiff.lo mpf/sqrt.lo mpf/random2.lo mpf/inp_str.lo mpf/out_str.lo mpf/add.lo mpf/add_ui.lo mpf/sub.lo mpf/sub_ui.lo mpf/ui_sub.lo mpf/mul.lo mpf/mul_ui.lo mpf/div.lo mpf/div_ui.lo mpf/cmp_z.lo mpf/cmp.lo mpf/cmp_d.lo mpf/cmp_ui.lo mpf/cmp_si.lo mpf/mul_2exp.lo mpf/div_2exp.lo mpf/abs.lo mpf/neg.lo mpf/set_q.lo mpf/get_d.lo mpf/get_d_2exp.lo mpf/set_dfl_prec.lo mpf/set_prc.lo mpf/set_prc_raw.lo mpf/get_dfl_prec.lo mpf/get_prc.lo mpf/ui_div.lo mpf/sqrt_ui.lo mpf/ceilfloor.lo mpf/trunc.lo mpf/pow_ui.lo mpf/urandomb.lo mpf/swap.lo mpf/fits_sint.lo mpf/fits_slong.lo mpf/fits_sshort.lo mpf/fits_uint.lo mpf/fits_ulong.lo mpf/fits_ushort.lo mpf/get_si.lo mpf/get_ui.lo mpf/int_p.lo mpz/abs.lo mpz/add.lo mpz/add_ui.lo mpz/aorsmul.lo mpz/aorsmul_i.lo mpz/and.lo mpz/array_init.lo mpz/bin_ui.lo mpz/bin_uiui.lo mpz/cdiv_q.lo mpz/cdiv_q_ui.lo mpz/cdiv_qr.lo mpz/cdiv_qr_ui.lo mpz/cdiv_r.lo mpz/cdiv_r_ui.lo mpz/cdiv_ui.lo mpz/cfdiv_q_2exp.lo mpz/cfdiv_r_2exp.lo mpz/clear.lo mpz/clears.lo mpz/clrbit.lo mpz/cmp.lo mpz/cmp_d.lo mpz/cmp_si.lo mpz/cmp_ui.lo mpz/cmpabs.lo mpz/cmpabs_d.lo mpz/cmpabs_ui.lo mpz/com.lo mpz/combit.lo mpz/cong.lo mpz/cong_2exp.lo mpz/cong_ui.lo mpz/divexact.lo mpz/divegcd.lo mpz/dive_ui.lo mpz/divis.lo mpz/divis_ui.lo mpz/divis_2exp.lo mpz/dump.lo mpz/export.lo mpz/mfac_uiui.lo mpz/2fac_ui.lo mpz/fac_ui.lo mpz/oddfac_1.lo mpz/prodlimbs.lo mpz/fdiv_q_ui.lo mpz/fdiv_qr.lo mpz/fdiv_qr_ui.lo mpz/fdiv_r.lo mpz/fdiv_r_ui.lo mpz/fdiv_q.lo mpz/fdiv_ui.lo mpz/fib_ui.lo mpz/fib2_ui.lo mpz/fits_sint.lo mpz/fits_slong.lo mpz/fits_sshort.lo mp"
+      ],
+      [
+        6364,
+        "[  693s] /bin/sh ./libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc  -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1     -version-info 24:0:1  -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o libisl.la -rpath /usr/lib  isl_gmp.lo isl_val_gmp.lo isl_aff.lo isl_aff_map.lo isl_affine_hull.lo isl_arg.lo isl_ast.lo isl_ast_build.lo isl_ast_build_expr.lo isl_ast_codegen.lo isl_ast_graft.lo basis_reduction_tab.lo isl_bernstein.lo isl_blk.lo isl_bound.lo isl_box.lo isl_coalesce.lo isl_constraint.lo isl_convex_hull.lo isl_ctx.lo isl_deprecated.lo isl_dim_map.lo isl_equalities.lo isl_factorization.lo isl_farkas.lo isl_ffs.lo isl_flow.lo isl_fold.lo isl_hash.lo isl_id_to_ast_expr.lo isl_id_to_id.lo isl_id_to_pw_aff.lo isl_ilp.lo isl_input.lo isl_local.lo isl_local_space.lo isl_lp.lo isl_map.lo isl_map_list.lo isl_map_simplify.lo isl_map_subtract.lo isl_map_to_basic_set.lo isl_mat.lo isl_morph.lo isl_id.lo isl_obj.lo isl_options.lo isl_output.lo isl_point.lo isl_polynomial.lo isl_printer.lo print.lo isl_range.lo isl_reordering.lo isl_sample.lo isl_scan.lo isl_schedule.lo isl_schedule_band.lo isl_schedule_node.lo isl_schedule_read.lo isl_schedule_tree.lo isl_schedule_constraints.lo isl_scheduler.lo isl_set_list.lo isl_sort.lo isl_space.lo isl_stream.lo isl_seq.lo isl_set_to_ast_graft_list.lo isl_stride.lo isl_tab.lo isl_tab_pip.lo isl_tarjan.lo isl_transitive_closure.lo isl_union_map.lo isl_val.lo isl_vec.lo isl_version.lo isl_vertices.lo /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gmp/libgmp.la"
+      ],
+      [
+        6438,
+        "[  695s] /bin/sh ./libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc  -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o isl_test isl_test.o libisl.la /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gmp/libgmp.la"
+      ],
+      [
+        6449,
+        "[  695s] /bin/sh ./libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc  -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o isl_polyhedron_sample polyhedron_sample.o libisl.la"
+      ],
+      [
+        6458,
+        "[  695s] /bin/sh ./libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc  -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o isl_pip pip.o libisl.la /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gmp/libgmp.la"
+      ],
+      [
+        6462,
+        "[  696s] /bin/sh ./libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc  -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o isl_polyhedron_minimize polyhedron_minimize.o libisl.la /home/abuild/rpmbuild/BUILD/gcc-14.2.0/obj/./gmp/libgmp.la"
+      ],
+      [
+        6471,
+        "[  696s] /bin/sh ./libtool  --tag=CC   --mode=link armv7l-tizen-linux-gnueabi-gcc  -O2 -fno-inline-functions --param=ssp-buffer-size=4 -g2 -gdwarf-4 -pipe -Wp,-D_FORTIFY_SOURCE=0 -Wformat -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -DSANITIZER_TIZEN=1      -static-libstdc++ -static-libgcc -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096  -o isl_polytope_scan polytope_scan.o libisl.la"
+      ]
+    ],
+    "rpm-write": [
+      [
+        28667,
+        "[ 1946s] Wrote: /home/abuild/rpmbuild/SRPMS/gcc-14.2.0-1.12.src.rpm"
+      ],
+      [
+        28668,
+        "[ 1955s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gcc-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28669,
+        "[ 1967s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gcc-debugsource-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28670,
+        "[ 1976s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gcc-c++-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28671,
+        "[ 1976s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libstdc++-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28672,
+        "[ 1985s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libstdc++-devel-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28673,
+        "[ 1986s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgcc-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28674,
+        "[ 1986s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgomp-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28675,
+        "[ 1986s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libcc1-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28676,
+        "[ 1995s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/cpp-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28677,
+        "[ 2006s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gcc-fortran-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28678,
+        "[ 2007s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgfortran-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28679,
+        "[ 2007s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libitm-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28680,
+        "[ 2008s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libasan-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28681,
+        "[ 2008s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libatomic-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28682,
+        "[ 2008s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/liblsan-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28683,
+        "[ 2009s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libubsan-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28684,
+        "[ 2014s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gcc-plugin-devel-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28685,
+        "[ 2014s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/sanitizer-sources-14.2.0-1.12.noarch.rpm"
+      ],
+      [
+        28686,
+        "[ 2028s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gcc-devel-static-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28687,
+        "[ 2050s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gcc-debuginfo-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28688,
+        "[ 2062s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/gcc-c++-debuginfo-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28689,
+        "[ 2071s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libstdc++-debuginfo-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28690,
+        "[ 2071s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgcc-debuginfo-14.2.0-1.12.armv7l.rpm"
+      ],
+      [
+        28691,
+        "[ 2072s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libgomp-debuginfo-14.2.0-1.12.armv7l.rpm"
+      ]
+    ]
+  }
+}

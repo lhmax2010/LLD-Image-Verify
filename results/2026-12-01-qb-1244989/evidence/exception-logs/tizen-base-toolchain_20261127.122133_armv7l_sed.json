@@ -1,0 +1,110 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "sed",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/sed.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 2460,
+  "bytes": 194934,
+  "sha256": "894374fe2f4072a20d0db7bc3b959d8acf4cc2eef6467e7519c890083144cca4",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "configured-linker": 1,
+    "final-link": 2,
+    "rpm-write": 5
+  },
+  "evidence": {
+    "build-root": [
+      [
+        120,
+        "[  156s] [44/116] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        141,
+        "[  156s] [65/116] cumulate libllvm-22.1.8-2.2"
+      ],
+      [
+        154,
+        "[  156s] [78/116] cumulate binutils-2.43-1.15"
+      ],
+      [
+        163,
+        "[  156s] [87/116] cumulate gcc-14.2.0-1.11"
+      ],
+      [
+        186,
+        "[  156s] [110/116] cumulate llvm-22.1.8-2.2"
+      ],
+      [
+        188,
+        "[  156s] [112/116] cumulate clang-22.1.8-2.2"
+      ]
+    ],
+    "compiler-export": [
+      [
+        387,
+        "[  328s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        388,
+        "[  328s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        389,
+        "[  328s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        2218,
+        "[  445s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        2219,
+        "[  445s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        2220,
+        "[  445s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "configured-linker": [
+      [
+        438,
+        "[  333s] checking for ld used by GCC... /usr/bin/ld"
+      ]
+    ],
+    "final-link": [
+      [
+        1329,
+        "[  369s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wstrict-prototypes -Wpointer-arith -Wformat-security -fPIC -Wno-error=coverage-mismatch -fprofile-generate  -pie -o sed  sed.o compile.o execute.o regexp.o fmt.o mbcs.o utils.o ../lib/libsed.a"
+      ],
+      [
+        2099,
+        "[  414s] armv7l-tizen-linux-gnueabi-clang  -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Wstrict-prototypes -Wpointer-arith -Wformat-security -fPIC -Wno-error=coverage-mismatch -fprofile-use=/home/abuild/rpmbuild/BUILD/sed-4.1c/sed.profdata  -pie -o sed  sed.o compile.o execute.o regexp.o fmt.o mbcs.o utils.o ../lib/libsed.a"
+      ]
+    ],
+    "rpm-write": [
+      [
+        2444,
+        "[  447s] Wrote: /home/abuild/rpmbuild/SRPMS/sed-4.1c-6.5.src.rpm"
+      ],
+      [
+        2445,
+        "[  447s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/sed-4.1c-6.5.armv7l.rpm"
+      ],
+      [
+        2446,
+        "[  447s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/sed-debugsource-4.1c-6.5.armv7l.rpm"
+      ],
+      [
+        2447,
+        "[  447s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/sed-docs-4.1c-6.5.armv7l.rpm"
+      ],
+      [
+        2448,
+        "[  448s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/sed-debuginfo-4.1c-6.5.armv7l.rpm"
+      ]
+    ]
+  }
+}

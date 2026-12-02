@@ -1,0 +1,103 @@
+{
+  "repo": "tizen-unified-toolchain_20261201.085118",
+  "arch": "aarch64",
+  "package": "rust",
+  "url": "https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/builddata/buildlogs/standard/aarch64/succeeded/rust.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 692,
+  "bytes": 65537,
+  "sha256": "7aace5e178a0953ba4cbff7f92ed92fcd421edd454be9c73320807dfd912119d",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 6,
+    "rust-driver": 1,
+    "rpm-write": 6
+  },
+  "evidence": {
+    "build-root": [
+      [
+        253,
+        "[  179s] [43/116] cumulate clang-accel-x86_64-aarch64-0.4-2.2"
+      ],
+      [
+        292,
+        "[  179s] [82/116] cumulate binutils-2.43-1.17"
+      ],
+      [
+        296,
+        "[  179s] [86/116] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        303,
+        "[  179s] [93/116] cumulate gcc-14.2.0-1.13"
+      ],
+      [
+        320,
+        "[  180s] [110/116] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        323,
+        "[  180s] [113/116] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        490,
+        "[  491s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        491,
+        "[  491s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        492,
+        "[  491s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        505,
+        "[  491s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        506,
+        "[  491s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        507,
+        "[  491s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rust-driver": [
+      [
+        591,
+        "[  720s] warning: Missing build-id in /home/abuild/rpmbuild/BUILDROOT/rust-1.90.0-1.aarch64/usr/lib64/rustlib/aarch64-unknown-linux-gnu/bin/rust-lld"
+      ]
+    ],
+    "rpm-write": [
+      [
+        675,
+        "[  860s] Wrote: /home/abuild/rpmbuild/SRPMS/rust-1.90.0-1.src.rpm"
+      ],
+      [
+        676,
+        "[  889s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-1.90.0-1.aarch64.rpm"
+      ],
+      [
+        677,
+        "[  901s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-std-shared-1.90.0-1.aarch64.rpm"
+      ],
+      [
+        678,
+        "[  963s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-devel-1.90.0-1.aarch64.rpm"
+      ],
+      [
+        679,
+        "[  995s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/rust-std-static-1.90.0-1.aarch64.rpm"
+      ],
+      [
+        680,
+        "[ 1042s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/cargo-1.90.0-1.aarch64.rpm"
+      ]
+    ]
+  }
+}

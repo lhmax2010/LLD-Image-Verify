@@ -1,0 +1,123 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "armv7l",
+  "package": "tiff",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/armv7l/succeeded/tiff.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 926,
+  "bytes": 109206,
+  "sha256": "5298d985482032b143bf3192017f3567ad08d0eb61d6b34ea061094f26ad82e0",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 8,
+    "final-link": 3,
+    "rpm-write": 7
+  },
+  "evidence": {
+    "build-root": [
+      [
+        122,
+        "[  228s] [46/121] cumulate clang-accel-x86_64-armv7l-0.4-2.1"
+      ],
+      [
+        144,
+        "[  228s] [68/121] cumulate libllvm-22.1.8-2.3"
+      ],
+      [
+        157,
+        "[  228s] [81/121] cumulate binutils-2.43-1.18"
+      ],
+      [
+        166,
+        "[  228s] [90/121] cumulate gcc-14.2.0-1.12"
+      ],
+      [
+        190,
+        "[  228s] [114/121] cumulate llvm-22.1.8-2.3"
+      ],
+      [
+        192,
+        "[  228s] [116/121] cumulate clang-22.1.8-2.3"
+      ]
+    ],
+    "compiler-export": [
+      [
+        393,
+        "[  579s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        394,
+        "[  579s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        395,
+        "[  579s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        422,
+        "[  579s] -- The C compiler identification is Clang 22.1.8"
+      ],
+      [
+        423,
+        "[  579s] -- The CXX compiler identification is Clang 22.1.8"
+      ],
+      [
+        728,
+        "[  587s] + export CC=armv7l-tizen-linux-gnueabi-clang CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ],
+      [
+        729,
+        "[  587s] + CC=armv7l-tizen-linux-gnueabi-clang"
+      ],
+      [
+        730,
+        "[  587s] + CXX=armv7l-tizen-linux-gnueabi-clang++"
+      ]
+    ],
+    "final-link": [
+      [
+        685,
+        "[  585s] /bin/armv7l-tizen-linux-gnueabi-clang -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Winline -Wformat-security -Wpointer-arith -Wdisabled-optimization -Wno-unknown-pragmas -fstrict-aliasing -Wl,--version-script=/home/abuild/rpmbuild/BUILD/tiff-4.7.0/libtiff/libtiff.lld.map -Xlinker --dependency-file=CMakeFiles/tiff.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libtiff.so.6 -o libtiff.so.6.1.0 CMakeFiles/tiff.dir/tif_aux.c.o CMakeFiles/tiff.dir/tif_close.c.o CMakeFiles/tiff.dir/tif_codec.c.o CMakeFiles/tiff.dir/tif_color.c.o CMakeFiles/tiff.dir/tif_compress.c.o CMakeFiles/tiff.dir/tif_dir.c.o CMakeFiles/tiff.dir/tif_dirinfo.c.o CMakeFiles/tiff.dir/tif_dirread.c.o CMakeFiles/tiff.dir/tif_dirwrite.c.o CMakeFiles/tiff.dir/tif_dumpmode.c.o CMakeFiles/tiff.dir/tif_error.c.o CMakeFiles/tiff.dir/tif_extension.c.o CMakeFiles/tiff.dir/tif_fax3.c.o CMakeFiles/tiff.dir/tif_fax3sm.c.o CMakeFiles/tiff.dir/tif_flush.c.o CMakeFiles/tiff.dir/tif_getimage.c.o CMakeFiles/tiff.dir/tif_hash_set.c.o CMakeFiles/tiff.dir/tif_jbig.c.o CMakeFiles/tiff.dir/tif_jpeg.c.o CMakeFiles/tiff.dir/tif_jpeg_12.c.o CMakeFiles/tiff.dir/tif_lerc.c.o CMakeFiles/tiff.dir/tif_luv.c.o CMakeFiles/tiff.dir/tif_lzma.c.o CMakeFiles/tiff.dir/tif_lzw.c.o CMakeFiles/tiff.dir/tif_next.c.o CMakeFiles/tiff.dir/tif_ojpeg.c.o CMakeFiles/tiff.dir/tif_open.c.o CMakeFiles/tiff.dir/tif_packbits.c.o CMakeFiles/tiff.dir/tif_pixarlog.c.o CMakeFiles/tiff.dir/tif_predict.c.o CMakeFiles/tiff.dir/tif_print.c.o CMakeFiles/tiff.dir/tif_read.c.o CMakeFiles/tiff.dir/tif_strip.c.o CMakeFiles/tiff.dir/tif_swab.c.o CMakeFiles/tiff.dir/tif_thunder.c.o CMakeFiles/tiff.dir/tif_tile.c.o CMakeFiles/tiff.dir/tif_version.c.o CMakeFiles/tiff.dir/tif_warning.c.o CMakeFiles/tiff.dir/tif_webp.c.o CMakeFiles/tiff.dir/tif_write.c.o CMakeFiles/tiff.dir/tif_zip.c.o CMakeFiles/tiff.dir/tif_zstd.c.o CMakeFiles/tiff.dir/tif_unix.c.o  /usr/lib/libz.so /usr/lib/libjpeg.so /usr/lib/liblzma.so /usr/lib/libm.so"
+      ],
+      [
+        707,
+        "[  585s] /bin/armv7l-tizen-linux-gnueabi-clang -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wall -Winline -Wformat-security -Wpointer-arith -Wdisabled-optimization -Wno-unknown-pragmas -fstrict-aliasing -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/tiff_mkg3states.dir/link.d CMakeFiles/tiff_mkg3states.dir/mkg3states.c.o -o tiff_mkg3states  libtiff.so.6.1.0"
+      ],
+      [
+        712,
+        "[  587s] /bin/armv7l-tizen-linux-gnueabi-clang++ -fPIC -Os -ffunction-sections -fdata-sections -fstack-protector -Wno-unused-command-line-argument -Wno-error=unused-but-set-variable -Wno-error=unused-command-line-argument  -g2 -gdwarf-4 -pipe -Wall -Wp,-D_FORTIFY_SOURCE=2 -fexceptions -Wformat -Wformat-security -fmessage-length=0 -frecord-gcc-switches -march=armv7-a -mtune=cortex-a8 -mlittle-endian -mfpu=neon -mfloat-abi=softfp -mthumb -Wp,-D__SOFTFP__ -D_FILE_OFFSET_BITS=64 -g -Wl,--version-script=/home/abuild/rpmbuild/BUILD/tiff-4.7.0/libtiff/libtiffxx.map -Xlinker --dependency-file=CMakeFiles/tiffxx.dir/link.d -Wl,-z,relro,--as-needed,-O1,--hash-style=gnu,-z,max-page-size=4096 -Wl,--gc-sections -shared -Wl,-soname,libtiffxx.so.6 -o libtiffxx.so.6.1.0 CMakeFiles/tiffxx.dir/tif_stream.cxx.o  libtiff.so.6.1.0"
+      ]
+    ],
+    "rpm-write": [
+      [
+        896,
+        "[  589s] Wrote: /home/abuild/rpmbuild/SRPMS/tiff-4.7.0-2.1.src.rpm"
+      ],
+      [
+        897,
+        "[  589s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tiff-4.7.0-2.1.armv7l.rpm"
+      ],
+      [
+        898,
+        "[  589s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tiff-debugsource-4.7.0-2.1.armv7l.rpm"
+      ],
+      [
+        899,
+        "[  589s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libtiff-4.7.0-2.1.armv7l.rpm"
+      ],
+      [
+        900,
+        "[  589s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libtiff-devel-4.7.0-2.1.armv7l.rpm"
+      ],
+      [
+        901,
+        "[  589s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/tiff-docs-4.7.0-2.1.armv7l.rpm"
+      ],
+      [
+        902,
+        "[  590s] Wrote: /home/abuild/rpmbuild/RPMS/armv7l/libtiff-debuginfo-4.7.0-2.1.armv7l.rpm"
+      ]
+    ]
+  }
+}

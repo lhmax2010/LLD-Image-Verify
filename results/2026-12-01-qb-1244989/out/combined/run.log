@@ -1,0 +1,169 @@
+[21:43:43] unpacking tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l.tar.gz
+[21:44:53] extracting ramdisk-recovery with unmkinitramfs
+[21:44:54] extracting ramdisk with unmkinitramfs
+[21:44:54] extracting rootfs with debugfs
+[21:46:45] extracting system-data with debugfs
+[21:47:32] warning: partition user not scanned: F2FS contents were not inspected (no recognized signature)
+[21:49:17] tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l: 3200 ELF files in 4 partition(s)
+[21:49:17] unpacking tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64.tar.gz
+[21:49:51] extracting ramdisk-recovery with unmkinitramfs
+[21:49:52] extracting ramdisk with unmkinitramfs
+[21:49:52] extracting rootfs with debugfs
+[21:52:24] extracting system-data with debugfs
+[21:52:56] warning: partition user not scanned: F2FS contents were not inspected (no recognized signature)
+[21:53:56] tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64: 3189 ELF files in 4 partition(s)
+[21:53:56] unpacking tizen-unified-toolchain_20261201.085118_tizen-headless-armv7l.tar.gz
+[21:54:02] extracting ramdisk-recovery with unmkinitramfs
+[21:54:02] extracting ramdisk with unmkinitramfs
+[21:54:03] extracting rootfs with debugfs
+[21:54:12] extracting system-data with debugfs
+[21:54:31] tizen-unified-toolchain_20261201.085118_tizen-headless-armv7l: 2351 ELF files in 4 partition(s)
+[21:54:31] unpacking tizen-unified-toolchain_20261201.085118_tizen-headless-aarch64.tar.gz
+[21:54:38] extracting ramdisk-recovery with unmkinitramfs
+[21:54:38] extracting ramdisk with unmkinitramfs
+[21:54:39] extracting rootfs with debugfs
+[21:55:32] extracting system-data with debugfs
+[21:56:06] tizen-unified-toolchain_20261201.085118_tizen-headless-aarch64: 2349 ELF files in 4 partition(s)
+[21:56:06] unpacking tizen-unified-toolchain_20261201.085118_tizen-boot-armv7l-rpi.tar.gz
+[21:56:06] extracting boot with mcopy
+[21:56:06] extracting hal with debugfs
+[21:56:08] extracting modules with debugfs
+[21:56:08] tizen-unified-toolchain_20261201.085118_tizen-boot-armv7l-rpi: 88 ELF files in 3 partition(s)
+[21:56:08] unpacking tizen-unified-toolchain_20261201.085118_tizen-boot-aarch64-rpi.tar.gz
+[21:56:09] extracting boot with mcopy
+[21:56:09] extracting hal with debugfs
+[21:56:09] extracting modules with debugfs
+[21:56:10] tizen-unified-toolchain_20261201.085118_tizen-boot-aarch64-rpi: 96 ELF files in 3 partition(s)
+[21:56:10] owners: reading tizen-unified-toolchain_20261201.085118 filelists for tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l
+[21:56:11] download https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/repodata/e8fe5bb7ef0b56285e6bc4d444868d91304797e5194a17b7756d21f1ed3b9e50-filelists.xml.gz
+[21:56:14] download https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/packages/repodata/f547bd8c67a5fab4e801193e73b33654e8afe08caad3c5c5245b67b5705ff9bd-primary.xml.gz
+[21:56:16] owners: reading tizen-base-toolchain_20261127.122133 filelists for tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l
+[21:56:17] download https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/repodata/2bf629ecc2456e1b513dfe620c719296967be08b6079eaaea9ac9bad599b73e9-filelists.xml.gz
+[21:56:19] download https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/packages/repodata/618a5740a82ad7b8b1b63e6055e8a9345d1ce1f178daf362b93ff33e3eccac31-primary.xml.gz
+[21:56:20] owners: reading tizen-unified-toolchain_20261201.085118 filelists for tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64
+[21:56:22] owners: reading tizen-base-toolchain_20261127.122133 filelists for tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64
+[21:56:22] owners: reading tizen-unified-toolchain_20261201.085118 filelists for tizen-unified-toolchain_20261201.085118_tizen-headless-armv7l
+[21:56:24] owners: reading tizen-base-toolchain_20261127.122133 filelists for tizen-unified-toolchain_20261201.085118_tizen-headless-armv7l
+[21:56:24] owners: reading tizen-unified-toolchain_20261201.085118 filelists for tizen-unified-toolchain_20261201.085118_tizen-headless-aarch64
+[21:56:26] owners: reading tizen-base-toolchain_20261127.122133 filelists for tizen-unified-toolchain_20261201.085118_tizen-headless-aarch64
+[21:56:26] owners: reading tizen-unified-toolchain_20261201.085118 filelists for tizen-unified-toolchain_20261201.085118_tizen-boot-armv7l-rpi
+[21:56:28] owners: reading tizen-base-toolchain_20261127.122133 filelists for tizen-unified-toolchain_20261201.085118_tizen-boot-armv7l-rpi
+[21:56:28] owners: reading tizen-unified-toolchain_20261201.085118 filelists for tizen-unified-toolchain_20261201.085118_tizen-boot-aarch64-rpi
+[21:56:30] owners: reading tizen-base-toolchain_20261127.122133 filelists for tizen-unified-toolchain_20261201.085118_tizen-boot-aarch64-rpi
+[21:56:30] debuginfo: reading tizen-unified-toolchain_20261201.085118 armv7l for 6040 candidate paths
+[21:56:31] download https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/debug/repodata/be1c59952a2f3e737746e6e2f7229acf5ad5d801e9cd313dce1474a11361b29b-filelists.xml.gz
+[21:56:34] download https://download.tizen.org/RBS/TIZEN/Tizen/Tizen-Unified-Toolchain/tizen-unified-toolchain_20261201.085118/repos/standard/debug/repodata/e472bb54fcd2942d2a5a80f54d673ea8c471197c244cd058cf9e9bc6b7c49f00-primary.xml.gz
+[21:56:36] debuginfo: reading tizen-unified-toolchain_20261201.085118 aarch64 for 6021 candidate paths
+[21:56:36] debuginfo: reading tizen-base-toolchain_20261127.122133 armv7l for 6040 candidate paths
+[21:56:37] download https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/debug/repodata/0a822cc49899e382b9dd88fdebea3e2cbee3adcc31a6cb329801fb29590ce230-filelists.xml.gz
+[21:56:39] download https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/repos/standard/debug/repodata/70b9bc440601566023f6ab1615c49b1de4a4f5f00d7c0ff4f9e63eabc51baff8-primary.xml.gz
+[21:56:40] debuginfo: reading tizen-base-toolchain_20261127.122133 aarch64 for 6021 candidate paths
+[21:56:41] debuginfo: 1650/1650 RPMs, 1.55 GiB before cache
+[21:57:19] debuginfo: 100/1650 RPMs processed
+[21:59:09] debuginfo: 200/1650 RPMs processed
+[21:59:23] debuginfo: 300/1650 RPMs processed
+[22:00:02] debuginfo: 400/1650 RPMs processed
+[22:00:48] debuginfo: 500/1650 RPMs processed
+[22:01:52] debuginfo: 600/1650 RPMs processed
+[22:02:29] debuginfo: 700/1650 RPMs processed
+[22:03:13] debuginfo: 800/1650 RPMs processed
+[22:05:14] debuginfo: 900/1650 RPMs processed
+[22:05:26] debuginfo: 1000/1650 RPMs processed
+[22:06:06] debuginfo: 1100/1650 RPMs processed
+[22:06:55] debuginfo: 1200/1650 RPMs processed
+[22:07:59] debuginfo: 1300/1650 RPMs processed
+[22:08:43] debuginfo: 1400/1650 RPMs processed
+[22:09:25] debuginfo: 1500/1650 RPMs processed
+[22:10:07] debuginfo: 1600/1650 RPMs processed
+[22:10:28] debuginfo: 1650/1650 RPMs processed
+[22:10:29] build logs: sweeping 208 source package/arch logs
+lld_verify 1.1.1  images: tizen-unified-toolchain_20261201.085118_tizen-boot-aarch64-rpi, tizen-unified-toolchain_20261201.085118_tizen-boot-armv7l-rpi, tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64, tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l, tizen-unified-toolchain_20261201.085118_tizen-headless-aarch64, tizen-unified-toolchain_20261201.085118_tizen-headless-armv7l
+repos: tizen-unified-toolchain_20261201.085118, tizen-base-toolchain_20261127.122133   expected Tizen LLD: 22.1.8
+partitions not scanned:
+  tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l: user: F2FS contents were not inspected (no recognized signature)
+  tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64: user: F2FS contents were not inspected (no recognized signature)
+toolchain tizen-base-toolchain_20261127.122133 aarch64: llvm Release 22.1.8-2.3, CLANG_DEFAULT_LINKER(cmake)=lld
+toolchain tizen-base-toolchain_20261127.122133 armv7l: llvm Release 22.1.8-2.3, CLANG_DEFAULT_LINKER(cmake)=lld
+
+verdict        instances  unique
+LLD                 6489    3675
+LLD-OTHER             29      29
+NOT-LLD             3644    1918
+OTHER                  8       4
+RELOCATABLE          126     126
+UNKNOWN              977     104
+TOTAL              11273    5856
+  tizen-unified-toolchain_20261201.085118_tizen-boot-aarch64-rpi: LLD 19/96 (19.8%)  NOT-LLD 0  UNKNOWN 6  RELOCATABLE 67
+  tizen-unified-toolchain_20261201.085118_tizen-boot-armv7l-rpi: LLD 19/88 (21.6%)  NOT-LLD 0  UNKNOWN 6  RELOCATABLE 59
+  tizen-unified-toolchain_20261201.085118_tizen-headed-aarch64: LLD 1876/3189 (58.8%)  NOT-LLD 1050  UNKNOWN 250  RELOCATABLE 0
+  tizen-unified-toolchain_20261201.085118_tizen-headed-armv7l: LLD 1883/3200 (58.8%)  NOT-LLD 1048  UNKNOWN 253  RELOCATABLE 0
+  tizen-unified-toolchain_20261201.085118_tizen-headless-aarch64: LLD 1346/2349 (57.3%)  NOT-LLD 774  UNKNOWN 229  RELOCATABLE 0
+  tizen-unified-toolchain_20261201.085118_tizen-headless-armv7l: LLD 1346/2351 (57.3%)  NOT-LLD 772  UNKNOWN 233  RELOCATABLE 0
+
+source packages: NOT-LLD 88, MIXED 1, UNKNOWN 10, PARTLY-UNKNOWN 4, RELOCATABLE-ONLY 1, LLD-OTHER 1, LLD 449
+
+NOT-LLD / MIXED source packages (files not on LLD):
+  abseil-cpp                           NOT-LLD   360  
+  acl                                  NOT-LLD    20  
+  alsa-lib                             NOT-LLD     4  
+  alsa-utils                           NOT-LLD    64  
+  attr                                 NOT-LLD     8  
+  bash                                 NOT-LLD    12  
+  boost                                NOT-LLD    14  
+  bzip2                                NOT-LLD     8  
+  c-ares                               NOT-LLD     4  
+  coreutils                            NOT-LLD    44  
+  curl                                 NOT-LLD     8  
+  e2fsprogs                            NOT-LLD    96  
+  elfutils                             NOT-LLD     8  
+  expat                                NOT-LLD     8  
+  file                                 NOT-LLD     4  
+  findutils                            NOT-LLD     8  
+  fribidi                              NOT-LLD     8  
+  gawk                                 NOT-LLD    24  
+  gcc                                  NOT-LLD    34  
+  giflib                               NOT-LLD     8  
+  glibc                                NOT-LLD   648  
+  grep                                 NOT-LLD    12  
+  gzip                                 NOT-LLD     4  
+  icu                                  NOT-LLD    24  
+  iniparser                            NOT-LLD     6  
+  iproute2                             NOT-LLD    20  
+  iptables                             NOT-LLD   468  
+  ise-engine-glm                       NOT-LLD     2  old-tizen-gcc=2
+  jsoncpp                              NOT-LLD     4  
+  kmod                                 NOT-LLD    16  
+  libarchive                           NOT-LLD    28  
+  libbpf                               NOT-LLD     4  
+  libcap                               NOT-LLD    24  
+  libdrm                               NOT-LLD    10  
+  libffi                               NOT-LLD     8  
+  libgcrypt                            NOT-LLD     4  
+  libgpg-error                         NOT-LLD     4  
+  libjpeg-turbo                        NOT-LLD     8  
+  libnl3                               NOT-LLD    16  
+  libogg                               NOT-LLD     4  
+  libpsl                               NOT-LLD     4  
+  libsndfile                           NOT-LLD     4  
+  libtool                              NOT-LLD     4  
+  libunwind                            NOT-LLD    18  
+  libvorbis                            NOT-LLD     8  
+  libwebp                              NOT-LLD    20  
+  libxcrypt                            NOT-LLD    12  
+  libxml2                              NOT-LLD     8  
+  libxslt                              NOT-LLD    12  
+  lua                                  NOT-LLD     4  
+  mtdev                                NOT-LLD     4  
+  ncurses                              NOT-LLD    64  
+  net-tools                            NOT-LLD    44  
+  nghttp2                              NOT-LLD     8  
+  nntrainer                            NOT-LLD    14  
+  nspr                                 NOT-LLD     6  
+  nss                                  NOT-LLD    16  
+  openblas                             NOT-LLD     8  
+  openssl1.1                           NOT-LLD    20  
+  openssl3                             NOT-LLD    52  
+  ... 29 more in packages.csv
+
+outputs: /home/linhao/lss/LLD_Image_Check/results/qb-1244989-unified-lld-review/out/combined/files.csv  packages.csv  buildlog-evidence.csv
+

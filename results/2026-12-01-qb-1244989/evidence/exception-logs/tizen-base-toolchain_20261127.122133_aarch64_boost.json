@@ -1,0 +1,176 @@
+{
+  "repo": "tizen-base-toolchain_20261127.122133",
+  "arch": "aarch64",
+  "package": "boost",
+  "url": "https://download.tizen.org/snapshots/TIZEN/Tizen/Tizen-Base-Toolchain/tizen-base-toolchain_20261127.122133/builddata/buildlogs/standard/aarch64/succeeded/boost.buildlog.txt",
+  "status": 200,
+  "limit": "",
+  "lines": 24820,
+  "bytes": 3213438,
+  "sha256": "1742ccb979b5b6d92ac514880b082d4a27770d539c81458b0bed1212194c6599",
+  "matches": {
+    "build-root": 6,
+    "compiler-export": 7,
+    "rpm-write": 58
+  },
+  "evidence": {
+    "build-root": [
+      [
+        129,
+        "[   28s] [50/131] cumulate clang-accel-x86_64-aarch64-0.4-1.1"
+      ],
+      [
+        169,
+        "[   28s] [90/131] cumulate binutils-2.43-1.8"
+      ],
+      [
+        172,
+        "[   28s] [93/131] cumulate libllvm-22.1.8-1.6"
+      ],
+      [
+        182,
+        "[   28s] [103/131] cumulate gcc-14.2.0-1.7"
+      ],
+      [
+        202,
+        "[   28s] [123/131] cumulate llvm-22.1.8-1.6"
+      ],
+      [
+        205,
+        "[   28s] [126/131] cumulate clang-22.1.8-1.6"
+      ]
+    ],
+    "compiler-export": [
+      [
+        403,
+        "[  126s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        404,
+        "[  126s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        405,
+        "[  126s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        406,
+        "[  126s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        4285,
+        "[  417s] + export CC=aarch64-tizen-linux-gnu-clang CXX=aarch64-tizen-linux-gnu-clang++"
+      ],
+      [
+        4286,
+        "[  417s] + CC=aarch64-tizen-linux-gnu-clang"
+      ],
+      [
+        4287,
+        "[  417s] + CXX=aarch64-tizen-linux-gnu-clang++"
+      ]
+    ],
+    "rpm-write": [
+      [
+        24746,
+        "[ 1500s] Wrote: /home/abuild/rpmbuild/SRPMS/boost-1.83.0-1.1.src.rpm"
+      ],
+      [
+        24747,
+        "[ 1500s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24748,
+        "[ 1504s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-debugsource-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24749,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-devel-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24750,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/boost-license-1.83.0-1.1.noarch.rpm"
+      ],
+      [
+        24751,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/noarch/boost-doc-html-1.83.0-1.1.noarch.rpm"
+      ],
+      [
+        24752,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-atomic-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24753,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-container-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24754,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-contract-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24755,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-date-time-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24756,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-filesystem-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24757,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-graph-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24758,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-iostreams-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24759,
+        "[ 1510s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-log-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24760,
+        "[ 1511s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-math-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24761,
+        "[ 1511s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-test-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24762,
+        "[ 1511s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-program-options-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24763,
+        "[ 1511s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-python3-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24764,
+        "[ 1511s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-serialization-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24765,
+        "[ 1511s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost_stacktrace-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24766,
+        "[ 1511s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-system-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24767,
+        "[ 1511s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-thread-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24768,
+        "[ 1511s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-wave-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24769,
+        "[ 1512s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-url-1.83.0-1.1.aarch64.rpm"
+      ],
+      [
+        24770,
+        "[ 1512s] Wrote: /home/abuild/rpmbuild/RPMS/aarch64/boost-regex-1.83.0-1.1.aarch64.rpm"
+      ]
+    ]
+  }
+}
