@@ -1,0 +1,18 @@
+<4>[   11.532071] brcmfmac mmc1:0001:1: Direct firmware load for brcm/brcmfmac43455-sdio.raspberrypi,4-model-b.bin failed with error -2
+<4>[   11.532143] brcmfmac mmc1:0001:1: Direct firmware load for brcm/brcmfmac43455-sdio.bin failed with error -2
+<3>[   12.534983] brcmfmac: brcmf_sdio_htclk: HT Avail timeout (1000000): clkctl 0x50
+<6>[   16.190351] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[   17.073629] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[   20.165319] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[   40.757923] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[   40.882004] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[   44.005228] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[   53.587700] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[   53.719292] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[   56.805444] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[   90.837552] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[   90.958905] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[   94.085326] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[  127.557686] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[  127.670335] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[  130.815238] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx

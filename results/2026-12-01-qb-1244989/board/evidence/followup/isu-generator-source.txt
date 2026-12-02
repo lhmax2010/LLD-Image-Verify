@@ -1,0 +1,99 @@
+Extracted published /usr/libexec/isu-generator SHA256: e33616ccef4bcd64d2d739e33ef0367e771f8aca4b2602b78e138e42ac385dc7
+     1	#!/bin/bash
+     2	PATH=/bin:/usr/bin:/sbin:/usr/sbin
+     3	
+     4	set -e
+     5	
+     6	PKGDIR="/opt/isu"
+     7	RUNDIR="/run/isu"
+     8	ISUCFG="isu.cfg"
+     9	LOGTAG="ISUGENERATOR"
+    10	BOOT_STATUS_PATH="/opt/isu/.boot_status"
+    11	
+    12	# Public key will be checked only if below variable is set
+    13	PUBKEY="/etc/isu_public_key.pem"
+    14	
+    15	MY_NAME=$(basename "$0")
+    16	
+    17	if [ "$MY_NAME" = "isu-system-generator" ]; then
+    18		ISU_SERVICES_DIR=system-services
+    19		SERVICES_DIR=/usr/lib/systemd/system
+    20		INSTANCE=system
+    21	elif [ "$MY_NAME" = "isu-user-generator" ]; then
+    22		ISU_SERVICES_DIR=user-services
+    23		SERVICES_DIR=/usr/lib/systemd/user
+    24		INSTANCE=user
+    25	else
+    26		echo "This generator must be named isu-system-generator or isu-user-generator"
+    27		exit 1
+    28	fi
+   251	# Entry point
+   252	
+   253	set_boot_status()
+   254	{
+   255	    local new_status="$1"
+   256	
+   257	    local tmp_file="/opt/isu/.boot_status.tmp"
+   258	    > "$tmp_file"
+   259	
+   260	    local status_set=false
+   261	
+   262	    if [ ! -f "$BOOT_STATUS_PATH" ]; then
+   263	        echo "boot_status: $new_status" > "$BOOT_STATUS_PATH"
+   264	        chown system:system "$BOOT_STATUS_PATH"
+   265	        return
+   266	    fi
+   267	
+   268	    while IFS= read -r line; do
+   269	        if [[ "$line" == boot_status:* ]]; then
+   270	            echo "boot_status: $new_status" >> "$tmp_file"
+   271	            status_set=true
+   272	        else
+   273	            echo "$line" >> "$tmp_file"
+   274	        fi
+   275	    done < "$BOOT_STATUS_PATH"
+   276	
+   277	    if [ "$status_set" = false ]; then
+   278	        echo "boot_status: $new_status" >> "$tmp_file"
+   279	    fi
+   280	
+   281	    mv "$tmp_file" "$BOOT_STATUS_PATH" 2>/dev/null
+   282	    if [ $? -ne 0 ]; then
+   283	        timestamp=$(date +%s)
+   284	        echo "boot_status: $new_status" > "/opt/isu/error_$timestamp"
+   285	    fi
+   286	    chown system:system "$BOOT_STATUS_PATH"
+   287	}
+   288	
+   289	if [ -z "$1" ]; then
+   290	    echo "Please specify unitdir(s) as decribed in systemd.generator (1 or 3 arguments)"
+   291	    exit 1
+   292	fi
+   293	
+   294	UNITDIR="$1"
+   295	
+   296	if [ ! -f "$BOOT_STATUS_PATH" ]; then
+   297	    log "I" "BOOT_STATUS_PATH does not exist, skipping generation - file should be created during ablc startup"
+   298	    exit 0
+   299	fi
+   300	
+   301	BOOT_STATUS=$(grep '^boot_status:' "$BOOT_STATUS_PATH" | awk '{print $2}')
+   302	SKIP_SERVICES=""
+   303	
+   304	if [ "$BOOT_STATUS" = "critical" ]; then
+   305	    log "I" "BOOT_STATUS is critical - skipping all generation"
+   306	    set_boot_status "critical"
+   307	    exit 0
+   308	fi
+   309	
+   310	if [ "$BOOT_STATUS" = "failed" ]; then
+   345	    fi
+   346	
+   347	    isu_prepare "$i" || :
+   348	done
+   349	
+   350	if [ "$BOOT_STATUS" = "success" ]; then
+   351	    set_boot_status "failed"
+   352	elif [ "$BOOT_STATUS" = "failed" ]; then
+   353	    set_boot_status "critical"
+   354	fi

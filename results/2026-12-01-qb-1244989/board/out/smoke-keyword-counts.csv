@@ -1,0 +1,21 @@
+stream,term,count
+journal,symbol lookup error,0
+journal,version `,0
+journal,relocation,0
+journal,cannot open shared object,0
+journal,Unknown symbol,0
+journal,module verification,0
+journal,segfault,0
+journal,SIGSEGV,0
+journal,SIGILL,0
+journal,SIGBUS,0
+dmesg,symbol lookup error,0
+dmesg,version `,0
+dmesg,relocation,0
+dmesg,cannot open shared object,0
+dmesg,Unknown symbol,0
+dmesg,module verification,0
+dmesg,segfault,0
+dmesg,SIGSEGV,0
+dmesg,SIGILL,0
+dmesg,SIGBUS,0

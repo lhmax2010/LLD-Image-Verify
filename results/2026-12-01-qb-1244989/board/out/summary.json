@@ -1,0 +1,207 @@
+{
+  "aliases": {
+    "/bin": "/usr/bin",
+    "/sbin": "/usr/sbin",
+    "/lib": "/usr/lib",
+    "/lib/modules": "/usr/lib/modules"
+  },
+  "scan": {
+    "regular_paths_examined": 12967,
+    "readable_elf_paths": 3085,
+    "unreadable_regular_paths": 0,
+    "sha256_errors": 0,
+    "find_error_rows": 0,
+    "other_diagnostics": 0,
+    "find_pipe_status": 0
+  },
+  "rpm": {
+    "board_name_arch": 1248,
+    "image_name_arch": 1250,
+    "status": {
+      "matched": 1248,
+      "image-only": 2
+    },
+    "board_nonzero_epochs": 1,
+    "image_explicit_epochs": 1250
+  },
+  "elf": {
+    "headed profile": {
+      "board_paths": 3085,
+      "image_instances": 3200,
+      "board": {
+        "matched": 3001,
+        "board-only": 84
+      },
+      "image": {
+        "matched": 3001,
+        "image-only": 199
+      }
+    },
+    "headed plus RPi boot": {
+      "board_paths": 3085,
+      "image_instances": 3288,
+      "board": {
+        "matched": 3085
+      },
+      "image": {
+        "image-only": 203,
+        "matched": 3085
+      }
+    },
+    "live partitions": {
+      "board_paths": 3085,
+      "image_instances": 3089,
+      "board": {
+        "matched": 3085
+      },
+      "image": {
+        "image-only": 4,
+        "matched": 3085
+      }
+    }
+  },
+  "modules": {
+    "loaded": 10,
+    "status": {
+      "path, SHA256 and Kbuild": 10
+    },
+    "archived_module_instances": 59
+  },
+  "runtime": {
+    "enumerated_pids": 205,
+    "collector_pid": "19233",
+    "exe_read_pids": 54,
+    "maps_opened_pids": 203,
+    "smaps_opened_pids": 203,
+    "pids_with_file_backed_maps": 54,
+    "pids_with_rx_smaps": 54,
+    "unreadable_maps": [
+      {
+        "pid": "19196",
+        "comm": "",
+        "present_at_end": "vanished"
+      },
+      {
+        "pid": "19225",
+        "comm": "",
+        "present_at_end": "vanished"
+      }
+    ],
+    "unreadable_smaps": [
+      {
+        "pid": "19196",
+        "comm": "",
+        "present_at_end": "vanished"
+      },
+      {
+        "pid": "19225",
+        "comm": "",
+        "present_at_end": "vanished"
+      }
+    ],
+    "all_potential_objects": 717,
+    "object_types": {
+      "non-elf": 134,
+      "non-regular": 13,
+      "elf": 570
+    },
+    "unavailable_rx_pss_kib": 0,
+    "unavailable_rx_rss_kib": 0,
+    "non_elf_rx_pss_kib": 0,
+    "non_elf_rx_rss_kib": 0,
+    "non_regular_rx_pss_kib": 0,
+    "non_regular_rx_rss_kib": 0,
+    "counts": {
+      "LLD": {
+        "unique": 479,
+        "process_object_pairs": 2214,
+        "rx_pss_kib": 8037,
+        "rx_rss_kib": 24340
+      },
+      "NOT-LLD": {
+        "unique": 80,
+        "process_object_pairs": 1083,
+        "rx_pss_kib": 4133,
+        "rx_rss_kib": 98016
+      },
+      "prebuilt": {
+        "unique": 7,
+        "process_object_pairs": 7,
+        "rx_pss_kib": 4260,
+        "rx_rss_kib": 4260
+      },
+      "UNKNOWN": {
+        "unique": 4,
+        "process_object_pairs": 6,
+        "rx_pss_kib": 6,
+        "rx_rss_kib": 20
+      },
+      "LLD-OTHER": {
+        "unique": 0,
+        "process_object_pairs": 0,
+        "rx_pss_kib": 0,
+        "rx_rss_kib": 0
+      }
+    }
+  },
+  "smoke": {
+    "command_status": {
+      "systemctl-failed": 0,
+      "systemctl-state-failed": 0,
+      "journal-errors": 0,
+      "journal-keywords": 0,
+      "dmesg-raw": 0,
+      "boot-time": 127,
+      "boot-blame-20": 127
+    },
+    "failed_unit_rows": {
+      "systemctl-failed": 0,
+      "systemctl-state-failed": 0
+    },
+    "journal_error_lines": 48,
+    "dmesg_error_records": 1,
+    "dmesg_numbered_records": 753,
+    "keyword_counts": {
+      "journal": {
+        "symbol lookup error": 0,
+        "version `": 0,
+        "relocation": 0,
+        "cannot open shared object": 0,
+        "Unknown symbol": 0,
+        "module verification": 0,
+        "segfault": 0,
+        "SIGSEGV": 0,
+        "SIGILL": 0,
+        "SIGBUS": 0
+      },
+      "dmesg": {
+        "symbol lookup error": 0,
+        "version `": 0,
+        "relocation": 0,
+        "cannot open shared object": 0,
+        "Unknown symbol": 0,
+        "module verification": 0,
+        "segfault": 0,
+        "SIGSEGV": 0,
+        "SIGILL": 0,
+        "SIGBUS": 0
+      }
+    },
+    "keyword_lines": 0,
+    "boot_time": [
+      "/usr/bin/bash: line 19: systemd-analyze: command not found"
+    ],
+    "blame": [
+      "/usr/bin/bash: line 316: systemd-analyze: command not found"
+    ]
+  },
+  "boot_id": "f3ecb875-034e-4279-873e-6ea09c3cc2bf",
+  "kernel_config_capture": [
+    "CONFIG_UNAVAILABLE\t/proc/config.gz",
+    "CONFIG_UNAVAILABLE\t/boot/config-6.12.80-arm-rpi4-v7l",
+    "CONFIG_GLOB_UNMATCHED\t/boot/config-*",
+    "CONFIG_UNAVAILABLE\t/usr/lib/modules/6.12.80-arm-rpi4-v7l/build/.config",
+    "CONFIG_UNAVAILABLE\t/usr/lib/modules/6.12.80-arm-rpi4-v7l/source/.config",
+    "CONFIG_READABLE_ANY\t0"
+  ]
+}

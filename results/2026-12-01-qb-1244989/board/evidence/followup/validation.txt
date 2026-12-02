@@ -1,0 +1,5 @@
+PASS All read-only follow-up collections restored owner on the original boot without a temporary helper
+PASS Live ConnMan identifier and ISU generator SHA, sender and owner-access receipts
+PASS All 158 exit-to-restart timings and matched kernel carrier-drop sample
+PASS Static dependency coverage and all four groups of linker verdicts
+PASS All board-report artifact links resolve

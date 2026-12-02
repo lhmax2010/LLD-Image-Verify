@@ -1,0 +1,6 @@
+/usr/bin/bash: line 148: /proc/19196/comm: No such file or directory
+/usr/bin/bash: line 148: /proc/19225/comm: No such file or directory
+awk: FATAL: file (cmdline) line 0: can't open /proc/19196/maps
+awk: FATAL: file (cmdline) line 0: can't open /proc/19196/smaps
+awk: FATAL: file (cmdline) line 0: can't open /proc/19225/maps
+awk: FATAL: file (cmdline) line 0: can't open /proc/19225/smaps

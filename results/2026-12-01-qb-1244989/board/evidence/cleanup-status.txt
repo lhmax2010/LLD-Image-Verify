@@ -1,0 +1,4 @@
+stream_only_no_board_helper_created=1
+tmp_state_diff_status=0
+sdb_root_off_status=0
+post_root_identity_status=0

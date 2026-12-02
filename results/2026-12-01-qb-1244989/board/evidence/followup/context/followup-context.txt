@@ -1,0 +1,49 @@
+BOARD_STREAM_BEGIN	followup-context
+SECTION	generator-journal-fields
+__MONOTONIC_TIMESTAMP=16378077
+_EXE=/usr/lib/systemd/systemd
+MESSAGE=/usr/lib/systemd/user-generators/isu-user-generator failed with exit status 1.
+_UID=5001
+_GID=100
+_SYSTEMD_UNIT=user@5001.service
+_SYSTEMD_USER_UNIT=init.scope
+SECTION_END	generator-journal-fields	0
+SECTION	kernel-link-sample
+<6>[ 5704.547545] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5704.671947] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5707.765434] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[ 5741.057655] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5741.192311] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5744.325311] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[ 5777.597709] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5777.791887] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5780.885543] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[ 5814.557477] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5814.689490] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5817.855350] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[ 5851.587767] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5851.730775] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5854.895331] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[ 5888.057678] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5888.169629] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5891.286158] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[ 5924.547597] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5924.747541] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5927.845423] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[ 5961.557665] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5961.682842] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5964.805307] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[ 5998.067613] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 5998.278984] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 6001.365432] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+<6>[ 6034.547563] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 6034.761070] bcmgenet fd580000.ethernet eth0: Link is Down
+<6>[ 6037.845440] bcmgenet fd580000.ethernet eth0: Link is Up - 100Mbps/Full - flow control rx/tx
+SECTION_END	kernel-link-sample	0
+SECTION	dlog-context
+dlogutil/grep/head exit codes: 0 1 0
+SECTION_END	dlog-context	0
+SECTION	boot-id
+f3ecb875-034e-4279-873e-6ea09c3cc2bf
+SECTION_END	boot-id	0
+BOARD_STREAM_END	followup-context

@@ -1,0 +1,823 @@
+BOARD_STREAM_BEGIN	smoke
+SECTION	systemctl-failed
+0 loaded units listed.
+SECTION_END	systemctl-failed	0
+SECTION	systemctl-state-failed
+0 loaded units listed.
+SECTION_END	systemctl-state-failed	0
+SECTION	journal-errors
+-- Logs begin at Thu 1970-01-01 09:00:11 KST, end at Wed 2026-12-02 16:48:20 KST. --
+Jan 01 09:00:15 localhost systemd[1]: Failed to start Wi-Fi tethering manager.
+Jan 01 09:00:16 localhost systemd[1]: Failed to start Wi-Fi tethering manager.
+Jan 01 09:00:16 localhost systemd[678]: /usr/lib/systemd/user-generators/isu-user-generator failed with exit status 1.
+Dec 02 16:21:19 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:21:56 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:22:33 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:23:10 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:23:46 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:24:23 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:25:00 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:25:37 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:26:14 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:26:50 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:27:27 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:28:04 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:28:41 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:29:18 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:29:54 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:30:31 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:31:08 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:31:44 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:32:21 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:32:58 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:33:35 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:34:11 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:34:48 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:35:25 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:36:01 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:36:38 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:37:14 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:37:51 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:38:28 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:39:05 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:39:41 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:40:18 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:40:55 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:41:31 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:42:08 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:42:45 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:43:21 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:43:58 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:44:35 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:45:11 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:45:48 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:46:25 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:47:01 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:47:38 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+Dec 02 16:48:14 localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+SECTION_END	journal-errors	0
+SECTION	journal-keywords
+JOURNAL_GREP_STATUS	0	1
+SECTION_END	journal-keywords	0
+SECTION	dmesg-raw
+[32m<6>[    0.000000] [0mBooting Linux on physical CPU 0x0
+[32m<5>[    0.000000] [0mLinux version 6.12.80-arm-rpi4-v7l (abuild@ip-192-168-56-49) (clang version 22.1.8, LLD 22.1.8) #1 SMP Tue Dec  1 09:51:31 UTC 2026
+[32m<6>[    0.000000] [0m[33mCPU: [0mARMv7 Processor [410fd083] revision 3 (ARMv7), cr=30c5383d
+[32m<6>[    0.000000] [0m[33mCPU: [0mdiv instructions available: patching division code
+[32m<6>[    0.000000] [0m[33mCPU: [0mPIPT / VIPT nonaliasing data cache, PIPT instruction cache
+[32m<6>[    0.000000] [0m[33mOF: [0mfdt: Machine model: Raspberry Pi 4 Model B Rev 1.5
+[32m<5>[    0.000000] [0m[33mrandom: [0mcrng init done
+[32m<6>[    0.000000] [0m[33mearlycon: [0muart8250 at MMIO32 0x00000000fe215040 (options '')
+[32m<6>[    0.000000] [0m[33mprintk: [0mlegacy bootconsole [uart8250] enabled
+[32m<6>[    0.000000] [0m[33mMemory policy: [0mData cache writealloc
+[32m<6>[    0.000000] [0m[33mReserved memory: [0mcreated CMA memory pool at 0x000000001ac00000, size 320 MiB
+[32m<6>[    0.000000] [0m[33mOF: [0mreserved mem: initialized node linux,cma, compatible id shared-dma-pool
+[32m<6>[    0.000000] [0m[33mOF: [0mreserved mem: 0x000000001ac00000..0x000000002ebfffff (327680 KiB) map reusable linux,cma
+[32m<6>[    0.000000] [0mZone ranges:
+[32m<6>[    0.000000] [0m  DMA      [mem 0x0000000000000000-0x000000002fffffff]
+[32m<6>[    0.000000] [0m  Normal   empty
+[32m<6>[    0.000000] [0m  HighMem  [mem 0x0000000030000000-0x00000001ffffffff]
+[32m<6>[    0.000000] [0mMovable zone start for each node
+[32m<6>[    0.000000] [0mEarly memory node ranges
+[32m<6>[    0.000000] [0m[33m  node   0: [0m[mem 0x0000000000000000-0x000000003b3fffff]
+[32m<6>[    0.000000] [0m[33m  node   0: [0m[mem 0x0000000040000000-0x00000000fbffffff]
+[32m<6>[    0.000000] [0m[33m  node   0: [0m[mem 0x0000000100000000-0x00000001ffffffff]
+[32m<6>[    0.000000] [0mInitmem setup node 0 [mem 0x0000000000000000-0x00000001ffffffff]
+[32m<6>[    0.000000] [0m[33mOF: [0mreserved mem: 0x000000003ef66860..0x000000003ef66895 (0 KiB) nomap non-reusable nvram@0
+[32m<6>[    0.000000] [0m[33mOF: [0mreserved mem: 0x000000003ef66420..0x000000003ef6681f (1 KiB) nomap non-reusable nvram@1
+[32m<6>[    0.000000] [0m[33mpercpu: [0mEmbedded 19 pages/cpu s46092 r8192 d23540 u77824
+[32m<7>[    0.000000] [0m[33mpcpu-alloc: [0ms46092 r8192 d23540 u77824 alloc=19*4096
+[32m<7>[    0.000000] [0m[33mpcpu-alloc: [0m[0] 0 [0] 1 [0] 2 [0] 3 
+[32m<5>[    0.000000] [0m[33mKernel command line: [0mcgroup_enable=memory vc_mem.mem_base=0x3ec00000 vc_mem.mem_size=0x40000000 swiotlb=8192 8250.nr_uarts=1 dma.dmachans=0x7f35 bcm2709.serial=0xed6687d3 snd_bcm2835.enable_compat_alsa=0 snd_bcm2835.enable_hdmi=1 bcm2709.uart_clock=48000000 dwc_otg.lpm_enable=0  bootmode=normal partition_ab=a console=ttyS0,115200n8 earlycon=uart8250,mmio32,0xfe215040 loglevel=4 
+[32m<6>[    0.000000] [0m[33mcgroup: [0mEnabling memory control group subsystem
+[32m<5>[    0.000000] [0mUnknown kernel command line parameters "bootmode=normal partition_ab=a", will be passed to user space.
+[32m<6>[    0.000000] [0m[33mDentry cache hash table entries: [0m65536 (order: 6, 262144 bytes, linear)
+[32m<6>[    0.000000] [0m[33mInode-cache hash table entries: [0m32768 (order: 5, 131072 bytes, linear)
+[32m<6>[    0.000000] [0m[33mBuilt 1 zonelists, mobility grouping on.  Total pages: [0m2061312
+[32m<6>[    0.000000] [0m[33mmem auto-init: [0mstack:all(zero), heap alloc:off, heap free:off
+[32m<6>[    0.000000] [0m[33msoftware IO TLB: [0marea num 4.
+[32m<6>[    0.000000] [0m[33msoftware IO TLB: [0mmapped [mem 0x0000000015400000-0x0000000016400000] (16MB)
+[32m<6>[    0.000000] [0m[33mSLUB: [0mHWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[32m<6>[    0.000000] [0m[33mftrace: [0mallocating 55940 entries in 165 pages
+[32m<6>[    0.000000] [0m[33mftrace: [0mallocated 164 pages with 3 groups
+[32m<6>[    0.000000] [0m[33mrcu: [0mHierarchical RCU implementation.
+[32m<6>[    0.000000] [0m	Rude variant of Tasks RCU enabled.
+[32m<6>[    0.000000] [0m	Tracing variant of Tasks RCU enabled.
+[32m<6>[    0.000000] [0m[33mrcu: [0mRCU calculated value of scheduler-enlistment delay is 10 jiffies.
+[32m<6>[    0.000000] [0m[33mRCU Tasks Rude: [0mSetting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[32m<6>[    0.000000] [0m[33mRCU Tasks Trace: [0mSetting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[32m<6>[    0.000000] [0m[33mNR_IRQS: [0m16, nr_irqs: 16, preallocated irqs: 16
+[32m<6>[    0.000000] [0m[33mGIC: [0mUsing split EOI/Deactivate mode
+[32m<6>[    0.000000] [0m[33mrcu: [0msrcu_init: Setting srcu_struct sizes based on contention.
+[32m<6>[    0.000000] [0m[33march_timer: [0mcp15 timer(s) running at 54.00MHz (phys).
+[32m<6>[    0.000000] [0m[33mclocksource: [0march_sys_counter: mask: 0xffffffffffffff max_cycles: 0xc743ce346, max_idle_ns: 440795203123 ns
+[32m<6>[    0.000000] [0m[33msched_clock: [0m56 bits at 54MHz, resolution 18ns, wraps every 4398046511102ns
+[32m<6>[    0.000008] [0mSwitching to timer-based delay loop, resolution 18ns
+[32m<6>[    0.000177] [0m[33mConsole: [0mcolour dummy device 80x30
+[32m<6>[    0.000213] [0mCalibrating delay loop (skipped), value calculated using timer frequency.. 108.00 BogoMIPS (lpj=540000)
+[32m<6>[    0.000223] [0m[33mCPU: [0mTesting write buffer coherency: ok
+[32m<6>[    0.000244] [0m[33mCPU0: [0mSpectre BHB: enabling loop workaround for all CPUs
+[32m<6>[    0.000249] [0m[33mpid_max: [0mdefault: 32768 minimum: 301
+[32m<6>[    0.000298] [0m[33mLSM: [0minitializing lsm=capability,smack
+[32m<6>[    0.000525] [0m[33mSmack: [0m Initializing.
+[32m<6>[    0.000529] [0m[33mSmack: [0m IPv6 port labeling enabled.
+[32m<6>[    0.000596] [0m[33mMount-cache hash table entries: [0m1024 (order: 0, 4096 bytes, linear)
+[32m<6>[    0.000605] [0m[33mMountpoint-cache hash table entries: [0m1024 (order: 0, 4096 bytes, linear)
+[32m<6>[    0.001171] [0m[33mCPU0: [0mthread -1, cpu 0, socket 0, mpidr 80000000
+[32m<6>[    0.001921] [0mSetting up static identity map for 0x200000 - 0x20003c
+[32m<6>[    0.002004] [0m[33mrcu: [0mHierarchical SRCU implementation.
+[32m<6>[    0.002009] [0m[33mrcu: [0m	Max phase no-delay instances is 1000.
+[32m<6>[    0.002165] [0m[33mTimer migration: [0m1 hierarchy levels; 8 children per group; 1 crossnode level
+[32m<6>[    0.002480] [0m[33msmp: [0mBringing up secondary CPUs ...
+[32m<6>[    0.002982] [0m[33mCPU1: [0mthread -1, cpu 1, socket 0, mpidr 80000001
+[32m<6>[    0.003525] [0m[33mCPU2: [0mthread -1, cpu 2, socket 0, mpidr 80000002
+[32m<6>[    0.004036] [0m[33mCPU3: [0mthread -1, cpu 3, socket 0, mpidr 80000003
+[32m<6>[    0.004098] [0m[33msmp: [0mBrought up 1 node, 4 CPUs
+[32m<6>[    0.004107] [0m[33mSMP: [0mTotal of 4 processors activated (432.00 BogoMIPS).
+[32m<6>[    0.004113] [0m[33mCPU: [0mAll CPU(s) started in HYP mode.
+[32m<6>[    0.004117] [0m[33mCPU: [0mVirtualization extensions available.
+[32m<6>[    0.004538] [0m[33mMemory: [0m7769996K/8245248K available (20480K kernel code, 1864K rwdata, 11868K rodata, 2048K init, 579K bss, 144308K reserved, 327680K cma-reserved, 7458816K highmem)
+[32m<6>[    0.004825] [0m[33mdevtmpfs: [0minitialized
+[32m<6>[    0.010416] [0m[33mVFP support v0.3: [0mimplementor 41 architecture 3 part 40 variant 8 rev 0
+[32m<6>[    0.010522] [0m[33mclocksource: [0mjiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[32m<6>[    0.010535] [0m[33mfutex hash table entries: [0m1024 (order: 4, 65536 bytes, linear)
+[32m<6>[    0.015148] [0m[33mpinctrl core: [0minitialized pinctrl subsystem
+[32m<6>[    0.015886] [0m[33mNET: [0mRegistered PF_NETLINK/PF_ROUTE protocol family
+[32m<6>[    0.016768] [0m[33mDMA: [0mpreallocated 256 KiB pool for atomic coherent allocations
+[32m<6>[    0.017082] [0m[33maudit: [0minitializing netlink subsys (disabled)
+[32m<5>[    0.017228] [0m[33maudit: [0mtype=2000 audit(0.000:1): state=initialized audit_enabled=0 res=1
+[32m<6>[    0.017477] [0m[33mthermal_sys: [0mRegistered thermal governor 'step_wise'
+[32m<6>[    0.017624] [0m[33mhw-breakpoint: [0mfound 5 (+1 reserved) breakpoint and 4 watchpoint registers.
+[32m<6>[    0.017632] [0m[33mhw-breakpoint: [0mmaximum watchpoint size is 8 bytes.
+[32m<6>[    0.017889] [0m[33mSerial: [0mAMBA PL011 UART driver
+[32m<6>[    0.021270] [0m[33m/soc/interrupt-controller@40041000: [0mFixed dependency cycle(s) with /soc/interrupt-controller@40041000
+[32m<6>[    0.021947] [0m[33mbcm2835-mbox fe00b880.mailbox: [0mmailbox enabled
+[32m<6>[    0.034074] [0m[33mraspberrypi-firmware soc:firmware: [0mAttached to firmware from 2025-05-14T12:23:36, variant start
+[32m<6>[    0.044079] [0m[33mraspberrypi-firmware soc:firmware: [0mFirmware hash is 17084b403fb60475b8ee2641c26049a7d54bf153
+[32m<6>[    0.056319] [0m[33m/scb/pcie@7d500000: [0mFixed dependency cycle(s) with /scb/pcie@7d500000
+[32m<6>[    0.056488] [0m[33m/scb/pcie@7d500000: [0mFixed dependency cycle(s) with /scb/pcie@7d500000
+[32m<6>[    0.058118] [0m[33mkprobes: [0mkprobe jump-optimization is enabled. All kprobes are optimized if possible.
+[32m<6>[    0.060299] [0m[33mcryptd: [0mmax_cpu_qlen set to 1000
+[32m<6>[    0.060616] [0m[33mraid6: [0mskipped pq benchmark and selected neonx8
+[32m<6>[    0.060622] [0m[33mraid6: [0musing neon recovery algorithm
+[32m<6>[    0.060921] [0m[33mbcm2835-dma fe007000.dma-controller: [0mDMA legacy API manager, dmachans=0x1
+[32m<5>[    0.063259] [0mSCSI subsystem initialized
+[32m<6>[    0.063353] [0m[33musbcore: [0mregistered new interface driver usbfs
+[32m<6>[    0.063376] [0m[33musbcore: [0mregistered new interface driver hub
+[32m<6>[    0.063403] [0m[33musbcore: [0mregistered new device driver usb
+[32m<6>[    0.063724] [0m[33mmc: [0mLinux media interface: v0.10
+[32m<6>[    0.063752] [0m[33mvideodev: [0mLinux video capture interface: v2.00
+[32m<6>[    0.063796] [0m[33mpps_core: [0mLinuxPPS API ver. 1 registered
+[32m<6>[    0.063801] [0m[33mpps_core: [0mSoftware ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[32m<6>[    0.063812] [0mPTP clock support registered
+[32m<6>[    0.063931] [0mAdvanced Linux Sound Architecture Driver Initialized.
+[32m<6>[    0.064283] [0m[33mBluetooth: [0mCore ver 2.22
+[32m<6>[    0.064303] [0m[33mNET: [0mRegistered PF_BLUETOOTH protocol family
+[32m<6>[    0.064308] [0m[33mBluetooth: [0mHCI device and connection manager initialized
+[32m<6>[    0.064316] [0m[33mBluetooth: [0mHCI socket layer initialized
+[32m<6>[    0.064322] [0m[33mBluetooth: [0mL2CAP socket layer initialized
+[32m<6>[    0.064336] [0m[33mBluetooth: [0mSCO socket layer initialized
+[32m<6>[    0.064364] [0m[33mNetLabel: [0mInitializing
+[32m<6>[    0.064368] [0m[33mNetLabel: [0m domain hash size = 128
+[32m<6>[    0.064373] [0m[33mNetLabel: [0m protocols = UNLABELED CIPSOv4 CALIPSO
+[32m<6>[    0.064410] [0m[33mNetLabel: [0m unlabeled traffic allowed by default
+[32m<6>[    0.064611] [0m[33mvgaarb: [0mloaded
+[32m<6>[    0.064923] [0m[33mclocksource: [0mSwitched to clocksource arch_sys_counter
+[32m<5>[    0.065279] [0m[33mnetfs: [0mFS-Cache loaded
+[32m<6>[    0.070064] [0m[33mCacheFiles: [0mLoaded
+[32m<6>[    0.075175] [0m[33mNET: [0mRegistered PF_INET protocol family
+[32m<6>[    0.075265] [0m[33mIP idents hash table entries: [0m8192 (order: 4, 65536 bytes, linear)
+[32m<6>[    0.105173] [0m[33mtcp_listen_portaddr_hash hash table entries: [0m512 (order: 0, 4096 bytes, linear)
+[32m<6>[    0.105189] [0m[33mTable-perturb hash table entries: [0m65536 (order: 6, 262144 bytes, linear)
+[32m<6>[    0.105197] [0m[33mTCP established hash table entries: [0m4096 (order: 2, 16384 bytes, linear)
+[32m<6>[    0.105214] [0m[33mTCP bind hash table entries: [0m4096 (order: 4, 65536 bytes, linear)
+[32m<6>[    0.105245] [0m[33mTCP: [0mHash tables configured (established 4096 bind 4096)
+[32m<6>[    0.105305] [0m[33mUDP hash table entries: [0m256 (order: 1, 8192 bytes, linear)
+[32m<6>[    0.105315] [0m[33mUDP-Lite hash table entries: [0m256 (order: 1, 8192 bytes, linear)
+[32m<6>[    0.105388] [0m[33mNET: [0mRegistered PF_UNIX/PF_LOCAL protocol family
+[32m<6>[    0.105662] [0m[33mRPC: [0mRegistered named UNIX socket transport module.
+[32m<6>[    0.105669] [0m[33mRPC: [0mRegistered udp transport module.
+[32m<6>[    0.105673] [0m[33mRPC: [0mRegistered tcp transport module.
+[32m<6>[    0.105677] [0m[33mRPC: [0mRegistered tcp-with-tls transport module.
+[32m<6>[    0.105682] [0m[33mRPC: [0mRegistered tcp NFSv4.1 backchannel transport module.
+[32m<6>[    0.106080] [0m[33mPCI: [0mCLS 0 bytes, default 64
+[32m<6>[    0.106208] [0mTrying to unpack rootfs image as initramfs...
+[32m<6>[    0.145876] [0m[33mFreeing initrd memory: [0m14416K
+[32m<5>[    0.464853] [0mInitialise system trusted keyrings
+[32m<6>[    0.465054] [0m[33mworkingset: [0mtimestamp_bits=14 max_order=21 bucket_order=7
+[32m<6>[    0.465295] [0m[33msquashfs: [0mversion 4.0 (2009/01/31) Phillip Lougher
+[32m<5>[    0.465460] [0m[33mNFS: [0mRegistering the id_resolver key type
+[32m<5>[    0.465477] [0mKey type id_resolver registered
+[32m<5>[    0.465482] [0mKey type id_legacy registered
+[32m<6>[    0.465597] [0m[33mfuse: [0minit (API version 7.41)
+[32m<6>[    0.517549] [0m[33mxor: [0mmeasuring software checksum speed
+[32m<6>[    0.518426] [0m[33m   arm4regs        : [0m 3778 MB/sec
+[32m<6>[    0.519645] [0m[33m   8regs           : [0m 2706 MB/sec
+[32m<6>[    0.520585] [0m[33m   32regs          : [0m 3508 MB/sec
+[32m<6>[    0.521487] [0m[33m   neon            : [0m 3655 MB/sec
+[32m<6>[    0.521492] [0m[33mxor: [0musing function: arm4regs (3778 MB/sec)
+[32m<5>[    0.521500] [0mKey type asymmetric registered
+[32m<5>[    0.521505] [0mAsymmetric key parser 'x509' registered
+[32m<6>[    0.521550] [0m[33mbounce: [0mpool size: 64 pages
+[32m<6>[    0.521577] [0mBlock layer SCSI generic (bsg) driver version 0.4 loaded (major 244)
+[32m<6>[    0.521674] [0mio scheduler mq-deadline registered
+[32m<6>[    0.521680] [0mio scheduler kyber registered
+[32m<6>[    0.521702] [0mio scheduler bfq registered
+[32m<6>[    0.522058] [0m[33mirq_brcmstb_l2: [0mregistered L2 intc (/soc/interrupt-controller@7ef00100, parent irq: 38)
+[32m<6>[    0.523617] [0m[33mpinctrl-bcm2835 fe200000.gpio: [0mGPIO_OUT persistence: yes
+[32m<6>[    0.528726] [0m[33mledtrig-cpu: [0mregistered to indicate activity on CPUs
+[32m<6>[    0.529203] [0m[33mbrcm-pcie fd500000.pcie: [0mhost bridge /scb/pcie@7d500000 ranges:
+[32m<6>[    0.529221] [0m[33mbrcm-pcie fd500000.pcie: [0m  No bus range found for /scb/pcie@7d500000, using [bus 00-ff]
+[32m<6>[    0.529257] [0m[33mbrcm-pcie fd500000.pcie: [0m     MEM 0x0600000000..0x063fffffff -> 0x00c0000000
+[32m<6>[    0.529288] [0m[33mbrcm-pcie fd500000.pcie: [0m  IB MEM 0x0000000000..0x01ffffffff -> 0x0400000000
+[32m<6>[    0.529990] [0m[33mbrcm-pcie fd500000.pcie: [0mPCI host bridge to bus 0000:00
+[32m<6>[    0.530002] [0m[33mpci_bus 0000:00: [0mroot bus resource [bus 00-ff]
+[32m<6>[    0.530010] [0m[33mpci_bus 0000:00: [0mroot bus resource [mem 0x600000000-0x63fffffff] (bus address [0xc0000000-0xffffffff])
+[32m<6>[    0.530076] [0m[33mpci 0000:00:00.0: [0m[14e4:2711] type 01 class 0x060400 PCIe Root Port
+[32m<6>[    0.530099] [0m[33mpci 0000:00:00.0: [0mPCI bridge to [bus 01]
+[32m<6>[    0.530109] [0m[33mpci 0000:00:00.0: [0m  bridge window [mem 0x638000000-0x6380fffff]
+[32m<6>[    0.530166] [0m[33mpci 0000:00:00.0: [0mPME# supported from D0 D3hot
+[32m<6>[    0.531488] [0m[33mPCI: [0mbus0: Fast back to back transfers disabled
+[32m<4>[    0.531559] [0m[33mpci_bus 0000:01: [0m[1msupply vpcie3v3 not found, using dummy regulator[0m
+[32m<4>[    0.531631] [0m[33mpci_bus 0000:01: [0m[1msupply vpcie3v3aux not found, using dummy regulator[0m
+[32m<4>[    0.531667] [0m[33mpci_bus 0000:01: [0m[1msupply vpcie12v not found, using dummy regulator[0m
+[32m<6>[    0.634935] [0m[33mbrcm-pcie fd500000.pcie: [0mclkreq-mode set to default
+[32m<6>[    0.636996] [0m[33mbrcm-pcie fd500000.pcie: [0mlink up, 5.0 GT/s PCIe x1 (SSC)
+[32m<6>[    0.637158] [0m[33mpci 0000:01:00.0: [0m[1106:3483] type 00 class 0x0c0330 PCIe Endpoint
+[32m<6>[    0.637243] [0m[33mpci 0000:01:00.0: [0mBAR 0 [mem 0x00000000-0x00000fff 64bit]
+[32m<6>[    0.637403] [0m[33mpci 0000:01:00.0: [0mASPM: VL805 fixup applied
+[32m<6>[    0.637552] [0m[33mpci 0000:01:00.0: [0mPME# supported from D0 D3hot
+[32m<6>[    0.655005] [0m[33mPCI: [0mbus1: Fast back to back transfers disabled
+[32m<6>[    0.655028] [0m[33mpci 0000:00:00.0: [0mbridge window [mem 0x600000000-0x6000fffff]: assigned
+[32m<6>[    0.655037] [0m[33mpci 0000:01:00.0: [0mBAR 0 [mem 0x600000000-0x600000fff 64bit]: assigned
+[32m<6>[    0.655055] [0m[33mpci 0000:00:00.0: [0mPCI bridge to [bus 01]
+[32m<6>[    0.655064] [0m[33mpci 0000:00:00.0: [0m  bridge window [mem 0x600000000-0x6000fffff]
+[32m<6>[    0.655075] [0m[33mpci_bus 0000:00: [0mresource 4 [mem 0x600000000-0x63fffffff]
+[32m<6>[    0.655081] [0m[33mpci_bus 0000:01: [0mresource 1 [mem 0x600000000-0x6000fffff]
+[32m<6>[    0.655230] [0m[33mpcieport 0000:00:00.0: [0menabling device (0000 -> 0002)
+[32m<6>[    0.655310] [0m[33mpcieport 0000:00:00.0: [0mPME: Signaling with IRQ 42
+[32m<6>[    0.655783] [0m[33msimple-framebuffer 3eace000.framebuffer: [0mframebuffer at 0x3eace000, 0x12c000 bytes
+[32m<6>[    0.655792] [0m[33msimple-framebuffer 3eace000.framebuffer: [0mformat=a8r8g8b8, mode=640x480x32, linelength=2560
+[32m<6>[    0.656622] [0m[33mConsole: [0mswitching to colour frame buffer device 80x30
+[32m<6>[    0.657233] [0m[33msimple-framebuffer 3eace000.framebuffer: [0mfb0: simplefb registered!
+[32m<6>[    0.661824] [0m[33mSerial: [0m8250/16550 driver, 1 ports, IRQ sharing enabled
+[32m<6>[    0.663136] [0m[33miproc-rng200 fe104000.rng: [0mhwrng registered
+[32m<6>[    0.663273] [0m[33mvc-mem: [0mphys_addr:0x00000000 mem_base=0x3ec00000 mem_size:0x40000000(1024 MiB)
+[32m<6>[    0.667280] [0m[33mConsole: [0mswitching to colour dummy device 80x30
+[32m<6>[    0.708021] [0m[33mvc4-drm gpu: [0mbound fe400000.hvs (ops vc4_hvs_ops)
+[32m<6>[    0.718436] [0m[33mbrd: [0mmodule loaded
+[32m<6>[    0.721732] [0m[33mloop: [0mmodule loaded
+[32m<6>[    0.721979] [0m[33mzram: [0mAdded device: zram0
+[32m<6>[    0.722315] [0mLoading iSCSI transport class v2.0-870.
+[32m<6>[    0.722781] [0m[33mwireguard: [0mWireGuard 1.0.0 loaded. See www.wireguard.com for information.
+[32m<6>[    0.722786] [0m[33mwireguard: [0mCopyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[32m<6>[    0.723890] [0m[33mtun: [0mUniversal TUN/TAP device driver, 1.6
+[32m<6>[    0.724325] [0m[33mbcmgenet fd580000.ethernet: [0mGENET 5.0 EPHY: 0x0000
+[32m<6>[    1.034966] [0m[33munimac-mdio unimac-mdio.-19: [0mBroadcom UniMAC MDIO bus
+[32m<6>[    1.035441] [0mPPP generic driver version 2.4.2
+[32m<6>[    1.035538] [0mPPP BSD Compression module registered
+[32m<6>[    1.035544] [0mPPP Deflate Compression module registered
+[32m<6>[    1.035577] [0m[33musbcore: [0mregistered new interface driver rt2800usb
+[32m<6>[    1.035593] [0m[33musbcore: [0mregistered new device driver r8152-cfgselector
+[32m<6>[    1.035623] [0m[33musbcore: [0mregistered new interface driver r8152
+[32m<6>[    1.035648] [0m[33musbcore: [0mregistered new interface driver lan78xx
+[32m<6>[    1.035672] [0m[33musbcore: [0mregistered new interface driver asix
+[32m<6>[    1.035701] [0m[33musbcore: [0mregistered new interface driver ax88179_178a
+[32m<6>[    1.035728] [0m[33musbcore: [0mregistered new interface driver cdc_ether
+[32m<6>[    1.035752] [0m[33musbcore: [0mregistered new interface driver smsc95xx
+[32m<6>[    1.035776] [0m[33musbcore: [0mregistered new interface driver net1080
+[32m<6>[    1.035802] [0m[33musbcore: [0mregistered new interface driver cdc_subset
+[32m<6>[    1.035826] [0m[33musbcore: [0mregistered new interface driver zaurus
+[32m<6>[    1.035854] [0m[33musbcore: [0mregistered new interface driver cdc_ncm
+[32m<6>[    1.035878] [0m[33musbcore: [0mregistered new interface driver r8153_ecm
+[32m<4>[    1.036149] [0m[33mdwc2 fe980000.usb: [0m[1msupply vusb_d not found, using dummy regulator[0m
+[32m<4>[    1.036227] [0m[33mdwc2 fe980000.usb: [0m[1msupply vusb_a not found, using dummy regulator[0m
+[32m<6>[    1.086588] [0m[33mdwc2 fe980000.usb: [0mEPs: 8, dedicated fifos, 4080 entries in SPRAM
+[32m<6>[    1.177996] [0m[33mxhci_hcd 0000:01:00.0: [0mxHCI Host Controller
+[32m<6>[    1.178011] [0m[33mxhci_hcd 0000:01:00.0: [0mnew USB bus registered, assigned bus number 1
+[32m<6>[    1.179913] [0m[33mxhci_hcd 0000:01:00.0: [0mhcc params 0x002841eb hci version 0x100 quirks 0x0300240000000890
+[32m<6>[    1.180443] [0m[33mxhci_hcd 0000:01:00.0: [0mxHCI Host Controller
+[32m<6>[    1.180454] [0m[33mxhci_hcd 0000:01:00.0: [0mnew USB bus registered, assigned bus number 2
+[32m<6>[    1.180462] [0m[33mxhci_hcd 0000:01:00.0: [0mHost supports USB 3.0 SuperSpeed
+[32m<6>[    1.180624] [0m[33musb usb1: [0mNew USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 6.12
+[32m<6>[    1.180633] [0m[33musb usb1: [0mNew USB device strings: Mfr=3, Product=2, SerialNumber=1
+[32m<6>[    1.180639] [0m[33musb usb1: [0mProduct: xHCI Host Controller
+[32m<6>[    1.180644] [0m[33musb usb1: [0mManufacturer: Linux 6.12.80-arm-rpi4-v7l xhci-hcd
+[32m<6>[    1.180649] [0m[33musb usb1: [0mSerialNumber: 0000:01:00.0
+[32m<6>[    1.180978] [0m[33mhub 1-0:1.0: [0mUSB hub found
+[32m<6>[    1.181003] [0m[33mhub 1-0:1.0: [0m1 port detected
+[32m<6>[    1.181327] [0m[33musb usb2: [0mNew USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 6.12
+[32m<6>[    1.181335] [0m[33musb usb2: [0mNew USB device strings: Mfr=3, Product=2, SerialNumber=1
+[32m<6>[    1.181341] [0m[33musb usb2: [0mProduct: xHCI Host Controller
+[32m<6>[    1.181346] [0m[33musb usb2: [0mManufacturer: Linux 6.12.80-arm-rpi4-v7l xhci-hcd
+[32m<6>[    1.181351] [0m[33musb usb2: [0mSerialNumber: 0000:01:00.0
+[32m<6>[    1.181605] [0m[33mhub 2-0:1.0: [0mUSB hub found
+[32m<6>[    1.181630] [0m[33mhub 2-0:1.0: [0m4 ports detected
+[32m<6>[    1.182266] [0m[33musbcore: [0mregistered new interface driver usblp
+[32m<6>[    1.182404] [0m[33musbcore: [0mregistered new interface driver uas
+[32m<6>[    1.182448] [0m[33musbcore: [0mregistered new interface driver usb-storage
+[32m<6>[    1.182507] [0m[33musbcore: [0mregistered new interface driver usbserial_generic
+[32m<6>[    1.182523] [0m[33musbserial: [0mUSB Serial support registered for generic
+[32m<6>[    1.182680] [0m[33mmousedev: [0mPS/2 mouse device common for all mice
+[32m<6>[    1.182757] [0m[33mi2c_dev: [0mi2c /dev entries driver
+[32m<6>[    1.183166] [0m[33mbrcmstb-i2c fef04500.i2c: [0m @97500hz registered in polling mode
+[32m<6>[    1.183383] [0m[33mbrcmstb-i2c fef09500.i2c: [0m @97500hz registered in polling mode
+[32m<6>[    1.183744] [0mIR JVC protocol handler initialized
+[32m<6>[    1.183750] [0mIR MCE Keyboard/mouse protocol handler initialized
+[32m<6>[    1.183755] [0mIR NEC protocol handler initialized
+[32m<6>[    1.183760] [0mIR RC5(x/sz) protocol handler initialized
+[32m<6>[    1.183765] [0mIR RC6 protocol handler initialized
+[32m<6>[    1.183769] [0mIR SANYO protocol handler initialized
+[32m<6>[    1.183774] [0mIR Sharp protocol handler initialized
+[32m<6>[    1.183779] [0mIR Sony protocol handler initialized
+[32m<6>[    1.183783] [0mIR XMP protocol handler initialized
+[32m<6>[    1.184013] [0m[33musbcore: [0mregistered new interface driver uvcvideo
+[32m<6>[    1.184793] [0m[33mdevice-mapper: [0muevent: version 1.0.3
+[32m<6>[    1.184897] [0m[33mdevice-mapper: [0mioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@lists.linux.dev
+[32m<6>[    1.186418] [0m[33msdhci: [0mSecure Digital Host Controller Interface driver
+[32m<6>[    1.186426] [0m[33msdhci: [0mCopyright(c) Pierre Ossman
+[32m<6>[    1.186535] [0m[33msdhci-pltfm: [0mSDHCI platform and OF driver helper
+[32m<6>[    1.186717] [0m[33mhid: [0mraw HID events driver (C) Jiri Kosina
+[32m<6>[    1.186812] [0m[33musbcore: [0mregistered new interface driver usbhid
+[32m<6>[    1.186817] [0m[33musbhid: [0mUSB HID core driver
+[32m<6>[    1.196325] [0m[33mbcm2835-audio bcm2835-audio: [0mcard created with 8 channels
+[32m<6>[    1.202334] [0m[33mbcm2835_vc_sm_cma_probe: [0mVideocore shared memory driver
+[32m<6>[    1.202343] [0m[33m[vc_sm_connected_init]: [0mstart
+[32m<6>[    1.202541] [0m[33m[vc_sm_connected_init]: [0minstalled successfully
+[32m<6>[    1.204163] [0m[33mbcm2835-codec bcm2835-codec: [0mDevice registered as /dev/video10
+[32m<6>[    1.204181] [0m[33mbcm2835-codec bcm2835-codec: [0mLoaded V4L2 decode
+[32m<6>[    1.207774] [0m[33mbcm2835-codec bcm2835-codec: [0mDevice registered as /dev/video11
+[32m<6>[    1.207793] [0m[33mbcm2835-codec bcm2835-codec: [0mLoaded V4L2 encode
+[32m<6>[    1.209979] [0m[33mbcm2835-codec bcm2835-codec: [0mDevice registered as /dev/video12
+[32m<6>[    1.209993] [0m[33mbcm2835-codec bcm2835-codec: [0mLoaded V4L2 isp
+[32m<6>[    1.211367] [0m[33mbcm2835-codec bcm2835-codec: [0mDevice registered as /dev/video18
+[32m<6>[    1.211380] [0m[33mbcm2835-codec bcm2835-codec: [0mLoaded V4L2 image_fx
+[32m<6>[    1.212997] [0m[33mbcm2835-codec bcm2835-codec: [0mDevice registered as /dev/video31
+[32m<6>[    1.213014] [0m[33mbcm2835-codec bcm2835-codec: [0mLoaded V4L2 encode_image
+[32m<6>[    1.215116] [0m[33mbcm2835-isp bcm2835-isp: [0mDevice node output[0] registered as /dev/video13
+[32m<6>[    1.219159] [0m[33mbcm2835-isp bcm2835-isp: [0mDevice node capture[0] registered as /dev/video14
+[32m<6>[    1.219337] [0m[33mbcm2835-isp bcm2835-isp: [0mDevice node capture[1] registered as /dev/video15
+[32m<6>[    1.219464] [0m[33mbcm2835-isp bcm2835-isp: [0mDevice node stats[2] registered as /dev/video16
+[32m<6>[    1.219476] [0m[33mbcm2835-isp bcm2835-isp: [0mRegister output node 0 with media controller
+[32m<6>[    1.219485] [0m[33mbcm2835-isp bcm2835-isp: [0mRegister capture node 1 with media controller
+[32m<6>[    1.219492] [0m[33mbcm2835-isp bcm2835-isp: [0mRegister capture node 2 with media controller
+[32m<6>[    1.219498] [0m[33mbcm2835-isp bcm2835-isp: [0mRegister capture node 3 with media controller
+[32m<6>[    1.221408] [0m[33mbcm2835-isp bcm2835-isp: [0mDevice node output[0] registered as /dev/video20
+[32m<6>[    1.221600] [0m[33mbcm2835-isp bcm2835-isp: [0mDevice node capture[0] registered as /dev/video21
+[32m<6>[    1.221760] [0m[33mbcm2835-isp bcm2835-isp: [0mDevice node capture[1] registered as /dev/video22
+[32m<6>[    1.221880] [0m[33mbcm2835-isp bcm2835-isp: [0mDevice node stats[2] registered as /dev/video23
+[32m<6>[    1.221890] [0m[33mbcm2835-isp bcm2835-isp: [0mRegister output node 0 with media controller
+[32m<6>[    1.221898] [0m[33mbcm2835-isp bcm2835-isp: [0mRegister capture node 1 with media controller
+[32m<6>[    1.221905] [0m[33mbcm2835-isp bcm2835-isp: [0mRegister capture node 2 with media controller
+[32m<6>[    1.221912] [0m[33mbcm2835-isp bcm2835-isp: [0mRegister capture node 3 with media controller
+[32m<6>[    1.221983] [0m[33mbcm2835-isp bcm2835-isp: [0mLoaded V4L2 bcm2835-isp
+[32m<6>[    1.223179] [0m[33musbcore: [0mregistered new interface driver snd-usb-audio
+[32m<6>[    1.224222] [0m[33mxt_time: [0mkernel timezone is -0000
+[32m<6>[    1.224380] [0mInitializing XFRM netlink socket
+[32m<6>[    1.224419] [0m[33mNET: [0mRegistered PF_INET6 protocol family
+[32m<6>[    1.225085] [0mSegment Routing with IPv6
+[32m<6>[    1.225107] [0mIn-situ OAM (IOAM) with IPv6
+[32m<6>[    1.225195] [0m[33msit: [0mIPv6, IPv4 and MPLS over IPv4 tunneling driver
+[32m<6>[    1.225512] [0m[33mNET: [0mRegistered PF_PACKET protocol family
+[32m<6>[    1.225523] [0m[33mNET: [0mRegistered PF_KEY protocol family
+[32m<5>[    1.225549] [0mBridge firewalling registered
+[32m<6>[    1.225699] [0m[33mBluetooth: [0mRFCOMM TTY layer initialized
+[32m<6>[    1.225709] [0m[33mBluetooth: [0mRFCOMM socket layer initialized
+[32m<6>[    1.225732] [0m[33mBluetooth: [0mRFCOMM ver 1.11
+[32m<6>[    1.225742] [0m[33mBluetooth: [0mBNEP (Ethernet Emulation) ver 1.3
+[32m<6>[    1.225747] [0m[33mBluetooth: [0mBNEP filters: protocol multicast
+[32m<6>[    1.225757] [0m[33mBluetooth: [0mBNEP socket layer initialized
+[32m<6>[    1.225762] [0m[33mBluetooth: [0mHIDP (Human Interface Emulation) ver 1.2
+[32m<6>[    1.225768] [0m[33mBluetooth: [0mHIDP socket layer initialized
+[32m<6>[    1.225799] [0m[33m8021q: [0m802.1Q VLAN Support v1.8
+[32m<5>[    1.225823] [0mKey type dns_resolver registered
+[32m<5>[    1.225935] [0mRegistering SWP/SWPB emulation handler
+[32m<6>[    1.232122] [0mregistered taskstats version 1
+[32m<5>[    1.232273] [0mLoading compiled-in X.509 certificates
+[32m<6>[    1.238456] [0mBtrfs loaded, zoned=no, fsverity=no
+[32m<6>[    1.243168] [0m[33muart-pl011 fe201000.serial: [0mthere is not valid maps for state default
+[32m<6>[    1.247085] [0m[33muart-pl011 fe201000.serial: [0mcts_event_workaround enabled
+[32m<6>[    1.247301] [0m[33mfe201000.serial: [0mttyAMA1 at MMIO 0xfe201000 (irq = 52, base_baud = 0) is a PL011 rev3
+[32m<6>[    1.247433] [0m[33mserial serial0: [0mtty port ttyAMA1 registered
+[32m<6>[    1.248665] [0m[33mbcm2835-aux-uart fe215040.serial: [0mthere is not valid maps for state default
+[32m<6>[    1.249309] [0m[33mprintk: [0mlegacy console [ttyS0] disabled
+[32m<6>[    1.249580] [0m[33mfe215040.serial: [0mttyS0 at MMIO 0xfe215040 (irq = 53, base_baud = 62500000) is a 16550
+[32m<6>[    1.249608] [0m[33mprintk: [0mlegacy console [ttyS0] enabled
+[32m<6>[    1.249614] [0m[33mprintk: [0mlegacy bootconsole [uart8250] disabled
+[32m<6>[    1.255825] [0m[33mvc4-drm gpu: [0mbound fe400000.hvs (ops vc4_hvs_ops)
+[32m<6>[    1.257967] [0m[33minput: [0mvc4-hdmi-0 HDMI Jack as /devices/platform/soc/fef00700.hdmi/sound/card1/input0
+[32m<6>[    1.258445] [0m[33mvc4-drm gpu: [0mbound fef00700.hdmi (ops vc4_hdmi_ops)
+[32m<6>[    1.262594] [0m[33minput: [0mvc4-hdmi-1 HDMI Jack as /devices/platform/soc/fef05700.hdmi/sound/card2/input1
+[32m<6>[    1.262862] [0m[33mvc4-drm gpu: [0mbound fef05700.hdmi (ops vc4_hdmi_ops)
+[32m<6>[    1.263040] [0m[33mvc4-drm gpu: [0mbound fe004000.txp (ops vc4_txp_ops)
+[32m<6>[    1.263146] [0m[33mvc4-drm gpu: [0mbound fe206000.pixelvalve (ops vc4_crtc_ops)
+[32m<6>[    1.263250] [0m[33mvc4-drm gpu: [0mbound fe207000.pixelvalve (ops vc4_crtc_ops)
+[32m<6>[    1.263354] [0m[33mvc4-drm gpu: [0mbound fe20a000.pixelvalve (ops vc4_crtc_ops)
+[32m<6>[    1.263420] [0m[33mvc4-drm gpu: [0mbound fe216000.pixelvalve (ops vc4_crtc_ops)
+[32m<6>[    1.263518] [0m[33mvc4-drm gpu: [0mbound fec12000.pixelvalve (ops vc4_crtc_ops)
+[32m<6>[    1.265786] [0m[drm] Initialized vc4 0.0.0 for gpu on minor 0
+[32m<5>[    1.319676] [0mEDID has corrupt header
+[32m<7>[    1.319689] [0m	[00] BAD  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[32m<7>[    1.319694] [0m	[00] BAD  00 00 00 00 00 7a 45 00 00 00 00 00 00 00 00 00
+[32m<7>[    1.319698] [0m	[00] BAD  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[32m<7>[    1.319703] [0m	[00] BAD  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[32m<7>[    1.319707] [0m	[00] BAD  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[32m<7>[    1.319711] [0m	[00] BAD  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[32m<7>[    1.319716] [0m	[00] BAD  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+[32m<7>[    1.319720] [0m	[00] BAD  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 41
+[32m<5>[    1.369836] [0mEDID has corrupt header
+[32m<6>[    1.411889] [0m[33mConsole: [0mswitching to colour frame buffer device 128x48
+[32m<6>[    1.427010] [0m[33mvc4-drm gpu: [0m[drm] fb0: vc4drmfb frame buffer device
+[32m<6>[    1.427651] [0m[33mbcm2835-wdt bcm2835-wdt: [0mBroadcom BCM2835 watchdog timer
+[32m<6>[    1.429381] [0m[33mbcm2835-power bcm2835-power: [0mBroadcom BCM2835 power domains driver
+[32m<6>[    1.435562] [0m[33mmmc-bcm2835 fe300000.mmcnr: [0mmmc_debug:0 mmc_debug2:0
+[32m<6>[    1.435572] [0m[33mmmc-bcm2835 fe300000.mmcnr: [0mDMA channel allocated
+[32m<5>[    1.479103] [0mEDID has corrupt header
+[32m<6>[    1.479131] [0m[33musb 1-1: [0mnew high-speed USB device number 2 using xhci_hcd
+[32m<5>[    1.494137] [0m[33mv3d fec00000.v3d: [0m[drm] Transparent Hugepage support is recommended for optimal performance on this platform!
+[32m<6>[    1.495136] [0m[drm] Initialized v3d 1.0.0 for fec00000.v3d on minor 1
+[32m<6>[    1.497562] [0mof_cfs_init
+[32m<6>[    1.497586] [0m[33mof_cfs_init: [0mOK
+[32m<5>[    1.514886] [0m[33mcfg80211: [0mLoading compiled-in X.509 certificates for regulatory database
+[32m<5>[    1.521758] [0m[33mLoaded X.509 cert 'benh@debian.org: [0m577e021cb980e0e820821ba7b54b4961b8b4fadf'
+[32m<5>[    1.522335] [0m[33mLoaded X.509 cert 'romain.perier@gmail.com: [0m3abbc6ec146e09d1b6016ab9d6cf71dd233f0328'
+[32m<5>[    1.522911] [0m[33mLoaded X.509 cert 'sforshee: [0m00b28ddf47aef9cea7'
+[32m<5>[    1.523465] [0m[33mLoaded X.509 cert 'wens: [0m61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[32m<4>[    1.523539] [0m[33mplatform regulatory.0: [0m[1mDirect firmware load for regulatory.db failed with error -2[0m
+[32m<6>[    1.523550] [0m[33mcfg80211: [0mfailed to load regulatory.db
+[32m<6>[    1.523655] [0m[33mclk: [0mDisabling unused clocks
+[32m<6>[    1.523845] [0m[33mPM: [0mgenpd: Disabling unused power domains
+[32m<6>[    1.523918] [0mALSA device list:
+[32m<6>[    1.523923] [0m[33m  #0: [0mbcm2835 Headphones
+[32m<6>[    1.523929] [0m[33m  #1: [0mvc4-hdmi-0
+[32m<6>[    1.523933] [0m[33m  #2: [0mvc4-hdmi-1
+[32m<5>[    1.529385] [0mEDID has corrupt header
+[32m<6>[    1.530050] [0m[33mmmc0: [0mSDHCI controller on fe340000.mmc [fe340000.mmc] using ADMA
+[32m<6>[    1.534136] [0m[33mFreeing unused kernel image (initmem) memory: [0m2048K
+[32m<6>[    1.534437] [0mRun /init as init process
+[32m<7>[    1.534442] [0m  with arguments:
+[32m<7>[    1.534446] [0m    /init
+[32m<7>[    1.534450] [0m  with environment:
+[32m<7>[    1.534454] [0m    HOME=/
+[32m<7>[    1.534458] [0m    TERM=linux
+[32m<7>[    1.534462] [0m    bootmode=normal
+[32m<7>[    1.534466] [0m    partition_ab=a
+[32m<6>[    1.542540] [0m[33mmmc1: [0mnew high speed SDIO card at address 0001
+[32m<5>[    1.592958] [0mEDID has corrupt header
+[32m<6>[    1.634773] [0m[33mmmc0: [0mnew ultra high speed DDR50 SDXC card at address 59b4
+[32m<6>[    1.635252] [0m[33mmmcblk0: [0mmmc0:59b4 FD4Q5 119 GiB
+[32m<6>[    1.639344] [0m[33m mmcblk0: [0mp1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15 p16 p17 p18 p19
+[32m<6>[    1.640911] [0m[33mmmcblk0: [0mmmc0:59b4 FD4Q5 119 GiB
+[32m<5>[    1.643028] [0mEDID has corrupt header
+[32m<6>[    1.657562] [0m[33musb 1-1: [0mNew USB device found, idVendor=2109, idProduct=3431, bcdDevice= 4.21
+[32m<6>[    1.657584] [0m[33musb 1-1: [0mNew USB device strings: Mfr=0, Product=1, SerialNumber=0
+[32m<6>[    1.657596] [0m[33musb 1-1: [0mProduct: USB2.0 Hub
+[32m<6>[    1.659562] [0m[33mhub 1-1:1.0: [0mUSB hub found
+[32m<6>[    1.659876] [0m[33mhub 1-1:1.0: [0m4 ports detected
+[32m<6>[    2.645843] [0m[33mEXT4-fs (mmcblk0p6): [0mmounted filesystem 13a34308-2394-4bec-a705-77a250ea66bc ro with ordered data mode. Quota mode: disabled.
+[32m<4>[    2.663649] [0m[33mextcon_usb_fixed: [0m[1mloading out-of-tree module taints kernel.[0m
+[32m<6>[    2.687025] [0m[33mlogger: [0mcreated 256K log 'log_main'
+[32m<6>[    2.695095] [0m[33mlogger: [0mcreated 256K log 'log_events'
+[32m<6>[    2.695197] [0m[33mlogger: [0mcreated 256K log 'log_radio'
+[32m<6>[    2.695285] [0m[33mlogger: [0mcreated 256K log 'log_system'
+[32m<6>[    2.709498] [0m[33mkdbus: [0minitialized
+[32m<6>[    2.971545] [0m[33mEXT4-fs (mmcblk0p3): [0mmounted filesystem e368146b-edb5-4522-ade8-d40f834250d6 r/w with ordered data mode. Quota mode: disabled.
+[32m<6>[    2.991625] [0m[33mEXT4-fs (mmcblk0p3): [0munmounting filesystem e368146b-edb5-4522-ade8-d40f834250d6.
+[32m<6>[    3.089101] [0m[33mEXT4-fs (mmcblk0p2): [0mmounted filesystem 73c27020-c618-42e1-a451-66688343fedd ro with ordered data mode. Quota mode: disabled.
+[32m<6>[    3.156632] [0m[33mEXT4-fs (mmcblk0p3): [0mmounted filesystem e368146b-edb5-4522-ade8-d40f834250d6 r/w with ordered data mode. Quota mode: disabled.
+[32m<6>[    3.189797] [0m[33mEXT4-fs (mmcblk0p10): [0mmounted filesystem 56943745-4c27-4eda-a66c-b31ac0d95a66 ro with ordered data mode. Quota mode: disabled.
+[32m<30>[    8.942091] [0m[33msystemd[1]: [0mSuccessfully loaded Smack policies.
+[32m<30>[    8.942618] [0m[33msystemd[1]: [0mSuccessfully loaded Smack/CIPSO policies.
+[32m<30>[    8.943507] [0m[33msystemd[1]: [0mSuccessfully loaded Smack network host rules.
+[32m<30>[    9.014955] [0m[33msystemd[1]: [0mSuccessfully wrote Smack onlycap list.
+[32m<30>[    9.040339] [0m[33msystemd[1]: [0mRelabelled /dev, /dev/shm, /run, /sys/fs/cgroup in 6.374ms.
+[32m<30>[    9.042278] [0m[33msystemd[1]: [0msystemd 244 running in system mode. (+PAM -AUDIT -SELINUX +IMA -APPARMOR +SMACK -SYSVINIT +UTMP -LIBCRYPTSETUP -GCRYPT -GNUTLS +ACL +XZ -LZ4 -SECCOMP +BLKID -ELFUTILS +KMOD -IDN2 -IDN +PCRE2 default-hierarchy=legacy)
+[32m<30>[    9.042629] [0m[33msystemd[1]: [0mDetected architecture arm.
+[32m<30>[    9.155002] [0m[33msystemd[1]: [0mNo hostname configured.
+[32m<30>[    9.155022] [0m[33msystemd[1]: [0mSet hostname to <localhost>.
+[32m<30>[    9.649836] [0m[33msystemd[1]: [0mUnnecessary job for /dev/mmcblk0p3 was removed.
+[32m<28>[    9.652806] [0m[33msystemd[1]: [0m[1msystem-serial\x2dgetty.slice: unit configures an IP firewall, but the local system does not support BPF/cgroup firewalling.[0m
+[32m<28>[    9.652821] [0m[33msystemd[1]: [0m[1m(This warning is only shown for the first unit using IP firewalling.)[0m
+[32m<30>[    9.655088] [0m[33msystemd[1]: [0mCreated slice system-serial\x2dgetty.slice.
+[32m<30>[    9.675524] [0m[33msystemd[1]: [0mCreated slice system-wait\x2dmount.slice.
+[32m<30>[    9.695761] [0m[33msystemd[1]: [0mCreated slice User and Session Slice.
+[32m<30>[    9.715374] [0m[33msystemd[1]: [0mCreated slice user-5001.slice.
+[32m<30>[    9.735089] [0m[33msystemd[1]: [0mStarted muse server.
+[32m<30>[    9.755454] [0m[33msystemd[1]: [0mSet up automount Arbitrary Executable File Formats File System Automount Point.
+[32m<30>[    9.775136] [0m[33msystemd[1]: [0mReached target Slices.
+[32m<30>[    9.795010] [0m[33msystemd[1]: [0mReached target Swap.
+[32m<30>[    9.814999] [0m[33msystemd[1]: [0mReached target Timers.
+[32m<30>[    9.835332] [0m[33msystemd[1]: [0mListening on DBUS1:org.tizen.data_provider_service.
+[32m<30>[    9.855163] [0m[33msystemd[1]: [0mListening on DBUS1: org.tizen.sessiond.
+[32m<30>[    9.875528] [0m[33msystemd[1]: [0mListening on Alarm server Socket.
+[32m<30>[    9.895362] [0m[33msystemd[1]: [0mListening on ESD Badge Socket.
+[32m<30>[    9.915188] [0m[33msystemd[1]: [0mListening on ESD Cion Socket.
+[32m<30>[    9.935195] [0m[33msystemd[1]: [0mListening on Noti Service Socket.
+[32m<30>[    9.955193] [0m[33msystemd[1]: [0mListening on ESD Group Socket.
+[32m<30>[    9.976083] [0m[33msystemd[1]: [0mListening on HAL Backend Service Socket.
+[32m<30>[    9.995919] [0m[33msystemd[1]: [0mListening on Tizen Package Manager Socket.
+[32m<30>[   10.015212] [0m[33msystemd[1]: [0mListening on initctl Compatibility Named Pipe.
+[32m<30>[   10.035363] [0m[33msystemd[1]: [0mListening on Journal Audit Socket.
+[32m<30>[   10.055274] [0m[33msystemd[1]: [0mListening on Journal Socket (/dev/log).
+[32m<30>[   10.075277] [0m[33msystemd[1]: [0mListening on Journal Socket.
+[32m<30>[   10.095291] [0m[33msystemd[1]: [0mListening on udev Control Socket.
+[32m<30>[   10.115194] [0m[33msystemd[1]: [0mListening on udev Kernel Socket.
+[32m<30>[   10.135258] [0m[33msystemd[1]: [0mListening on Tizen Action Framework Plugin Launcher socket.
+[32m<30>[   10.205145] [0m[33msystemd[1]: [0mMounting POSIX Message Queue File System...
+[32m<30>[   10.227180] [0m[33msystemd[1]: [0mMounting Kernel Configuration File System...
+[32m<30>[   10.247307] [0m[33msystemd[1]: [0mMounting Kernel Debug File System...
+[32m<29>[   10.276081] [0m[33msystemd[1]: [0mtmp.mount: Directory /tmp to mount over is not empty, mounting anyway.
+[32m<30>[   10.278065] [0m[33msystemd[1]: [0mMounting Temporary Directory (/tmp)...
+[32m<30>[   10.305371] [0m[33msystemd[1]: [0mCondition check resulted in Data checkpoint being skipped.
+[32m<30>[   10.308650] [0m[33msystemd[1]: [0mMounting Reboot Parameter Partition...
+[32m<30>[   10.339306] [0m[33msystemd[1]: [0mMounting /opt/usr...
+[32m<6>[   10.344670] [0m[33mEXT4-fs (mmcblk0p9): [0mrecovery complete
+[32m<6>[   10.345662] [0m[33mEXT4-fs (mmcblk0p9): [0mmounted filesystem 360acfd2-3e9d-4e9b-bf53-24606c11f306 r/w with ordered data mode. Quota mode: disabled.
+[32m<30>[   10.365336] [0m[33msystemd[1]: [0mCondition check resulted in Create list of static device nodes for the current kernel being skipped.
+[32m<30>[   10.365644] [0m[33msystemd[1]: [0mCondition check resulted in Configure platform-extension according to /hal/etc/platform-extension/platform-extension.conf being skipped.
+[32m<30>[   10.369418] [0m[33msystemd[1]: [0mStarting Journal Service...
+[32m<30>[   10.397512] [0m[33msystemd[1]: [0mStarting Apply Kernel Variables...
+[32m<30>[   10.428107] [0m[33msystemd[1]: [0mStarting Create Static Device Nodes in /dev...
+[32m<30>[   10.457053] [0m[33msystemd[1]: [0mStarting udev Coldplug all Devices...
+[32m<30>[   10.465525] [0m[33msystemd[1]: [0mStarting Setup Virtual Console...
+[32m<30>[   10.474548] [0m[33msystemd[1]: [0mStarting Generate environment from /etc/profile.d...
+[32m<28>[   10.506465] [0m[33msystemd[1]: [0m[1mcgroup compatibility translation between legacy and unified hierarchy settings activated. See cgroup-compat debug messages for details.[0m
+[32m<30>[   10.508246] [0m[33msystemd[1]: [0mStarted Tizen Watcherd.
+[32m<30>[   10.525404] [0m[33msystemd[1]: [0mStarted Journal Service.
+[32m<5>[   10.558180] [0m[33mF2FS-fs (mmcblk0p5): [0mFound nat_bits in checkpoint
+[32m<5>[   10.752699] [0m[33mF2FS-fs (mmcblk0p5): [0mMounted with checkpoint version = 1dc64644
+[32m<46>[   11.028641] [0m[33msystemd-journald[274]: [0mReceived client request to flush runtime journal.
+[32m<44>[   11.039553] [0m[33msystemd-journald[274]: [0m[1mFile /var/log/journal/4ce8c51977d04e9282d0499dd7c60881/system.journal corrupted or uncleanly shut down, renaming and replacing.[0m
+[32m<6>[   11.045408] [0m[33mBluetooth: [0mHCI UART driver ver 2.3
+[32m<6>[   11.045425] [0m[33mBluetooth: [0mHCI UART protocol H4 registered
+[32m<6>[   11.045861] [0m[33mBluetooth: [0mHCI UART protocol Broadcom registered
+[32m<4>[   11.047096] [0m[33mhci_uart_bcm serial0-0: [0m[1msupply vbat not found, using dummy regulator[0m
+[32m<4>[   11.047237] [0m[33mhci_uart_bcm serial0-0: [0m[1msupply vddio not found, using dummy regulator[0m
+[32m<7>[   11.368302] [0m[33mbrcmfmac: [0mF1 signature read @0x18000000=0x15264345
+[32m<6>[   11.372083] [0m[33mbrcmfmac: [0mbrcmf_of_probe: Disabled feature 0x202000
+[32m<6>[   11.372385] [0m[33mbrcmfmac: [0mbrcmf_fw_alloc_request: using brcm/brcmfmac43455-sdio for chip BCM4345/6
+[32m<6>[   11.405949] [0m[33mBluetooth: [0mhci0: BCM: chip id 107
+[32m<6>[   11.406230] [0m[33mBluetooth: [0mhci0: BCM: features 0x2f
+[32m<6>[   11.407332] [0m[33mBluetooth: [0mhci0: BCM4345C0
+[32m<6>[   11.407348] [0m[33mBluetooth: [0mhci0: BCM4345C0 (003.001.025) build 0000
+[32m<4>[   11.532071] [0m[33mbrcmfmac mmc1:0001:1: [0m[1mDirect firmware load for brcm/brcmfmac43455-sdio.raspberrypi,4-model-b.bin failed with error -2[0m
+[32m<4>[   11.532143] [0m[33mbrcmfmac mmc1:0001:1: [0m[1mDirect firmware load for brcm/brcmfmac43455-sdio.bin failed with error -2[0m
+[32m<6>[   11.556512] [0m[33mBluetooth: [0mhci0: BCM4345C0 'brcm/BCM4345C0.hcd' Patch
+[32m<6>[   12.235640] [0m[33mBluetooth: [0mhci0: BCM: features 0x2f
+[32m<6>[   12.236915] [0m[33mBluetooth: [0mhci0: BCM43455 37.4MHz Raspberry Pi 3+-0156
+[32m<6>[   12.236923] [0m[33mBluetooth: [0mhci0: BCM4345C0 (003.001.025) build 0280
+[32m<3>[   12.534983] [0m[33mbrcmfmac: [0m[31mbrcmf_sdio_htclk: HT Avail timeout (1000000): clkctl 0x50[0m
+[32m<6>[   14.764536] [0m[33mloop0: [0mdetected capacity change from 0 to 20480
+[32m<4>[   14.843100] [0m[33mEXT4-fs (loop0): [0m[1mwarning: mounting unchecked fs, running e2fsck is recommended[0m
+[32m<6>[   14.849766] [0m[33mEXT4-fs (loop0): [0mmounted filesystem 19bf96a4-0851-459d-b241-d5fd68e58828 r/w without journal. Quota mode: disabled.
+[32m<6>[   14.913230] [0m[33mloop1: [0mdetected capacity change from 0 to 20480
+[32m<4>[   14.914761] [0m[1mCgroup memory moving (move_charge_at_immigrate) is deprecated. Please report your usecase to linux-mm@kvack.org if you depend on this functionality.[0m
+[32m<6>[   14.949138] [0m[33mzram0: [0mdetected capacity change from 0 to 6493928
+[32m<4>[   14.969787] [0m[33mEXT4-fs (loop1): [0m[1mwarning: mounting unchecked fs, running e2fsck is recommended[0m
+[32m<6>[   14.982177] [0m[33mEXT4-fs (loop1): [0mmounted filesystem 39bde83e-b24a-498a-a9b1-96c090e0d79f r/w without journal. Quota mode: disabled.
+[32m<6>[   15.121596] [0mAdding 3246960k swap on /dev/zram0.  Priority:0 extents:1 across:3246960k SSDsc
+[32m<5>[   15.186593] [0m[33maudit: [0mtype=1400 audit(15.179:2): lsm=SMACK fn=smack_inode_permission action=denied subject="User::App::Shared" object="System::Run" requested=x pid=542 comm="gen_rm_msgq" name="/" dev="tmpfs" ino=1
+[32m<5>[   15.186621] [0m[33maudit: [0mtype=1300 audit(15.179:2): arch=40000028 syscall=33 per=800000 success=no exit=-13 a0=b6f54564 a1=0 a2=fff a3=b6f5a99c items=0 ppid=1 pid=542 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="gen_rm_msgq" exe="/usr/bin/gen_rm_msgq" subj=User::App::Shared key=(null)
+[32m<5>[   15.186639] [0m[33maudit: [0mtype=1327 audit(15.179:2): proctitle="/usr/bin/gen_rm_msgq"
+[32m<5>[   15.186664] [0m[33maudit: [0mtype=1400 audit(15.179:3): lsm=SMACK fn=smack_inode_permission action=denied subject="User::App::Shared" object="System::Run" requested=x pid=542 comm="gen_rm_msgq" name="/" dev="tmpfs" ino=1
+[32m<5>[   15.186680] [0m[33maudit: [0mtype=1300 audit(15.179:3): arch=40000028 syscall=33 per=800000 success=no exit=-13 a0=b6f54564 a1=0 a2=bef9e1e0 a3=b6f5a99c items=0 ppid=1 pid=542 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="gen_rm_msgq" exe="/usr/bin/gen_rm_msgq" subj=User::App::Shared key=(null)
+[32m<5>[   15.186700] [0m[33maudit: [0mtype=1327 audit(15.179:3): proctitle="/usr/bin/gen_rm_msgq"
+[32m<5>[   15.186835] [0m[33maudit: [0mtype=1400 audit(15.179:4): lsm=SMACK fn=smack_inode_permission action=denied subject="User::App::Shared" object="System::Run" requested=x pid=542 comm="gen_rm_msgq" name="/" dev="tmpfs" ino=1
+[32m<5>[   15.186851] [0m[33maudit: [0mtype=1300 audit(15.179:4): arch=40000028 syscall=33 per=800000 success=no exit=-13 a0=b6f54564 a1=0 a2=b6f5a018 a3=b6f5a99c items=0 ppid=1 pid=542 auid=4294967295 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgid=0 tty=(none) ses=4294967295 comm="gen_rm_msgq" exe="/usr/bin/gen_rm_msgq" subj=User::App::Shared key=(null)
+[32m<5>[   15.186862] [0m[33maudit: [0mtype=1327 audit(15.179:4): proctitle="/usr/bin/gen_rm_msgq"
+[32m<5>[   15.186878] [0m[33maudit: [0mtype=1400 audit(15.179:5): lsm=SMACK fn=smack_inode_permission action=denied subject="User::App::Shared" object="System::Run" requested=x pid=542 comm="gen_rm_msgq" name="/" dev="tmpfs" ino=1
+[32m<6>[   16.183414] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[   16.190351] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<5>[   16.822909] [0mEDID has corrupt header
+[32m<5>[   16.876398] [0mEDID has corrupt header
+[32m<5>[   16.969747] [0mEDID has corrupt header
+[32m<5>[   17.020368] [0mEDID has corrupt header
+[32m<6>[   17.068398] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<5>[   17.070794] [0mEDID has corrupt header
+[32m<6>[   17.073629] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<5>[   17.121119] [0mEDID has corrupt header
+[32m<6>[   17.474825] [0m[33minput: [0mVirtual Key Device as /devices/virtual/input/input2
+[32m<4>[   19.121179] [0m[1moom_control is deprecated and will be removed. Please report your usecase to linux-mm-@kvack.org if you depend on this functionality. [0m
+[32m<4>[   19.121543] [0m[1moom_control is deprecated and will be removed. Please report your usecase to linux-mm-@kvack.org if you depend on this functionality. [0m
+[32m<6>[   20.165319] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[   22.674690] [0m[33minput: [0mInput Generator as /devices/virtual/input/input3
+[32m<4>[   26.016247] [0m[33mkauditd_printk_skb: [0m[1m218 callbacks suppressed[0m
+[32m<5>[   26.016256] [0m[33maudit: [0mtype=1325 audit(26.009:78): table=filter family=2 entries=46 op=xt_replace pid=617 subj=System comm="stc-iptables"
+[32m<5>[   26.016272] [0m[33maudit: [0mtype=1300 audit(26.009:78): arch=40000028 syscall=294 per=800000 success=yes exit=0 a0=e a1=0 a2=40 a3=12fff48 items=0 ppid=1 pid=617 auid=4294967295 uid=551 gid=551 euid=551 suid=551 fsuid=551 egid=551 sgid=551 fsgid=551 tty=(none) ses=4294967295 comm="stc-iptables" exe="/usr/bin/stc-iptables" subj=System key=(null)
+[32m<5>[   26.016285] [0m[33maudit: [0mtype=1327 audit(26.009:78): proctitle="/usr/bin/stc-iptables"
+[32m<5>[   26.017186] [0m[33maudit: [0mtype=1325 audit(26.009:79): table=filter family=2 entries=46 op=xt_replace pid=617 subj=System comm="stc-iptables"
+[32m<5>[   26.017204] [0m[33maudit: [0mtype=1300 audit(26.009:79): arch=40000028 syscall=294 per=800000 success=yes exit=0 a0=e a1=0 a2=40 a3=12feb50 items=0 ppid=1 pid=617 auid=4294967295 uid=551 gid=551 euid=551 suid=551 fsuid=551 egid=551 sgid=551 fsgid=551 tty=(none) ses=4294967295 comm="stc-iptables" exe="/usr/bin/stc-iptables" subj=System key=(null)
+[32m<5>[   26.017216] [0m[33maudit: [0mtype=1327 audit(26.009:79): proctitle="/usr/bin/stc-iptables"
+[32m<5>[   26.018068] [0m[33maudit: [0mtype=1325 audit(26.009:80): table=filter family=2 entries=46 op=xt_replace pid=617 subj=System comm="stc-iptables"
+[32m<5>[   26.018086] [0m[33maudit: [0mtype=1300 audit(26.009:80): arch=40000028 syscall=294 per=800000 success=yes exit=0 a0=e a1=0 a2=40 a3=12feb50 items=0 ppid=1 pid=617 auid=4294967295 uid=551 gid=551 euid=551 suid=551 fsuid=551 egid=551 sgid=551 fsgid=551 tty=(none) ses=4294967295 comm="stc-iptables" exe="/usr/bin/stc-iptables" subj=System key=(null)
+[32m<5>[   26.018099] [0m[33maudit: [0mtype=1327 audit(26.009:80): proctitle="/usr/bin/stc-iptables"
+[32m<5>[   26.018926] [0m[33maudit: [0mtype=1325 audit(26.009:81): table=filter family=2 entries=46 op=xt_replace pid=617 subj=System comm="stc-iptables"
+[32m<6>[   40.757923] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[   40.880658] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[   40.882004] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[   44.005228] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[   47.061706] [0mfile system registered
+[32m<6>[   47.078823] [0mread descriptors
+[32m<6>[   47.079209] [0mread strings
+[32m<6>[   47.098810] [0mread descriptors
+[32m<6>[   47.099175] [0mread strings
+[32m<6>[   47.160957] [0m[33mdwc2 fe980000.usb: [0mbound driver configfs-gadget.hal-gadget
+[32m<6>[   53.587700] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[   53.717567] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[   53.719292] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[   56.805444] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[   80.040130] [0m[33mmem_cgroup_force_reclaim: [0m[Mem_reclaim] Loop: 1 - Total_reclaimed: 3719 - nr_to_reclaim: 2560
+[32m<6>[   80.103591] [0m[33mmem_cgroup_force_reclaim: [0m[Mem_reclaim] Loop: 1 - Total_reclaimed: 5145 - nr_to_reclaim: 2560
+[32m<6>[   80.122685] [0m[33mmem_cgroup_force_reclaim: [0m[Mem_reclaim] Loop: 1 - Total_reclaimed: 3297 - nr_to_reclaim: 2560
+[32m<6>[   80.256539] [0m[33mmem_cgroup_force_reclaim: [0m[Mem_reclaim] Loop: 1 - Total_reclaimed: 5140 - nr_to_reclaim: 2560
+[32m<6>[   80.289018] [0m[33mmem_cgroup_force_reclaim: [0m[Mem_reclaim] Loop: 1 - Total_reclaimed: 5201 - nr_to_reclaim: 2560
+[32m<6>[   81.374305] [0m[33mmem_cgroup_force_reclaim: [0m[Mem_reclaim] Loop: 1 - Total_reclaimed: 5143 - nr_to_reclaim: 2560
+[32m<6>[   81.456617] [0m[33mmem_cgroup_force_reclaim: [0m[Mem_reclaim] Loop: 1 - Total_reclaimed: 5229 - nr_to_reclaim: 2560
+[32m<6>[   81.514681] [0m[33mmem_cgroup_force_reclaim: [0m[Mem_reclaim] Loop: 1 - Total_reclaimed: 5125 - nr_to_reclaim: 2560
+[32m<6>[   81.578415] [0m[33mmem_cgroup_force_reclaim: [0m[Mem_reclaim] Loop: 1 - Total_reclaimed: 5141 - nr_to_reclaim: 2560
+[32m<6>[   81.670289] [0m[33mmem_cgroup_force_reclaim: [0m[Mem_reclaim] Loop: 1 - Total_reclaimed: 5465 - nr_to_reclaim: 2560
+[32m<6>[   90.837552] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[   90.957737] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[   90.958905] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[   94.085326] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  127.557686] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  127.669185] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  127.670335] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  130.815238] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  164.557587] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  164.656101] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  164.657282] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  167.765496] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  201.047716] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  201.168218] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  201.169320] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  204.325252] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  237.547705] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  237.736303] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  237.738090] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  240.886322] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  274.558295] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  274.659080] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  274.660844] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  277.775511] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  311.557681] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  311.677941] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  311.679621] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  314.815280] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  348.557601] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  348.677624] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  348.679412] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  351.765617] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  385.057660] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  385.188092] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  385.189805] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  388.327394] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  421.547769] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  421.727703] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  421.729678] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  424.885274] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  458.577730] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  458.688037] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  458.689667] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  461.845277] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  495.568409] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  495.695971] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  495.697055] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  498.805463] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<4>[  522.126642] [0m[33msdbd-user (4456): [0m[1m/proc/4456/oom_adj is deprecated, please use /proc/4456/oom_score_adj instead.[0m
+[32m<6>[  532.557421] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  532.679033] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  532.680314] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  535.765553] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  569.057791] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  569.178285] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  569.180152] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  572.325258] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  605.578090] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  605.769419] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  605.770616] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  608.885493] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  642.557562] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  642.678011] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  642.679745] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  645.765544] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  679.047680] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  679.269060] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  679.270851] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  682.405380] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  715.827810] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  715.928052] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  715.929845] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  719.050345] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  752.547591] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  752.687733] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  752.688880] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  755.845463] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  789.547581] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  789.667570] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  789.668722] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  792.815286] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  826.047505] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  826.239003] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  826.240212] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  829.375278] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  862.547391] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  862.768122] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  862.769679] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  865.925422] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  899.547677] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  899.679192] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  899.680517] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  902.805286] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  936.047592] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  936.258008] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  936.259148] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  939.375362] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[  972.817592] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  972.951327] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[  972.952319] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[  976.095507] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1009.567554] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1009.660739] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1009.661762] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1012.808172] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1046.067591] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1046.292100] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1046.293729] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1049.445279] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1082.807837] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1082.938905] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1082.940705] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1086.085264] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1119.557714] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1119.681470] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1119.683267] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1122.815324] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1156.057675] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1156.239652] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1156.241466] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1159.365253] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1192.567702] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1192.746752] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1192.748495] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1195.845453] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1229.567684] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1229.677621] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1229.679424] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1232.805329] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1266.057671] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1266.232754] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1266.235070] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1269.365308] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1302.557715] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1302.767599] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1302.768742] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1305.925331] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1339.547632] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1339.687051] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1339.688850] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1342.805418] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1376.047596] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1376.247553] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1376.248725] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1379.365360] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1412.557683] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1412.769474] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1412.771319] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1415.925280] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1449.557596] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1449.668387] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1449.670153] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1452.807218] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1486.047736] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1486.267819] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1486.268903] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1489.365603] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1522.797448] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1522.928231] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1522.929974] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1526.085263] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1559.557678] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1559.680961] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1559.682200] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1562.807824] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1596.057695] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1596.247639] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1596.248825] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1599.365531] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1632.592024] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1632.773687] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1632.774768] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1635.925361] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+[32m<6>[ 1669.557804] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1669.676871] [0m[33mbcmgenet fd580000.ethernet: [0mconfiguring instance for external RGMII (RX delay)
+[32m<6>[ 1669.678505] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Down
+[32m<6>[ 1672.805327] [0m[33mbcmgenet fd580000.ethernet eth0: [0mLink is Up - 100Mbps/Full - flow control rx/tx
+SECTION_END	dmesg-raw	0
+SECTION	boot-time
+/usr/bin/bash: line 19: systemd-analyze: command not found
+SECTION_END	boot-time	127
+SECTION	boot-blame-20
+/usr/bin/bash: line 316: systemd-analyze: command not found
+SECTION_END	boot-blame-20	127
+BOARD_STREAM_END	smoke

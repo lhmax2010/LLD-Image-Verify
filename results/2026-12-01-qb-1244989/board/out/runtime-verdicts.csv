@@ -1,0 +1,6 @@
+verdict,unique_objects,process_object_pairs,rx_pss_kib,rx_rss_kib
+LLD,479,2214,8037,24340
+LLD-OTHER,0,0,0,0
+NOT-LLD,80,1083,4133,98016
+UNKNOWN,4,6,6,20
+prebuilt,7,7,4260,4260

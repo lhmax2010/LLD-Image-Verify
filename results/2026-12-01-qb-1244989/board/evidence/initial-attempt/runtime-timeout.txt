@@ -1,0 +1,10 @@
+Host timeout: 420 seconds, exit 124. The board stream did not produce its END marker.
+COLLECTOR	14277	14274
+PID 205; MAP 12761; MEM 3310; OBJECT 44
+Last object recorded
+OBJECT	00:01	94	non-elf		/proc/1050/map_files/b6f27000-b6f28000
+Next device/inode sort group
+MAP	1050	a39f4000-a39f5000	rw-s	00:06	180	/dev/dri/renderD128
+Retry object record
+OBJECT	00:06	180	non-regular		/proc/1050/map_files/a39f4000-a39f5000
+The retry checked the mapped target type with stat before opening it and retained character-device mappings as metadata.

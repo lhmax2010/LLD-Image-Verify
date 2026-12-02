@@ -1,0 +1,10 @@
+{
+  "repository": "lhmax2010/LLD-Image-Verify",
+  "commit": "6d478e21f77d8ec2b5ea9bfb73380a5bf417f263",
+  "result": "results/2026-12-01-qb-1244989/",
+  "comparison_commit": "d0ec30e3665c7421d3c0eb05f1c1d1f719e9c535",
+  "profiles": [
+    "tizen-headed-armv7l",
+    "tizen-boot-armv7l-rpi"
+  ]
+}

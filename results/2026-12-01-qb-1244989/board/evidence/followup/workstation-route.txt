@@ -1,0 +1,4 @@
+192.168.108.13 via 192.168.107.1 dev enp128s31f6 src 192.168.107.11 uid 1000 
+    cache 
+State Recv-Q Send-Q  Local Address:Port    Peer Address:Port Process
+ESTAB 0      0      192.168.107.11:36518 192.168.108.13:26101       

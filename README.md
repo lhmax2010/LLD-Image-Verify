@@ -48,3 +48,5 @@
 ## 2026-12-01 Unified 镜像验证
 
 [QB 1244989 报告](results/2026-12-01-qb-1244989/REPORT.md)记录六种 `20261201.085118` 镜像。扫描范围内 6,489/11,273 个 ELF 实例带有 Tizen LLD 22.1.8 标记（57.56%）。Unified 来源的 LLD 家族占 97.49%，两种 ARM 架构的 D-Bus CRC 校验均通过。
+
+[QB 1244989 板端报告](results/2026-12-01-qb-1244989/board/BOARD-REPORT.md)包含 Raspberry Pi 4 的镜像一致性、运行时链接器分布和三项启动错误的追查。

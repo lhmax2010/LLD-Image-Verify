@@ -1,0 +1,7 @@
+Ethernet starts=159 failures=158 restarts=158
+Failure spacing min/median/max seconds=36.420/36.578/37.172
+Failure-to-restart min/median/max seconds=5.005/5.106/5.257
+setup-mac-ip.service: 28 unique ELF paths {'LLD': 10, 'NOT-LLD': 15, 'UNKNOWN': 3}
+wifi-tethering-manager.service: 65 unique ELF paths {'LLD': 40, 'NOT-LLD': 25}
+isu-user-generator: 32 unique ELF paths {'LLD': 4, 'NOT-LLD': 17, 'UNKNOWN': 11}
+connman.service (peer daemon): 20 unique ELF paths {'LLD': 10, 'NOT-LLD': 10}

@@ -1,0 +1,1241 @@
+BOARD_STREAM_BEGIN	followup
+SECTION	setup-mac-ip.service-show
+Restart=on-failure
+RestartUSec=5s
+TimeoutStartUSec=infinity
+MainPID=19386
+Result=success
+NRestarts=158
+ExecMainCode=0
+ExecMainStatus=0
+ExecStart={ path=/usr/bin/setup-mac-ip.sh ; argv[]=/usr/bin/setup-mac-ip.sh ; ignore_errors=no ; start_time=[Wed 2026-12-02 17:57:25 KST] ; stop_time=[n/a] ; pid=19386 ; code=(null) ; status=0/0 }
+Triggers=
+TriggeredBy=
+ActiveState=activating
+SubState=start
+FragmentPath=/usr/lib/systemd/system/setup-mac-ip.service
+SourcePath=
+SECTION_END	setup-mac-ip.service-show	0
+SECTION	setup-mac-ip.service-definition
+# /usr/lib/systemd/system/setup-mac-ip.service
+[Unit]
+Description=Set MAC address and static IP on eth0 via ConnMan
+Wants=connman.service
+After=connman.service
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/setup-mac-ip.sh
+RemainAfterExit=yes
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+SECTION_END	setup-mac-ip.service-definition	0
+SECTION	setup-mac-ip.service-journal
+-- Logs begin at Thu 1970-01-01 09:00:11 KST, end at Wed 2026-12-02 17:57:25 KST. --
+[   16.839955] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[   17.052092] localhost setup-mac-ip[796]: MAC set to FE:92:16:81:08:13 on eth0
+[   48.374598] localhost setup-mac-ip[1327]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[   48.377223] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[   48.378705] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[   48.379956] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[   53.439695] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 1.
+[   53.445374] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[   53.521054] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[   85.548974] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[   85.567233] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[   85.567507] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[   90.690866] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 2.
+[   90.697269] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[   90.741055] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  122.307743] localhost setup-mac-ip[1818]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[  122.314471] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  122.315580] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  122.315754] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  127.439760] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 3.
+[  127.441938] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  127.480886] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  159.267198] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  159.268544] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  159.280132] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  164.439667] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 4.
+[  164.445325] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  164.491021] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  195.819007] localhost setup-mac-ip[2308]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[  195.821655] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  195.822457] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  195.823386] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  200.939742] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 5.
+[  200.941417] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  200.980971] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  232.324482] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  232.325815] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  232.327154] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  237.439732] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 6.
+[  237.441817] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  237.480972] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  269.267591] localhost setup-mac-ip[2792]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[  269.271065] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  269.272141] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  269.273335] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  274.439785] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 7.
+[  274.441630] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  274.480506] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  306.275580] localhost setup-mac-ip[3032]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[  306.280199] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  306.281258] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  306.281429] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  311.439824] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 8.
+[  311.441811] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  311.491050] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  343.272588] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  343.273704] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  343.273858] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  348.439744] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 9.
+[  348.441596] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  348.490992] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  379.832880] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  379.834212] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  379.835298] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  384.939753] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 10.
+[  384.941886] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  384.991078] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  416.368410] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  416.371209] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  416.372063] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  421.439771] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 11.
+[  421.441772] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  421.480994] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  453.277668] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  453.278737] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  453.279668] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  458.439767] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 12.
+[  458.441581] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  458.510912] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  490.263121] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  490.265111] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  490.267002] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  495.440240] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 13.
+[  495.442011] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  495.494486] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  527.291887] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  527.293206] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  527.294162] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  532.439726] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 14.
+[  532.441900] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  532.491055] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  563.848097] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  563.849382] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  563.850414] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  568.938430] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 15.
+[  568.939267] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  568.991040] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  569.164492] localhost setup-mac-ip[4766]: MAC set to FE:92:16:81:08:13 on eth0
+[  600.335422] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  600.336839] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  600.337845] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  605.439812] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 16.
+[  605.441877] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  605.501334] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  605.754376] localhost setup-mac-ip[5005]: MAC set to FE:92:16:81:08:13 on eth0
+[  637.263937] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  637.266572] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  637.269484] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  642.439763] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 17.
+[  642.443661] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  642.491448] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  673.826845] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  673.828106] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  673.828322] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  678.939760] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 18.
+[  678.945194] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  678.980945] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  679.255126] localhost setup-mac-ip[5491]: MAC set to FE:92:16:81:08:13 on eth0
+[  710.447301] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  710.448461] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  710.449389] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  715.689786] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 19.
+[  715.691771] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  715.761089] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  747.273794] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  747.275265] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  747.276125] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  752.439783] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 20.
+[  752.441967] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  752.480840] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  784.279850] localhost setup-mac-ip[6185]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[  784.284505] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  784.286274] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  784.287878] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  789.439782] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 21.
+[  789.443830] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  789.480981] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  820.825611] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  820.827764] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  820.830541] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  825.939749] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 22.
+[  825.945256] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  825.980921] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  826.224765] localhost setup-mac-ip[6457]: MAC set to FE:92:16:81:08:13 on eth0
+[  857.406037] localhost setup-mac-ip[6664]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[  857.409236] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  857.410993] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  857.413194] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  862.439783] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 23.
+[  862.445322] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  862.480973] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  894.282036] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  894.284145] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  894.287041] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  899.439705] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 24.
+[  899.445238] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  899.480933] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  899.664988] localhost setup-mac-ip[6937]: MAC set to FE:92:16:81:08:13 on eth0
+[  930.852589] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  930.854630] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  930.855785] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  935.939768] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 25.
+[  935.943331] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  935.981099] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  967.432762] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[  967.435927] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[  967.437787] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[  972.690215] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 26.
+[  972.691317] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[  972.760570] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[  972.939097] localhost setup-mac-ip[7723]: MAC set to FE:92:16:81:08:13 on eth0
+[ 1004.272624] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1004.273721] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1004.273888] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1009.438816] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 27.
+[ 1009.442902] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1009.500729] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1040.768283] localhost setup-mac-ip[13329]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 1040.772027] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1040.773140] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1040.774421] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1045.939037] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 28.
+[ 1045.940535] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1046.004779] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1077.442003] localhost setup-mac-ip[15466]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 1077.445170] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1077.446193] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1077.447241] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1082.689731] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 29.
+[ 1082.691907] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1082.741066] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1114.300284] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1114.301594] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1114.301833] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1119.439765] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 30.
+[ 1119.442053] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1119.480783] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1119.665825] localhost setup-mac-ip[15739]: MAC set to FE:92:16:81:08:13 on eth0
+[ 1150.860148] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1150.861446] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1150.861656] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1155.939768] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 31.
+[ 1155.942101] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1155.991025] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1156.225554] localhost setup-mac-ip[15979]: MAC set to FE:92:16:81:08:13 on eth0
+[ 1187.403271] localhost setup-mac-ip[16186]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 1187.405788] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1187.406767] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1187.408220] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1192.439708] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 32.
+[ 1192.445598] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1192.501039] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1224.296552] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1224.297708] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1224.298515] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1229.439774] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 33.
+[ 1229.441659] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1229.491003] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1260.850127] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1260.851513] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1260.851734] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1265.939784] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 34.
+[ 1265.941643] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1265.990995] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1297.398275] localhost setup-mac-ip[16907]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 1297.401785] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1297.402947] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1297.404127] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1302.439742] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 35.
+[ 1302.441979] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1302.490984] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1334.293361] localhost setup-mac-ip[17148]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 1334.300836] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1334.302643] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1334.302806] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1339.439805] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 36.
+[ 1339.442040] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1339.481048] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1370.842536] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1370.843985] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1370.845004] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1375.939828] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 37.
+[ 1375.942068] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1375.980929] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1407.409633] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1407.410940] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1407.411692] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1412.439750] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 38.
+[ 1412.441945] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1412.491004] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1444.287849] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1444.289827] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1444.291656] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1449.439762] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 39.
+[ 1449.445996] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1449.491098] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1480.826278] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1480.827637] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1480.827855] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1485.939784] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 40.
+[ 1485.946053] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1485.980985] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1517.435417] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1517.436857] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1517.438400] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1522.689720] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 41.
+[ 1522.696018] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1522.730942] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1554.305015] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1554.308749] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1554.308997] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1559.439760] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 42.
+[ 1559.445937] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1559.491109] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1559.665658] localhost setup-mac-ip[18636]: MAC set to FE:92:16:81:08:13 on eth0
+[ 1590.850157] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1590.851612] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1590.851840] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1595.939742] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 43.
+[ 1595.942048] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1595.981028] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1627.420102] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1627.421502] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1627.421727] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1632.439728] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 44.
+[ 1632.446038] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1632.521037] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1664.278449] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1664.279788] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1664.279982] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1669.440312] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 45.
+[ 1669.442110] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1669.500549] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1701.288906] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1701.290940] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1701.292323] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1706.439663] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 46.
+[ 1706.441685] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1706.511081] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1738.308242] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1738.309760] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1738.310915] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1743.439745] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 47.
+[ 1743.443318] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1743.491043] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1774.849792] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1774.851279] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1774.851486] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1779.939792] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 48.
+[ 1779.941690] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1780.001021] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1811.417908] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1811.419378] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1811.420496] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1816.438426] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 49.
+[ 1816.439337] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1816.501049] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1848.308845] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1848.310330] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1848.310565] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1853.439664] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 50.
+[ 1853.441572] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1853.491024] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1885.292524] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1885.293934] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1885.294994] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1890.438446] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 51.
+[ 1890.439327] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1890.510981] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1922.302472] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1922.305247] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1922.308201] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1927.439672] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 52.
+[ 1927.441642] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1927.500973] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1958.850894] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1958.852393] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1958.853346] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 1963.939739] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 53.
+[ 1963.941650] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 1963.990963] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 1995.424963] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 1995.426235] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 1995.426405] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2000.439828] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 54.
+[ 2000.441695] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2000.480902] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2032.296283] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2032.297309] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2032.298193] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2037.439691] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 55.
+[ 2037.441635] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2037.499482] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2068.812868] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2068.814079] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2068.817780] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2073.939758] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 56.
+[ 2073.945293] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2073.980946] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2105.418927] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2105.420643] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2105.421753] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2110.438437] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 57.
+[ 2110.439361] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2110.491106] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2142.311705] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2142.312783] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2142.314137] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2147.438393] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 58.
+[ 2147.439208] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2147.500940] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2147.664646] localhost setup-mac-ip[27483]: MAC set to FE:92:16:81:08:13 on eth0
+[ 2179.299882] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2179.301169] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2179.302459] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2184.439704] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 59.
+[ 2184.441504] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2184.481042] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2215.829155] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2215.831117] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2215.832815] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2220.939787] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 60.
+[ 2220.941633] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2221.000656] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2221.184646] localhost setup-mac-ip[27964]: MAC set to FE:92:16:81:08:13 on eth0
+[ 2252.363003] localhost setup-mac-ip[28171]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 2252.366481] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2252.367477] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2252.369115] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2257.440099] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 61.
+[ 2257.442255] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2257.520996] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2257.767022] localhost setup-mac-ip[28203]: MAC set to FE:92:16:81:08:13 on eth0
+[ 2289.304372] localhost setup-mac-ip[28412]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 2289.307093] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2289.310164] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2289.310547] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2294.439735] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 62.
+[ 2294.443722] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2294.521067] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2294.673637] localhost setup-mac-ip[28444]: MAC set to FE:92:16:81:08:13 on eth0
+[ 2326.307503] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2326.309018] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2326.309217] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2331.439720] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 63.
+[ 2331.445104] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2331.491076] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2363.298946] localhost setup-mac-ip[28892]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 2363.302047] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2363.302973] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2363.304150] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2368.439737] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 64.
+[ 2368.441553] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2368.481082] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2400.243552] localhost setup-mac-ip[29132]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 2400.246593] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2400.247588] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2400.249777] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2405.439705] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 65.
+[ 2405.441609] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2405.531206] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2436.861661] localhost setup-mac-ip[29372]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 2436.865075] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2436.866097] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2436.867546] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2441.939881] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 66.
+[ 2441.941905] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2441.980960] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2473.410108] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2473.411467] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2473.411665] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2478.439736] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 67.
+[ 2478.441822] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2478.491110] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2509.901626] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2509.902853] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2509.904406] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2514.939748] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 68.
+[ 2514.941813] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2514.991054] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2515.244837] localhost setup-mac-ip[29887]: MAC set to FE:92:16:81:08:13 on eth0
+[ 2546.407855] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2546.409164] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2546.410519] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2551.439706] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 69.
+[ 2551.441844] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2551.511065] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2583.308804] localhost setup-mac-ip[30335]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 2583.311663] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2583.312614] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2583.314812] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2588.439712] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 70.
+[ 2588.441773] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2588.490999] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2619.831999] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2619.833313] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2619.834978] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2624.939764] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 71.
+[ 2624.941866] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2624.980932] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2625.164490] localhost setup-mac-ip[30607]: MAC set to FE:92:16:81:08:13 on eth0
+[ 2656.343178] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2656.345275] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2656.345605] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2661.439795] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 72.
+[ 2661.443765] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2661.491477] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2661.743098] localhost setup-mac-ip[30855]: MAC set to FE:92:16:81:08:13 on eth0
+[ 2693.316181] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2693.318345] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2693.318703] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2698.439695] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 73.
+[ 2698.445308] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2698.491030] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2698.644915] localhost setup-mac-ip[31097]: MAC set to FE:92:16:81:08:13 on eth0
+[ 2729.816092] localhost setup-mac-ip[31304]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 2729.818728] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2729.819765] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2729.821744] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2734.939773] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 74.
+[ 2734.941867] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2734.990538] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2766.374771] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2766.376002] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2766.377774] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2771.438428] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 75.
+[ 2771.439292] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2771.490965] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2803.308883] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2803.310201] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2803.311273] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2808.439709] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 76.
+[ 2808.441563] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2808.511077] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2840.298195] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2840.299323] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2840.300719] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2845.439951] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 77.
+[ 2845.441805] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2845.480988] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2876.818704] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2876.820111] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2876.821244] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2881.939760] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 78.
+[ 2881.941618] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2881.990949] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2913.424186] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2913.425701] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2913.426758] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2918.438442] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 79.
+[ 2918.439303] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2918.501037] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2950.296423] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2950.298057] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2950.299919] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2955.439750] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 80.
+[ 2955.441744] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2955.541142] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 2987.321766] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 2987.323766] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 2987.324095] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 2992.439741] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 81.
+[ 2992.441595] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 2992.491031] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3023.820834] localhost setup-mac-ip[946]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3023.823405] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3023.824295] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3023.825461] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3028.939728] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 82.
+[ 3028.941580] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3028.990936] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3060.312902] localhost setup-mac-ip[1263]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3060.316399] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3060.317471] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3060.318700] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3065.439902] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 83.
+[ 3065.441747] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3065.481268] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3097.326325] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3097.327476] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3097.328299] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3102.439746] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 84.
+[ 3102.441578] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3102.500937] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3134.314877] localhost setup-mac-ip[1755]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3134.317759] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3134.318808] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3134.320368] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3139.439774] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 85.
+[ 3139.441582] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3139.491070] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3170.818005] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3170.819281] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3170.819474] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3175.939793] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 86.
+[ 3175.945627] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3175.980892] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3207.408742] localhost setup-mac-ip[2239]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3207.416328] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3207.417423] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3207.417617] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3212.440101] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 87.
+[ 3212.442620] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3212.490974] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3244.304712] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3244.308630] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3244.308916] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3249.439758] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 88.
+[ 3249.441732] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3249.500548] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3280.845387] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3280.846746] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3280.847746] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3285.939706] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 89.
+[ 3285.941550] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3285.980865] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3317.423865] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3317.425117] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3317.425324] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3322.439730] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 90.
+[ 3322.445906] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3322.480912] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3353.924972] localhost setup-mac-ip[3204]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3353.928187] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3353.929178] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3353.930355] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3358.939738] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 91.
+[ 3358.941636] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3358.980494] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3390.412895] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3390.414205] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3390.415331] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3395.439194] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 92.
+[ 3395.440704] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3395.520956] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3426.841847] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3426.843059] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3426.843974] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3431.939884] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 93.
+[ 3431.941666] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3431.991015] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3463.424348] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3463.425932] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3463.427954] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3468.439717] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 94.
+[ 3468.441597] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3468.501505] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3500.317945] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3500.322563] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3500.323484] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3505.439761] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 95.
+[ 3505.441821] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3505.501177] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3536.854877] localhost setup-mac-ip[4414]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3536.857788] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3536.858715] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3536.859657] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3541.939722] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 96.
+[ 3541.941593] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3541.991100] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3542.233971] localhost setup-mac-ip[4435]: MAC set to FE:92:16:81:08:13 on eth0
+[ 3573.420104] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3573.421496] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3573.421716] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3578.439776] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 97.
+[ 3578.442003] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3578.501021] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3610.318114] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3610.319571] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3610.319775] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3615.440096] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 98.
+[ 3615.450359] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3615.517365] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3646.854545] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3646.856272] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3646.856568] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3651.939731] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 99.
+[ 3651.942107] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3651.991044] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3683.409209] localhost setup-mac-ip[5375]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3683.411904] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3683.413091] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3683.414402] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3688.438435] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 100.
+[ 3688.439301] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3688.510926] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3688.743843] localhost setup-mac-ip[5397]: MAC set to FE:92:16:81:08:13 on eth0
+[ 3720.327323] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3720.328797] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3720.329017] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3725.439811] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 101.
+[ 3725.446025] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3725.483000] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3756.818886] localhost setup-mac-ip[5858]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3756.826321] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3756.827402] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3756.827637] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3761.939784] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 102.
+[ 3761.941828] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3761.991042] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3762.255438] localhost setup-mac-ip[5879]: MAC set to FE:92:16:81:08:13 on eth0
+[ 3793.404208] localhost setup-mac-ip[6097]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3793.410270] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3793.412167] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3793.412537] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3798.439702] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 103.
+[ 3798.441554] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3798.518959] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3798.774954] localhost setup-mac-ip[6118]: MAC set to FE:92:16:81:08:13 on eth0
+[ 3830.320088] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3830.321431] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3830.321661] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3835.439827] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 104.
+[ 3835.441764] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3835.501058] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3835.668655] localhost setup-mac-ip[6359]: MAC set to FE:92:16:81:08:13 on eth0
+[ 3866.850428] localhost setup-mac-ip[6577]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3866.857410] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3866.859200] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3866.859507] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3871.939806] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 105.
+[ 3871.946011] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3871.991063] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3872.244916] localhost setup-mac-ip[6598]: MAC set to FE:92:16:81:08:13 on eth0
+[ 3903.400106] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3903.401492] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3903.401744] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3908.439759] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 106.
+[ 3908.446443] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3908.480927] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3940.333768] localhost setup-mac-ip[7058]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 3940.337367] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3940.338391] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3940.339477] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3945.439695] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 107.
+[ 3945.442096] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3945.481022] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 3945.648598] localhost setup-mac-ip[7079]: MAC set to FE:92:16:81:08:13 on eth0
+[ 3976.825235] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 3976.827299] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 3976.827642] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 3981.939752] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 108.
+[ 3981.942013] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 3982.000973] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4013.430160] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4013.432295] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4013.432601] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4018.439723] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 109.
+[ 4018.443866] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4018.521036] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4050.328186] localhost setup-mac-ip[7804]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 4050.334072] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4050.335194] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4050.335389] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4055.439777] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 110.
+[ 4055.446543] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4055.492162] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4087.383897] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4087.385093] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4087.390130] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4092.439740] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 111.
+[ 4092.445819] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4092.491030] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4123.821506] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4123.822881] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4123.824488] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4128.940103] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 112.
+[ 4128.942687] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4129.000866] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4160.350817] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4160.355091] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4160.355341] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4165.439728] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 113.
+[ 4165.441805] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4165.502781] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4197.381613] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4197.382922] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4197.383901] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4202.439764] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 114.
+[ 4202.441470] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4202.490996] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4234.324334] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4234.325468] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4234.326601] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4239.439718] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 115.
+[ 4239.441711] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4239.491060] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4270.844174] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4270.845355] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4270.847110] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4275.939823] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 116.
+[ 4275.941828] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4275.991055] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4307.427011] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4307.428395] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4307.428600] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4312.439713] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 117.
+[ 4312.443964] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4312.491075] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4344.341046] localhost setup-mac-ip[9728]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 4344.344426] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4344.345612] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4344.347883] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4349.439752] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 118.
+[ 4349.442231] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4349.481032] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4349.664976] localhost setup-mac-ip[9761]: MAC set to FE:92:16:81:08:13 on eth0
+[ 4380.855094] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4380.856476] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4380.856722] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4385.939725] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 119.
+[ 4385.945523] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4385.981291] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4386.244976] localhost setup-mac-ip[10001]: MAC set to FE:92:16:81:08:13 on eth0
+[ 4417.413141] localhost setup-mac-ip[10208]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 4417.420116] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4417.421257] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4417.421456] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4422.439860] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 120.
+[ 4422.442211] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4422.500963] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4422.744805] localhost setup-mac-ip[10240]: MAC set to FE:92:16:81:08:13 on eth0
+[ 4454.326307] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4454.327456] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4454.328850] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4459.439717] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 121.
+[ 4459.445511] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4459.481050] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4490.810053] localhost setup-mac-ip[10688]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 4490.813075] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4490.814711] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4490.816497] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4495.939771] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 122.
+[ 4495.945600] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4496.001488] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4527.430663] localhost setup-mac-ip[10927]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 4527.433503] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4527.434651] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4527.436914] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4532.438856] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 123.
+[ 4532.439958] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4532.500624] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4564.338498] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4564.339834] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4564.341147] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4569.439724] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 124.
+[ 4569.441647] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4569.480928] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4601.331676] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4601.332952] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4601.333781] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4606.439788] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 125.
+[ 4606.441574] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4606.480925] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4637.812738] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4637.814188] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4637.814425] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4642.939764] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 126.
+[ 4642.941579] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4642.981407] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4643.163197] localhost setup-mac-ip[11681]: MAC set to FE:92:16:81:08:13 on eth0
+[ 4674.327848] localhost setup-mac-ip[11888]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 4674.332582] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4674.334313] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4674.336737] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4679.439746] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 127.
+[ 4679.445892] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4679.511075] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4710.932423] localhost setup-mac-ip[12128]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 4710.940208] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4710.941980] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4710.942341] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4716.190085] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 128.
+[ 4716.192978] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4716.261530] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4747.589023] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4747.591028] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4747.598928] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4752.689725] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 129.
+[ 4752.691877] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4752.731035] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4784.204983] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4784.206178] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4784.207160] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4789.439722] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 130.
+[ 4789.444952] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4789.491429] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4820.845595] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4820.848302] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4820.852054] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4825.939759] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 131.
+[ 4825.941928] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4825.980911] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4857.415247] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4857.417460] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4857.420712] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4862.439747] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 132.
+[ 4862.443900] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4862.511066] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4862.774923] localhost setup-mac-ip[13128]: MAC set to FE:92:16:81:08:13 on eth0
+[ 4894.350614] localhost setup-mac-ip[13336]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 4894.353896] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4894.354985] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4894.356317] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4899.439793] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 133.
+[ 4899.445536] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4899.491125] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4899.654647] localhost setup-mac-ip[13368]: MAC set to FE:92:16:81:08:13 on eth0
+[ 4930.836311] localhost setup-mac-ip[13577]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 4930.840136] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4930.841292] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4930.842157] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4935.939807] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 134.
+[ 4935.941673] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4935.980928] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4936.234830] localhost setup-mac-ip[13609]: MAC set to FE:92:16:81:08:13 on eth0
+[ 4967.410380] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 4967.411758] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 4967.411995] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 4972.439724] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 135.
+[ 4972.441567] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 4972.480904] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 4972.744975] localhost setup-mac-ip[13850]: MAC set to FE:92:16:81:08:13 on eth0
+[ 5003.920079] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5003.921423] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5003.921904] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5008.939078] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 136.
+[ 5008.940367] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5009.001558] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5009.253797] localhost setup-mac-ip[14090]: MAC set to FE:92:16:81:08:13 on eth0
+[ 5040.417381] localhost setup-mac-ip[14297]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 5040.420457] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5040.422012] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5040.423959] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5045.439738] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 137.
+[ 5045.445629] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5045.511200] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5076.870107] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5076.871443] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5076.871663] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5081.939775] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 138.
+[ 5081.941639] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5081.980972] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5113.397348] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5113.398606] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5113.400311] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5118.439702] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 139.
+[ 5118.441566] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5118.511118] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5149.915837] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5149.917280] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5149.918474] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5154.939730] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 140.
+[ 5154.941641] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5154.991019] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5186.395296] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5186.396599] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5186.397698] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5191.439717] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 141.
+[ 5191.441538] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5191.491406] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5222.860109] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5222.861320] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5222.861513] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5227.939798] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 142.
+[ 5227.941657] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5227.980985] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5228.213668] localhost setup-mac-ip[15520]: MAC set to FE:92:16:81:08:13 on eth0
+[ 5259.395609] localhost setup-mac-ip[15738]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 5259.398205] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5259.399030] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5259.399957] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5264.439736] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 143.
+[ 5264.441598] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5264.491040] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5296.368385] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5296.369743] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5296.369955] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5301.439737] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 144.
+[ 5301.441558] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5301.480861] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5332.850294] localhost setup-mac-ip[16220]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 5332.853669] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5332.854780] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5332.856031] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5337.939783] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 145.
+[ 5337.942033] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5337.991017] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5369.412057] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5369.413234] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5369.414225] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5374.439698] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 146.
+[ 5374.441906] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5374.501015] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5405.832139] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5405.834353] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5405.836161] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5410.939881] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 147.
+[ 5410.946473] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5410.991116] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5442.357442] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5442.358817] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5442.359046] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5447.439729] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 148.
+[ 5447.445551] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5447.490993] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5479.351513] localhost setup-mac-ip[17179]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 5479.359954] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5479.360987] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5479.361153] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5484.439775] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 149.
+[ 5484.445535] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5484.481041] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5484.665015] localhost setup-mac-ip[17211]: MAC set to FE:92:16:81:08:13 on eth0
+[ 5515.823231] localhost setup-mac-ip[17427]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 5515.826636] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5515.827714] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5515.828952] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5520.939745] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 150.
+[ 5520.941951] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5520.991058] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5552.346195] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5552.347518] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5552.348655] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5557.438392] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 151.
+[ 5557.439393] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5557.491038] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5557.746898] localhost setup-mac-ip[17699]: MAC set to FE:92:16:81:08:13 on eth0
+[ 5589.356324] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5589.357509] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5589.358574] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5594.438407] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 152.
+[ 5594.439496] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5594.511068] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5625.887790] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5625.890381] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5625.890802] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5630.939723] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 153.
+[ 5630.941921] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5630.991038] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5631.265906] localhost setup-mac-ip[18181]: MAC set to FE:92:16:81:08:13 on eth0
+[ 5662.449872] localhost setup-mac-ip[18389]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 5662.457077] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5662.458475] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5662.458743] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5667.689737] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 154.
+[ 5667.695904] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5667.740999] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5667.934037] localhost setup-mac-ip[18421]: MAC set to FE:92:16:81:08:13 on eth0
+[ 5699.370088] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5699.371793] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5699.372120] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5704.439720] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 155.
+[ 5704.441941] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5704.480808] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5735.824577] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5735.825959] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5735.826908] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5740.939688] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 156.
+[ 5740.942113] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5740.990968] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5772.360476] localhost setup-mac-ip[19111]: ERROR: connmanctl config failed for ethernet_fe:92:16:81:08:13_cable
+[ 5772.364168] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5772.366316] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5772.368268] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5777.439720] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 157.
+[ 5777.445655] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5777.521085] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+[ 5809.336284] localhost systemd[1]: setup-mac-ip.service: Main process exited, code=exited, status=1/FAILURE
+[ 5809.338613] localhost systemd[1]: setup-mac-ip.service: Failed with result 'exit-code'.
+[ 5809.338835] localhost systemd[1]: Failed to start Set MAC address and static IP on eth0 via ConnMan.
+[ 5814.439602] localhost systemd[1]: setup-mac-ip.service: Scheduled restart job, restart counter is at 158.
+[ 5814.441877] localhost systemd[1]: Stopped Set MAC address and static IP on eth0 via ConnMan.
+[ 5814.490930] localhost systemd[1]: Starting Set MAC address and static IP on eth0 via ConnMan...
+SECTION_END	setup-mac-ip.service-journal	0
+SECTION	wifi-tethering-manager.service-show
+Restart=on-failure
+RestartUSec=100ms
+TimeoutStartUSec=1min 30s
+MainPID=0
+Result=success
+NRestarts=2
+ExecMainCode=2
+ExecMainStatus=15
+ExecStart={ path=/usr/bin/wifi-tethering-manager ; argv[]=/usr/bin/wifi-tethering-manager ; ignore_errors=no ; start_time=[Thu 1970-01-01 09:00:16 KST] ; stop_time=[Thu 1970-01-01 09:00:27 KST] ; pid=692 ; code=killed ; status=15/TERM }
+Triggers=
+TriggeredBy=net.wifitetheringExt.busname
+ActiveState=inactive
+SubState=dead
+FragmentPath=/usr/lib/systemd/system/wifi-tethering-manager.service
+SourcePath=
+SECTION_END	wifi-tethering-manager.service-show	0
+SECTION	wifi-tethering-manager.service-definition
+# /usr/lib/systemd/system/wifi-tethering-manager.service
+[Unit]
+Description=Wi-Fi tethering manager
+
+[Service]
+User=network_fw
+Group=network_fw
+Type=dbus
+BusName=net.wifitetheringExt
+SmackProcessLabel=System
+ExecStart=/usr/bin/wifi-tethering-manager
+Capabilities=cap_dac_override,cap_net_admin,cap_net_raw,cap_setgid,cap_net_bind_service,cap_net_broadcast=eip
+SecureBits=keep-caps
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
+SECTION_END	wifi-tethering-manager.service-definition	0
+SECTION	wifi-tethering-manager.service-journal
+-- Logs begin at Thu 1970-01-01 09:00:11 KST, end at Wed 2026-12-02 17:57:25 KST. --
+[   15.266711] localhost systemd[1]: Starting Wi-Fi tethering manager...
+[   15.535253] localhost systemd[1]: wifi-tethering-manager.service: Main process exited, code=exited, status=1/FAILURE
+[   15.535384] localhost systemd[1]: wifi-tethering-manager.service: Failed with result 'exit-code'.
+[   15.535548] localhost systemd[1]: Failed to start Wi-Fi tethering manager.
+[   15.766073] localhost systemd[1]: wifi-tethering-manager.service: Scheduled restart job, restart counter is at 1.
+[   15.830546] localhost systemd[1]: Stopped Wi-Fi tethering manager.
+[   15.860070] localhost systemd[1]: Starting Wi-Fi tethering manager...
+[   16.121692] localhost systemd[1]: wifi-tethering-manager.service: Main process exited, code=exited, status=1/FAILURE
+[   16.126296] localhost systemd[1]: wifi-tethering-manager.service: Failed with result 'exit-code'.
+[   16.128334] localhost systemd[1]: Failed to start Wi-Fi tethering manager.
+[   16.332452] localhost systemd[1]: wifi-tethering-manager.service: Scheduled restart job, restart counter is at 2.
+[   16.430392] localhost systemd[1]: Stopped Wi-Fi tethering manager.
+[   16.443281] localhost systemd[1]: Starting Wi-Fi tethering manager...
+[   16.745064] localhost systemd[1]: Started Wi-Fi tethering manager.
+[   27.015827] localhost systemd[1]: wifi-tethering-manager.service: Succeeded.
+SECTION_END	wifi-tethering-manager.service-journal	0
+SECTION	connman.service-show
+Restart=on-failure
+RestartUSec=100ms
+TimeoutStartUSec=1min 30s
+MainPID=592
+Result=success
+NRestarts=0
+ExecMainCode=0
+ExecMainStatus=0
+ExecStart={ path=/usr/bin/connmand ; argv[]=/usr/bin/connmand -n --nobacktrace --noplugin vpn ; ignore_errors=no ; start_time=[Thu 1970-01-01 09:00:15 KST] ; stop_time=[n/a] ; pid=592 ; code=(null) ; status=0/0 }
+Triggers=
+TriggeredBy=connman.socket net.connman.busname
+ActiveState=active
+SubState=running
+FragmentPath=/usr/lib/systemd/system/connman.service
+SourcePath=
+SECTION_END	connman.service-show	0
+SECTION	connman.service-definition
+# /usr/lib/systemd/system/connman.service
+[Unit]
+Description=Connection service
+Conflicts=shutdown.target
+RequiresMountsFor=/var/lib/connman
+After=dbus.service network-pre.target systemd-sysusers.service net-config.service
+Before=network.target multi-user.target shutdown.target
+Wants=network.target
+
+[Service]
+Type=dbus
+User=network_fw
+Group=network_fw
+BusName=net.connman
+Restart=on-failure
+SmackProcessLabel=System
+ExecStart=/usr/bin/connmand -n --nobacktrace --noplugin vpn
+StandardOutput=null
+Capabilities=cap_setgid,cap_net_admin,cap_net_bind_service,cap_net_broadcast,cap_net_raw,cap_dac_override=i
+SecureBits=keep-caps
+
+[Install]
+WantedBy=multi-user.target
+SECTION_END	connman.service-definition	0
+SECTION	connman.service-relevant-journal
+SECTION_END	connman.service-relevant-journal	0
+SECTION	timers
+0 timers listed.
+SECTION_END	timers	0
+SECTION	generator-unit-query
+Restart=no
+RestartUSec=100ms
+TimeoutStartUSec=1min 30s
+MainPID=0
+Result=success
+NRestarts=0
+ExecMainCode=0
+ExecMainStatus=0
+Triggers=
+TriggeredBy=
+ActiveState=inactive
+SubState=dead
+FragmentPath=
+SourcePath=
+SECTION_END	generator-unit-query	0
+SECTION	generator-journal
+SECTION_END	generator-journal	1
+SECTION	generator-process-journal
+-- Logs begin at Thu 1970-01-01 09:00:11 KST, end at Wed 2026-12-02 17:57:25 KST. --
+-- No entries --
+SECTION_END	generator-process-journal	0
+SECTION	generator-file
+lrwxrwxrwx 1 root root 30 Dec  1 19:21 /usr/lib/systemd/user-generators/isu-user-generator -> ../../../libexec/isu-generator
+isu-9.0.6-1.armv7l
+SECTION_END	generator-file	0
+SECTION	wifi-relevant-journal
+[   15.535253] localhost systemd[1]: wifi-tethering-manager.service: Main process exited, code=exited, status=1/FAILURE
+[   15.535384] localhost systemd[1]: wifi-tethering-manager.service: Failed with result 'exit-code'.
+[   15.766073] localhost systemd[1]: wifi-tethering-manager.service: Scheduled restart job, restart counter is at 1.
+[   16.121692] localhost systemd[1]: wifi-tethering-manager.service: Main process exited, code=exited, status=1/FAILURE
+[   16.126296] localhost systemd[1]: wifi-tethering-manager.service: Failed with result 'exit-code'.
+[   16.332452] localhost systemd[1]: wifi-tethering-manager.service: Scheduled restart job, restart counter is at 2.
+[   16.378077] localhost systemd[678]: /usr/lib/systemd/user-generators/isu-user-generator failed with exit status 1.
+[   27.015827] localhost systemd[1]: wifi-tethering-manager.service: Succeeded.
+SECTION_END	wifi-relevant-journal	0
+SECTION	link-state
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+2: eth0    inet 192.168.108.13/24 brd 192.168.108.255 scope global eth0\       valid_lft forever preferred_lft forever
+192.168.107.11 via 192.168.108.1 dev eth0 src 192.168.108.13 uid 0 
+    cache 
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: eth0: <BROADCAST,MULTICAST,DYNAMIC,UP,LOWER_UP> mtu 1500 qdisc mq state UP mode DEFAULT group default qlen 1000\    link/ether fe:92:16:81:08:13 brd ff:ff:ff:ff:ff:ff
+3: sit0@NONE: <NOARP> mtu 1480 qdisc noop state DOWN mode DEFAULT group default qlen 1000\    link/sit 0.0.0.0 brd 0.0.0.0
+Iface	Destination	Gateway 	Flags	RefCnt	Use	Metric	Mask		MTU	Window	IRTT                                                       
+eth0	00000000	016CA8C0	0003	0	0	0	00000000	0	0	0                                                                               
+eth0	006CA8C0	00000000	0001	0	0	0	00FFFFFF	0	0	0                                                                               
+eth0	016CA8C0	00000000	0005	0	0	0	FFFFFFFF	0	0	0                                                                               
+eth0	458F83DD	016CA8C0	0007	0	0	0	FFFFFFFF	0	0	0                                                                               
+Inter-| sta-|   Quality        |   Discarded packets               | Missed | WE
+ face | tus | link level noise |  nwid  crypt   frag  retry   misc | beacon | 22
+eth0 up
+lo unknown
+sit0 down
+SECTION_END	link-state	0
+SECTION	sdb-tcp
+  sl  local_address rem_address   st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode                                                     
+  sl  local_address                         remote_address                        st tx_queue rx_queue tr tm->when retrnsmt   uid  timeout inode
+   1: 0000000000000000FFFF00000D6CA8C0:65F5 0000000000000000FFFF00000B6BA8C0:8EA6 01 000000AF:00000000 01:00000015 00000000   901        0 23724 4 f5c2c239 21 4 1 5 5
+SECTION_END	sdb-tcp	0
+SECTION	board-uptime
+5840.79 22492.23
+SECTION_END	board-uptime	0
+SECTION	boot-id
+f3ecb875-034e-4279-873e-6ea09c3cc2bf
+SECTION_END	boot-id	0
+BOARD_STREAM_END	followup

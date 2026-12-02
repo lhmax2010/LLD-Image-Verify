@@ -1,0 +1,13 @@
+PASS RPM totals 1248 matched, 2 image-only
+PASS ELF reference totals and combined path+SHA256 coverage
+PASS No unreadable regular paths, hash or walk errors
+PASS Ten modules with consistent hashes and target Kbuild evidence
+PASS All sampled ELF identities deduplicated by device+inode
+PASS ELF process/object and executable-memory sums
+PASS Full 91-row runtime exception table with package, source and processes
+PASS Five app-associated prebuilt receipts retain unassigned file ownership
+PASS All ten keyword counts for each stream
+PASS Full journal and kernel error counts
+PASS Root lifecycle, unchanged boot ID and temporary helper listing in evidence
+PASS Root lifecycle, unchanged boot ID and temporary helper listing in evidence/initial-attempt
+PASS All report artifact links exist

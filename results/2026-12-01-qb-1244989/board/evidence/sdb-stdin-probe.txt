@@ -1,0 +1,4 @@
+printf "LLD_BOARD_STDIN_OK\\n"
+sh-3.2$ printf "LLD_BOARD_STDIN_OK\\n"
+LLD_BOARD_STDIN_OK
+sh-3.2$ 
